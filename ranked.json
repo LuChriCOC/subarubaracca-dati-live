@@ -284,14 +284,14 @@
     "trofei": 1000,
     "clan": "I Subarubaracca"
    },
+   "mementomori": {
+    "lega": "Legend III",
+    "trofei": 940,
+    "clan": "I Subarubaracca"
+   },
    "• Roby D •": {
     "lega": "Legend III",
     "trofei": 936,
-    "clan": "I Subarubaracca"
-   },
-   "mementomori": {
-    "lega": "Legend III",
-    "trofei": 925,
     "clan": "I Subarubaracca"
    },
    "Andrea": {
@@ -306,7 +306,7 @@
    },
    "DarkHawk": {
     "lega": "Legend III",
-    "trofei": 832,
+    "trofei": 843,
     "clan": "I Subarubaracca"
    },
    "Andrea ? ? ? ?": {
@@ -321,12 +321,12 @@
    },
    "zelda": {
     "lega": "Legend III",
-    "trofei": 688,
+    "trofei": 703,
     "clan": "I Subarubaracca"
    },
    "Sandrone": {
     "lega": "Legend III",
-    "trofei": 679,
+    "trofei": 688,
     "clan": "I Subarubaracca"
    },
    "*,...,*": {
@@ -346,17 +346,17 @@
    },
    "Lam75": {
     "lega": "Legend III",
-    "trofei": 456,
+    "trofei": 536,
+    "clan": "I Subarubaracca"
+   },
+   "Mal75": {
+    "lega": "Legend III",
+    "trofei": 447,
     "clan": "I Subarubaracca"
    },
    "Broccolo FF": {
     "lega": "Legend III",
     "trofei": 430,
-    "clan": "I Subarubaracca"
-   },
-   "Mal75": {
-    "lega": "Legend III",
-    "trofei": 409,
     "clan": "I Subarubaracca"
    },
    "MaChri": {
@@ -501,7 +501,7 @@
    },
    "SAM": {
     "lega": "Electro 33",
-    "trofei": 728,
+    "trofei": 747,
     "clan": "LJMT"
    },
    "⚔️Trouble⚔️": {
