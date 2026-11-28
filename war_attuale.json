@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-11-28T17:35:49Z",
+  "visto": "2026-11-28T18:35:07Z",
   "stato": "inWar",
   "id": "20261126T225019.000Z",
   "inizio": "20261127T215019.000Z",
@@ -10,12 +10,12 @@
   "dimensione": 15,
   "attacchi_per_player": 2,
   "avversario": "Dwerkulators",
-  "stelle": 32,
-  "pc": 73.3,
-  "attacchi": 15,
-  "stelle_av": 26,
-  "pc_av": 64.2,
-  "attacchi_av": 12,
+  "stelle": 38,
+  "pc": 86.6,
+  "attacchi": 17,
+  "stelle_av": 32,
+  "pc_av": 77.5,
+  "attacchi_av": 14,
   "stemma_av": "oHi1bwpxZJn2d46GydU1pg4tRqADNXlkU12xZITTA64",
   "livello_av": 9,
   "player": [
@@ -203,9 +203,25 @@
       "pa": 11,
       "th": 17,
       "o": 27
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 101,
+      "pa": 14,
+      "th": 16,
+      "o": 28
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 110,
+      "da": 5,
+      "o": 30
+     }
+    ]
    },
    {
     "nome": "THE KRAKEN3",
@@ -230,7 +246,15 @@
       "o": 6
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 139,
+      "da": 5,
+      "o": 31
+     }
+    ]
    },
    {
     "nome": "⚔️Trouble-2⚔️",
@@ -310,7 +334,16 @@
     "tag": "#2Q9QCUU9U",
     "pos": 13,
     "th": 17,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 114,
+      "pa": 15,
+      "th": 16,
+      "o": 29
+     }
+    ],
     "dif": [
      {
       "s": 1,
@@ -367,7 +400,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-11-28T17:35:49Z",
+  "visto": "2026-11-28T18:35:07Z",
   "stato": "inWar",
   "id": "20261126T222402.000Z",
   "inizio": "20261127T212402.000Z",
@@ -377,10 +410,10 @@
   "avversario": "PTWAR II",
   "stelle": 105,
   "pc": 100.0,
-  "attacchi": 50,
-  "stelle_av": 97,
-  "pc_av": 95.9,
-  "attacchi_av": 52,
+  "attacchi": 54,
+  "stelle_av": 99,
+  "pc_av": 97.6,
+  "attacchi_av": 55,
   "stemma_av": "pRcBAbSvrNG3UCEKeDIQMMaXtTfRJZOoRh-xHWiospY",
   "livello_av": 28,
   "player": [
@@ -802,7 +835,16 @@
     "tag": "#GPCG8PRRG",
     "pos": 14,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 1,
+      "d": 74,
+      "t": 142,
+      "pa": 2,
+      "th": 19,
+      "o": 107
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -876,6 +918,13 @@
       "t": 150,
       "da": 11,
       "o": 54
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 114,
+      "da": 20,
+      "o": 103
      }
     ]
    },
@@ -958,6 +1007,13 @@
       "t": 107,
       "da": 17,
       "o": 74
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 164,
+      "da": 20,
+      "o": 109
      }
     ]
    },
@@ -1094,6 +1150,13 @@
       "t": 180,
       "da": 26,
       "o": 100
+     },
+     {
+      "s": 2,
+      "d": 62,
+      "t": 53,
+      "da": 27,
+      "o": 108
      }
     ]
    },
@@ -1165,7 +1228,16 @@
     "tag": "#LQY0C88VJ",
     "pos": 26,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 2,
+      "d": 80,
+      "t": 160,
+      "pa": 2,
+      "th": 19,
+      "o": 105
+     }
+    ],
     "dif": [
      {
       "s": 2,
@@ -1345,7 +1417,24 @@
     "tag": "#2PY2YVYG9",
     "pos": 31,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 2,
+      "d": 91,
+      "t": 160,
+      "pa": 1,
+      "th": 19,
+      "o": 104
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 146,
+      "pa": 5,
+      "th": 19,
+      "o": 106
+     }
+    ],
     "dif": [
      {
       "s": 3,

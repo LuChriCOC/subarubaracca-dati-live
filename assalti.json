@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-28T17:35:50Z",
+ "aggiornato": "2026-11-28T18:35:08Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,11 +12,11 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 775540,
+     "oro": 792921,
      "raid": 9,
-     "attacchi": 180,
-     "distretti": 69,
-     "player": 34
+     "attacchi": 186,
+     "distretti": 71,
+     "player": 35
     }
    ],
    "player": [
@@ -289,6 +289,16 @@
      "att": 6,
      "lim": 6,
      "oro": 19822
+    },
+    {
+     "nome": "Claude Monet",
+     "tag": "#2PY2YVYG9",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 17381
     },
     {
      "nome": "⚔️Trouble⚔️",

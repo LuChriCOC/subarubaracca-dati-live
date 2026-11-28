@@ -256,7 +256,7 @@
   "2026-11": {
    "PIER": {
     "lega": "Legend II",
-    "trofei": 517,
+    "trofei": 651,
     "clan": "I Subarubaracca"
    },
    "Andrif94": {
@@ -266,7 +266,7 @@
    },
    "Mast3rPlay": {
     "lega": "Legend III",
-    "trofei": 1235,
+    "trofei": 1252,
     "clan": "I Subarubaracca"
    },
    "Don Arox": {
@@ -336,7 +336,7 @@
    },
    "AtTiTuDePrObLeM": {
     "lega": "Legend III",
-    "trofei": 545,
+    "trofei": 558,
     "clan": "I Subarubaracca"
    },
    "Lam75": {
@@ -414,6 +414,11 @@
     "trofei": 588,
     "clan": "I Subarubaracca"
    },
+   "Claude Monet": {
+    "lega": "Electro 33",
+    "trofei": 461,
+    "clan": "I Subarubaracca"
+   },
    "il Greco": {
     "lega": "Electro 33",
     "trofei": 414,
@@ -436,7 +441,7 @@
    },
    "hummer": {
     "lega": "Electro 32",
-    "trofei": 736,
+    "trofei": 776,
     "clan": "I Subarubaracca"
    },
    "Gladiatore": {
