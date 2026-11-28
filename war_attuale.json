@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-11-28T20:18:46Z",
+  "visto": "2026-11-28T20:37:40Z",
   "stato": "inWar",
   "id": "20261126T225019.000Z",
   "inizio": "20261127T215019.000Z",
@@ -13,9 +13,9 @@
   "stelle": 44,
   "pc": 99.7,
   "attacchi": 24,
-  "stelle_av": 33,
-  "pc_av": 78.3,
-  "attacchi_av": 16,
+  "stelle_av": 39,
+  "pc_av": 91.7,
+  "attacchi_av": 18,
   "stemma_av": "oHi1bwpxZJn2d46GydU1pg4tRqADNXlkU12xZITTA64",
   "livello_av": 9,
   "player": [
@@ -368,7 +368,15 @@
       "o": 40
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 153,
+      "da": 1,
+      "o": 42
+     }
+    ]
    },
    {
     "nome": "Matteo93ktm",
@@ -467,14 +475,22 @@
     "pos": 15,
     "th": 14,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 102,
+      "da": 1,
+      "o": 41
+     }
+    ]
    }
   ]
  },
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-11-28T20:18:46Z",
+  "visto": "2026-11-28T20:37:40Z",
   "stato": "inWar",
   "id": "20261126T222402.000Z",
   "inizio": "20261127T212402.000Z",
@@ -484,10 +500,10 @@
   "avversario": "PTWAR II",
   "stelle": 105,
   "pc": 100.0,
-  "attacchi": 56,
-  "stelle_av": 101,
-  "pc_av": 98.3,
-  "attacchi_av": 62,
+  "attacchi": 59,
+  "stelle_av": 102,
+  "pc_av": 98.9,
+  "attacchi_av": 66,
   "stemma_av": "pRcBAbSvrNG3UCEKeDIQMMaXtTfRJZOoRh-xHWiospY",
   "livello_av": 28,
   "player": [
@@ -812,6 +828,13 @@
       "t": 155,
       "da": 24,
       "o": 64
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 128,
+      "da": 21,
+      "o": 123
      }
     ]
    },
@@ -917,6 +940,14 @@
       "pa": 2,
       "th": 19,
       "o": 107
+     },
+     {
+      "s": 1,
+      "d": 28,
+      "t": 36,
+      "pa": 5,
+      "th": 19,
+      "o": 122
      }
     ],
     "dif": [
@@ -1065,6 +1096,13 @@
       "t": 132,
       "da": 2,
       "o": 35
+     },
+     {
+      "s": 2,
+      "d": 72,
+      "t": 154,
+      "da": 5,
+      "o": 121
      }
     ]
    },
@@ -1166,6 +1204,20 @@
       "t": 59,
       "da": 27,
       "o": 118
+     },
+     {
+      "s": 2,
+      "d": 77,
+      "t": 132,
+      "da": 5,
+      "o": 119
+     },
+     {
+      "s": 2,
+      "d": 65,
+      "t": 121,
+      "da": 21,
+      "o": 120
      }
     ]
    },
@@ -1214,7 +1266,24 @@
     "tag": "#2C2UJQCC",
     "pos": 22,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 1,
+      "d": 6,
+      "t": 13,
+      "pa": 19,
+      "th": 19,
+      "o": 124
+     },
+     {
+      "s": 1,
+      "d": 18,
+      "t": 19,
+      "pa": 17,
+      "th": 19,
+      "o": 125
+     }
+    ],
     "dif": [
      {
       "s": 3,
