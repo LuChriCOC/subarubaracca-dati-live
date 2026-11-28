@@ -254,6 +254,11 @@
    }
   },
   "2026-11": {
+   "Damiano": {
+    "lega": "Legend II",
+    "trofei": 956,
+    "clan": "I Subarubaracca"
+   },
    "PIER": {
     "lega": "Legend II",
     "trofei": 651,
@@ -441,7 +446,7 @@
    },
    "Gladiatore": {
     "lega": "Electro 32",
-    "trofei": 99,
+    "trofei": 158,
     "clan": "I Subarubaracca"
    },
    "Davide": {
@@ -493,11 +498,6 @@
     "lega": "Unranked",
     "trofei": 0,
     "clan": "I Subarubaracca"
-   },
-   "Damiano": {
-    "lega": "Legend II",
-    "trofei": 956,
-    "clan": "LJMT"
    },
    "SAM": {
     "lega": "Electro 33",

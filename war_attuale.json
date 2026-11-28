@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-11-28T19:43:53Z",
+  "visto": "2026-11-28T20:18:46Z",
   "stato": "inWar",
   "id": "20261126T225019.000Z",
   "inizio": "20261127T215019.000Z",
@@ -12,7 +12,7 @@
   "avversario": "Dwerkulators",
   "stelle": 44,
   "pc": 99.7,
-  "attacchi": 22,
+  "attacchi": 24,
   "stelle_av": 33,
   "pc_av": 78.3,
   "attacchi_av": 16,
@@ -350,7 +350,24 @@
     "tag": "#QUY8JUR29",
     "pos": 11,
     "th": 17,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 137,
+      "pa": 8,
+      "th": 17,
+      "o": 39
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 146,
+      "pa": 7,
+      "th": 18,
+      "o": 40
+     }
+    ],
     "dif": []
    },
    {
@@ -457,7 +474,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-11-28T19:43:53Z",
+  "visto": "2026-11-28T20:18:46Z",
   "stato": "inWar",
   "id": "20261126T222402.000Z",
   "inizio": "20261127T212402.000Z",
@@ -469,8 +486,8 @@
   "pc": 100.0,
   "attacchi": 56,
   "stelle_av": 101,
-  "pc_av": 98.0,
-  "attacchi_av": 60,
+  "pc_av": 98.3,
+  "attacchi_av": 62,
   "stemma_av": "pRcBAbSvrNG3UCEKeDIQMMaXtTfRJZOoRh-xHWiospY",
   "livello_av": 28,
   "player": [
@@ -1135,6 +1152,20 @@
       "t": 180,
       "da": 32,
       "o": 111
+     },
+     {
+      "s": 2,
+      "d": 89,
+      "t": 180,
+      "da": 33,
+      "o": 117
+     },
+     {
+      "s": 2,
+      "d": 63,
+      "t": 59,
+      "da": 27,
+      "o": 118
      }
     ]
    },
