@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-28T18:35:08Z",
+ "aggiornato": "2026-11-28T19:43:54Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,11 +12,11 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 792921,
+     "oro": 795481,
      "raid": 9,
-     "attacchi": 186,
+     "attacchi": 188,
      "distretti": 71,
-     "player": 35
+     "player": 37
     }
    ],
    "player": [
@@ -369,6 +369,26 @@
      "att": 2,
      "lim": 5,
      "oro": 10680
+    },
+    {
+     "nome": "TEAM ★ ALPHA",
+     "tag": "#GRRGQGPJ",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 1,
+     "lim": 5,
+     "oro": 1900
+    },
+    {
+     "nome": "Matteo93ktm",
+     "tag": "#Y8809V9Y",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 1,
+     "lim": 5,
+     "oro": 660
     }
    ],
    "assenti": [
@@ -447,10 +467,6 @@
     {
      "nome": "TEAM Σ SIGMA",
      "tag": "#GYJ88UL89"
-    },
-    {
-     "nome": "TEAM ★ ALPHA",
-     "tag": "#GRRGQGPJ"
     },
     {
      "nome": "• Roby D •",

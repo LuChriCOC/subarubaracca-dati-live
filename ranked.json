@@ -329,19 +329,19 @@
     "trofei": 647,
     "clan": "I Subarubaracca"
    },
+   "AtTiTuDePrObLeM": {
+    "lega": "Legend III",
+    "trofei": 576,
+    "clan": "I Subarubaracca"
+   },
    "Beast": {
     "lega": "Legend III",
     "trofei": 572,
     "clan": "I Subarubaracca"
    },
-   "AtTiTuDePrObLeM": {
-    "lega": "Legend III",
-    "trofei": 558,
-    "clan": "I Subarubaracca"
-   },
    "Lam75": {
     "lega": "Legend III",
-    "trofei": 436,
+    "trofei": 456,
     "clan": "I Subarubaracca"
    },
    "Broccolo FF": {
@@ -421,12 +421,7 @@
    },
    "il Greco": {
     "lega": "Electro 33",
-    "trofei": 414,
-    "clan": "I Subarubaracca"
-   },
-   "⚔️Trouble⚔️": {
-    "lega": "Electro 33",
-    "trofei": 130,
+    "trofei": 442,
     "clan": "I Subarubaracca"
    },
    "ethan e noah": {
@@ -461,12 +456,7 @@
    },
    "Hope": {
     "lega": "Electro 31",
-    "trofei": 799,
-    "clan": "I Subarubaracca"
-   },
-   "⚔️Trouble-2⚔️": {
-    "lega": "Electro 31",
-    "trofei": 0,
+    "trofei": 819,
     "clan": "I Subarubaracca"
    },
    "TEAM Γ GAMMA": {
@@ -481,6 +471,11 @@
    },
    "Alby_38": {
     "lega": "Dragon 28",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "Matteo93ktm": {
+    "lega": "P.E.K.K.A 23",
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
@@ -501,7 +496,7 @@
    },
    "Damiano": {
     "lega": "Legend II",
-    "trofei": 945,
+    "trofei": 956,
     "clan": "LJMT"
    },
    "SAM": {
@@ -509,8 +504,18 @@
     "trofei": 728,
     "clan": "LJMT"
    },
+   "⚔️Trouble⚔️": {
+    "lega": "Electro 33",
+    "trofei": 130,
+    "clan": "LJMT"
+   },
    "GG": {
     "lega": "Electro 33",
+    "trofei": 0,
+    "clan": "LJMT"
+   },
+   "⚔️Trouble-2⚔️": {
+    "lega": "Electro 31",
     "trofei": 0,
     "clan": "LJMT"
    },
@@ -566,11 +571,6 @@
    },
    "Damiano2": {
     "lega": "P.E.K.K.A 24",
-    "trofei": 0,
-    "clan": "LJMT"
-   },
-   "Matteo93ktm": {
-    "lega": "P.E.K.K.A 23",
     "trofei": 0,
     "clan": "LJMT"
    },
