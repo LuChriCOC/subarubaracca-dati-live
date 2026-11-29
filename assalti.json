@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-28T23:31:44Z",
+ "aggiornato": "2026-11-29T05:48:47Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,10 +12,10 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 816154,
+     "oro": 848209,
      "raid": 10,
-     "attacchi": 193,
-     "distretti": 73,
+     "attacchi": 201,
+     "distretti": 75,
      "player": 38
     }
    ],
@@ -101,6 +101,16 @@
      "oro": 27521
     },
     {
+     "nome": "Sandrone",
+     "tag": "#RLGJR8QY",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 27518
+    },
+    {
      "nome": "Andrea ? ? ? ?",
      "tag": "#2VJ0LG80",
      "in": [
@@ -119,6 +129,16 @@
      "att": 6,
      "lim": 6,
      "oro": 26814
+    },
+    {
+     "nome": "MaChri",
+     "tag": "#YLLQ9RJ9Y",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 26720
     },
     {
      "nome": "il Greco",
@@ -349,26 +369,6 @@
      "att": 2,
      "lim": 6,
      "oro": 11675
-    },
-    {
-     "nome": "Sandrone",
-     "tag": "#RLGJR8QY",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 2,
-     "lim": 6,
-     "oro": 11503
-    },
-    {
-     "nome": "MaChri",
-     "tag": "#YLLQ9RJ9Y",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 2,
-     "lim": 5,
-     "oro": 10680
     },
     {
      "nome": "hummer",
