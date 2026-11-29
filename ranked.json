@@ -254,14 +254,14 @@
    }
   },
   "2026-11": {
-   "Damiano": {
-    "lega": "Legend II",
-    "trofei": 992,
-    "clan": "I Subarubaracca"
-   },
    "PIER": {
     "lega": "Legend II",
-    "trofei": 869,
+    "trofei": 1027,
+    "clan": "I Subarubaracca"
+   },
+   "Damiano": {
+    "lega": "Legend II",
+    "trofei": 1002,
     "clan": "I Subarubaracca"
    },
    "Andrif94": {
@@ -271,7 +271,7 @@
    },
    "Mast3rPlay": {
     "lega": "Legend III",
-    "trofei": 1252,
+    "trofei": 1279,
     "clan": "I Subarubaracca"
    },
    "Don Arox": {
@@ -291,7 +291,7 @@
    },
    "• Roby D •": {
     "lega": "Legend III",
-    "trofei": 936,
+    "trofei": 954,
     "clan": "I Subarubaracca"
    },
    "LoRyXD16": {
@@ -301,7 +301,17 @@
    },
    "Andrea": {
     "lega": "Legend III",
-    "trofei": 899,
+    "trofei": 916,
+    "clan": "I Subarubaracca"
+   },
+   "Sandrone": {
+    "lega": "Legend III",
+    "trofei": 881,
+    "clan": "I Subarubaracca"
+   },
+   "Andrea ? ? ? ?": {
+    "lega": "Legend III",
+    "trofei": 849,
     "clan": "I Subarubaracca"
    },
    "DarkHawk": {
@@ -309,19 +319,9 @@
     "trofei": 843,
     "clan": "I Subarubaracca"
    },
-   "Andrea ? ? ? ?": {
-    "lega": "Legend III",
-    "trofei": 820,
-    "clan": "I Subarubaracca"
-   },
-   "Sandrone": {
-    "lega": "Legend III",
-    "trofei": 758,
-    "clan": "I Subarubaracca"
-   },
    "AtTiTuDePrObLeM": {
     "lega": "Legend III",
-    "trofei": 752,
+    "trofei": 771,
     "clan": "I Subarubaracca"
    },
    "Cinghiale32": {
@@ -351,12 +351,12 @@
    },
    "Mal75": {
     "lega": "Legend III",
-    "trofei": 502,
+    "trofei": 518,
     "clan": "I Subarubaracca"
    },
    "Broccolo FF": {
     "lega": "Legend III",
-    "trofei": 444,
+    "trofei": 470,
     "clan": "I Subarubaracca"
    },
    "PigsKing32": {
@@ -391,7 +391,7 @@
    },
    "THE KRAKEN": {
     "lega": "Electro 33",
-    "trofei": 866,
+    "trofei": 878,
     "clan": "I Subarubaracca"
    },
    "THE KRAKEN2": {
@@ -406,7 +406,7 @@
    },
    "Petos": {
     "lega": "Electro 33",
-    "trofei": 727,
+    "trofei": 745,
     "clan": "I Subarubaracca"
    },
    "and66nav": {
@@ -441,7 +441,7 @@
    },
    "Gladiatore": {
     "lega": "Electro 32",
-    "trofei": 497,
+    "trofei": 557,
     "clan": "I Subarubaracca"
    },
    "Davide": {
@@ -496,7 +496,7 @@
    },
    "MaChri": {
     "lega": "Legend III",
-    "trofei": 266,
+    "trofei": 280,
     "clan": "LJMT"
    },
    "SAM": {
