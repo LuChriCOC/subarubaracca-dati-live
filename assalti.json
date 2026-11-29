@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-29T13:57:11Z",
+ "aggiornato": "2026-11-29T21:59:45Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,14 +12,24 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 999371,
-     "raid": 12,
-     "attacchi": 235,
-     "distretti": 90,
-     "player": 46
+     "oro": 1149869,
+     "raid": 14,
+     "attacchi": 272,
+     "distretti": 100,
+     "player": 50
     }
    ],
    "player": [
+    {
+     "nome": "Mal75",
+     "tag": "#G8LJUR0JG",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 34969
+    },
     {
      "nome": "THE KRAKEN3",
      "tag": "#GC9QQV9CV",
@@ -29,6 +39,16 @@
      "att": 6,
      "lim": 6,
      "oro": 33121
+    },
+    {
+     "nome": "Lam75",
+     "tag": "#G22G800GJ",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 32691
     },
     {
      "nome": "THE KRAKEN",
@@ -49,6 +69,16 @@
      "att": 6,
      "lim": 6,
      "oro": 31366
+    },
+    {
+     "nome": "Cinghiale32",
+     "tag": "#8U2VYJ80",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 31051
     },
     {
      "nome": "THE KRAKEN2",
@@ -211,6 +241,16 @@
      "oro": 24720
     },
     {
+     "nome": "ethan e noah",
+     "tag": "#JP9GP2PG",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 24517
+    },
+    {
      "nome": "AtTiTuDePrObLeM",
      "tag": "#CCUVGGV9",
      "in": [
@@ -231,6 +271,26 @@
      "oro": 24000
     },
     {
+     "nome": "Beast",
+     "tag": "#Q2JCV890C",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 23741
+    },
+    {
+     "nome": "PIER",
+     "tag": "#UUGJP0RL",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 23715
+    },
+    {
      "nome": "Andrif94 II",
      "tag": "#G2VULPRUV",
      "in": [
@@ -239,16 +299,6 @@
      "att": 6,
      "lim": 6,
      "oro": 23597
-    },
-    {
-     "nome": "Mal75",
-     "tag": "#G8LJUR0JG",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 4,
-     "lim": 6,
-     "oro": 23554
     },
     {
      "nome": "Mast3rPlay",
@@ -271,6 +321,16 @@
      "oro": 23125
     },
     {
+     "nome": "Damiano",
+     "tag": "#YJU8VVRY2",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 22881
+    },
+    {
      "nome": "Davide",
      "tag": "#9CYLG928",
      "in": [
@@ -279,6 +339,16 @@
      "att": 6,
      "lim": 6,
      "oro": 22706
+    },
+    {
+     "nome": "Damiano2",
+     "tag": "#QUY8JUR29",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 22480
     },
     {
      "nome": "Mast3rPlay 2nd",
@@ -309,16 +379,6 @@
      "att": 6,
      "lim": 6,
      "oro": 21730
-    },
-    {
-     "nome": "Lam75",
-     "tag": "#G22G800GJ",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 4,
-     "lim": 6,
-     "oro": 21586
     },
     {
      "nome": "mementomori",
@@ -361,14 +421,14 @@
      "oro": 19822
     },
     {
-     "nome": "ethan e noah",
-     "tag": "#JP9GP2PG",
+     "nome": "hummer",
+     "tag": "#LQY0C88VJ",
      "in": [
       "I Subarubaracca"
      ],
-     "att": 4,
+     "att": 6,
      "lim": 6,
-     "oro": 19477
+     "oro": 17609
     },
     {
      "nome": "Claude Monet",
@@ -431,26 +491,6 @@
      "oro": 10919
     },
     {
-     "nome": "Cinghiale32",
-     "tag": "#8U2VYJ80",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 2,
-     "lim": 6,
-     "oro": 9670
-    },
-    {
-     "nome": "hummer",
-     "tag": "#LQY0C88VJ",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 3,
-     "lim": 6,
-     "oro": 8869
-    },
-    {
      "nome": "PigsKing32",
      "tag": "#2C2UJQCC",
      "in": [
@@ -487,18 +527,6 @@
      "tag": "#2VRR929LL"
     },
     {
-     "nome": "Beast",
-     "tag": "#Q2JCV890C"
-    },
-    {
-     "nome": "Damiano",
-     "tag": "#YJU8VVRY2"
-    },
-    {
-     "nome": "DarkHawk",
-     "tag": "#2YUJGVCVV"
-    },
-    {
      "nome": "Don Arox",
      "tag": "#2QQ90QU2C"
     },
@@ -513,14 +541,6 @@
     {
      "nome": "Luma-3",
      "tag": "#GQP8U8UC9"
-    },
-    {
-     "nome": "PIER",
-     "tag": "#UUGJP0RL"
-    },
-    {
-     "nome": "SIMO03",
-     "tag": "#8UP8QG90U"
     },
     {
      "nome": "TEAM Γ GAMMA",
