@@ -294,14 +294,14 @@
     "trofei": 936,
     "clan": "I Subarubaracca"
    },
+   "LoRyXD16": {
+    "lega": "Legend III",
+    "trofei": 929,
+    "clan": "I Subarubaracca"
+   },
    "Andrea": {
     "lega": "Legend III",
     "trofei": 899,
-    "clan": "I Subarubaracca"
-   },
-   "LoRyXD16": {
-    "lega": "Legend III",
-    "trofei": 898,
     "clan": "I Subarubaracca"
    },
    "DarkHawk": {
@@ -314,6 +314,16 @@
     "trofei": 820,
     "clan": "I Subarubaracca"
    },
+   "Sandrone": {
+    "lega": "Legend III",
+    "trofei": 758,
+    "clan": "I Subarubaracca"
+   },
+   "AtTiTuDePrObLeM": {
+    "lega": "Legend III",
+    "trofei": 752,
+    "clan": "I Subarubaracca"
+   },
    "Cinghiale32": {
     "lega": "Legend III",
     "trofei": 745,
@@ -321,22 +331,12 @@
    },
    "*,...,*": {
     "lega": "Legend III",
-    "trofei": 714,
-    "clan": "I Subarubaracca"
-   },
-   "AtTiTuDePrObLeM": {
-    "lega": "Legend III",
-    "trofei": 712,
+    "trofei": 724,
     "clan": "I Subarubaracca"
    },
    "zelda": {
     "lega": "Legend III",
     "trofei": 712,
-    "clan": "I Subarubaracca"
-   },
-   "Sandrone": {
-    "lega": "Legend III",
-    "trofei": 688,
     "clan": "I Subarubaracca"
    },
    "Beast": {
@@ -346,12 +346,12 @@
    },
    "Lam75": {
     "lega": "Legend III",
-    "trofei": 536,
+    "trofei": 575,
     "clan": "I Subarubaracca"
    },
    "Mal75": {
     "lega": "Legend III",
-    "trofei": 473,
+    "trofei": 502,
     "clan": "I Subarubaracca"
    },
    "Broccolo FF": {
@@ -396,7 +396,7 @@
    },
    "THE KRAKEN2": {
     "lega": "Electro 33",
-    "trofei": 842,
+    "trofei": 850,
     "clan": "I Subarubaracca"
    },
    "poa": {
@@ -421,7 +421,7 @@
    },
    "il Greco": {
     "lega": "Electro 33",
-    "trofei": 442,
+    "trofei": 456,
     "clan": "I Subarubaracca"
    },
    "ethan e noah": {
@@ -436,12 +436,12 @@
    },
    "hummer": {
     "lega": "Electro 32",
-    "trofei": 789,
+    "trofei": 801,
     "clan": "I Subarubaracca"
    },
    "Gladiatore": {
     "lega": "Electro 32",
-    "trofei": 217,
+    "trofei": 497,
     "clan": "I Subarubaracca"
    },
    "Davide": {
@@ -466,7 +466,7 @@
    },
    "SIMO03": {
     "lega": "Dragon 28",
-    "trofei": 196,
+    "trofei": 219,
     "clan": "I Subarubaracca"
    },
    "Alby_38": {
@@ -501,7 +501,7 @@
    },
    "SAM": {
     "lega": "Electro 33",
-    "trofei": 747,
+    "trofei": 773,
     "clan": "LJMT"
    },
    "⚔️Trouble⚔️": {
