@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-11-30T05:56:04Z",
+  "visto": "2026-11-30T06:44:53Z",
   "stato": "inWar",
   "id": "20261128T223201.000Z",
   "inizio": "20261129T213201.000Z",
@@ -209,7 +209,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-11-30T05:56:04Z",
+  "visto": "2026-11-30T06:44:53Z",
   "stato": "inWar",
   "id": "20261128T222543.000Z",
   "inizio": "20261129T212543.000Z",
@@ -217,12 +217,12 @@
   "dimensione": 35,
   "attacchi_per_player": 2,
   "avversario": "PERSIAN HUNTERS",
-  "stelle": 56,
-  "pc": 55.7,
-  "attacchi": 21,
-  "stelle_av": 24,
-  "pc_av": 24.4,
-  "attacchi_av": 12,
+  "stelle": 62,
+  "pc": 61.4,
+  "attacchi": 23,
+  "stelle_av": 27,
+  "pc_av": 27.3,
+  "attacchi_av": 13,
   "stemma_av": "cCM3mhjbosIsG-5wiHIQPY1tKInkU5Lv0wAeSVak1tQ",
   "livello_av": 32,
   "player": [
@@ -392,7 +392,24 @@
     "tag": "#9VVV0VP",
     "pos": 9,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 145,
+      "pa": 13,
+      "th": 19,
+      "o": 34
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 178,
+      "pa": 14,
+      "th": 19,
+      "o": 35
+     }
+    ],
     "dif": [
      {
       "s": 2,
@@ -515,7 +532,15 @@
       "o": 21
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 113,
+      "da": 12,
+      "o": 36
+     }
+    ]
    },
    {
     "nome": "TEAM ★ ALPHA",
