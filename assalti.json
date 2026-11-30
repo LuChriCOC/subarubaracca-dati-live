@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-30T07:27:11Z",
+ "aggiornato": "2026-11-30T13:48:39Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -14,9 +14,23 @@
      "nome": "I Subarubaracca",
      "oro": 1207610,
      "raid": 14,
+     "completati": 11,
      "attacchi": 289,
      "distretti": 107,
-     "player": 50
+     "player": 50,
+     "med_att": 200,
+     "med_dif": 225
+    },
+    {
+     "nome": "LJMT",
+     "oro": 29542,
+     "raid": 2,
+     "completati": 0,
+     "attacchi": 6,
+     "distretti": 3,
+     "player": 1,
+     "med_att": 230,
+     "med_dif": 133
     }
    ],
    "player": [
@@ -89,6 +103,16 @@
      "att": 6,
      "lim": 6,
      "oro": 29913
+    },
+    {
+     "nome": "• Roby D •",
+     "tag": "#V9CPPV8G",
+     "in": [
+      "LJMT"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 29542
     },
     {
      "nome": "poa",
@@ -523,6 +547,18 @@
    ],
    "assenti": [
     {
+     "nome": "___Samu___",
+     "tag": "#2PGQGV0YY"
+    },
+    {
+     "nome": "Banned_Paul",
+     "tag": "#GLVUJ99QG"
+    },
+    {
+     "nome": "BH⚔️ClashLegend",
+     "tag": "#G00LQVU0C"
+    },
+    {
      "nome": "DarkHawk",
      "tag": "#2YUJGVCVV"
     },
@@ -539,8 +575,36 @@
      "tag": "#8GV2CCU2V"
     },
     {
+     "nome": "Luma-2",
+     "tag": "#G98Q0C9UU"
+    },
+    {
      "nome": "Luma-3",
      "tag": "#GQP8U8UC9"
+    },
+    {
+     "nome": "michele10",
+     "tag": "#82808RUU"
+    },
+    {
+     "nome": "milk",
+     "tag": "#QJL9P9P"
+    },
+    {
+     "nome": "Petonella",
+     "tag": "#GUQYVLPVU"
+    },
+    {
+     "nome": "Pierone11",
+     "tag": "#LQ2VVG8J"
+    },
+    {
+     "nome": "SIMO03",
+     "tag": "#8UP8QG90U"
+    },
+    {
+     "nome": "Spidey$",
+     "tag": "#GY00QVQQY"
     },
     {
      "nome": "TEAM Γ GAMMA",
@@ -549,10 +613,6 @@
     {
      "nome": "TEAM Σ SIGMA",
      "tag": "#GYJ88UL89"
-    },
-    {
-     "nome": "• Roby D •",
-     "tag": "#V9CPPV8G"
     },
     {
      "nome": "☠️☠️IT☠️☠️FF",
@@ -569,9 +629,23 @@
      "nome": "I Subarubaracca",
      "oro": 1277084,
      "raid": 13,
+     "completati": 12,
      "attacchi": 297,
      "distretti": 110,
-     "player": 50
+     "player": 50,
+     "med_att": 204,
+     "med_dif": 233
+    },
+    {
+     "nome": "LJMT",
+     "oro": 0,
+     "raid": 2,
+     "completati": 0,
+     "attacchi": 0,
+     "distretti": 0,
+     "player": 0,
+     "med_att": 0,
+     "med_dif": 0
     }
    ],
    "player": [
@@ -1108,17 +1182,23 @@
      "nome": "I Subarubaracca",
      "oro": 1293945,
      "raid": 14,
+     "completati": 12,
      "attacchi": 291,
      "distretti": 116,
-     "player": 50
+     "player": 50,
+     "med_att": 217,
+     "med_dif": 238
     },
     {
      "nome": "LJMT",
      "oro": 0,
-     "raid": 0,
+     "raid": 2,
+     "completati": null,
      "attacchi": 0,
      "distretti": 0,
-     "player": 0
+     "player": 0,
+     "med_att": 0,
+     "med_dif": 0
     }
    ],
    "player": [
@@ -1707,17 +1787,23 @@
      "nome": "I Subarubaracca",
      "oro": 1193841,
      "raid": 12,
+     "completati": 11,
      "attacchi": 288,
      "distretti": 106,
-     "player": 50
+     "player": 50,
+     "med_att": 202,
+     "med_dif": 221
     },
     {
      "nome": "LJMT",
      "oro": 0,
      "raid": 2,
+     "completati": 0,
      "attacchi": 0,
      "distretti": 0,
-     "player": 0
+     "player": 0,
+     "med_att": 0,
+     "med_dif": 0
     }
    ],
    "player": [
@@ -2270,17 +2356,23 @@
      "nome": "I Subarubaracca",
      "oro": 1294035,
      "raid": 15,
+     "completati": null,
      "attacchi": 299,
      "distretti": 116,
-     "player": 50
+     "player": 50,
+     "med_att": 211,
+     "med_dif": 210
     },
     {
      "nome": "LJMT",
      "oro": 0,
      "raid": 3,
+     "completati": null,
      "attacchi": 0,
      "distretti": 0,
-     "player": 0
+     "player": 0,
+     "med_att": 0,
+     "med_dif": 0
     }
    ],
    "player": [
@@ -2849,17 +2941,23 @@
      "nome": "I Subarubaracca",
      "oro": 1311622,
      "raid": 14,
+     "completati": null,
      "attacchi": 300,
      "distretti": 119,
-     "player": 0
+     "player": 0,
+     "med_att": 217,
+     "med_dif": 233
     },
     {
      "nome": "LJMT",
      "oro": 0,
      "raid": 2,
+     "completati": null,
      "attacchi": 0,
      "distretti": 0,
-     "player": 0
+     "player": 0,
+     "med_att": 0,
+     "med_dif": 0
     }
    ],
    "player": [],
@@ -2874,17 +2972,23 @@
      "nome": "I Subarubaracca",
      "oro": 1179617,
      "raid": 13,
+     "completati": null,
      "attacchi": 264,
      "distretti": 107,
-     "player": 0
+     "player": 0,
+     "med_att": 221,
+     "med_dif": 194
     },
     {
      "nome": "LJMT",
      "oro": 32209,
      "raid": 2,
+     "completati": null,
      "attacchi": 12,
      "distretti": 2,
-     "player": 0
+     "player": 0,
+     "med_att": 68,
+     "med_dif": 149
     }
    ],
    "player": [],
@@ -2899,17 +3003,23 @@
      "nome": "I Subarubaracca",
      "oro": 1273379,
      "raid": 13,
+     "completati": null,
      "attacchi": 300,
      "distretti": 113,
-     "player": 0
+     "player": 0,
+     "med_att": 206,
+     "med_dif": 218
     },
     {
      "nome": "LJMT",
      "oro": 48004,
      "raid": 2,
+     "completati": null,
      "attacchi": 12,
      "distretti": 4,
-     "player": 0
+     "player": 0,
+     "med_att": 145,
+     "med_dif": 164
     }
    ],
    "player": [],
@@ -2924,17 +3034,23 @@
      "nome": "I Subarubaracca",
      "oro": 1316752,
      "raid": 15,
+     "completati": null,
      "attacchi": 295,
      "distretti": 122,
-     "player": 0
+     "player": 0,
+     "med_att": 225,
+     "med_dif": 205
     },
     {
      "nome": "LJMT",
      "oro": 0,
      "raid": 2,
+     "completati": null,
      "attacchi": 0,
      "distretti": 0,
-     "player": 0
+     "player": 0,
+     "med_att": 0,
+     "med_dif": 0
     }
    ],
    "player": [],
@@ -2949,17 +3065,23 @@
      "nome": "I Subarubaracca",
      "oro": 1152804,
      "raid": 13,
+     "completati": null,
      "attacchi": 273,
      "distretti": 101,
-     "player": 0
+     "player": 0,
+     "med_att": 206,
+     "med_dif": 228
     },
     {
      "nome": "LJMT",
      "oro": 0,
      "raid": 2,
+     "completati": null,
      "attacchi": 0,
      "distretti": 0,
-     "player": 0
+     "player": 0,
+     "med_att": 0,
+     "med_dif": 0
     }
    ],
    "player": [],
@@ -2978,6 +3100,14 @@
     "20261116": 5184,
     "20261123": 5208,
     "20261130": 5158
+   }
+  },
+  "2R2L22YU2": {
+   "nome": "LJMT",
+   "punti": 358,
+   "lega": "Bronze League III",
+   "storico": {
+    "20261130": 358
    }
   }
  }
