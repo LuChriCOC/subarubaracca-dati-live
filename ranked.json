@@ -596,14 +596,14 @@
    }
   },
   "2026-12": {
+   "Don Arox": {
+    "lega": "Legend II",
+    "trofei": 161,
+    "clan": "I Subarubaracca"
+   },
    "PIER": {
     "lega": "Legend II",
     "trofei": 50,
-    "clan": "I Subarubaracca"
-   },
-   "Don Arox": {
-    "lega": "Legend II",
-    "trofei": 29,
     "clan": "I Subarubaracca"
    },
    "Mast3rPlay": {
@@ -621,14 +621,19 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "• Roby D •": {
+    "lega": "Legend III",
+    "trofei": 180,
+    "clan": "I Subarubaracca"
+   },
    "Lam75": {
     "lega": "Legend III",
     "trofei": 94,
     "clan": "I Subarubaracca"
    },
-   "• Roby D •": {
+   "Cinghiale32": {
     "lega": "Legend III",
-    "trofei": 74,
+    "trofei": 59,
     "clan": "I Subarubaracca"
    },
    "Petos": {
@@ -644,11 +649,6 @@
    "Mal75": {
     "lega": "Legend III",
     "trofei": 41,
-    "clan": "I Subarubaracca"
-   },
-   "Cinghiale32": {
-    "lega": "Legend III",
-    "trofei": 39,
     "clan": "I Subarubaracca"
    },
    "Sandrone": {
@@ -669,6 +669,11 @@
    "TEAM ★ ALPHA": {
     "lega": "Legend III",
     "trofei": 15,
+    "clan": "I Subarubaracca"
+   },
+   "Beast": {
+    "lega": "Legend III",
+    "trofei": 14,
     "clan": "I Subarubaracca"
    },
    "mementomori": {
@@ -726,11 +731,6 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "Beast": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "bupalo2": {
     "lega": "Legend III",
     "trofei": 0,
@@ -778,7 +778,7 @@
    },
    "Hope": {
     "lega": "Electro 32",
-    "trofei": 182,
+    "trofei": 342,
     "clan": "I Subarubaracca"
    },
    "Gladiatore": {
