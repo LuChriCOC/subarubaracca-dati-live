@@ -626,17 +626,32 @@
     "trofei": 451,
     "clan": "I Subarubaracca"
    },
+   "Cinghiale32": {
+    "lega": "Legend III",
+    "trofei": 144,
+    "clan": "I Subarubaracca"
+   },
    "Lam75": {
     "lega": "Legend III",
     "trofei": 94,
     "clan": "I Subarubaracca"
    },
-   "Cinghiale32": {
+   "THE KRAKEN2": {
     "lega": "Legend III",
-    "trofei": 59,
+    "trofei": 86,
     "clan": "I Subarubaracca"
    },
    "Petos": {
+    "lega": "Legend III",
+    "trofei": 81,
+    "clan": "I Subarubaracca"
+   },
+   "LoRyXD16": {
+    "lega": "Legend III",
+    "trofei": 55,
+    "clan": "I Subarubaracca"
+   },
+   "Mal75": {
     "lega": "Legend III",
     "trofei": 52,
     "clan": "I Subarubaracca"
@@ -644,16 +659,6 @@
    "DarkHawk": {
     "lega": "Legend III",
     "trofei": 45,
-    "clan": "I Subarubaracca"
-   },
-   "Mal75": {
-    "lega": "Legend III",
-    "trofei": 41,
-    "clan": "I Subarubaracca"
-   },
-   "LoRyXD16": {
-    "lega": "Legend III",
-    "trofei": 40,
     "clan": "I Subarubaracca"
    },
    "Sandrone": {
@@ -666,7 +671,7 @@
     "trofei": 30,
     "clan": "I Subarubaracca"
    },
-   "THE KRAKEN2": {
+   "Beast": {
     "lega": "Legend III",
     "trofei": 26,
     "clan": "I Subarubaracca"
@@ -679,11 +684,6 @@
    "TEAM ★ ALPHA": {
     "lega": "Legend III",
     "trofei": 15,
-    "clan": "I Subarubaracca"
-   },
-   "Beast": {
-    "lega": "Legend III",
-    "trofei": 14,
     "clan": "I Subarubaracca"
    },
    "mementomori": {
@@ -838,12 +838,7 @@
    },
    "GG": {
     "lega": "Electro 33",
-    "trofei": 17,
-    "clan": "LJMT"
-   },
-   "⚔️Trouble⚔️": {
-    "lega": "Electro 33",
-    "trofei": 0,
+    "trofei": 26,
     "clan": "LJMT"
    },
    "♦️CIP♥️": {
