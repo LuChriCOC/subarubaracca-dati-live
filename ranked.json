@@ -656,14 +656,14 @@
     "trofei": 26,
     "clan": "I Subarubaracca"
    },
+   "Mal75": {
+    "lega": "Legend III",
+    "trofei": 23,
+    "clan": "I Subarubaracca"
+   },
    "TEAM ★ ALPHA": {
     "lega": "Legend III",
     "trofei": 15,
-    "clan": "I Subarubaracca"
-   },
-   "Mal75": {
-    "lega": "Legend III",
-    "trofei": 12,
     "clan": "I Subarubaracca"
    },
    "Sandrone": {
@@ -783,7 +783,7 @@
    },
    "Hope": {
     "lega": "Electro 32",
-    "trofei": 40,
+    "trofei": 112,
     "clan": "I Subarubaracca"
    },
    "Gladiatore": {
@@ -843,7 +843,7 @@
    },
    "SAM": {
     "lega": "Legend III",
-    "trofei": 371,
+    "trofei": 411,
     "clan": "LJMT"
    },
    "GG": {
