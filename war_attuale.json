@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-11-30T06:44:53Z",
+  "visto": "2026-11-30T07:27:10Z",
   "stato": "inWar",
   "id": "20261128T223201.000Z",
   "inizio": "20261129T213201.000Z",
@@ -13,9 +13,9 @@
   "stelle": 6,
   "pc": 13.3,
   "attacchi": 2,
-  "stelle_av": 12,
-  "pc_av": 35.3,
-  "attacchi_av": 6,
+  "stelle_av": 18,
+  "pc_av": 49.1,
+  "attacchi_av": 9,
   "stemma_av": "EsfADcO-PX0m9U8F2jDZBFhAbrZOTTOt8jMlbeZDkwM",
   "livello_av": 22,
   "player": [
@@ -146,7 +146,15 @@
     "pos": 10,
     "th": 17,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 50,
+      "t": 103,
+      "da": 10,
+      "o": 10
+     }
+    ]
    },
    {
     "nome": "Giulia",
@@ -154,7 +162,15 @@
     "pos": 11,
     "th": 17,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 1,
+      "d": 57,
+      "t": 87,
+      "da": 10,
+      "o": 9
+     }
+    ]
    },
    {
     "nome": "Mast3rPlay 2nd",
@@ -202,14 +218,22 @@
     "pos": 15,
     "th": 12,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 92,
+      "da": 15,
+      "o": 11
+     }
+    ]
    }
   ]
  },
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-11-30T06:44:53Z",
+  "visto": "2026-11-30T07:27:10Z",
   "stato": "inWar",
   "id": "20261128T222543.000Z",
   "inizio": "20261129T212543.000Z",
@@ -219,7 +243,7 @@
   "avversario": "PERSIAN HUNTERS",
   "stelle": 62,
   "pc": 61.4,
-  "attacchi": 23,
+  "attacchi": 24,
   "stelle_av": 27,
   "pc_av": 27.3,
   "attacchi_av": 13,
@@ -262,6 +286,14 @@
       "pa": 10,
       "th": 19,
       "o": 33
+     },
+     {
+      "s": 1,
+      "d": 99,
+      "t": 162,
+      "pa": 11,
+      "th": 19,
+      "o": 37
      }
     ],
     "dif": [

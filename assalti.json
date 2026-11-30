@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-30T05:56:04Z",
+ "aggiornato": "2026-11-30T07:27:11Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -8,7 +8,7 @@
   {
    "inizio": "20261127T070000.000Z",
    "fine": "20261130T070000.000Z",
-   "stato": "ongoing",
+   "stato": "ended",
    "clan": [
     {
      "nome": "I Subarubaracca",
@@ -2969,14 +2969,15 @@
  "capitale": {
   "2Q9208QQV": {
    "nome": "I Subarubaracca",
-   "punti": 5208,
+   "punti": 5158,
    "lega": "Legend League",
    "storico": {
     "20261026": 5170,
     "20261102": 5187,
     "20261109": 5140,
     "20261116": 5184,
-    "20261123": 5208
+    "20261123": 5208,
+    "20261130": 5158
    }
   }
  }

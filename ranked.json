@@ -711,6 +711,11 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "Beast": {
+    "lega": "Legend III",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
    "bupalo2": {
     "lega": "Legend III",
     "trofei": 0,
@@ -842,11 +847,6 @@
     "clan": "I Subarubaracca"
    },
    "SAM": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "LJMT"
-   },
-   "Beast": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "LJMT"
