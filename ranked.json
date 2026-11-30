@@ -601,14 +601,14 @@
     "trofei": 161,
     "clan": "I Subarubaracca"
    },
+   "Mast3rPlay": {
+    "lega": "Legend II",
+    "trofei": 53,
+    "clan": "I Subarubaracca"
+   },
    "PIER": {
     "lega": "Legend II",
     "trofei": 50,
-    "clan": "I Subarubaracca"
-   },
-   "Mast3rPlay": {
-    "lega": "Legend II",
-    "trofei": 25,
     "clan": "I Subarubaracca"
    },
    "Damiano": {
@@ -623,7 +623,7 @@
    },
    "• Roby D •": {
     "lega": "Legend III",
-    "trofei": 180,
+    "trofei": 451,
     "clan": "I Subarubaracca"
    },
    "Lam75": {
@@ -651,6 +651,11 @@
     "trofei": 41,
     "clan": "I Subarubaracca"
    },
+   "LoRyXD16": {
+    "lega": "Legend III",
+    "trofei": 40,
+    "clan": "I Subarubaracca"
+   },
    "Sandrone": {
     "lega": "Legend III",
     "trofei": 31,
@@ -666,6 +671,11 @@
     "trofei": 26,
     "clan": "I Subarubaracca"
    },
+   "Andrea": {
+    "lega": "Legend III",
+    "trofei": 18,
+    "clan": "I Subarubaracca"
+   },
    "TEAM ★ ALPHA": {
     "lega": "Legend III",
     "trofei": 15,
@@ -679,16 +689,6 @@
    "mementomori": {
     "lega": "Legend III",
     "trofei": 13,
-    "clan": "I Subarubaracca"
-   },
-   "Andrea": {
-    "lega": "Legend III",
-    "trofei": 10,
-    "clan": "I Subarubaracca"
-   },
-   "LoRyXD16": {
-    "lega": "Legend III",
-    "trofei": 0,
     "clan": "I Subarubaracca"
    },
    "Andrea ? ? ? ?": {
@@ -743,7 +743,12 @@
    },
    "and66nav": {
     "lega": "Electro 33",
-    "trofei": 55,
+    "trofei": 95,
+    "clan": "I Subarubaracca"
+   },
+   "hummer": {
+    "lega": "Electro 33",
+    "trofei": 23,
     "clan": "I Subarubaracca"
    },
    "Broccolo FF": {
@@ -766,19 +771,9 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "hummer": {
-    "lega": "Electro 33",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "⚔️Trouble⚔️": {
-    "lega": "Electro 33",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "Hope": {
     "lega": "Electro 32",
-    "trofei": 342,
+    "trofei": 431,
     "clan": "I Subarubaracca"
    },
    "Gladiatore": {
@@ -798,11 +793,6 @@
    },
    "☠️☠️IT☠️☠️FF": {
     "lega": "Electro 32",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "⚔️Trouble-2⚔️": {
-    "lega": "Electro 31",
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
@@ -851,7 +841,17 @@
     "trofei": 17,
     "clan": "LJMT"
    },
+   "⚔️Trouble⚔️": {
+    "lega": "Electro 33",
+    "trofei": 0,
+    "clan": "LJMT"
+   },
    "♦️CIP♥️": {
+    "lega": "Electro 31",
+    "trofei": 0,
+    "clan": "LJMT"
+   },
+   "⚔️Trouble-2⚔️": {
     "lega": "Electro 31",
     "trofei": 0,
     "clan": "LJMT"
