@@ -626,6 +626,11 @@
     "trofei": 52,
     "clan": "I Subarubaracca"
    },
+   "DarkHawk": {
+    "lega": "Legend III",
+    "trofei": 45,
+    "clan": "I Subarubaracca"
+   },
    "Cinghiale32": {
     "lega": "Legend III",
     "trofei": 39,
@@ -641,19 +646,14 @@
     "trofei": 35,
     "clan": "I Subarubaracca"
    },
-   "DarkHawk": {
+   "AtTiTuDePrObLeM": {
     "lega": "Legend III",
-    "trofei": 26,
+    "trofei": 30,
     "clan": "I Subarubaracca"
    },
    "THE KRAKEN2": {
     "lega": "Legend III",
     "trofei": 26,
-    "clan": "I Subarubaracca"
-   },
-   "AtTiTuDePrObLeM": {
-    "lega": "Legend III",
-    "trofei": 19,
     "clan": "I Subarubaracca"
    },
    "TEAM ★ ALPHA": {
@@ -821,11 +821,6 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "Damiano2": {
-    "lega": "P.E.K.K.A 24",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "Matteo93ktm": {
     "lega": "P.E.K.K.A 23",
     "trofei": 0,
@@ -848,7 +843,7 @@
    },
    "SAM": {
     "lega": "Legend III",
-    "trofei": 331,
+    "trofei": 371,
     "clan": "LJMT"
    },
    "GG": {
@@ -908,6 +903,11 @@
    },
    "Petonella": {
     "lega": "Titan 25",
+    "trofei": 0,
+    "clan": "LJMT"
+   },
+   "Damiano2": {
+    "lega": "P.E.K.K.A 24",
     "trofei": 0,
     "clan": "LJMT"
    },
