@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-11-30T03:16:23Z",
+  "visto": "2026-11-30T04:53:42Z",
   "stato": "inWar",
   "id": "20261128T223201.000Z",
   "inizio": "20261129T213201.000Z",
@@ -13,9 +13,9 @@
   "stelle": 6,
   "pc": 13.3,
   "attacchi": 2,
-  "stelle_av": 7,
-  "pc_av": 19.3,
-  "attacchi_av": 3,
+  "stelle_av": 12,
+  "pc_av": 35.3,
+  "attacchi_av": 6,
   "stemma_av": "EsfADcO-PX0m9U8F2jDZBFhAbrZOTTOt8jMlbeZDkwM",
   "livello_av": 22,
   "player": [
@@ -114,7 +114,15 @@
       "o": 4
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 1,
+      "d": 79,
+      "t": 95,
+      "da": 7,
+      "o": 8
+     }
+    ]
    },
    {
     "nome": "⚔️Trouble-2⚔️",
@@ -154,7 +162,15 @@
     "pos": 12,
     "th": 16,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 91,
+      "t": 144,
+      "da": 11,
+      "o": 6
+     }
+    ]
    },
    {
     "nome": "Banned_Paul",
@@ -162,7 +178,15 @@
     "pos": 13,
     "th": 15,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 70,
+      "t": 113,
+      "da": 11,
+      "o": 7
+     }
+    ]
    },
    {
     "nome": "Luma-2",
@@ -185,7 +209,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-11-30T03:16:23Z",
+  "visto": "2026-11-30T04:53:42Z",
   "stato": "inWar",
   "id": "20261128T222543.000Z",
   "inizio": "20261129T212543.000Z",
@@ -196,9 +220,9 @@
   "stelle": 53,
   "pc": 52.8,
   "attacchi": 20,
-  "stelle_av": 19,
-  "pc_av": 19.3,
-  "attacchi_av": 8,
+  "stelle_av": 24,
+  "pc_av": 24.4,
+  "attacchi_av": 12,
   "stemma_av": "cCM3mhjbosIsG-5wiHIQPY1tKInkU5Lv0wAeSVak1tQ",
   "livello_av": 32,
   "player": [
@@ -215,6 +239,13 @@
       "t": 148,
       "da": 3,
       "o": 17
+     },
+     {
+      "s": 2,
+      "d": 95,
+      "t": 177,
+      "da": 21,
+      "o": 30
      }
     ]
    },
@@ -247,6 +278,13 @@
       "t": 132,
       "da": 3,
       "o": 18
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 112,
+      "da": 21,
+      "o": 31
      }
     ]
    },
@@ -346,7 +384,15 @@
     "pos": 9,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 86,
+      "t": 167,
+      "da": 26,
+      "o": 32
+     }
+    ]
    },
    {
     "nome": "Andrea ? ? ? ?",
@@ -690,7 +736,15 @@
       "o": 14
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 74,
+      "t": 115,
+      "da": 9,
+      "o": 29
+     }
+    ]
    },
    {
     "nome": "and66nav",
