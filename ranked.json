@@ -256,12 +256,12 @@
   "2026-11": {
    "Damiano": {
     "lega": "Legend II",
-    "trofei": 1084,
+    "trofei": 1119,
     "clan": "I Subarubaracca"
    },
    "PIER": {
     "lega": "Legend II",
-    "trofei": 1070,
+    "trofei": 1085,
     "clan": "I Subarubaracca"
    },
    "Andrif94": {
@@ -271,17 +271,17 @@
    },
    "Mast3rPlay": {
     "lega": "Legend III",
-    "trofei": 1297,
+    "trofei": 1352,
     "clan": "I Subarubaracca"
    },
    "Don Arox": {
     "lega": "Legend III",
-    "trofei": 1166,
+    "trofei": 1207,
     "clan": "I Subarubaracca"
    },
    "Cinghiale32": {
     "lega": "Legend III",
-    "trofei": 1081,
+    "trofei": 1102,
     "clan": "I Subarubaracca"
    },
    "TEAM ★ ALPHA": {
@@ -289,14 +289,19 @@
     "trofei": 1042,
     "clan": "I Subarubaracca"
    },
-   "mementomori": {
-    "lega": "Legend III",
-    "trofei": 982,
-    "clan": "I Subarubaracca"
-   },
    "• Roby D •": {
     "lega": "Legend III",
-    "trofei": 971,
+    "trofei": 1003,
+    "clan": "I Subarubaracca"
+   },
+   "mementomori": {
+    "lega": "Legend III",
+    "trofei": 998,
+    "clan": "I Subarubaracca"
+   },
+   "Sandrone": {
+    "lega": "Legend III",
+    "trofei": 952,
     "clan": "I Subarubaracca"
    },
    "LoRyXD16": {
@@ -306,52 +311,47 @@
    },
    "Andrea": {
     "lega": "Legend III",
-    "trofei": 927,
-    "clan": "I Subarubaracca"
-   },
-   "Sandrone": {
-    "lega": "Legend III",
-    "trofei": 912,
+    "trofei": 940,
     "clan": "I Subarubaracca"
    },
    "Andrea ? ? ? ?": {
     "lega": "Legend III",
-    "trofei": 877,
-    "clan": "I Subarubaracca"
-   },
-   "AtTiTuDePrObLeM": {
-    "lega": "Legend III",
-    "trofei": 827,
-    "clan": "I Subarubaracca"
-   },
-   "Lam75": {
-    "lega": "Legend III",
-    "trofei": 781,
-    "clan": "I Subarubaracca"
-   },
-   "*,...,*": {
-    "lega": "Legend III",
-    "trofei": 764,
-    "clan": "I Subarubaracca"
-   },
-   "Mal75": {
-    "lega": "Legend III",
-    "trofei": 729,
-    "clan": "I Subarubaracca"
-   },
-   "zelda": {
-    "lega": "Legend III",
-    "trofei": 729,
-    "clan": "I Subarubaracca"
-   },
-   "Broccolo FF": {
-    "lega": "Legend III",
-    "trofei": 522,
+    "trofei": 911,
     "clan": "I Subarubaracca"
    },
    "MaChri": {
     "lega": "Legend III",
-    "trofei": 299,
+    "trofei": 883,
+    "clan": "I Subarubaracca"
+   },
+   "AtTiTuDePrObLeM": {
+    "lega": "Legend III",
+    "trofei": 841,
+    "clan": "I Subarubaracca"
+   },
+   "Lam75": {
+    "lega": "Legend III",
+    "trofei": 821,
+    "clan": "I Subarubaracca"
+   },
+   "zelda": {
+    "lega": "Legend III",
+    "trofei": 799,
+    "clan": "I Subarubaracca"
+   },
+   "*,...,*": {
+    "lega": "Legend III",
+    "trofei": 777,
+    "clan": "I Subarubaracca"
+   },
+   "Mal75": {
+    "lega": "Legend III",
+    "trofei": 750,
+    "clan": "I Subarubaracca"
+   },
+   "Broccolo FF": {
+    "lega": "Legend III",
+    "trofei": 549,
     "clan": "I Subarubaracca"
    },
    "PigsKing32": {
@@ -399,14 +399,19 @@
     "trofei": 850,
     "clan": "I Subarubaracca"
    },
+   "poa": {
+    "lega": "Electro 33",
+    "trofei": 793,
+    "clan": "I Subarubaracca"
+   },
    "Claude Monet": {
     "lega": "Electro 33",
     "trofei": 783,
     "clan": "I Subarubaracca"
    },
-   "poa": {
+   "⚔️Trouble⚔️": {
     "lega": "Electro 33",
-    "trofei": 777,
+    "trofei": 698,
     "clan": "I Subarubaracca"
    },
    "and66nav": {
@@ -454,6 +459,11 @@
     "trofei": 869,
     "clan": "I Subarubaracca"
    },
+   "⚔️Trouble-2⚔️": {
+    "lega": "Electro 31",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
    "TEAM Γ GAMMA": {
     "lega": "Dragon 28",
     "trofei": 755,
@@ -491,7 +501,7 @@
    },
    "Beast": {
     "lega": "Legend III",
-    "trofei": 853,
+    "trofei": 865,
     "clan": "LJMT"
    },
    "SAM": {
@@ -499,18 +509,8 @@
     "trofei": 856,
     "clan": "LJMT"
    },
-   "⚔️Trouble⚔️": {
-    "lega": "Electro 33",
-    "trofei": 155,
-    "clan": "LJMT"
-   },
    "GG": {
     "lega": "Electro 33",
-    "trofei": 0,
-    "clan": "LJMT"
-   },
-   "⚔️Trouble-2⚔️": {
-    "lega": "Electro 31",
     "trofei": 0,
     "clan": "LJMT"
    },
