@@ -626,14 +626,14 @@
     "trofei": 580,
     "clan": "I Subarubaracca"
    },
+   "Cinghiale32": {
+    "lega": "Legend III",
+    "trofei": 532,
+    "clan": "I Subarubaracca"
+   },
    "mementomori": {
     "lega": "Legend III",
     "trofei": 502,
-    "clan": "I Subarubaracca"
-   },
-   "Cinghiale32": {
-    "lega": "Legend III",
-    "trofei": 492,
     "clan": "I Subarubaracca"
    },
    "SAM": {
@@ -646,14 +646,14 @@
     "trofei": 238,
     "clan": "I Subarubaracca"
    },
+   "Sandrone": {
+    "lega": "Legend III",
+    "trofei": 111,
+    "clan": "I Subarubaracca"
+   },
    "THE KRAKEN": {
     "lega": "Legend III",
     "trofei": 105,
-    "clan": "I Subarubaracca"
-   },
-   "Sandrone": {
-    "lega": "Legend III",
-    "trofei": 93,
     "clan": "I Subarubaracca"
    },
    "AtTiTuDePrObLeM": {
@@ -801,6 +801,11 @@
     "trofei": 0,
     "clan": "LJMT"
    },
+   "Hope": {
+    "lega": "Electro 32",
+    "trofei": 587,
+    "clan": "LJMT"
+   },
    "♦️CIP♥️": {
     "lega": "Electro 31",
     "trofei": 160,
@@ -869,11 +874,6 @@
    "ethan e noah": {
     "lega": "Electro 33",
     "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "Hope": {
-    "lega": "Electro 32",
-    "trofei": 507,
     "clan": "I Subarubaracca"
    },
    "and66nav": {
