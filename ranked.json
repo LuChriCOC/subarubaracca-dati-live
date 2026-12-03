@@ -648,7 +648,7 @@
    },
    "DarkHawk": {
     "lega": "Legend III",
-    "trofei": 197,
+    "trofei": 206,
     "clan": "I Subarubaracca"
    },
    "AtTiTuDePrObLeM": {
@@ -659,6 +659,11 @@
    "MaChri": {
     "lega": "Legend III",
     "trofei": 123,
+    "clan": "I Subarubaracca"
+   },
+   "Luma": {
+    "lega": "Legend III",
+    "trofei": 0,
     "clan": "I Subarubaracca"
    },
    "Cinghiale_32": {
@@ -737,11 +742,6 @@
     "clan": "LJMT"
    },
    "PigsKing32": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "LJMT"
-   },
-   "Luma": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "LJMT"
