@@ -598,22 +598,22 @@
   "2026-12": {
    "Damiano": {
     "lega": "Legend II",
-    "trofei": 726,
+    "trofei": 1252,
     "clan": "I Subarubaracca"
    },
    "Don Arox": {
     "lega": "Legend II",
-    "trofei": 693,
+    "trofei": 737,
     "clan": "I Subarubaracca"
    },
    "PIER": {
     "lega": "Legend II",
-    "trofei": 492,
+    "trofei": 614,
     "clan": "I Subarubaracca"
    },
    "Mast3rPlay": {
     "lega": "Legend II",
-    "trofei": 230,
+    "trofei": 280,
     "clan": "I Subarubaracca"
    },
    "Andrif94": {
@@ -623,12 +623,12 @@
    },
    "Cinghiale32": {
     "lega": "Legend III",
-    "trofei": 769,
+    "trofei": 826,
     "clan": "I Subarubaracca"
    },
    "mementomori": {
     "lega": "Legend III",
-    "trofei": 768,
+    "trofei": 797,
     "clan": "I Subarubaracca"
    },
    "LoRyXD16": {
@@ -638,7 +638,7 @@
    },
    "THE KRAKEN2": {
     "lega": "Legend III",
-    "trofei": 347,
+    "trofei": 375,
     "clan": "I Subarubaracca"
    },
    "THE KRAKEN": {
@@ -646,24 +646,19 @@
     "trofei": 332,
     "clan": "I Subarubaracca"
    },
-   "Sandrone": {
-    "lega": "Legend III",
-    "trofei": 227,
-    "clan": "I Subarubaracca"
-   },
    "DarkHawk": {
     "lega": "Legend III",
-    "trofei": 172,
+    "trofei": 197,
     "clan": "I Subarubaracca"
    },
    "AtTiTuDePrObLeM": {
     "lega": "Legend III",
-    "trofei": 141,
+    "trofei": 155,
     "clan": "I Subarubaracca"
    },
    "MaChri": {
     "lega": "Legend III",
-    "trofei": 97,
+    "trofei": 123,
     "clan": "I Subarubaracca"
    },
    "Cinghiale_32": {
@@ -681,9 +676,14 @@
     "trofei": 796,
     "clan": "I Subarubaracca"
    },
+   "hummer": {
+    "lega": "Electro 33",
+    "trofei": 211,
+    "clan": "I Subarubaracca"
+   },
    "Broccolo FF": {
     "lega": "Electro 33",
-    "trofei": 100,
+    "trofei": 116,
     "clan": "I Subarubaracca"
    },
    "il Greco": {
@@ -708,27 +708,22 @@
    },
    "• Roby D •": {
     "lega": "Legend III",
-    "trofei": 795,
-    "clan": "LJMT"
-   },
-   "Andrea ? ? ? ?": {
-    "lega": "Legend III",
-    "trofei": 731,
+    "trofei": 811,
     "clan": "LJMT"
    },
    "Petos": {
     "lega": "Legend III",
-    "trofei": 690,
+    "trofei": 701,
     "clan": "LJMT"
    },
    "TEAM ★ ALPHA": {
     "lega": "Legend III",
-    "trofei": 416,
+    "trofei": 644,
     "clan": "LJMT"
    },
    "Lam75": {
     "lega": "Legend III",
-    "trofei": 308,
+    "trofei": 320,
     "clan": "LJMT"
    },
    "Mal75": {
@@ -778,7 +773,7 @@
    },
    "Hope": {
     "lega": "Electro 32",
-    "trofei": 801,
+    "trofei": 815,
     "clan": "LJMT"
    },
    "Pierone11": {
@@ -793,7 +788,7 @@
    },
    "michele10": {
     "lega": "Dragon 28",
-    "trofei": 59,
+    "trofei": 68,
     "clan": "LJMT"
    },
    "___Samu___": {
@@ -811,19 +806,24 @@
     "trofei": 0,
     "clan": "LJMT"
    },
+   "Andrea ? ? ? ?": {
+    "lega": "Legend III",
+    "trofei": 753,
+    "clan": "I Subarubaracca"
+   },
    "SAM": {
     "lega": "Legend III",
-    "trofei": 672,
+    "trofei": 702,
     "clan": "LJMT"
    },
-   "hummer": {
-    "lega": "Electro 33",
-    "trofei": 158,
+   "Sandrone": {
+    "lega": "Legend III",
+    "trofei": 292,
     "clan": "I Subarubaracca"
    },
    "SIMO03": {
     "lega": "Dragon 28",
-    "trofei": 327,
+    "trofei": 437,
     "clan": "LJMT"
    },
    "Davide": {
@@ -838,7 +838,7 @@
    },
    "and66nav": {
     "lega": "Electro 33",
-    "trofei": 242,
+    "trofei": 303,
     "clan": "I Subarubaracca"
    },
    "TEAM Σ SIGMA": {
@@ -848,7 +848,7 @@
    },
    "Gladiatore": {
     "lega": "Electro 32",
-    "trofei": 149,
+    "trofei": 177,
     "clan": "I Subarubaracca"
    },
    "⚔️Trouble⚔️": {
@@ -858,12 +858,12 @@
    },
    "Beast": {
     "lega": "Legend III",
-    "trofei": 202,
+    "trofei": 221,
     "clan": "LJMT"
    },
    "GG": {
     "lega": "Electro 33",
-    "trofei": 119,
+    "trofei": 136,
     "clan": "LJMT"
    },
    "Alby_38": {
@@ -873,7 +873,7 @@
    },
    "♦️CIP♥️": {
     "lega": "Electro 31",
-    "trofei": 456,
+    "trofei": 465,
     "clan": "LJMT"
    },
    "Damiano2": {
@@ -883,7 +883,7 @@
    },
    "THE KRAKEN3": {
     "lega": "Dragon 30",
-    "trofei": 296,
+    "trofei": 359,
     "clan": "LJMT"
    },
    "Bruno": {
@@ -923,7 +923,7 @@
    },
    "Petonella": {
     "lega": "Titan 25",
-    "trofei": 92,
+    "trofei": 110,
     "clan": "LJMT"
    },
    "Temistocle25": {
