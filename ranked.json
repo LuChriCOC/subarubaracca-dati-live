@@ -661,11 +661,6 @@
     "trofei": 138,
     "clan": "I Subarubaracca"
    },
-   "Luma": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "Cinghiale_32": {
     "lega": "Legend III",
     "trofei": 0,
@@ -747,6 +742,11 @@
     "clan": "LJMT"
    },
    "PigsKing32": {
+    "lega": "Legend III",
+    "trofei": 0,
+    "clan": "LJMT"
+   },
+   "Luma": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "LJMT"
