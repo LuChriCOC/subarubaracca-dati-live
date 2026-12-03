@@ -648,7 +648,7 @@
    },
    "Sandrone": {
     "lega": "Legend III",
-    "trofei": 187,
+    "trofei": 227,
     "clan": "I Subarubaracca"
    },
    "DarkHawk": {
@@ -811,8 +811,23 @@
     "trofei": 0,
     "clan": "LJMT"
    },
-   "⚔️Trouble⚔️": {
+   "SAM": {
+    "lega": "Legend III",
+    "trofei": 672,
+    "clan": "LJMT"
+   },
+   "hummer": {
     "lega": "Electro 33",
+    "trofei": 158,
+    "clan": "I Subarubaracca"
+   },
+   "SIMO03": {
+    "lega": "Dragon 28",
+    "trofei": 327,
+    "clan": "LJMT"
+   },
+   "Davide": {
+    "lega": "Electro 32",
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
@@ -821,29 +836,9 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "SAM": {
-    "lega": "Legend III",
-    "trofei": 672,
-    "clan": "LJMT"
-   },
    "and66nav": {
     "lega": "Electro 33",
     "trofei": 242,
-    "clan": "I Subarubaracca"
-   },
-   "Beast": {
-    "lega": "Legend III",
-    "trofei": 202,
-    "clan": "LJMT"
-   },
-   "GG": {
-    "lega": "Electro 33",
-    "trofei": 119,
-    "clan": "LJMT"
-   },
-   "hummer": {
-    "lega": "Electro 33",
-    "trofei": 158,
     "clan": "I Subarubaracca"
    },
    "TEAM Σ SIGMA": {
@@ -856,15 +851,20 @@
     "trofei": 149,
     "clan": "I Subarubaracca"
    },
-   "SIMO03": {
-    "lega": "Dragon 28",
-    "trofei": 327,
-    "clan": "LJMT"
-   },
-   "Davide": {
-    "lega": "Electro 32",
+   "⚔️Trouble⚔️": {
+    "lega": "Electro 33",
     "trofei": 0,
     "clan": "I Subarubaracca"
+   },
+   "Beast": {
+    "lega": "Legend III",
+    "trofei": 202,
+    "clan": "LJMT"
+   },
+   "GG": {
+    "lega": "Electro 33",
+    "trofei": 119,
+    "clan": "LJMT"
    },
    "Alby_38": {
     "lega": "Dragon 28",
