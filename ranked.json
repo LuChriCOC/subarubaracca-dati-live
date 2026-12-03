@@ -626,11 +626,6 @@
     "trofei": 826,
     "clan": "I Subarubaracca"
    },
-   "mementomori": {
-    "lega": "Legend III",
-    "trofei": 797,
-    "clan": "I Subarubaracca"
-   },
    "LoRyXD16": {
     "lega": "Legend III",
     "trofei": 692,
@@ -710,11 +705,6 @@
     "lega": "Unranked",
     "trofei": 0,
     "clan": "I Subarubaracca"
-   },
-   "• Roby D •": {
-    "lega": "Legend III",
-    "trofei": 811,
-    "clan": "LJMT"
    },
    "Petos": {
     "lega": "Legend III",
@@ -806,9 +796,19 @@
     "trofei": 0,
     "clan": "LJMT"
    },
+   "mementomori": {
+    "lega": "Legend III",
+    "trofei": 797,
+    "clan": "I Subarubaracca"
+   },
+   "• Roby D •": {
+    "lega": "Legend III",
+    "trofei": 811,
+    "clan": "I Subarubaracca"
+   },
    "Andrea ? ? ? ?": {
     "lega": "Legend III",
-    "trofei": 753,
+    "trofei": 812,
     "clan": "I Subarubaracca"
    },
    "SAM": {
