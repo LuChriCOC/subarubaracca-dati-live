@@ -621,14 +621,14 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "mementomori": {
+    "lega": "Legend III",
+    "trofei": 847,
+    "clan": "I Subarubaracca"
+   },
    "Cinghiale32": {
     "lega": "Legend III",
     "trofei": 839,
-    "clan": "I Subarubaracca"
-   },
-   "mementomori": {
-    "lega": "Legend III",
-    "trofei": 818,
     "clan": "I Subarubaracca"
    },
    "SAM": {
@@ -663,7 +663,7 @@
    },
    "MaChri": {
     "lega": "Legend III",
-    "trofei": 138,
+    "trofei": 153,
     "clan": "I Subarubaracca"
    },
    "Cinghiale_32": {
@@ -863,7 +863,7 @@
    },
    "Beast": {
     "lega": "Legend III",
-    "trofei": 264,
+    "trofei": 290,
     "clan": "LJMT"
    },
    "GG": {
