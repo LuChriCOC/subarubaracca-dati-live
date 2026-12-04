@@ -661,6 +661,11 @@
     "trofei": 184,
     "clan": "I Subarubaracca"
    },
+   "MaChri": {
+    "lega": "Legend III",
+    "trofei": 173,
+    "clan": "I Subarubaracca"
+   },
    "Cinghiale_32": {
     "lega": "Legend III",
     "trofei": 0,
@@ -689,6 +694,11 @@
    "Broccolo FF": {
     "lega": "Electro 33",
     "trofei": 130,
+    "clan": "I Subarubaracca"
+   },
+   "⚔️Trouble⚔️": {
+    "lega": "Electro 33",
+    "trofei": 0,
     "clan": "I Subarubaracca"
    },
    "Gladiatore": {
@@ -733,7 +743,7 @@
    },
    "Andrea": {
     "lega": "Legend III",
-    "trofei": 580,
+    "trofei": 717,
     "clan": "LJMT"
    },
    "Lam75": {
@@ -816,11 +826,6 @@
     "trofei": 0,
     "clan": "LJMT"
    },
-   "MaChri": {
-    "lega": "Legend III",
-    "trofei": 173,
-    "clan": "I Subarubaracca"
-   },
    "• Roby D •": {
     "lega": "Legend III",
     "trofei": 849,
@@ -853,11 +858,6 @@
    },
    "TEAM Σ SIGMA": {
     "lega": "Unranked",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "⚔️Trouble⚔️": {
-    "lega": "Electro 33",
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
