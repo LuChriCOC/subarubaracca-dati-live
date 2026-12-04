@@ -693,7 +693,7 @@
    },
    "Gladiatore": {
     "lega": "Electro 32",
-    "trofei": 368,
+    "trofei": 378,
     "clan": "I Subarubaracca"
    },
    "il Greco": {
@@ -704,6 +704,11 @@
    "☠️☠️IT☠️☠️FF": {
     "lega": "Electro 32",
     "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "Temistocle25": {
+    "lega": "Titan 26",
+    "trofei": 259,
     "clan": "I Subarubaracca"
    },
    "Luma-3": {
@@ -794,11 +799,6 @@
    "michele10": {
     "lega": "Dragon 28",
     "trofei": 68,
-    "clan": "LJMT"
-   },
-   "Temistocle25": {
-    "lega": "Titan 26",
-    "trofei": 249,
     "clan": "LJMT"
    },
    "___Samu___": {
