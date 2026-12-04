@@ -603,7 +603,7 @@
    },
    "Don Arox": {
     "lega": "Legend II",
-    "trofei": 859,
+    "trofei": 887,
     "clan": "I Subarubaracca"
    },
    "PIER": {
@@ -682,6 +682,11 @@
     "clan": "I Subarubaracca"
    },
    "PetoKappa": {
+    "lega": "Legend III",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "zelda": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -766,14 +771,9 @@
     "trofei": 0,
     "clan": "LJMT"
    },
-   "zelda": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "LJMT"
-   },
    "Claude Monet": {
     "lega": "Electro 33",
-    "trofei": 33,
+    "trofei": 58,
     "clan": "LJMT"
    },
    "Andrif94 II": {
