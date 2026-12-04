@@ -608,7 +608,7 @@
    },
    "PIER": {
     "lega": "Legend II",
-    "trofei": 629,
+    "trofei": 649,
     "clan": "I Subarubaracca"
    },
    "Mast3rPlay": {
@@ -619,6 +619,11 @@
    "Andrif94": {
     "lega": "Legend II",
     "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "LoRyXD16": {
+    "lega": "Legend III",
+    "trofei": 866,
     "clan": "I Subarubaracca"
    },
    "mementomori": {
@@ -634,11 +639,6 @@
    "SAM": {
     "lega": "Legend III",
     "trofei": 702,
-    "clan": "I Subarubaracca"
-   },
-   "LoRyXD16": {
-    "lega": "Legend III",
-    "trofei": 692,
     "clan": "I Subarubaracca"
    },
    "THE KRAKEN2": {
@@ -723,7 +723,7 @@
    },
    "TEAM ★ ALPHA": {
     "lega": "Legend III",
-    "trofei": 729,
+    "trofei": 772,
     "clan": "LJMT"
    },
    "Petos": {
@@ -816,11 +816,6 @@
     "trofei": 0,
     "clan": "LJMT"
    },
-   "TEAM Σ SIGMA": {
-    "lega": "Unranked",
-    "trofei": 0,
-    "clan": "LJMT"
-   },
    "BH⚔️ClashLegend": {
     "lega": "Unranked",
     "trofei": 0,
@@ -849,6 +844,11 @@
    "and66nav": {
     "lega": "Electro 33",
     "trofei": 303,
+    "clan": "I Subarubaracca"
+   },
+   "TEAM Σ SIGMA": {
+    "lega": "Unranked",
+    "trofei": 0,
     "clan": "I Subarubaracca"
    },
    "Gladiatore": {
