@@ -641,11 +641,6 @@
     "trofei": 710,
     "clan": "I Subarubaracca"
    },
-   "Andrea": {
-    "lega": "Legend III",
-    "trofei": 580,
-    "clan": "I Subarubaracca"
-   },
    "THE KRAKEN2": {
     "lega": "Legend III",
     "trofei": 392,
@@ -731,6 +726,11 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "Andrea ? ? ? ?": {
+    "lega": "Legend III",
+    "trofei": 843,
+    "clan": "LJMT"
+   },
    "TEAM ★ ALPHA": {
     "lega": "Legend III",
     "trofei": 772,
@@ -741,9 +741,14 @@
     "trofei": 736,
     "clan": "LJMT"
    },
+   "Andrea": {
+    "lega": "Legend III",
+    "trofei": 580,
+    "clan": "LJMT"
+   },
    "Lam75": {
     "lega": "Legend III",
-    "trofei": 398,
+    "trofei": 420,
     "clan": "LJMT"
    },
    "Mal75": {
@@ -824,11 +829,6 @@
    "• Roby D •": {
     "lega": "Legend III",
     "trofei": 849,
-    "clan": "I Subarubaracca"
-   },
-   "Andrea ? ? ? ?": {
-    "lega": "Legend III",
-    "trofei": 843,
     "clan": "I Subarubaracca"
    },
    "SIMO03": {
