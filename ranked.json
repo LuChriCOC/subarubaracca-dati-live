@@ -816,6 +816,11 @@
     "trofei": 0,
     "clan": "LJMT"
    },
+   "TEAM Σ SIGMA": {
+    "lega": "Unranked",
+    "trofei": 0,
+    "clan": "LJMT"
+   },
    "BH⚔️ClashLegend": {
     "lega": "Unranked",
     "trofei": 0,
@@ -846,11 +851,6 @@
     "trofei": 303,
     "clan": "I Subarubaracca"
    },
-   "TEAM Σ SIGMA": {
-    "lega": "Unranked",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "Gladiatore": {
     "lega": "Electro 32",
     "trofei": 177,
@@ -878,7 +878,7 @@
    },
    "♦️CIP♥️": {
     "lega": "Electro 31",
-    "trofei": 465,
+    "trofei": 479,
     "clan": "LJMT"
    },
    "Damiano2": {
