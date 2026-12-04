@@ -626,6 +626,11 @@
     "trofei": 839,
     "clan": "I Subarubaracca"
    },
+   "mementomori": {
+    "lega": "Legend III",
+    "trofei": 818,
+    "clan": "I Subarubaracca"
+   },
    "SAM": {
     "lega": "Legend III",
     "trofei": 702,
@@ -810,11 +815,6 @@
     "lega": "Unranked",
     "trofei": 0,
     "clan": "LJMT"
-   },
-   "mementomori": {
-    "lega": "Legend III",
-    "trofei": 818,
-    "clan": "I Subarubaracca"
    },
    "Sandrone": {
     "lega": "Legend III",
