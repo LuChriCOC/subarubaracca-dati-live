@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-04T23:37:30Z",
+ "aggiornato": "2026-12-04T23:47:22Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -227,10 +227,6 @@
     {
      "nome": "Don Arox",
      "tag": "#2QQ90QU2C"
-    },
-    {
-     "nome": "Gladiatore",
-     "tag": "#QJLUJG0CJ"
     },
     {
      "nome": "Hope",

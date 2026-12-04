@@ -696,11 +696,6 @@
     "trofei": 130,
     "clan": "I Subarubaracca"
    },
-   "Gladiatore": {
-    "lega": "Electro 32",
-    "trofei": 378,
-    "clan": "I Subarubaracca"
-   },
    "il Greco": {
     "lega": "Electro 32",
     "trofei": 0,
@@ -721,14 +716,14 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "Andrea ? ? ? ?": {
+    "lega": "Legend III",
+    "trofei": 852,
+    "clan": "LJMT"
+   },
    "• Roby D •": {
     "lega": "Legend III",
     "trofei": 849,
-    "clan": "LJMT"
-   },
-   "Andrea ? ? ? ?": {
-    "lega": "Legend III",
-    "trofei": 843,
     "clan": "LJMT"
    },
    "TEAM ★ ALPHA": {
@@ -854,6 +849,11 @@
    "TEAM Σ SIGMA": {
     "lega": "Unranked",
     "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "Gladiatore": {
+    "lega": "Electro 32",
+    "trofei": 378,
     "clan": "I Subarubaracca"
    },
    "⚔️Trouble⚔️": {
