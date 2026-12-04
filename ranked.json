@@ -671,11 +671,6 @@
     "trofei": 184,
     "clan": "I Subarubaracca"
    },
-   "MaChri": {
-    "lega": "Legend III",
-    "trofei": 173,
-    "clan": "I Subarubaracca"
-   },
    "Cinghiale_32": {
     "lega": "Legend III",
     "trofei": 0,
@@ -826,6 +821,11 @@
     "trofei": 0,
     "clan": "LJMT"
    },
+   "MaChri": {
+    "lega": "Legend III",
+    "trofei": 173,
+    "clan": "I Subarubaracca"
+   },
    "• Roby D •": {
     "lega": "Legend III",
     "trofei": 849,
@@ -863,7 +863,7 @@
    },
    "Beast": {
     "lega": "Legend III",
-    "trofei": 309,
+    "trofei": 332,
     "clan": "LJMT"
    },
    "GG": {
