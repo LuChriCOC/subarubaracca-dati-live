@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-04T13:37:25Z",
+ "aggiornato": "2026-12-04T14:07:33Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,12 +12,12 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 144111,
+     "oro": 193082,
      "raid": 2,
      "completati": 1,
-     "attacchi": 39,
-     "distretti": 12,
-     "player": 8,
+     "attacchi": 52,
+     "distretti": 17,
+     "player": 10,
      "med_att": 0,
      "med_dif": 0
     },
@@ -34,6 +34,16 @@
     }
    ],
    "player": [
+    {
+     "nome": "Lam75",
+     "tag": "#G22G800GJ",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 29951
+    },
     {
      "nome": "Mal75",
      "tag": "#G8LJUR0JG",
@@ -95,6 +105,16 @@
      "oro": 18555
     },
     {
+     "nome": "bupalo2",
+     "tag": "#LUPU8GJ9L",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 17946
+    },
+    {
      "nome": "Andrea",
      "tag": "#RPPUJJGU",
      "in": [
@@ -105,14 +125,14 @@
      "oro": 10673
     },
     {
-     "nome": "Lam75",
-     "tag": "#G22G800GJ",
+     "nome": "MaChri",
+     "tag": "#YLLQ9RJ9Y",
      "in": [
       "I Subarubaracca"
      ],
-     "att": 0,
-     "lim": 5,
-     "oro": 0
+     "att": 1,
+     "lim": 6,
+     "oro": 1074
     }
    ],
    "assenti": [
@@ -151,10 +171,6 @@
     {
      "nome": "bupalo",
      "tag": "#L82QJY9Y9"
-    },
-    {
-     "nome": "bupalo2",
-     "tag": "#LUPU8GJ9L"
     },
     {
      "nome": "Cinghiale32",
@@ -203,10 +219,6 @@
     {
      "nome": "Luma-3",
      "tag": "#GQP8U8UC9"
-    },
-    {
-     "nome": "MaChri",
-     "tag": "#YLLQ9RJ9Y"
     },
     {
      "nome": "Mast3rPlay",

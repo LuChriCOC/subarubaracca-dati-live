@@ -603,7 +603,7 @@
    },
    "Don Arox": {
     "lega": "Legend II",
-    "trofei": 830,
+    "trofei": 859,
     "clan": "I Subarubaracca"
    },
    "PIER": {
@@ -628,7 +628,7 @@
    },
    "LoRyXD16": {
     "lega": "Legend III",
-    "trofei": 866,
+    "trofei": 892,
     "clan": "I Subarubaracca"
    },
    "mementomori": {
@@ -646,24 +646,14 @@
     "trofei": 563,
     "clan": "I Subarubaracca"
    },
+   "THE KRAKEN2": {
+    "lega": "Legend III",
+    "trofei": 392,
+    "clan": "I Subarubaracca"
+   },
    "THE KRAKEN": {
     "lega": "Legend III",
     "trofei": 381,
-    "clan": "I Subarubaracca"
-   },
-   "Lam75": {
-    "lega": "Legend III",
-    "trofei": 381,
-    "clan": "I Subarubaracca"
-   },
-   "THE KRAKEN2": {
-    "lega": "Legend III",
-    "trofei": 375,
-    "clan": "I Subarubaracca"
-   },
-   "Mal75": {
-    "lega": "Legend III",
-    "trofei": 322,
     "clan": "I Subarubaracca"
    },
    "DarkHawk": {
@@ -673,7 +663,7 @@
    },
    "AtTiTuDePrObLeM": {
     "lega": "Legend III",
-    "trofei": 169,
+    "trofei": 184,
     "clan": "I Subarubaracca"
    },
    "MaChri": {
@@ -739,6 +729,16 @@
    "Petos": {
     "lega": "Legend III",
     "trofei": 715,
+    "clan": "LJMT"
+   },
+   "Lam75": {
+    "lega": "Legend III",
+    "trofei": 381,
+    "clan": "LJMT"
+   },
+   "Mal75": {
+    "lega": "Legend III",
+    "trofei": 322,
     "clan": "LJMT"
    },
    "PigsKing32": {
