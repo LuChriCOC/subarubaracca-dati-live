@@ -603,7 +603,7 @@
    },
    "Don Arox": {
     "lega": "Legend II",
-    "trofei": 816,
+    "trofei": 830,
     "clan": "I Subarubaracca"
    },
    "PIER": {
@@ -621,6 +621,11 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "Cinghiale32": {
+    "lega": "Legend III",
+    "trofei": 1014,
+    "clan": "I Subarubaracca"
+   },
    "LoRyXD16": {
     "lega": "Legend III",
     "trofei": 866,
@@ -629,11 +634,6 @@
    "mementomori": {
     "lega": "Legend III",
     "trofei": 847,
-    "clan": "I Subarubaracca"
-   },
-   "Cinghiale32": {
-    "lega": "Legend III",
-    "trofei": 839,
     "clan": "I Subarubaracca"
    },
    "SAM": {
@@ -649,6 +649,11 @@
    "THE KRAKEN": {
     "lega": "Legend III",
     "trofei": 353,
+    "clan": "I Subarubaracca"
+   },
+   "Sandrone": {
+    "lega": "Legend III",
+    "trofei": 321,
     "clan": "I Subarubaracca"
    },
    "DarkHawk": {
@@ -820,11 +825,6 @@
     "lega": "Unranked",
     "trofei": 0,
     "clan": "LJMT"
-   },
-   "Sandrone": {
-    "lega": "Legend III",
-    "trofei": 306,
-    "clan": "I Subarubaracca"
    },
    "SIMO03": {
     "lega": "Dragon 28",
