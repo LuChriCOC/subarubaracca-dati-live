@@ -681,11 +681,6 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "zelda": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "poa": {
     "lega": "Electro 33",
     "trofei": 817,
@@ -767,6 +762,11 @@
     "clan": "LJMT"
    },
    "bupalo2": {
+    "lega": "Legend III",
+    "trofei": 0,
+    "clan": "LJMT"
+   },
+   "zelda": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "LJMT"
