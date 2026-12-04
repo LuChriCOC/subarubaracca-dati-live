@@ -598,7 +598,7 @@
   "2026-12": {
    "Damiano": {
     "lega": "Legend II",
-    "trofei": 1267,
+    "trofei": 1284,
     "clan": "I Subarubaracca"
    },
    "Don Arox": {
@@ -743,7 +743,7 @@
    },
    "Mal75": {
     "lega": "Legend III",
-    "trofei": 288,
+    "trofei": 298,
     "clan": "LJMT"
    },
    "PigsKing32": {
@@ -799,6 +799,11 @@
    "michele10": {
     "lega": "Dragon 28",
     "trofei": 68,
+    "clan": "LJMT"
+   },
+   "Temistocle25": {
+    "lega": "Titan 26",
+    "trofei": 249,
     "clan": "LJMT"
    },
    "___Samu___": {
@@ -923,12 +928,7 @@
    },
    "Petonella": {
     "lega": "Titan 25",
-    "trofei": 120,
-    "clan": "LJMT"
-   },
-   "Temistocle25": {
-    "lega": "Titan 26",
-    "trofei": 209,
+    "trofei": 160,
     "clan": "LJMT"
    },
    "Banned_Paul": {
