@@ -636,11 +636,6 @@
     "trofei": 847,
     "clan": "I Subarubaracca"
    },
-   "• Roby D •": {
-    "lega": "Legend III",
-    "trofei": 835,
-    "clan": "I Subarubaracca"
-   },
    "Andrea ? ? ? ?": {
     "lega": "Legend III",
     "trofei": 812,
@@ -653,7 +648,7 @@
    },
    "Andrea": {
     "lega": "Legend III",
-    "trofei": 451,
+    "trofei": 563,
     "clan": "I Subarubaracca"
    },
    "THE KRAKEN": {
@@ -708,7 +703,7 @@
    },
    "poa": {
     "lega": "Electro 33",
-    "trofei": 796,
+    "trofei": 817,
     "clan": "I Subarubaracca"
    },
    "hummer": {
@@ -723,7 +718,7 @@
    },
    "Gladiatore": {
     "lega": "Electro 32",
-    "trofei": 297,
+    "trofei": 368,
     "clan": "I Subarubaracca"
    },
    "il Greco": {
@@ -803,7 +798,7 @@
    },
    "TEAM Γ GAMMA": {
     "lega": "Dragon 29",
-    "trofei": 154,
+    "trofei": 170,
     "clan": "LJMT"
    },
    "michele10": {
@@ -830,6 +825,11 @@
     "lega": "Unranked",
     "trofei": 0,
     "clan": "LJMT"
+   },
+   "• Roby D •": {
+    "lega": "Legend III",
+    "trofei": 835,
+    "clan": "I Subarubaracca"
    },
    "SIMO03": {
     "lega": "Dragon 28",
@@ -888,7 +888,7 @@
    },
    "THE KRAKEN3": {
     "lega": "Dragon 30",
-    "trofei": 377,
+    "trofei": 385,
     "clan": "LJMT"
    },
    "Bruno": {
@@ -928,7 +928,7 @@
    },
    "Petonella": {
     "lega": "Titan 25",
-    "trofei": 160,
+    "trofei": 180,
     "clan": "LJMT"
    },
    "Banned_Paul": {
