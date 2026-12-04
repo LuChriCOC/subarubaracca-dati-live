@@ -608,7 +608,7 @@
    },
    "PIER": {
     "lega": "Legend II",
-    "trofei": 685,
+    "trofei": 739,
     "clan": "I Subarubaracca"
    },
    "Mast3rPlay": {
@@ -716,11 +716,6 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "Temistocle25": {
-    "lega": "Titan 26",
-    "trofei": 259,
-    "clan": "I Subarubaracca"
-   },
    "Luma-3": {
     "lega": "Unranked",
     "trofei": 0,
@@ -753,7 +748,7 @@
    },
    "Mal75": {
     "lega": "Legend III",
-    "trofei": 337,
+    "trofei": 377,
     "clan": "LJMT"
    },
    "PigsKing32": {
@@ -801,6 +796,11 @@
     "trofei": 91,
     "clan": "LJMT"
    },
+   "Temistocle25": {
+    "lega": "Titan 26",
+    "trofei": 259,
+    "clan": "LJMT"
+   },
    "___Samu___": {
     "lega": "P.E.K.K.A 23",
     "trofei": 0,
@@ -823,7 +823,7 @@
    },
    "mementomori": {
     "lega": "Legend III",
-    "trofei": 876,
+    "trofei": 899,
     "clan": "I Subarubaracca"
    },
    "• Roby D •": {
