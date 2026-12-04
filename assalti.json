@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-04T14:07:33Z",
+ "aggiornato": "2026-12-04T14:37:21Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,12 +12,12 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 193082,
-     "raid": 2,
-     "completati": 1,
-     "attacchi": 52,
-     "distretti": 17,
-     "player": 10,
+     "oro": 211077,
+     "raid": 3,
+     "completati": 2,
+     "attacchi": 58,
+     "distretti": 18,
+     "player": 11,
      "med_att": 0,
      "med_dif": 0
     },
@@ -105,6 +105,16 @@
      "oro": 18555
     },
     {
+     "nome": "bupalo",
+     "tag": "#L82QJY9Y9",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 17995
+    },
+    {
      "nome": "bupalo2",
      "tag": "#LUPU8GJ9L",
      "in": [
@@ -167,10 +177,6 @@
     {
      "nome": "Broccolo FF",
      "tag": "#LRC22VRP"
-    },
-    {
-     "nome": "bupalo",
-     "tag": "#L82QJY9Y9"
     },
     {
      "nome": "Cinghiale32",
