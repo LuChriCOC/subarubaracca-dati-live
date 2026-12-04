@@ -638,7 +638,7 @@
    },
    "SAM": {
     "lega": "Legend III",
-    "trofei": 702,
+    "trofei": 710,
     "clan": "I Subarubaracca"
    },
    "Andrea": {
@@ -677,6 +677,11 @@
     "clan": "I Subarubaracca"
    },
    "bupalo": {
+    "lega": "Legend III",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "PetoKappa": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -752,11 +757,6 @@
     "clan": "LJMT"
    },
    "Luma": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "LJMT"
-   },
-   "PetoKappa": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "LJMT"
