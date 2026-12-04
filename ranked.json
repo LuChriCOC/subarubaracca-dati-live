@@ -636,11 +636,6 @@
     "trofei": 847,
     "clan": "I Subarubaracca"
    },
-   "Andrea ? ? ? ?": {
-    "lega": "Legend III",
-    "trofei": 812,
-    "clan": "I Subarubaracca"
-   },
    "SAM": {
     "lega": "Legend III",
     "trofei": 702,
@@ -740,6 +735,11 @@
     "lega": "Unranked",
     "trofei": 0,
     "clan": "I Subarubaracca"
+   },
+   "Andrea ? ? ? ?": {
+    "lega": "Legend III",
+    "trofei": 812,
+    "clan": "LJMT"
    },
    "TEAM ★ ALPHA": {
     "lega": "Legend III",

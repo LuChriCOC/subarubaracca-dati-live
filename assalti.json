@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-04T12:07:20Z",
+ "aggiornato": "2026-12-04T12:37:22Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,19 +12,19 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 77588,
+     "oro": 100143,
      "raid": 1,
      "completati": 0,
-     "attacchi": 21,
-     "distretti": 6,
-     "player": 4,
+     "attacchi": 27,
+     "distretti": 8,
+     "player": 5,
      "med_att": 0,
      "med_dif": 0
     },
     {
      "nome": "LJMT",
      "oro": 0,
-     "raid": 0,
+     "raid": 1,
      "completati": null,
      "attacchi": 0,
      "distretti": 0,
@@ -55,6 +55,16 @@
      "oro": 23882
     },
     {
+     "nome": "Andrea ? ? ? ?",
+     "tag": "#2VJ0LG80",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 22555
+    },
+    {
      "nome": "SAM",
      "tag": "#80CPYL90Y",
      "in": [
@@ -79,10 +89,6 @@
     {
      "nome": "___Samu___",
      "tag": "#2PGQGV0YY"
-    },
-    {
-     "nome": "Andrea ? ? ? ?",
-     "tag": "#2VJ0LG80"
     },
     {
      "nome": "Andreableee",
