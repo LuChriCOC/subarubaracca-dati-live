@@ -666,11 +666,6 @@
     "trofei": 322,
     "clan": "I Subarubaracca"
    },
-   "Sandrone": {
-    "lega": "Legend III",
-    "trofei": 321,
-    "clan": "I Subarubaracca"
-   },
    "DarkHawk": {
     "lega": "Legend III",
     "trofei": 206,
@@ -701,14 +696,9 @@
     "trofei": 817,
     "clan": "I Subarubaracca"
    },
-   "hummer": {
-    "lega": "Electro 33",
-    "trofei": 269,
-    "clan": "I Subarubaracca"
-   },
    "Broccolo FF": {
     "lega": "Electro 33",
-    "trofei": 116,
+    "trofei": 130,
     "clan": "I Subarubaracca"
    },
    "Gladiatore": {
@@ -738,7 +728,7 @@
    },
    "Andrea ? ? ? ?": {
     "lega": "Legend III",
-    "trofei": 812,
+    "trofei": 835,
     "clan": "LJMT"
    },
    "TEAM ★ ALPHA": {
@@ -829,6 +819,16 @@
    "• Roby D •": {
     "lega": "Legend III",
     "trofei": 835,
+    "clan": "I Subarubaracca"
+   },
+   "Sandrone": {
+    "lega": "Legend III",
+    "trofei": 321,
+    "clan": "I Subarubaracca"
+   },
+   "hummer": {
+    "lega": "Electro 33",
+    "trofei": 284,
     "clan": "I Subarubaracca"
    },
    "SIMO03": {
