@@ -606,11 +606,6 @@
     "trofei": 965,
     "clan": "I Subarubaracca"
    },
-   "Mast3rPlay": {
-    "lega": "Legend II",
-    "trofei": 854,
-    "clan": "I Subarubaracca"
-   },
    "PIER": {
     "lega": "Legend II",
     "trofei": 797,
@@ -626,6 +621,11 @@
     "trofei": 1093,
     "clan": "I Subarubaracca"
    },
+   "TEAM ★ ALPHA": {
+    "lega": "Legend III",
+    "trofei": 1074,
+    "clan": "I Subarubaracca"
+   },
    "LoRyXD16": {
     "lega": "Legend III",
     "trofei": 956,
@@ -638,7 +638,7 @@
    },
    "Andrea": {
     "lega": "Legend III",
-    "trofei": 779,
+    "trofei": 809,
     "clan": "I Subarubaracca"
    },
    "Sandrone": {
@@ -711,18 +711,13 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "TEAM Γ GAMMA": {
-    "lega": "Dragon 29",
-    "trofei": 388,
-    "clan": "I Subarubaracca"
-   },
-   "Mast3rPlay 2nd": {
-    "lega": "Dragon 29",
+   "Alby_38": {
+    "lega": "Dragon 28",
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "Alby_38": {
-    "lega": "Dragon 28",
+   "TEAM Σ SIGMA": {
+    "lega": "Unranked",
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
@@ -736,19 +731,9 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "TEAM ★ ALPHA": {
-    "lega": "Legend III",
-    "trofei": 1074,
-    "clan": "LJMT"
-   },
    "• Roby D •": {
     "lega": "Legend III",
     "trofei": 873,
-    "clan": "LJMT"
-   },
-   "Andrea ? ? ? ?": {
-    "lega": "Legend III",
-    "trofei": 871,
     "clan": "LJMT"
    },
    "Petos": {
@@ -811,6 +796,11 @@
     "trofei": 0,
     "clan": "LJMT"
    },
+   "TEAM Γ GAMMA": {
+    "lega": "Dragon 29",
+    "trofei": 428,
+    "clan": "LJMT"
+   },
    "michele10": {
     "lega": "Dragon 28",
     "trofei": 140,
@@ -836,6 +826,16 @@
     "trofei": 0,
     "clan": "LJMT"
    },
+   "Mast3rPlay": {
+    "lega": "Legend II",
+    "trofei": 854,
+    "clan": "I Subarubaracca"
+   },
+   "Andrea ? ? ? ?": {
+    "lega": "Legend III",
+    "trofei": 871,
+    "clan": "I Subarubaracca"
+   },
    "SAM": {
     "lega": "Legend III",
     "trofei": 827,
@@ -859,11 +859,6 @@
    "and66nav": {
     "lega": "Electro 33",
     "trofei": 419,
-    "clan": "I Subarubaracca"
-   },
-   "TEAM Σ SIGMA": {
-    "lega": "Unranked",
-    "trofei": 0,
     "clan": "I Subarubaracca"
    },
    "⚔️Trouble⚔️": {
@@ -905,6 +900,11 @@
     "lega": "Electro 31",
     "trofei": 0,
     "clan": "I Subarubaracca"
+   },
+   "Mast3rPlay 2nd": {
+    "lega": "Dragon 29",
+    "trofei": 0,
+    "clan": "LJMT"
    },
    "Giulia": {
     "lega": "Titan 26",
