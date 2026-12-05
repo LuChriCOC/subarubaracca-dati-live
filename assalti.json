@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-05T06:07:21Z",
+ "aggiornato": "2026-12-05T06:37:19Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -229,6 +229,10 @@
     {
      "nome": "Damiano",
      "tag": "#YJU8VVRY2"
+    },
+    {
+     "nome": "DarkHawk",
+     "tag": "#2YUJGVCVV"
     },
     {
      "nome": "Don Arox",

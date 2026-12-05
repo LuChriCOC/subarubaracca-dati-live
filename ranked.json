@@ -656,6 +656,11 @@
     "trofei": 355,
     "clan": "I Subarubaracca"
    },
+   "DarkHawk": {
+    "lega": "Legend III",
+    "trofei": 284,
+    "clan": "I Subarubaracca"
+   },
    "MaChri": {
     "lega": "Legend III",
     "trofei": 199,
@@ -688,7 +693,7 @@
    },
    "hummer": {
     "lega": "Electro 33",
-    "trofei": 356,
+    "trofei": 366,
     "clan": "I Subarubaracca"
    },
    "Broccolo FF": {
@@ -825,11 +830,6 @@
     "lega": "Unranked",
     "trofei": 0,
     "clan": "LJMT"
-   },
-   "DarkHawk": {
-    "lega": "Legend III",
-    "trofei": 284,
-    "clan": "I Subarubaracca"
    },
    "SIMO03": {
     "lega": "Dragon 28",
