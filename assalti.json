@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-05T07:07:21Z",
+ "aggiornato": "2026-12-05T08:37:22Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -13,7 +13,7 @@
     {
      "nome": "I Subarubaracca",
      "oro": 313546,
-     "raid": 4,
+     "raid": 5,
      "completati": 3,
      "attacchi": 82,
      "distretti": 28,
