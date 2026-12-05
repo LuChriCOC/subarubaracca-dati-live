@@ -603,7 +603,7 @@
    },
    "Don Arox": {
     "lega": "Legend II",
-    "trofei": 944,
+    "trofei": 965,
     "clan": "I Subarubaracca"
    },
    "PIER": {
@@ -708,6 +708,11 @@
    },
    "☠️☠️IT☠️☠️FF": {
     "lega": "Electro 32",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "Spidey$": {
+    "lega": "Unranked",
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
@@ -920,11 +925,6 @@
     "lega": "Unranked",
     "trofei": 0,
     "clan": "I Subarubaracca"
-   },
-   "Spidey$": {
-    "lega": "Unranked",
-    "trofei": 0,
-    "clan": "LJMT"
    },
    "Petonella": {
     "lega": "Titan 25",
