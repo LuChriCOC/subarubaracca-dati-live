@@ -736,6 +736,11 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "TEAM ★ ALPHA": {
+    "lega": "Legend III",
+    "trofei": 1074,
+    "clan": "LJMT"
+   },
    "• Roby D •": {
     "lega": "Legend III",
     "trofei": 862,
@@ -744,11 +749,6 @@
    "Andrea ? ? ? ?": {
     "lega": "Legend III",
     "trofei": 852,
-    "clan": "LJMT"
-   },
-   "TEAM ★ ALPHA": {
-    "lega": "Legend III",
-    "trofei": 840,
     "clan": "LJMT"
    },
    "Petos": {
@@ -808,7 +808,7 @@
    },
    "TEAM Γ GAMMA": {
     "lega": "Dragon 29",
-    "trofei": 199,
+    "trofei": 239,
     "clan": "LJMT"
    },
    "michele10": {
