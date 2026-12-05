@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-05T22:57:22Z",
+ "aggiornato": "2026-12-05T23:17:23Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -347,6 +347,10 @@
    ],
    "assenti": [
     {
+     "nome": "-Amnesia-",
+     "tag": "#8990900CG"
+    },
+    {
      "nome": "___Samu___",
      "tag": "#2PGQGV0YY"
     },
@@ -413,6 +417,10 @@
     {
      "nome": "PigsKing32",
      "tag": "#2C2UJQCC"
+    },
+    {
+     "nome": "Polaroid 地獄",
+     "tag": "#VUYCJGPV"
     },
     {
      "nome": "Sandrone",
