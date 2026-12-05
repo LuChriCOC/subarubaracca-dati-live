@@ -608,7 +608,7 @@
    },
    "PIER": {
     "lega": "Legend II",
-    "trofei": 797,
+    "trofei": 809,
     "clan": "I Subarubaracca"
    },
    "Andrif94": {
@@ -621,24 +621,19 @@
     "trofei": 1093,
     "clan": "I Subarubaracca"
    },
-   "TEAM ★ ALPHA": {
-    "lega": "Legend III",
-    "trofei": 1074,
-    "clan": "I Subarubaracca"
-   },
    "LoRyXD16": {
     "lega": "Legend III",
     "trofei": 956,
     "clan": "I Subarubaracca"
    },
+   "Andrea": {
+    "lega": "Legend III",
+    "trofei": 946,
+    "clan": "I Subarubaracca"
+   },
    "mementomori": {
     "lega": "Legend III",
     "trofei": 899,
-    "clan": "I Subarubaracca"
-   },
-   "Andrea": {
-    "lega": "Legend III",
-    "trofei": 809,
     "clan": "I Subarubaracca"
    },
    "Sandrone": {
@@ -698,7 +693,7 @@
    },
    "Gladiatore": {
     "lega": "Electro 32",
-    "trofei": 378,
+    "trofei": 486,
     "clan": "I Subarubaracca"
    },
    "il Greco": {
@@ -716,11 +711,6 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "TEAM Σ SIGMA": {
-    "lega": "Unranked",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "Luma-3": {
     "lega": "Unranked",
     "trofei": 0,
@@ -731,6 +721,11 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "TEAM ★ ALPHA": {
+    "lega": "Legend III",
+    "trofei": 1074,
+    "clan": "LJMT"
+   },
    "• Roby D •": {
     "lega": "Legend III",
     "trofei": 873,
@@ -738,7 +733,7 @@
    },
    "Petos": {
     "lega": "Legend III",
-    "trofei": 776,
+    "trofei": 803,
     "clan": "LJMT"
    },
    "Lam75": {
@@ -803,7 +798,7 @@
    },
    "michele10": {
     "lega": "Dragon 28",
-    "trofei": 140,
+    "trofei": 180,
     "clan": "LJMT"
    },
    "Temistocle25": {
@@ -817,6 +812,11 @@
     "clan": "LJMT"
    },
    "Andreableeee": {
+    "lega": "Unranked",
+    "trofei": 0,
+    "clan": "LJMT"
+   },
+   "TEAM Σ SIGMA": {
     "lega": "Unranked",
     "trofei": 0,
     "clan": "LJMT"
@@ -858,7 +858,7 @@
    },
    "and66nav": {
     "lega": "Electro 33",
-    "trofei": 419,
+    "trofei": 459,
     "clan": "I Subarubaracca"
    },
    "⚔️Trouble⚔️": {

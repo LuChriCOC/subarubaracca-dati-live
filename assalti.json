@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-05T17:07:21Z",
+ "aggiornato": "2026-12-05T17:37:35Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,12 +12,12 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 522993,
-     "raid": 7,
-     "completati": 5,
-     "attacchi": 132,
-     "distretti": 46,
-     "player": 24,
+     "oro": 613307,
+     "raid": 8,
+     "completati": 6,
+     "attacchi": 153,
+     "distretti": 54,
+     "player": 28,
      "med_att": 0,
      "med_dif": 0
     },
@@ -63,6 +63,16 @@
      "att": 6,
      "lim": 6,
      "oro": 28292
+    },
+    {
+     "nome": "Matteo93ktm",
+     "tag": "#Y8809V9Y",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 27987
     },
     {
      "nome": "poa",
@@ -115,6 +125,16 @@
      "oro": 25167
     },
     {
+     "nome": "Petos",
+     "tag": "#9VVV0VP",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 24443
+    },
+    {
      "nome": "Mast3rPlay",
      "tag": "#22088Y2Y8",
      "in": [
@@ -123,6 +143,16 @@
      "att": 6,
      "lim": 6,
      "oro": 24112
+    },
+    {
+     "nome": "TEAM Σ SIGMA",
+     "tag": "#GYJ88UL89",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 24104
     },
     {
      "nome": "• Roby D •",
@@ -205,6 +235,16 @@
      "oro": 21642
     },
     {
+     "nome": "Gladiatore",
+     "tag": "#QJLUJG0CJ",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 5,
+     "lim": 6,
+     "oro": 20269
+    },
+    {
      "nome": "SAM",
      "tag": "#80CPYL90Y",
      "in": [
@@ -245,14 +285,14 @@
      "oro": 17946
     },
     {
-     "nome": "TEAM Σ SIGMA",
-     "tag": "#GYJ88UL89",
+     "nome": "Damiano",
+     "tag": "#YJU8VVRY2",
      "in": [
       "I Subarubaracca"
      ],
-     "att": 4,
-     "lim": 6,
-     "oro": 16799
+     "att": 2,
+     "lim": 5,
+     "oro": 10310
     },
     {
      "nome": "Don Arox",
@@ -317,16 +357,8 @@
      "tag": "#2PY2YVYG9"
     },
     {
-     "nome": "Damiano",
-     "tag": "#YJU8VVRY2"
-    },
-    {
      "nome": "DarkHawk",
      "tag": "#2YUJGVCVV"
-    },
-    {
-     "nome": "Gladiatore",
-     "tag": "#QJLUJG0CJ"
     },
     {
      "nome": "Hope",
@@ -359,10 +391,6 @@
     {
      "nome": "PetoKappa",
      "tag": "#GRJ90UY2U"
-    },
-    {
-     "nome": "Petos",
-     "tag": "#9VVV0VP"
     },
     {
      "nome": "Pierone11",
