@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-05T20:47:20Z",
+ "aggiornato": "2026-12-05T20:57:26Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,12 +12,12 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 628404,
+     "oro": 653110,
      "raid": 8,
      "completati": 6,
-     "attacchi": 157,
-     "distretti": 55,
-     "player": 29,
+     "attacchi": 162,
+     "distretti": 56,
+     "player": 31,
      "med_att": 0,
      "med_dif": 0
     },
@@ -285,6 +285,16 @@
      "oro": 17946
     },
     {
+     "nome": "Broccolo FF",
+     "tag": "#LRC22VRP",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 3,
+     "lim": 6,
+     "oro": 16971
+    },
+    {
      "nome": "Luma",
      "tag": "#Q9JPRL9GQ",
      "in": [
@@ -303,6 +313,16 @@
      "att": 2,
      "lim": 5,
      "oro": 10310
+    },
+    {
+     "nome": "DarkHawk",
+     "tag": "#2YUJGVCVV",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 2,
+     "lim": 5,
+     "oro": 7735
     },
     {
      "nome": "Don Arox",
@@ -351,10 +371,6 @@
      "tag": "#G00LQVU0C"
     },
     {
-     "nome": "Broccolo FF",
-     "tag": "#LRC22VRP"
-    },
-    {
      "nome": "Cinghiale32",
      "tag": "#8U2VYJ80"
     },
@@ -365,10 +381,6 @@
     {
      "nome": "Claude Monet",
      "tag": "#2PY2YVYG9"
-    },
-    {
-     "nome": "DarkHawk",
-     "tag": "#2YUJGVCVV"
     },
     {
      "nome": "Hope",
