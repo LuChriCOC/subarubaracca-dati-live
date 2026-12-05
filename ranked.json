@@ -628,7 +628,7 @@
    },
    "LoRyXD16": {
     "lega": "Legend III",
-    "trofei": 910,
+    "trofei": 930,
     "clan": "I Subarubaracca"
    },
    "mementomori": {
@@ -659,11 +659,6 @@
    "DarkHawk": {
     "lega": "Legend III",
     "trofei": 357,
-    "clan": "I Subarubaracca"
-   },
-   "Sandrone": {
-    "lega": "Legend III",
-    "trofei": 355,
     "clan": "I Subarubaracca"
    },
    "MaChri": {
@@ -823,7 +818,7 @@
    },
    "Temistocle25": {
     "lega": "Titan 26",
-    "trofei": 259,
+    "trofei": 299,
     "clan": "LJMT"
    },
    "___Samu___": {
@@ -840,6 +835,11 @@
     "lega": "Unranked",
     "trofei": 0,
     "clan": "LJMT"
+   },
+   "Sandrone": {
+    "lega": "Legend III",
+    "trofei": 355,
+    "clan": "I Subarubaracca"
    },
    "SIMO03": {
     "lega": "Dragon 28",
