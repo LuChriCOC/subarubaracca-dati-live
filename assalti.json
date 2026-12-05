@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-05T12:37:20Z",
+ "aggiornato": "2026-12-05T13:07:21Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,12 +12,12 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 333352,
+     "oro": 386319,
      "raid": 5,
      "completati": 3,
-     "attacchi": 86,
-     "distretti": 30,
-     "player": 16,
+     "attacchi": 97,
+     "distretti": 35,
+     "player": 18,
      "med_att": 0,
      "med_dif": 0
     },
@@ -34,6 +34,16 @@
     }
    ],
    "player": [
+    {
+     "nome": "Spidey$",
+     "tag": "#GY00QVQQY",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 30403
+    },
     {
      "nome": "Lam75",
      "tag": "#G22G800GJ",
@@ -123,6 +133,16 @@
      "att": 6,
      "lim": 6,
      "oro": 22982
+    },
+    {
+     "nome": "TEAM Γ GAMMA",
+     "tag": "#89QVG80GU",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 5,
+     "lim": 6,
+     "oro": 22564
     },
     {
      "nome": "Andrea ? ? ? ?",
@@ -299,14 +319,6 @@
     {
      "nome": "PigsKing32",
      "tag": "#2C2UJQCC"
-    },
-    {
-     "nome": "Spidey$",
-     "tag": "#GY00QVQQY"
-    },
-    {
-     "nome": "TEAM Γ GAMMA",
-     "tag": "#89QVG80GU"
     },
     {
      "nome": "TEAM ★ ALPHA",

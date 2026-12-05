@@ -608,12 +608,12 @@
    },
    "PIER": {
     "lega": "Legend II",
-    "trofei": 771,
+    "trofei": 797,
     "clan": "I Subarubaracca"
    },
    "Mast3rPlay": {
     "lega": "Legend II",
-    "trofei": 319,
+    "trofei": 333,
     "clan": "I Subarubaracca"
    },
    "Andrif94": {
@@ -716,13 +716,13 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "Alby_38": {
-    "lega": "Dragon 28",
-    "trofei": 0,
+   "TEAM Γ GAMMA": {
+    "lega": "Dragon 29",
+    "trofei": 359,
     "clan": "I Subarubaracca"
    },
-   "Spidey$": {
-    "lega": "Unranked",
+   "Alby_38": {
+    "lega": "Dragon 28",
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
@@ -758,12 +758,12 @@
    },
    "Lam75": {
     "lega": "Legend III",
-    "trofei": 436,
+    "trofei": 448,
     "clan": "LJMT"
    },
    "Mal75": {
     "lega": "Legend III",
-    "trofei": 377,
+    "trofei": 417,
     "clan": "LJMT"
    },
    "PigsKing32": {
@@ -806,11 +806,6 @@
     "trofei": 0,
     "clan": "LJMT"
    },
-   "TEAM Γ GAMMA": {
-    "lega": "Dragon 29",
-    "trofei": 239,
-    "clan": "LJMT"
-   },
    "michele10": {
     "lega": "Dragon 28",
     "trofei": 131,
@@ -843,7 +838,7 @@
    },
    "Sandrone": {
     "lega": "Legend III",
-    "trofei": 355,
+    "trofei": 376,
     "clan": "I Subarubaracca"
    },
    "SIMO03": {
@@ -925,6 +920,11 @@
     "lega": "Unranked",
     "trofei": 0,
     "clan": "I Subarubaracca"
+   },
+   "Spidey$": {
+    "lega": "Unranked",
+    "trofei": 0,
+    "clan": "LJMT"
    },
    "Petonella": {
     "lega": "Titan 25",
