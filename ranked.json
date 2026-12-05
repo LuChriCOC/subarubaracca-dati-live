@@ -613,7 +613,7 @@
    },
    "Mast3rPlay": {
     "lega": "Legend II",
-    "trofei": 508,
+    "trofei": 661,
     "clan": "I Subarubaracca"
    },
    "Andrif94": {
@@ -639,6 +639,11 @@
    "Andrea": {
     "lega": "Legend III",
     "trofei": 779,
+    "clan": "I Subarubaracca"
+   },
+   "Sandrone": {
+    "lega": "Legend III",
+    "trofei": 604,
     "clan": "I Subarubaracca"
    },
    "THE KRAKEN": {
@@ -709,6 +714,11 @@
    "TEAM Γ GAMMA": {
     "lega": "Dragon 29",
     "trofei": 388,
+    "clan": "I Subarubaracca"
+   },
+   "Mast3rPlay 2nd": {
+    "lega": "Dragon 29",
+    "trofei": 0,
     "clan": "I Subarubaracca"
    },
    "Alby_38": {
@@ -831,11 +841,6 @@
     "trofei": 812,
     "clan": "LJMT"
    },
-   "Sandrone": {
-    "lega": "Legend III",
-    "trofei": 604,
-    "clan": "I Subarubaracca"
-   },
    "SIMO03": {
     "lega": "Dragon 28",
     "trofei": 489,
@@ -853,7 +858,7 @@
    },
    "and66nav": {
     "lega": "Electro 33",
-    "trofei": 407,
+    "trofei": 419,
     "clan": "I Subarubaracca"
    },
    "TEAM Σ SIGMA": {
@@ -900,11 +905,6 @@
     "lega": "Electro 31",
     "trofei": 0,
     "clan": "I Subarubaracca"
-   },
-   "Mast3rPlay 2nd": {
-    "lega": "Dragon 29",
-    "trofei": 0,
-    "clan": "LJMT"
    },
    "Giulia": {
     "lega": "Titan 26",
