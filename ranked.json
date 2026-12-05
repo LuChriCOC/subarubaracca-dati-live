@@ -638,7 +638,12 @@
    },
    "SAM": {
     "lega": "Legend III",
-    "trofei": 710,
+    "trofei": 738,
+    "clan": "I Subarubaracca"
+   },
+   "Andrea": {
+    "lega": "Legend III",
+    "trofei": 717,
     "clan": "I Subarubaracca"
    },
    "THE KRAKEN": {
@@ -701,6 +706,11 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "Gladiatore": {
+    "lega": "Electro 32",
+    "trofei": 378,
+    "clan": "I Subarubaracca"
+   },
    "il Greco": {
     "lega": "Electro 32",
     "trofei": 0,
@@ -744,11 +754,6 @@
    "Petos": {
     "lega": "Legend III",
     "trofei": 736,
-    "clan": "LJMT"
-   },
-   "Andrea": {
-    "lega": "Legend III",
-    "trofei": 717,
     "clan": "LJMT"
    },
    "Lam75": {
@@ -808,7 +813,7 @@
    },
    "michele10": {
     "lega": "Dragon 28",
-    "trofei": 91,
+    "trofei": 131,
     "clan": "LJMT"
    },
    "Temistocle25": {
@@ -854,11 +859,6 @@
    "TEAM Σ SIGMA": {
     "lega": "Unranked",
     "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "Gladiatore": {
-    "lega": "Electro 32",
-    "trofei": 378,
     "clan": "I Subarubaracca"
    },
    "⚔️Trouble⚔️": {
