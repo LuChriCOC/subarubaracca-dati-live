@@ -598,7 +598,7 @@
   "2026-12": {
    "Damiano": {
     "lega": "Legend II",
-    "trofei": 1372,
+    "trofei": 1399,
     "clan": "I Subarubaracca"
    },
    "Don Arox": {
@@ -693,7 +693,7 @@
    },
    "Gladiatore": {
     "lega": "Electro 32",
-    "trofei": 526,
+    "trofei": 554,
     "clan": "I Subarubaracca"
    },
    "il Greco": {
@@ -736,14 +736,14 @@
     "trofei": 820,
     "clan": "LJMT"
    },
-   "Lam75": {
-    "lega": "Legend III",
-    "trofei": 558,
-    "clan": "LJMT"
-   },
    "Mal75": {
     "lega": "Legend III",
-    "trofei": 510,
+    "trofei": 577,
+    "clan": "LJMT"
+   },
+   "Lam75": {
+    "lega": "Legend III",
+    "trofei": 573,
     "clan": "LJMT"
    },
    "PigsKing32": {
