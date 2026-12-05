@@ -696,6 +696,11 @@
     "trofei": 130,
     "clan": "I Subarubaracca"
    },
+   "Andrif94 II": {
+    "lega": "Electro 33",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
    "il Greco": {
     "lega": "Electro 32",
     "trofei": 0,
@@ -773,12 +778,7 @@
    },
    "Claude Monet": {
     "lega": "Electro 33",
-    "trofei": 58,
-    "clan": "LJMT"
-   },
-   "Andrif94 II": {
-    "lega": "Electro 33",
-    "trofei": 0,
+    "trofei": 83,
     "clan": "LJMT"
    },
    "Hope": {
@@ -878,7 +878,7 @@
    },
    "♦️CIP♥️": {
     "lega": "Electro 31",
-    "trofei": 479,
+    "trofei": 491,
     "clan": "LJMT"
    },
    "Damiano2": {
