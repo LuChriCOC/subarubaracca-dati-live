@@ -628,7 +628,7 @@
    },
    "LoRyXD16": {
     "lega": "Legend III",
-    "trofei": 930,
+    "trofei": 956,
     "clan": "I Subarubaracca"
    },
    "mementomori": {
@@ -639,6 +639,11 @@
    "Andrea": {
     "lega": "Legend III",
     "trofei": 779,
+    "clan": "I Subarubaracca"
+   },
+   "Sandrone": {
+    "lega": "Legend III",
+    "trofei": 478,
     "clan": "I Subarubaracca"
    },
    "THE KRAKEN": {
@@ -691,16 +696,6 @@
     "trofei": 155,
     "clan": "I Subarubaracca"
    },
-   "Andrif94 II": {
-    "lega": "Electro 33",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "⚔️Trouble⚔️": {
-    "lega": "Electro 33",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "Gladiatore": {
     "lega": "Electro 32",
     "trofei": 378,
@@ -741,14 +736,14 @@
     "trofei": 1074,
     "clan": "LJMT"
    },
+   "Andrea ? ? ? ?": {
+    "lega": "Legend III",
+    "trofei": 871,
+    "clan": "LJMT"
+   },
    "• Roby D •": {
     "lega": "Legend III",
     "trofei": 862,
-    "clan": "LJMT"
-   },
-   "Andrea ? ? ? ?": {
-    "lega": "Legend III",
-    "trofei": 852,
     "clan": "LJMT"
    },
    "Petos": {
@@ -758,7 +753,7 @@
    },
    "Lam75": {
     "lega": "Legend III",
-    "trofei": 448,
+    "trofei": 488,
     "clan": "LJMT"
    },
    "Mal75": {
@@ -794,6 +789,11 @@
    "Claude Monet": {
     "lega": "Electro 33",
     "trofei": 83,
+    "clan": "LJMT"
+   },
+   "Andrif94 II": {
+    "lega": "Electro 33",
+    "trofei": 0,
     "clan": "LJMT"
    },
    "Hope": {
@@ -836,11 +836,6 @@
     "trofei": 812,
     "clan": "LJMT"
    },
-   "Sandrone": {
-    "lega": "Legend III",
-    "trofei": 376,
-    "clan": "I Subarubaracca"
-   },
    "SIMO03": {
     "lega": "Dragon 28",
     "trofei": 489,
@@ -863,6 +858,11 @@
    },
    "TEAM Σ SIGMA": {
     "lega": "Unranked",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "⚔️Trouble⚔️": {
+    "lega": "Electro 33",
     "trofei": 0,
     "clan": "I Subarubaracca"
    },

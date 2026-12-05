@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-05T13:07:21Z",
+ "aggiornato": "2026-12-05T13:37:24Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,12 +12,12 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 386319,
-     "raid": 5,
-     "completati": 3,
-     "attacchi": 97,
-     "distretti": 35,
-     "player": 18,
+     "oro": 438259,
+     "raid": 6,
+     "completati": 4,
+     "attacchi": 109,
+     "distretti": 39,
+     "player": 20,
      "med_att": 0,
      "med_dif": 0
     },
@@ -53,6 +53,16 @@
      "att": 6,
      "lim": 6,
      "oro": 29951
+    },
+    {
+     "nome": "⚔️Trouble⚔️",
+     "tag": "#GLVLQ0U8C",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 28292
     },
     {
      "nome": "poa",
@@ -123,6 +133,16 @@
      "att": 6,
      "lim": 6,
      "oro": 23882
+    },
+    {
+     "nome": "Andrif94 II",
+     "tag": "#G2VULPRUV",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 23648
     },
     {
      "nome": "zelda",
@@ -233,10 +253,6 @@
      "tag": "#R9L9RC9V9"
     },
     {
-     "nome": "Andrif94 II",
-     "tag": "#G2VULPRUV"
-    },
-    {
      "nome": "AtTiTuDePrObLeM",
      "tag": "#CCUVGGV9"
     },
@@ -321,6 +337,10 @@
      "tag": "#2C2UJQCC"
     },
     {
+     "nome": "Sandrone",
+     "tag": "#RLGJR8QY"
+    },
+    {
      "nome": "TEAM ★ ALPHA",
      "tag": "#GRRGQGPJ"
     },
@@ -335,10 +355,6 @@
     {
      "nome": "☠️☠️IT☠️☠️FF",
      "tag": "#YU8YURG2Y"
-    },
-    {
-     "nome": "⚔️Trouble⚔️",
-     "tag": "#GLVLQ0U8C"
     }
    ]
   },
