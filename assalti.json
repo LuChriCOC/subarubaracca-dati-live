@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-05T20:57:26Z",
+ "aggiornato": "2026-12-05T21:07:19Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,11 +12,11 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 653110,
+     "oro": 677685,
      "raid": 8,
      "completati": 6,
-     "attacchi": 162,
-     "distretti": 56,
+     "attacchi": 169,
+     "distretti": 59,
      "player": 31,
      "med_att": 0,
      "med_dif": 0
@@ -83,6 +83,16 @@
      "att": 6,
      "lim": 6,
      "oro": 27860
+    },
+    {
+     "nome": "Broccolo FF",
+     "tag": "#LRC22VRP",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 27291
     },
     {
      "nome": "Andrif94",
@@ -235,6 +245,16 @@
      "oro": 22116
     },
     {
+     "nome": "DarkHawk",
+     "tag": "#2YUJGVCVV",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 21990
+    },
+    {
      "nome": "TEAM ★ ALPHA",
      "tag": "#GRRGQGPJ",
      "in": [
@@ -285,16 +305,6 @@
      "oro": 17946
     },
     {
-     "nome": "Broccolo FF",
-     "tag": "#LRC22VRP",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 3,
-     "lim": 6,
-     "oro": 16971
-    },
-    {
      "nome": "Luma",
      "tag": "#Q9JPRL9GQ",
      "in": [
@@ -313,16 +323,6 @@
      "att": 2,
      "lim": 5,
      "oro": 10310
-    },
-    {
-     "nome": "DarkHawk",
-     "tag": "#2YUJGVCVV",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 2,
-     "lim": 5,
-     "oro": 7735
     },
     {
      "nome": "Don Arox",
