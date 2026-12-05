@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-05T21:27:19Z",
+ "aggiornato": "2026-12-05T21:37:28Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,11 +12,11 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 677685,
+     "oro": 690712,
      "raid": 8,
      "completati": 6,
-     "attacchi": 169,
-     "distretti": 59,
+     "attacchi": 172,
+     "distretti": 60,
      "player": 31,
      "med_att": 0,
      "med_dif": 0
@@ -133,6 +133,16 @@
      "att": 6,
      "lim": 6,
      "oro": 25167
+    },
+    {
+     "nome": "Luma",
+     "tag": "#Q9JPRL9GQ",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 24879
     },
     {
      "nome": "Petos",
@@ -303,16 +313,6 @@
      "att": 6,
      "lim": 6,
      "oro": 17946
-    },
-    {
-     "nome": "Luma",
-     "tag": "#Q9JPRL9GQ",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 3,
-     "lim": 6,
-     "oro": 11852
     },
     {
      "nome": "Damiano",
