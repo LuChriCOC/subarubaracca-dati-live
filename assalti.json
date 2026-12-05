@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-05T10:07:20Z",
+ "aggiornato": "2026-12-05T10:37:29Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,12 +12,12 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 328040,
+     "oro": 333352,
      "raid": 5,
      "completati": 3,
-     "attacchi": 85,
-     "distretti": 29,
-     "player": 15,
+     "attacchi": 86,
+     "distretti": 30,
+     "player": 16,
      "med_att": 0,
      "med_dif": 0
     },
@@ -175,6 +175,16 @@
      "oro": 17946
     },
     {
+     "nome": "Don Arox",
+     "tag": "#2QQ90QU2C",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 1,
+     "lim": 6,
+     "oro": 5312
+    },
+    {
      "nome": "MaChri",
      "tag": "#YLLQ9RJ9Y",
      "in": [
@@ -237,10 +247,6 @@
     {
      "nome": "DarkHawk",
      "tag": "#2YUJGVCVV"
-    },
-    {
-     "nome": "Don Arox",
-     "tag": "#2QQ90QU2C"
     },
     {
      "nome": "Gladiatore",
