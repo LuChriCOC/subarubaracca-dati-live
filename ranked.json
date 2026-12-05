@@ -641,11 +641,6 @@
     "trofei": 779,
     "clan": "I Subarubaracca"
    },
-   "SAM": {
-    "lega": "Legend III",
-    "trofei": 738,
-    "clan": "I Subarubaracca"
-   },
    "THE KRAKEN": {
     "lega": "Legend III",
     "trofei": 436,
@@ -701,6 +696,11 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "⚔️Trouble⚔️": {
+    "lega": "Electro 33",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
    "Gladiatore": {
     "lega": "Electro 32",
     "trofei": 378,
@@ -748,7 +748,7 @@
    },
    "TEAM ★ ALPHA": {
     "lega": "Legend III",
-    "trofei": 800,
+    "trofei": 840,
     "clan": "LJMT"
    },
    "Petos": {
@@ -836,6 +836,11 @@
     "trofei": 0,
     "clan": "LJMT"
    },
+   "SAM": {
+    "lega": "Legend III",
+    "trofei": 812,
+    "clan": "LJMT"
+   },
    "Sandrone": {
     "lega": "Legend III",
     "trofei": 355,
@@ -863,11 +868,6 @@
    },
    "TEAM Σ SIGMA": {
     "lega": "Unranked",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "⚔️Trouble⚔️": {
-    "lega": "Electro 33",
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
