@@ -648,7 +648,7 @@
    },
    "THE KRAKEN2": {
     "lega": "Legend III",
-    "trofei": 392,
+    "trofei": 406,
     "clan": "I Subarubaracca"
    },
    "DarkHawk": {
@@ -677,11 +677,6 @@
     "clan": "I Subarubaracca"
    },
    "bupalo": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "PetoKappa": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -772,6 +767,11 @@
     "clan": "LJMT"
    },
    "Luma": {
+    "lega": "Legend III",
+    "trofei": 0,
+    "clan": "LJMT"
+   },
+   "PetoKappa": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "LJMT"
@@ -928,7 +928,7 @@
    },
    "Petonella": {
     "lega": "Titan 25",
-    "trofei": 180,
+    "trofei": 232,
     "clan": "LJMT"
    },
    "Banned_Paul": {
