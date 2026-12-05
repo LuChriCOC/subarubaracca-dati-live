@@ -636,14 +636,14 @@
     "trofei": 899,
     "clan": "I Subarubaracca"
    },
+   "Andrea": {
+    "lega": "Legend III",
+    "trofei": 779,
+    "clan": "I Subarubaracca"
+   },
    "SAM": {
     "lega": "Legend III",
     "trofei": 738,
-    "clan": "I Subarubaracca"
-   },
-   "Andrea": {
-    "lega": "Legend III",
-    "trofei": 717,
     "clan": "I Subarubaracca"
    },
    "THE KRAKEN": {
@@ -698,7 +698,7 @@
    },
    "Broccolo FF": {
     "lega": "Electro 33",
-    "trofei": 130,
+    "trofei": 155,
     "clan": "I Subarubaracca"
    },
    "Andrif94 II": {
@@ -718,6 +718,11 @@
    },
    "☠️☠️IT☠️☠️FF": {
     "lega": "Electro 32",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "Alby_38": {
+    "lega": "Dragon 28",
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
@@ -758,7 +763,7 @@
    },
    "Lam75": {
     "lega": "Legend III",
-    "trofei": 420,
+    "trofei": 436,
     "clan": "LJMT"
    },
    "Mal75": {
@@ -876,11 +881,6 @@
     "trofei": 150,
     "clan": "LJMT"
    },
-   "Alby_38": {
-    "lega": "Dragon 28",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "♦️CIP♥️": {
     "lega": "Electro 31",
     "trofei": 491,
@@ -928,7 +928,7 @@
    },
    "Petonella": {
     "lega": "Titan 25",
-    "trofei": 232,
+    "trofei": 303,
     "clan": "LJMT"
    },
    "Banned_Paul": {
