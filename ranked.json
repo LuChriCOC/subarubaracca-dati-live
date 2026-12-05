@@ -681,11 +681,6 @@
     "trofei": 817,
     "clan": "I Subarubaracca"
    },
-   "hummer": {
-    "lega": "Electro 33",
-    "trofei": 366,
-    "clan": "I Subarubaracca"
-   },
    "Broccolo FF": {
     "lega": "Electro 33",
     "trofei": 155,
@@ -738,12 +733,12 @@
    },
    "Lam75": {
     "lega": "Legend III",
-    "trofei": 488,
+    "trofei": 528,
     "clan": "LJMT"
    },
    "Mal75": {
     "lega": "Legend III",
-    "trofei": 484,
+    "trofei": 510,
     "clan": "LJMT"
    },
    "PigsKing32": {
@@ -840,6 +835,11 @@
     "lega": "Legend III",
     "trofei": 827,
     "clan": "LJMT"
+   },
+   "hummer": {
+    "lega": "Electro 33",
+    "trofei": 366,
+    "clan": "I Subarubaracca"
    },
    "SIMO03": {
     "lega": "Dragon 28",
