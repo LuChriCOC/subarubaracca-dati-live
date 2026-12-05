@@ -633,7 +633,7 @@
    },
    "Andrea": {
     "lega": "Legend III",
-    "trofei": 946,
+    "trofei": 955,
     "clan": "I Subarubaracca"
    },
    "mementomori": {
@@ -651,19 +651,14 @@
     "trofei": 454,
     "clan": "I Subarubaracca"
    },
+   "DarkHawk": {
+    "lega": "Legend III",
+    "trofei": 444,
+    "clan": "I Subarubaracca"
+   },
    "THE KRAKEN2": {
     "lega": "Legend III",
     "trofei": 422,
-    "clan": "I Subarubaracca"
-   },
-   "DarkHawk": {
-    "lega": "Legend III",
-    "trofei": 421,
-    "clan": "I Subarubaracca"
-   },
-   "MaChri": {
-    "lega": "Legend III",
-    "trofei": 239,
     "clan": "I Subarubaracca"
    },
    "AtTiTuDePrObLeM": {
@@ -721,11 +716,6 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "Polaroid 地獄": {
-    "lega": "Legend II",
-    "trofei": 782,
-    "clan": "LJMT"
-   },
    "TEAM ★ ALPHA": {
     "lega": "Legend III",
     "trofei": 1074,
@@ -756,6 +746,11 @@
     "trofei": 577,
     "clan": "LJMT"
    },
+   "MaChri": {
+    "lega": "Legend III",
+    "trofei": 239,
+    "clan": "LJMT"
+   },
    "PigsKing32": {
     "lega": "Legend III",
     "trofei": 0,
@@ -779,11 +774,6 @@
    "zelda": {
     "lega": "Legend III",
     "trofei": 0,
-    "clan": "LJMT"
-   },
-   "-Amnesia-": {
-    "lega": "Electro 33",
-    "trofei": 846,
     "clan": "LJMT"
    },
    "Claude Monet": {
