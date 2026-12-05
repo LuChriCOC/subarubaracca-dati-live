@@ -661,6 +661,11 @@
     "trofei": 422,
     "clan": "I Subarubaracca"
    },
+   "MaChri": {
+    "lega": "Legend III",
+    "trofei": 239,
+    "clan": "I Subarubaracca"
+   },
    "AtTiTuDePrObLeM": {
     "lega": "Legend III",
     "trofei": 214,
@@ -746,11 +751,6 @@
     "trofei": 577,
     "clan": "LJMT"
    },
-   "MaChri": {
-    "lega": "Legend III",
-    "trofei": 239,
-    "clan": "LJMT"
-   },
    "PigsKing32": {
     "lega": "Legend III",
     "trofei": 0,
@@ -774,6 +774,11 @@
    "zelda": {
     "lega": "Legend III",
     "trofei": 0,
+    "clan": "LJMT"
+   },
+   "-Amnesia-": {
+    "lega": "Electro 33",
+    "trofei": 846,
     "clan": "LJMT"
    },
    "Claude Monet": {

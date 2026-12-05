@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-05T23:27:28Z",
+ "aggiornato": "2026-12-05T23:37:30Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,12 +12,12 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 690712,
+     "oro": 694474,
      "raid": 8,
      "completati": 6,
-     "attacchi": 172,
-     "distretti": 60,
-     "player": 31,
+     "attacchi": 173,
+     "distretti": 61,
+     "player": 32,
      "med_att": 0,
      "med_dif": 0
     },
@@ -335,6 +335,16 @@
      "oro": 5312
     },
     {
+     "nome": "AtTiTuDePrObLeM",
+     "tag": "#CCUVGGV9",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 1,
+     "lim": 6,
+     "oro": 3762
+    },
+    {
      "nome": "MaChri",
      "tag": "#YLLQ9RJ9Y",
      "in": [
@@ -346,6 +356,10 @@
     }
    ],
    "assenti": [
+    {
+     "nome": "-Amnesia-",
+     "tag": "#8990900CG"
+    },
     {
      "nome": "___Samu___",
      "tag": "#2PGQGV0YY"
@@ -361,10 +375,6 @@
     {
      "nome": "Andreableeee",
      "tag": "#R9L9RC9V9"
-    },
-    {
-     "nome": "AtTiTuDePrObLeM",
-     "tag": "#CCUVGGV9"
     },
     {
      "nome": "BH⚔️ClashLegend",
