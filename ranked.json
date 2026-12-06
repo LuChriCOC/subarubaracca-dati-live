@@ -651,11 +651,6 @@
     "trofei": 563,
     "clan": "I Subarubaracca"
    },
-   "Beast": {
-    "lega": "Legend III",
-    "trofei": 489,
-    "clan": "I Subarubaracca"
-   },
    "THE KRAKEN": {
     "lega": "Legend III",
     "trofei": 476,
@@ -885,6 +880,11 @@
     "lega": "Electro 33",
     "trofei": 0,
     "clan": "I Subarubaracca"
+   },
+   "Beast": {
+    "lega": "Legend III",
+    "trofei": 489,
+    "clan": "LJMT"
    },
    "GG": {
     "lega": "Electro 33",
