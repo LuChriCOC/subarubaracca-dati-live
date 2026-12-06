@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-06T19:57:25Z",
+ "aggiornato": "2026-12-06T20:07:20Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,12 +12,12 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 961828,
+     "oro": 988773,
      "raid": 11,
      "completati": 9,
-     "attacchi": 235,
-     "distretti": 86,
-     "player": 43,
+     "attacchi": 241,
+     "distretti": 89,
+     "player": 44,
      "med_att": 0,
      "med_dif": 0
     },
@@ -34,6 +34,16 @@
     }
    ],
    "player": [
+    {
+     "nome": "GG",
+     "tag": "#QC282Y9U9",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 31068
+    },
     {
      "nome": "Spidey$",
      "tag": "#GY00QVQQY",
@@ -63,6 +73,16 @@
      "att": 6,
      "lim": 6,
      "oro": 29513
+    },
+    {
+     "nome": "⚔️Trouble-2⚔️",
+     "tag": "#GQ08LJYC2",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 28860
     },
     {
      "nome": "⚔️Trouble⚔️",
@@ -113,16 +133,6 @@
      "att": 6,
      "lim": 6,
      "oro": 27291
-    },
-    {
-     "nome": "GG",
-     "tag": "#QC282Y9U9",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 5,
-     "lim": 6,
-     "oro": 26565
     },
     {
      "nome": "Andrif94",
@@ -375,16 +385,6 @@
      "oro": 21642
     },
     {
-     "nome": "⚔️Trouble-2⚔️",
-     "tag": "#GQ08LJYC2",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 4,
-     "lim": 6,
-     "oro": 19398
-    },
-    {
      "nome": "SAM",
      "tag": "#80CPYL90Y",
      "in": [
@@ -423,6 +423,16 @@
      "att": 6,
      "lim": 6,
      "oro": 17946
+    },
+    {
+     "nome": "Andreableee",
+     "tag": "#R8280LQU2",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 3,
+     "lim": 6,
+     "oro": 12980
     },
     {
      "nome": "Don Arox",
@@ -469,10 +479,6 @@
     {
      "nome": "___Samu___",
      "tag": "#2PGQGV0YY"
-    },
-    {
-     "nome": "Andreableee",
-     "tag": "#R8280LQU2"
     },
     {
      "nome": "Andreableeee",
