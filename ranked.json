@@ -641,6 +641,11 @@
     "trofei": 959,
     "clan": "I Subarubaracca"
    },
+   "Sandrone": {
+    "lega": "Legend III",
+    "trofei": 897,
+    "clan": "I Subarubaracca"
+   },
    "THE KRAKEN": {
     "lega": "Legend III",
     "trofei": 877,
@@ -724,11 +729,6 @@
    "Petos": {
     "lega": "Legend III",
     "trofei": 961,
-    "clan": "LJMT"
-   },
-   "Andrea ? ? ? ?": {
-    "lega": "Legend III",
-    "trofei": 901,
     "clan": "LJMT"
    },
    "• Roby D •": {
@@ -823,18 +823,18 @@
    },
    "Broccolo FF": {
     "lega": "Electro 33",
-    "trofei": 573,
+    "trofei": 613,
+    "clan": "I Subarubaracca"
+   },
+   "Andrea ? ? ? ?": {
+    "lega": "Legend III",
+    "trofei": 901,
     "clan": "I Subarubaracca"
    },
    "SAM": {
     "lega": "Legend III",
-    "trofei": 867,
+    "trofei": 880,
     "clan": "LJMT"
-   },
-   "Sandrone": {
-    "lega": "Legend III",
-    "trofei": 897,
-    "clan": "I Subarubaracca"
    },
    "SIMO03": {
     "lega": "Dragon 28",
