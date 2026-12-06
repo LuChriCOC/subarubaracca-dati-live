@@ -656,6 +656,11 @@
     "trofei": 454,
     "clan": "I Subarubaracca"
    },
+   "Beast": {
+    "lega": "Legend III",
+    "trofei": 434,
+    "clan": "I Subarubaracca"
+   },
    "THE KRAKEN2": {
     "lega": "Legend III",
     "trofei": 422,
@@ -688,7 +693,7 @@
    },
    "Broccolo FF": {
     "lega": "Electro 33",
-    "trofei": 155,
+    "trofei": 176,
     "clan": "I Subarubaracca"
    },
    "Gladiatore": {
@@ -870,11 +875,6 @@
     "lega": "Electro 33",
     "trofei": 0,
     "clan": "I Subarubaracca"
-   },
-   "Beast": {
-    "lega": "Legend III",
-    "trofei": 412,
-    "clan": "LJMT"
    },
    "GG": {
     "lega": "Electro 33",
