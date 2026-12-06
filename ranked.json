@@ -653,17 +653,17 @@
    },
    "AtTiTuDePrObLeM": {
     "lega": "Legend III",
-    "trofei": 606,
+    "trofei": 633,
     "clan": "I Subarubaracca"
    },
    "THE KRAKEN2": {
     "lega": "Legend III",
-    "trofei": 563,
+    "trofei": 615,
     "clan": "I Subarubaracca"
    },
    "MaChri": {
     "lega": "Legend III",
-    "trofei": 263,
+    "trofei": 285,
     "clan": "I Subarubaracca"
    },
    "Cinghiale_32": {
@@ -684,6 +684,11 @@
    "hummer": {
     "lega": "Electro 33",
     "trofei": 402,
+    "clan": "I Subarubaracca"
+   },
+   "GG": {
+    "lega": "Electro 33",
+    "trofei": 276,
     "clan": "I Subarubaracca"
    },
    "il Greco": {
@@ -889,11 +894,6 @@
    "Beast": {
     "lega": "Legend III",
     "trofei": 579,
-    "clan": "LJMT"
-   },
-   "GG": {
-    "lega": "Electro 33",
-    "trofei": 236,
     "clan": "LJMT"
    },
    "♦️CIP♥️": {

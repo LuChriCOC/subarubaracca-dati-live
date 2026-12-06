@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-06T16:37:22Z",
+ "aggiornato": "2026-12-06T17:07:26Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,11 +12,11 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 842549,
+     "oro": 861114,
      "raid": 10,
      "completati": 8,
-     "attacchi": 208,
-     "distretti": 74,
+     "attacchi": 213,
+     "distretti": 77,
      "player": 41,
      "med_att": 0,
      "med_dif": 0
@@ -265,6 +265,16 @@
      "oro": 22982
     },
     {
+     "nome": "Alby_38",
+     "tag": "#PGV0VJ9C9",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 22735
+    },
+    {
      "nome": "TEAM Γ GAMMA",
      "tag": "#89QVG80GU",
      "in": [
@@ -405,16 +415,6 @@
      "oro": 4411
     },
     {
-     "nome": "Alby_38",
-     "tag": "#PGV0VJ9C9",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 1,
-     "lim": 5,
-     "oro": 4170
-    },
-    {
      "nome": "AtTiTuDePrObLeM",
      "tag": "#CCUVGGV9",
      "in": [
@@ -473,6 +473,10 @@
     {
      "nome": "Claude Monet",
      "tag": "#2PY2YVYG9"
+    },
+    {
+     "nome": "GG",
+     "tag": "#QC282Y9U9"
     },
     {
      "nome": "Hope",
