@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-06T18:07:33Z",
+ "aggiornato": "2026-12-06T18:37:27Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,11 +12,11 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 865584,
+     "oro": 895191,
      "raid": 10,
      "completati": 8,
-     "attacchi": 214,
-     "distretti": 77,
+     "attacchi": 221,
+     "distretti": 80,
      "player": 41,
      "med_att": 0,
      "med_dif": 0
@@ -133,6 +133,16 @@
      "att": 6,
      "lim": 6,
      "oro": 26155
+    },
+    {
+     "nome": "Bruno",
+     "tag": "#2Y020CY2R",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 25660
     },
     {
      "nome": "Mal75",
@@ -275,6 +285,16 @@
      "oro": 22982
     },
     {
+     "nome": "Giulia",
+     "tag": "#2Q9QCUU9U",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 22854
+    },
+    {
      "nome": "Alby_38",
      "tag": "#PGV0VJ9C9",
      "in": [
@@ -373,26 +393,6 @@
      "att": 6,
      "lim": 6,
      "oro": 17946
-    },
-    {
-     "nome": "Giulia",
-     "tag": "#2Q9QCUU9U",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 3,
-     "lim": 6,
-     "oro": 13167
-    },
-    {
-     "nome": "Bruno",
-     "tag": "#2Y020CY2R",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 2,
-     "lim": 5,
-     "oro": 5740
     },
     {
      "nome": "Don Arox",
