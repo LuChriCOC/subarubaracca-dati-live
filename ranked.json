@@ -638,7 +638,7 @@
    },
    "mementomori": {
     "lega": "Legend III",
-    "trofei": 938,
+    "trofei": 959,
     "clan": "I Subarubaracca"
    },
    "THE KRAKEN": {
@@ -649,11 +649,6 @@
    "AtTiTuDePrObLeM": {
     "lega": "Legend III",
     "trofei": 729,
-    "clan": "I Subarubaracca"
-   },
-   "Sandrone": {
-    "lega": "Legend III",
-    "trofei": 706,
     "clan": "I Subarubaracca"
    },
    "THE KRAKEN2": {
@@ -688,7 +683,7 @@
    },
    "hummer": {
     "lega": "Electro 33",
-    "trofei": 478,
+    "trofei": 538,
     "clan": "I Subarubaracca"
    },
    "il Greco": {
@@ -746,9 +741,14 @@
     "trofei": 783,
     "clan": "LJMT"
    },
+   "Sandrone": {
+    "lega": "Legend III",
+    "trofei": 762,
+    "clan": "LJMT"
+   },
    "Mal75": {
     "lega": "Legend III",
-    "trofei": 713,
+    "trofei": 733,
     "clan": "LJMT"
    },
    "PigsKing32": {
