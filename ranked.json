@@ -626,6 +626,11 @@
     "trofei": 1118,
     "clan": "I Subarubaracca"
    },
+   "TEAM ★ ALPHA": {
+    "lega": "Legend III",
+    "trofei": 1074,
+    "clan": "I Subarubaracca"
+   },
    "LoRyXD16": {
     "lega": "Legend III",
     "trofei": 982,
@@ -649,11 +654,6 @@
    "THE KRAKEN": {
     "lega": "Legend III",
     "trofei": 454,
-    "clan": "I Subarubaracca"
-   },
-   "DarkHawk": {
-    "lega": "Legend III",
-    "trofei": 444,
     "clan": "I Subarubaracca"
    },
    "THE KRAKEN2": {
@@ -721,11 +721,6 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "TEAM ★ ALPHA": {
-    "lega": "Legend III",
-    "trofei": 1074,
-    "clan": "LJMT"
-   },
    "• Roby D •": {
     "lega": "Legend III",
     "trofei": 890,
@@ -738,7 +733,7 @@
    },
    "Petos": {
     "lega": "Legend III",
-    "trofei": 832,
+    "trofei": 858,
     "clan": "LJMT"
    },
    "Lam75": {
@@ -830,6 +825,11 @@
     "lega": "Unranked",
     "trofei": 0,
     "clan": "LJMT"
+   },
+   "DarkHawk": {
+    "lega": "Legend III",
+    "trofei": 444,
+    "clan": "I Subarubaracca"
    },
    "SAM": {
     "lega": "Legend III",
