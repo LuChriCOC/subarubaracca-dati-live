@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-06T16:07:31Z",
+ "aggiornato": "2026-12-06T16:37:22Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,12 +12,12 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 820698,
+     "oro": 842549,
      "raid": 10,
      "completati": 8,
-     "attacchi": 204,
-     "distretti": 73,
-     "player": 40,
+     "attacchi": 208,
+     "distretti": 74,
+     "player": 41,
      "med_att": 0,
      "med_dif": 0
     },
@@ -53,6 +53,16 @@
      "att": 6,
      "lim": 6,
      "oro": 29951
+    },
+    {
+     "nome": "Sandrone",
+     "tag": "#RLGJR8QY",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 29513
     },
     {
      "nome": "⚔️Trouble⚔️",
@@ -365,16 +375,6 @@
      "oro": 13167
     },
     {
-     "nome": "Sandrone",
-     "tag": "#RLGJR8QY",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 3,
-     "lim": 6,
-     "oro": 11832
-    },
-    {
      "nome": "Bruno",
      "tag": "#2Y020CY2R",
      "in": [
@@ -403,6 +403,16 @@
      "att": 1,
      "lim": 6,
      "oro": 4411
+    },
+    {
+     "nome": "Alby_38",
+     "tag": "#PGV0VJ9C9",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 1,
+     "lim": 5,
+     "oro": 4170
     },
     {
      "nome": "AtTiTuDePrObLeM",
@@ -439,10 +449,6 @@
     {
      "nome": "___Samu___",
      "tag": "#2PGQGV0YY"
-    },
-    {
-     "nome": "Alby_38",
-     "tag": "#PGV0VJ9C9"
     },
     {
      "nome": "Andreableee",
