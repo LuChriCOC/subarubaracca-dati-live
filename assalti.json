@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-06T14:37:21Z",
+ "aggiornato": "2026-12-06T15:07:31Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,12 +12,12 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 772931,
+     "oro": 789412,
      "raid": 9,
      "completati": 7,
-     "attacchi": 192,
-     "distretti": 69,
-     "player": 37,
+     "attacchi": 196,
+     "distretti": 71,
+     "player": 39,
      "med_att": 0,
      "med_dif": 0
     },
@@ -345,6 +345,16 @@
      "oro": 13167
     },
     {
+     "nome": "THE KRAKEN",
+     "tag": "#9JV82UV8",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 3,
+     "lim": 6,
+     "oro": 12070
+    },
+    {
      "nome": "Sandrone",
      "tag": "#RLGJR8QY",
      "in": [
@@ -383,6 +393,16 @@
      "att": 1,
      "lim": 6,
      "oro": 5312
+    },
+    {
+     "nome": "hummer",
+     "tag": "#LQY0C88VJ",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 1,
+     "lim": 6,
+     "oro": 4411
     },
     {
      "nome": "AtTiTuDePrObLeM",
@@ -443,10 +463,6 @@
      "tag": "#VJRJUUVC"
     },
     {
-     "nome": "hummer",
-     "tag": "#LQY0C88VJ"
-    },
-    {
      "nome": "il Greco",
      "tag": "#9YU8Q92GL"
     },
@@ -473,10 +489,6 @@
     {
      "nome": "PigsKing32",
      "tag": "#2C2UJQCC"
-    },
-    {
-     "nome": "THE KRAKEN",
-     "tag": "#9JV82UV8"
     },
     {
      "nome": "THE KRAKEN2",
