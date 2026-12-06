@@ -623,7 +623,7 @@
    },
    "Cinghiale32": {
     "lega": "Legend III",
-    "trofei": 1118,
+    "trofei": 1137,
     "clan": "I Subarubaracca"
    },
    "LoRyXD16": {
@@ -663,7 +663,7 @@
    },
    "AtTiTuDePrObLeM": {
     "lega": "Legend III",
-    "trofei": 325,
+    "trofei": 394,
     "clan": "I Subarubaracca"
    },
    "MaChri": {
@@ -689,11 +689,6 @@
    "hummer": {
     "lega": "Electro 33",
     "trofei": 386,
-    "clan": "I Subarubaracca"
-   },
-   "Gladiatore": {
-    "lega": "Electro 32",
-    "trofei": 745,
     "clan": "I Subarubaracca"
    },
    "il Greco": {
@@ -748,7 +743,7 @@
    },
    "Andrea ? ? ? ?": {
     "lega": "Legend III",
-    "trofei": 871,
+    "trofei": 883,
     "clan": "LJMT"
    },
    "Petos": {
@@ -879,6 +874,11 @@
    "TEAM Σ SIGMA": {
     "lega": "Unranked",
     "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "Gladiatore": {
+    "lega": "Electro 32",
+    "trofei": 814,
     "clan": "I Subarubaracca"
    },
    "⚔️Trouble⚔️": {
