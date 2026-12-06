@@ -626,14 +626,14 @@
     "trofei": 1118,
     "clan": "I Subarubaracca"
    },
-   "TEAM ★ ALPHA": {
-    "lega": "Legend III",
-    "trofei": 1074,
-    "clan": "I Subarubaracca"
-   },
    "LoRyXD16": {
     "lega": "Legend III",
     "trofei": 982,
+    "clan": "I Subarubaracca"
+   },
+   "Andrea": {
+    "lega": "Legend III",
+    "trofei": 968,
     "clan": "I Subarubaracca"
    },
    "mementomori": {
@@ -736,9 +736,9 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "Andrea": {
+   "TEAM ★ ALPHA": {
     "lega": "Legend III",
-    "trofei": 968,
+    "trofei": 1074,
     "clan": "LJMT"
    },
    "• Roby D •": {
@@ -843,7 +843,7 @@
    },
    "Broccolo FF": {
     "lega": "Electro 33",
-    "trofei": 336,
+    "trofei": 393,
     "clan": "I Subarubaracca"
    },
    "DarkHawk": {
