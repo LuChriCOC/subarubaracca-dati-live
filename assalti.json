@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-06T09:07:29Z",
+ "aggiornato": "2026-12-06T09:37:20Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -366,10 +366,6 @@
     }
    ],
    "assenti": [
-    {
-     "nome": "-Amnesia-",
-     "tag": "#8990900CG"
-    },
     {
      "nome": "___Samu___",
      "tag": "#2PGQGV0YY"
