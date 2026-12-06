@@ -608,7 +608,7 @@
    },
    "Don Arox": {
     "lega": "Legend II",
-    "trofei": 1066,
+    "trofei": 1078,
     "clan": "I Subarubaracca"
    },
    "PIER": {
@@ -701,11 +701,6 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "⚔️Trouble-2⚔️": {
-    "lega": "Electro 31",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "THE KRAKEN3": {
     "lega": "Dragon 30",
     "trofei": 406,
@@ -733,7 +728,7 @@
    },
    "Petos": {
     "lega": "Legend III",
-    "trofei": 1001,
+    "trofei": 1026,
     "clan": "LJMT"
    },
    "Andrea ? ? ? ?": {
@@ -900,6 +895,11 @@
     "lega": "Titan 26",
     "trofei": 0,
     "clan": "LJMT"
+   },
+   "⚔️Trouble-2⚔️": {
+    "lega": "Electro 31",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
    },
    "Mast3rPlay 2nd": {
     "lega": "Dragon 29",
