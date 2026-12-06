@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-06T22:47:23Z",
+ "aggiornato": "2026-12-06T22:57:34Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,11 +12,11 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 1071157,
-     "raid": 12,
-     "completati": 10,
-     "attacchi": 258,
-     "distretti": 97,
+     "oro": 1105881,
+     "raid": 13,
+     "completati": 11,
+     "attacchi": 267,
+     "distretti": 100,
      "player": 46,
      "med_att": 0,
      "med_dif": 0
@@ -195,6 +195,16 @@
      "oro": 25660
     },
     {
+     "nome": "Don Arox",
+     "tag": "#2QQ90QU2C",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 25631
+    },
+    {
      "nome": "Mal75",
      "tag": "#G8LJUR0JG",
      "in": [
@@ -283,6 +293,16 @@
      "att": 6,
      "lim": 6,
      "oro": 24003
+    },
+    {
+     "nome": "THE KRAKEN3",
+     "tag": "#GC9QQV9CV",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 23989
     },
     {
      "nome": "• Roby D •",
@@ -455,16 +475,6 @@
      "oro": 17946
     },
     {
-     "nome": "Don Arox",
-     "tag": "#2QQ90QU2C",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 2,
-     "lim": 6,
-     "oro": 10421
-    },
-    {
      "nome": "hummer",
      "tag": "#LQY0C88VJ",
      "in": [
@@ -473,16 +483,6 @@
      "att": 2,
      "lim": 6,
      "oro": 9919
-    },
-    {
-     "nome": "THE KRAKEN3",
-     "tag": "#GC9QQV9CV",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 1,
-     "lim": 5,
-     "oro": 4475
     },
     {
      "nome": "AtTiTuDePrObLeM",
