@@ -653,7 +653,7 @@
    },
    "AtTiTuDePrObLeM": {
     "lega": "Legend III",
-    "trofei": 633,
+    "trofei": 661,
     "clan": "I Subarubaracca"
    },
    "THE KRAKEN2": {
@@ -684,11 +684,6 @@
    "poa": {
     "lega": "Electro 33",
     "trofei": 836,
-    "clan": "I Subarubaracca"
-   },
-   "hummer": {
-    "lega": "Electro 33",
-    "trofei": 402,
     "clan": "I Subarubaracca"
    },
    "GG": {
@@ -833,13 +828,18 @@
    },
    "Broccolo FF": {
     "lega": "Electro 33",
-    "trofei": 393,
+    "trofei": 413,
     "clan": "I Subarubaracca"
    },
    "SAM": {
     "lega": "Legend III",
     "trofei": 857,
     "clan": "LJMT"
+   },
+   "hummer": {
+    "lega": "Electro 33",
+    "trofei": 402,
+    "clan": "I Subarubaracca"
    },
    "SIMO03": {
     "lega": "Dragon 28",
