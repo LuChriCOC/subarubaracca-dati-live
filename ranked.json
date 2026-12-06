@@ -608,7 +608,7 @@
    },
    "PIER": {
     "lega": "Legend II",
-    "trofei": 868,
+    "trofei": 933,
     "clan": "I Subarubaracca"
    },
    "Mast3rPlay": {
@@ -644,11 +644,6 @@
    "mementomori": {
     "lega": "Legend III",
     "trofei": 928,
-    "clan": "I Subarubaracca"
-   },
-   "Sandrone": {
-    "lega": "Legend III",
-    "trofei": 674,
     "clan": "I Subarubaracca"
    },
    "Beast": {
@@ -698,7 +693,7 @@
    },
    "Gladiatore": {
     "lega": "Electro 32",
-    "trofei": 554,
+    "trofei": 563,
     "clan": "I Subarubaracca"
    },
    "il Greco": {
@@ -793,7 +788,7 @@
    },
    "Hope": {
     "lega": "Electro 32",
-    "trofei": 868,
+    "trofei": 881,
     "clan": "LJMT"
    },
    "Pierone11": {
@@ -840,6 +835,11 @@
     "lega": "Legend III",
     "trofei": 839,
     "clan": "LJMT"
+   },
+   "Sandrone": {
+    "lega": "Legend III",
+    "trofei": 674,
+    "clan": "I Subarubaracca"
    },
    "hummer": {
     "lega": "Electro 33",
