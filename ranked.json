@@ -636,11 +636,6 @@
     "trofei": 982,
     "clan": "I Subarubaracca"
    },
-   "Andrea": {
-    "lega": "Legend III",
-    "trofei": 968,
-    "clan": "I Subarubaracca"
-   },
    "mementomori": {
     "lega": "Legend III",
     "trofei": 928,
@@ -668,7 +663,7 @@
    },
    "AtTiTuDePrObLeM": {
     "lega": "Legend III",
-    "trofei": 241,
+    "trofei": 271,
     "clan": "I Subarubaracca"
    },
    "MaChri": {
@@ -691,6 +686,11 @@
     "trofei": 836,
     "clan": "I Subarubaracca"
    },
+   "hummer": {
+    "lega": "Electro 33",
+    "trofei": 386,
+    "clan": "I Subarubaracca"
+   },
    "Broccolo FF": {
     "lega": "Electro 33",
     "trofei": 176,
@@ -698,7 +698,7 @@
    },
    "Gladiatore": {
     "lega": "Electro 32",
-    "trofei": 563,
+    "trofei": 745,
     "clan": "I Subarubaracca"
    },
    "il Greco": {
@@ -716,6 +716,11 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "Bruno": {
+    "lega": "Titan 26",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
    "Luma-3": {
     "lega": "Unranked",
     "trofei": 0,
@@ -725,6 +730,11 @@
     "lega": "Unranked",
     "trofei": 0,
     "clan": "I Subarubaracca"
+   },
+   "Andrea": {
+    "lega": "Legend III",
+    "trofei": 968,
+    "clan": "LJMT"
    },
    "• Roby D •": {
     "lega": "Legend III",
@@ -836,11 +846,6 @@
     "trofei": 839,
     "clan": "LJMT"
    },
-   "hummer": {
-    "lega": "Electro 33",
-    "trofei": 386,
-    "clan": "I Subarubaracca"
-   },
    "SIMO03": {
     "lega": "Dragon 28",
     "trofei": 515,
@@ -889,11 +894,6 @@
    "THE KRAKEN3": {
     "lega": "Dragon 30",
     "trofei": 406,
-    "clan": "LJMT"
-   },
-   "Bruno": {
-    "lega": "Titan 26",
-    "trofei": 0,
     "clan": "LJMT"
    },
    "⚔️Trouble-2⚔️": {
