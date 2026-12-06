@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-06T15:07:31Z",
+ "aggiornato": "2026-12-06T15:37:35Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,12 +12,12 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 789412,
-     "raid": 9,
-     "completati": 7,
-     "attacchi": 196,
-     "distretti": 71,
-     "player": 39,
+     "oro": 804853,
+     "raid": 10,
+     "completati": 8,
+     "attacchi": 200,
+     "distretti": 72,
+     "player": 40,
      "med_att": 0,
      "med_dif": 0
     },
@@ -185,6 +185,16 @@
      "oro": 24104
     },
     {
+     "nome": "THE KRAKEN",
+     "tag": "#9JV82UV8",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 24071
+    },
+    {
      "nome": "• Roby D •",
      "tag": "#V9CPPV8G",
      "in": [
@@ -345,16 +355,6 @@
      "oro": 13167
     },
     {
-     "nome": "THE KRAKEN",
-     "tag": "#9JV82UV8",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 3,
-     "lim": 6,
-     "oro": 12070
-    },
-    {
      "nome": "Sandrone",
      "tag": "#RLGJR8QY",
      "in": [
@@ -413,6 +413,16 @@
      "att": 1,
      "lim": 6,
      "oro": 3762
+    },
+    {
+     "nome": "THE KRAKEN2",
+     "tag": "#QGQYR999P",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 1,
+     "lim": 5,
+     "oro": 3440
     },
     {
      "nome": "MaChri",
@@ -491,8 +501,8 @@
      "tag": "#2C2UJQCC"
     },
     {
-     "nome": "THE KRAKEN2",
-     "tag": "#QGQYR999P"
+     "nome": "THE KRAKEN3",
+     "tag": "#GC9QQV9CV"
     },
     {
      "nome": "☠️☠️IT☠️☠️FF",
