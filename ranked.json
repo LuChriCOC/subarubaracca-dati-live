@@ -613,7 +613,7 @@
    },
    "Don Arox": {
     "lega": "Legend II",
-    "trofei": 980,
+    "trofei": 988,
     "clan": "I Subarubaracca"
    },
    "Andrif94": {
@@ -653,7 +653,7 @@
    },
    "Sandrone": {
     "lega": "Legend III",
-    "trofei": 674,
+    "trofei": 706,
     "clan": "I Subarubaracca"
    },
    "THE KRAKEN2": {
@@ -683,7 +683,7 @@
    },
    "poa": {
     "lega": "Electro 33",
-    "trofei": 836,
+    "trofei": 845,
     "clan": "I Subarubaracca"
    },
    "hummer": {
@@ -708,11 +708,6 @@
    },
    "Alby_38": {
     "lega": "Dragon 28",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "Andreableeee": {
-    "lega": "Unranked",
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
@@ -748,12 +743,12 @@
    },
    "Lam75": {
     "lega": "Legend III",
-    "trofei": 763,
+    "trofei": 783,
     "clan": "LJMT"
    },
    "Mal75": {
     "lega": "Legend III",
-    "trofei": 697,
+    "trofei": 713,
     "clan": "LJMT"
    },
    "PigsKing32": {
@@ -806,11 +801,6 @@
     "trofei": 716,
     "clan": "LJMT"
    },
-   "Mast3rPlay 2nd": {
-    "lega": "Dragon 29",
-    "trofei": 0,
-    "clan": "LJMT"
-   },
    "michele10": {
     "lega": "Dragon 28",
     "trofei": 506,
@@ -826,6 +816,11 @@
     "trofei": 0,
     "clan": "LJMT"
    },
+   "Andreableeee": {
+    "lega": "Unranked",
+    "trofei": 0,
+    "clan": "LJMT"
+   },
    "BH⚔️ClashLegend": {
     "lega": "Unranked",
     "trofei": 0,
@@ -833,7 +828,7 @@
    },
    "Broccolo FF": {
     "lega": "Electro 33",
-    "trofei": 413,
+    "trofei": 453,
     "clan": "I Subarubaracca"
    },
    "SAM": {
@@ -905,6 +900,11 @@
     "lega": "Electro 31",
     "trofei": 0,
     "clan": "I Subarubaracca"
+   },
+   "Mast3rPlay 2nd": {
+    "lega": "Dragon 29",
+    "trofei": 0,
+    "clan": "LJMT"
    },
    "Giulia": {
     "lega": "Titan 26",
