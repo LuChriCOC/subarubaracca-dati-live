@@ -603,7 +603,7 @@
    },
    "Mast3rPlay": {
     "lega": "Legend II",
-    "trofei": 1252,
+    "trofei": 1292,
     "clan": "I Subarubaracca"
    },
    "PIER": {
@@ -644,11 +644,6 @@
    "THE KRAKEN": {
     "lega": "Legend III",
     "trofei": 877,
-    "clan": "I Subarubaracca"
-   },
-   "Sandrone": {
-    "lega": "Legend III",
-    "trofei": 872,
     "clan": "I Subarubaracca"
    },
    "AtTiTuDePrObLeM": {
@@ -788,7 +783,7 @@
    },
    "Hope": {
     "lega": "Electro 32",
-    "trofei": 881,
+    "trofei": 894,
     "clan": "LJMT"
    },
    "Pierone11": {
@@ -828,13 +823,18 @@
    },
    "Broccolo FF": {
     "lega": "Electro 33",
-    "trofei": 453,
+    "trofei": 493,
     "clan": "I Subarubaracca"
    },
    "SAM": {
     "lega": "Legend III",
     "trofei": 867,
     "clan": "LJMT"
+   },
+   "Sandrone": {
+    "lega": "Legend III",
+    "trofei": 897,
+    "clan": "I Subarubaracca"
    },
    "SIMO03": {
     "lega": "Dragon 28",
