@@ -663,12 +663,12 @@
    },
    "AtTiTuDePrObLeM": {
     "lega": "Legend III",
-    "trofei": 271,
+    "trofei": 325,
     "clan": "I Subarubaracca"
    },
    "MaChri": {
     "lega": "Legend III",
-    "trofei": 239,
+    "trofei": 263,
     "clan": "I Subarubaracca"
    },
    "Cinghiale_32": {
@@ -691,11 +691,6 @@
     "trofei": 386,
     "clan": "I Subarubaracca"
    },
-   "Broccolo FF": {
-    "lega": "Electro 33",
-    "trofei": 176,
-    "clan": "I Subarubaracca"
-   },
    "Gladiatore": {
     "lega": "Electro 32",
     "trofei": 745,
@@ -713,6 +708,16 @@
    },
    "Alby_38": {
     "lega": "Dragon 28",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "milk": {
+    "lega": "Titan 27",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "Giulia": {
+    "lega": "Titan 26",
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
@@ -753,7 +758,7 @@
    },
    "Lam75": {
     "lega": "Legend III",
-    "trofei": 595,
+    "trofei": 625,
     "clan": "LJMT"
    },
    "Mal75": {
@@ -836,6 +841,11 @@
     "trofei": 0,
     "clan": "LJMT"
    },
+   "Broccolo FF": {
+    "lega": "Electro 33",
+    "trofei": 336,
+    "clan": "I Subarubaracca"
+   },
    "DarkHawk": {
     "lega": "Legend III",
     "trofei": 444,
@@ -903,16 +913,6 @@
    },
    "Mast3rPlay 2nd": {
     "lega": "Dragon 29",
-    "trofei": 0,
-    "clan": "LJMT"
-   },
-   "Giulia": {
-    "lega": "Titan 26",
-    "trofei": 0,
-    "clan": "LJMT"
-   },
-   "milk": {
-    "lega": "Titan 27",
     "trofei": 0,
     "clan": "LJMT"
    },

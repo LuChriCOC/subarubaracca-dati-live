@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-06T10:07:31Z",
+ "aggiornato": "2026-12-06T10:37:27Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,12 +12,12 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 706306,
-     "raid": 8,
-     "completati": 6,
-     "attacchi": 176,
-     "distretti": 62,
-     "player": 33,
+     "oro": 719718,
+     "raid": 9,
+     "completati": 7,
+     "attacchi": 180,
+     "distretti": 63,
+     "player": 35,
      "med_att": 0,
      "med_dif": 0
     },
@@ -335,6 +335,26 @@
      "oro": 10310
     },
     {
+     "nome": "Giulia",
+     "tag": "#2Q9QCUU9U",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 2,
+     "lim": 6,
+     "oro": 7672
+    },
+    {
+     "nome": "Bruno",
+     "tag": "#2Y020CY2R",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 2,
+     "lim": 5,
+     "oro": 5740
+    },
+    {
      "nome": "Don Arox",
      "tag": "#2QQ90QU2C",
      "in": [
@@ -391,10 +411,6 @@
      "tag": "#G00LQVU0C"
     },
     {
-     "nome": "Bruno",
-     "tag": "#2Y020CY2R"
-    },
-    {
      "nome": "Cinghiale32",
      "tag": "#8U2VYJ80"
     },
@@ -429,6 +445,10 @@
     {
      "nome": "michele10",
      "tag": "#82808RUU"
+    },
+    {
+     "nome": "milk",
+     "tag": "#QJL9P9P"
     },
     {
      "nome": "PetoKappa",
