@@ -711,11 +711,6 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "milk": {
-    "lega": "Titan 27",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "Giulia": {
     "lega": "Titan 26",
     "trofei": 0,
@@ -913,6 +908,11 @@
    },
    "Mast3rPlay 2nd": {
     "lega": "Dragon 29",
+    "trofei": 0,
+    "clan": "LJMT"
+   },
+   "milk": {
+    "lega": "Titan 27",
     "trofei": 0,
     "clan": "LJMT"
    },
