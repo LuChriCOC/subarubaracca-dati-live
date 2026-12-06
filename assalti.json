@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-06T19:37:21Z",
+ "aggiornato": "2026-12-06T19:47:20Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,12 +12,12 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 902111,
-     "raid": 10,
-     "completati": 8,
-     "attacchi": 223,
-     "distretti": 80,
-     "player": 41,
+     "oro": 925753,
+     "raid": 11,
+     "completati": 9,
+     "attacchi": 228,
+     "distretti": 83,
+     "player": 42,
      "med_att": 0,
      "med_dif": 0
     },
@@ -345,6 +345,16 @@
      "oro": 21990
     },
     {
+     "nome": "MaChri",
+     "tag": "#YLLQ9RJ9Y",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 21748
+    },
+    {
      "nome": "TEAM ★ ALPHA",
      "tag": "#GRRGQGPJ",
      "in": [
@@ -395,14 +405,14 @@
      "oro": 17946
     },
     {
-     "nome": "MaChri",
-     "tag": "#YLLQ9RJ9Y",
+     "nome": "GG",
+     "tag": "#QC282Y9U9",
      "in": [
       "I Subarubaracca"
      ],
-     "att": 3,
+     "att": 2,
      "lim": 6,
-     "oro": 7994
+     "oro": 9888
     },
     {
      "nome": "Don Arox",
@@ -475,10 +485,6 @@
      "tag": "#2PY2YVYG9"
     },
     {
-     "nome": "GG",
-     "tag": "#QC282Y9U9"
-    },
-    {
      "nome": "Hope",
      "tag": "#VJRJUUVC"
     },
@@ -517,6 +523,10 @@
     {
      "nome": "☠️☠️IT☠️☠️FF",
      "tag": "#YU8YURG2Y"
+    },
+    {
+     "nome": "⚔️Trouble-2⚔️",
+     "tag": "#GQ08LJYC2"
     }
    ]
   },
