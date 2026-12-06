@@ -666,11 +666,6 @@
     "trofei": 600,
     "clan": "I Subarubaracca"
    },
-   "MaChri": {
-    "lega": "Legend III",
-    "trofei": 325,
-    "clan": "I Subarubaracca"
-   },
    "Cinghiale_32": {
     "lega": "Legend III",
     "trofei": 0,
@@ -686,14 +681,14 @@
     "trofei": 870,
     "clan": "I Subarubaracca"
    },
+   "GG": {
+    "lega": "Electro 33",
+    "trofei": 573,
+    "clan": "I Subarubaracca"
+   },
    "hummer": {
     "lega": "Electro 33",
     "trofei": 538,
-    "clan": "I Subarubaracca"
-   },
-   "GG": {
-    "lega": "Electro 33",
-    "trofei": 508,
     "clan": "I Subarubaracca"
    },
    "il Greco": {
@@ -754,6 +749,11 @@
    "Mal75": {
     "lega": "Legend III",
     "trofei": 751,
+    "clan": "LJMT"
+   },
+   "MaChri": {
+    "lega": "Legend III",
+    "trofei": 365,
     "clan": "LJMT"
    },
    "PigsKing32": {
@@ -838,7 +838,7 @@
    },
    "SAM": {
     "lega": "Legend III",
-    "trofei": 880,
+    "trofei": 893,
     "clan": "LJMT"
    },
    "SIMO03": {
