@@ -613,7 +613,7 @@
    },
    "PIER": {
     "lega": "Legend II",
-    "trofei": 1044,
+    "trofei": 1063,
     "clan": "I Subarubaracca"
    },
    "Andrif94": {
@@ -658,7 +658,7 @@
    },
    "THE KRAKEN2": {
     "lega": "Legend III",
-    "trofei": 615,
+    "trofei": 655,
     "clan": "I Subarubaracca"
    },
    "DarkHawk": {
@@ -689,6 +689,11 @@
    "hummer": {
     "lega": "Electro 33",
     "trofei": 538,
+    "clan": "I Subarubaracca"
+   },
+   "GG": {
+    "lega": "Electro 33",
+    "trofei": 307,
     "clan": "I Subarubaracca"
    },
    "il Greco": {
@@ -723,7 +728,7 @@
    },
    "TEAM ★ ALPHA": {
     "lega": "Legend III",
-    "trofei": 1111,
+    "trofei": 1130,
     "clan": "LJMT"
    },
    "Petos": {
@@ -733,7 +738,7 @@
    },
    "Andrea ? ? ? ?": {
     "lega": "Legend III",
-    "trofei": 901,
+    "trofei": 910,
     "clan": "LJMT"
    },
    "• Roby D •": {
@@ -874,11 +879,6 @@
    "Beast": {
     "lega": "Legend III",
     "trofei": 672,
-    "clan": "LJMT"
-   },
-   "GG": {
-    "lega": "Electro 33",
-    "trofei": 307,
     "clan": "LJMT"
    },
    "♦️CIP♥️": {
