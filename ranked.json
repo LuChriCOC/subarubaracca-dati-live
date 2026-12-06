@@ -628,7 +628,7 @@
    },
    "LoRyXD16": {
     "lega": "Legend III",
-    "trofei": 998,
+    "trofei": 1012,
     "clan": "I Subarubaracca"
    },
    "Andrea": {
@@ -684,6 +684,11 @@
    "poa": {
     "lega": "Electro 33",
     "trofei": 836,
+    "clan": "I Subarubaracca"
+   },
+   "hummer": {
+    "lega": "Electro 33",
+    "trofei": 478,
     "clan": "I Subarubaracca"
    },
    "GG": {
@@ -743,12 +748,12 @@
    },
    "Lam75": {
     "lega": "Legend III",
-    "trofei": 673,
+    "trofei": 731,
     "clan": "LJMT"
    },
    "Mal75": {
     "lega": "Legend III",
-    "trofei": 620,
+    "trofei": 669,
     "clan": "LJMT"
    },
    "PigsKing32": {
@@ -835,11 +840,6 @@
     "lega": "Legend III",
     "trofei": 857,
     "clan": "LJMT"
-   },
-   "hummer": {
-    "lega": "Electro 33",
-    "trofei": 402,
-    "clan": "I Subarubaracca"
    },
    "SIMO03": {
     "lega": "Dragon 28",
