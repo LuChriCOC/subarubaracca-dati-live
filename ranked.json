@@ -601,6 +601,11 @@
     "trofei": 5000,
     "clan": "I Subarubaracca"
    },
+   "Don Arox": {
+    "lega": "Legend II",
+    "trofei": 16,
+    "clan": "I Subarubaracca"
+   },
    "PIER": {
     "lega": "Legend II",
     "trofei": 0,
@@ -621,14 +626,9 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "Don Arox": {
-    "lega": "Legend II",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "LoRyXD16": {
     "lega": "Legend III",
-    "trofei": 0,
+    "trofei": 40,
     "clan": "I Subarubaracca"
    },
    "Sandrone": {
@@ -798,7 +798,7 @@
    },
    "TEAM Γ GAMMA": {
     "lega": "Dragon 30",
-    "trofei": 0,
+    "trofei": 16,
     "clan": "LJMT"
    },
    "Pierone11": {
