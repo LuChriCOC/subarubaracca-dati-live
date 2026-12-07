@@ -701,11 +701,6 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "THE KRAKEN3": {
-    "lega": "Dragon 30",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "Alby_38": {
     "lega": "Dragon 28",
     "trofei": 0,
@@ -893,6 +888,11 @@
    },
    "Damiano2": {
     "lega": "P.E.K.K.A 24",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "THE KRAKEN3": {
+    "lega": "Dragon 30",
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
