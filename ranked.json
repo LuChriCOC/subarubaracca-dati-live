@@ -606,14 +606,14 @@
     "trofei": 113,
     "clan": "I Subarubaracca"
    },
+   "Mast3rPlay": {
+    "lega": "Legend II",
+    "trofei": 19,
+    "clan": "I Subarubaracca"
+   },
    "Don Arox": {
     "lega": "Legend II",
     "trofei": 16,
-    "clan": "I Subarubaracca"
-   },
-   "Mast3rPlay": {
-    "lega": "Legend II",
-    "trofei": 0,
     "clan": "I Subarubaracca"
    },
    "Cinghiale32": {
@@ -631,14 +631,14 @@
     "trofei": 197,
     "clan": "I Subarubaracca"
    },
+   "LoRyXD16": {
+    "lega": "Legend III",
+    "trofei": 56,
+    "clan": "I Subarubaracca"
+   },
    "Sandrone": {
     "lega": "Legend III",
     "trofei": 54,
-    "clan": "I Subarubaracca"
-   },
-   "LoRyXD16": {
-    "lega": "Legend III",
-    "trofei": 40,
     "clan": "I Subarubaracca"
    },
    "poa": {
@@ -728,7 +728,7 @@
    },
    "Petos": {
     "lega": "Legend III",
-    "trofei": 0,
+    "trofei": 11,
     "clan": "LJMT"
    },
    "Mal75": {
@@ -833,7 +833,7 @@
    },
    "SAM": {
     "lega": "Legend III",
-    "trofei": 0,
+    "trofei": 14,
     "clan": "LJMT"
    },
    "SIMO03": {
@@ -853,7 +853,7 @@
    },
    "and66nav": {
     "lega": "Electro 33",
-    "trofei": 0,
+    "trofei": 10,
     "clan": "I Subarubaracca"
    },
    "TEAM Σ SIGMA": {
