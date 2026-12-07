@@ -641,17 +641,17 @@
     "trofei": 36,
     "clan": "I Subarubaracca"
    },
+   "AtTiTuDePrObLeM": {
+    "lega": "Legend III",
+    "trofei": 15,
+    "clan": "I Subarubaracca"
+   },
    "MaChri": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
    "THE KRAKEN": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "AtTiTuDePrObLeM": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -798,7 +798,7 @@
    },
    "Temistocle25": {
     "lega": "Titan 27",
-    "trofei": 0,
+    "trofei": 40,
     "clan": "LJMT"
    },
    "___Samu___": {
@@ -833,7 +833,7 @@
    },
    "SIMO03": {
     "lega": "Dragon 29",
-    "trofei": 0,
+    "trofei": 31,
     "clan": "LJMT"
    },
    "Davide": {
