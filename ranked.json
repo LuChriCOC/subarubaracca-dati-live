@@ -601,14 +601,14 @@
     "trofei": 5000,
     "clan": "I Subarubaracca"
    },
+   "PIER": {
+    "lega": "Legend II",
+    "trofei": 113,
+    "clan": "I Subarubaracca"
+   },
    "Don Arox": {
     "lega": "Legend II",
     "trofei": 16,
-    "clan": "I Subarubaracca"
-   },
-   "PIER": {
-    "lega": "Legend II",
-    "trofei": 10,
     "clan": "I Subarubaracca"
    },
    "Mast3rPlay": {
@@ -628,17 +628,17 @@
    },
    "mementomori": {
     "lega": "Legend III",
-    "trofei": 124,
+    "trofei": 197,
+    "clan": "I Subarubaracca"
+   },
+   "Sandrone": {
+    "lega": "Legend III",
+    "trofei": 54,
     "clan": "I Subarubaracca"
    },
    "LoRyXD16": {
     "lega": "Legend III",
     "trofei": 40,
-    "clan": "I Subarubaracca"
-   },
-   "Sandrone": {
-    "lega": "Legend III",
-    "trofei": 15,
     "clan": "I Subarubaracca"
    },
    "poa": {
@@ -718,7 +718,7 @@
    },
    "TEAM ★ ALPHA": {
     "lega": "Legend II",
-    "trofei": 0,
+    "trofei": 22,
     "clan": "LJMT"
    },
    "Andrea": {
@@ -778,7 +778,7 @@
    },
    "Gladiatore": {
     "lega": "Electro 33",
-    "trofei": 0,
+    "trofei": 11,
     "clan": "LJMT"
    },
    "Andrif94 II": {
@@ -868,7 +868,7 @@
    },
    "Beast": {
     "lega": "Legend III",
-    "trofei": 39,
+    "trofei": 50,
     "clan": "LJMT"
    },
    "GG": {
