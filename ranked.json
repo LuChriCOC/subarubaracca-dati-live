@@ -631,11 +631,6 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "Andrea": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "mementomori": {
     "lega": "Legend III",
     "trofei": 0,
@@ -742,6 +737,11 @@
     "clan": "LJMT"
    },
    "PigsKing32": {
+    "lega": "Legend III",
+    "trofei": 0,
+    "clan": "LJMT"
+   },
+   "Andrea": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "LJMT"
