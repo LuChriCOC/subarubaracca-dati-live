@@ -633,7 +633,7 @@
    },
    "Sandrone": {
     "lega": "Legend III",
-    "trofei": 181,
+    "trofei": 213,
     "clan": "I Subarubaracca"
    },
    "LoRyXD16": {
@@ -651,17 +651,17 @@
     "trofei": 15,
     "clan": "I Subarubaracca"
    },
+   "Cinghiale_32": {
+    "lega": "Legend III",
+    "trofei": 15,
+    "clan": "I Subarubaracca"
+   },
    "MaChri": {
     "lega": "Legend III",
     "trofei": 11,
     "clan": "I Subarubaracca"
    },
    "THE KRAKEN": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "Cinghiale_32": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -723,7 +723,7 @@
    },
    "• Roby D •": {
     "lega": "Legend III",
-    "trofei": 20,
+    "trofei": 32,
     "clan": "LJMT"
    },
    "Andrea": {
@@ -773,7 +773,7 @@
    },
    "Hope": {
     "lega": "Electro 33",
-    "trofei": 254,
+    "trofei": 294,
     "clan": "LJMT"
    },
    "Gladiatore": {
@@ -828,7 +828,7 @@
    },
    "SAM": {
     "lega": "Legend III",
-    "trofei": 84,
+    "trofei": 141,
     "clan": "LJMT"
    },
    "SIMO03": {
@@ -928,7 +928,7 @@
    },
    "Petonella": {
     "lega": "Titan 25",
-    "trofei": 0,
+    "trofei": 10,
     "clan": "LJMT"
    },
    "Banned_Paul": {
