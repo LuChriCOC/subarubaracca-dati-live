@@ -691,6 +691,11 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "DarkHawk": {
+    "lega": "Electro 33",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
    "il Greco": {
     "lega": "Electro 32",
     "trofei": 0,
@@ -698,11 +703,6 @@
    },
    "☠️☠️IT☠️☠️FF": {
     "lega": "Electro 32",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "Alby_38": {
-    "lega": "Dragon 28",
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
@@ -821,11 +821,6 @@
     "trofei": 0,
     "clan": "LJMT"
    },
-   "DarkHawk": {
-    "lega": "Electro 33",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "SAM": {
     "lega": "Legend III",
     "trofei": 0,
@@ -880,6 +875,11 @@
     "lega": "Legend III",
     "trofei": 0,
     "clan": "LJMT"
+   },
+   "Alby_38": {
+    "lega": "Dragon 28",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
    },
    "♦️CIP♥️": {
     "lega": "Electro 31",
