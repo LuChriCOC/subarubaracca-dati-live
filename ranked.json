@@ -636,14 +636,14 @@
     "trofei": 102,
     "clan": "I Subarubaracca"
    },
+   "poa": {
+    "lega": "Legend III",
+    "trofei": 94,
+    "clan": "I Subarubaracca"
+   },
    "Sandrone": {
     "lega": "Legend III",
     "trofei": 72,
-    "clan": "I Subarubaracca"
-   },
-   "poa": {
-    "lega": "Legend III",
-    "trofei": 36,
     "clan": "I Subarubaracca"
    },
    "AtTiTuDePrObLeM": {
@@ -653,7 +653,7 @@
    },
    "MaChri": {
     "lega": "Legend III",
-    "trofei": 0,
+    "trofei": 11,
     "clan": "I Subarubaracca"
    },
    "THE KRAKEN": {
@@ -678,7 +678,7 @@
    },
    "DarkHawk": {
     "lega": "Electro 33",
-    "trofei": 449,
+    "trofei": 529,
     "clan": "I Subarubaracca"
    },
    "hummer": {
@@ -713,7 +713,7 @@
    },
    "TEAM ★ ALPHA": {
     "lega": "Legend II",
-    "trofei": 22,
+    "trofei": 49,
     "clan": "LJMT"
    },
    "Petos": {
@@ -943,7 +943,7 @@
    },
    "*,...,*": {
     "lega": "Legend III",
-    "trofei": 55,
+    "trofei": 70,
     "clan": "I Subarubaracca"
    }
   }
