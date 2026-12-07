@@ -641,6 +641,11 @@
     "trofei": 959,
     "clan": "I Subarubaracca"
    },
+   "MaChri": {
+    "lega": "Legend III",
+    "trofei": 908,
+    "clan": "I Subarubaracca"
+   },
    "Sandrone": {
     "lega": "Legend III",
     "trofei": 897,
@@ -648,22 +653,17 @@
    },
    "THE KRAKEN": {
     "lega": "Legend III",
-    "trofei": 877,
+    "trofei": 888,
+    "clan": "I Subarubaracca"
+   },
+   "AtTiTuDePrObLeM": {
+    "lega": "Legend III",
+    "trofei": 782,
     "clan": "I Subarubaracca"
    },
    "THE KRAKEN2": {
     "lega": "Legend III",
     "trofei": 776,
-    "clan": "I Subarubaracca"
-   },
-   "AtTiTuDePrObLeM": {
-    "lega": "Legend III",
-    "trofei": 760,
-    "clan": "I Subarubaracca"
-   },
-   "MaChri": {
-    "lega": "Legend III",
-    "trofei": 678,
     "clan": "I Subarubaracca"
    },
    "DarkHawk": {
@@ -693,7 +693,7 @@
    },
    "Broccolo FF": {
     "lega": "Electro 33",
-    "trofei": 733,
+    "trofei": 773,
     "clan": "I Subarubaracca"
    },
    "GG": {
@@ -843,7 +843,7 @@
    },
    "SIMO03": {
     "lega": "Dragon 28",
-    "trofei": 545,
+    "trofei": 576,
     "clan": "LJMT"
    },
    "Hope": {
