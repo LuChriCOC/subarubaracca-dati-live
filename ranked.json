@@ -601,16 +601,6 @@
     "trofei": 1491,
     "clan": "I Subarubaracca"
    },
-   "『MR』๛ STORM✨": {
-    "lega": "Legend II",
-    "trofei": 1342,
-    "clan": "I Subarubaracca"
-   },
-   "Mast3rPlay": {
-    "lega": "Legend II",
-    "trofei": 1322,
-    "clan": "I Subarubaracca"
-   },
    "Don Arox": {
     "lega": "Legend II",
     "trofei": 1105,
@@ -618,7 +608,12 @@
    },
    "PIER": {
     "lega": "Legend II",
-    "trofei": 1079,
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "Mast3rPlay": {
+    "lega": "Legend II",
+    "trofei": 0,
     "clan": "I Subarubaracca"
    },
    "Andrif94": {
