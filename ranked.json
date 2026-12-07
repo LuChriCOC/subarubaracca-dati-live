@@ -603,7 +603,7 @@
    },
    "PIER": {
     "lega": "Legend II",
-    "trofei": 113,
+    "trofei": 122,
     "clan": "I Subarubaracca"
    },
    "Mast3rPlay": {
@@ -681,12 +681,12 @@
     "trofei": 17,
     "clan": "I Subarubaracca"
    },
-   "Broccolo FF": {
+   "hummer": {
     "lega": "Electro 33",
-    "trofei": 0,
+    "trofei": 12,
     "clan": "I Subarubaracca"
    },
-   "hummer": {
+   "Broccolo FF": {
     "lega": "Electro 33",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -721,6 +721,11 @@
     "trofei": 22,
     "clan": "LJMT"
    },
+   "• Roby D •": {
+    "lega": "Legend III",
+    "trofei": 20,
+    "clan": "LJMT"
+   },
    "Andrea": {
     "lega": "Legend III",
     "trofei": 14,
@@ -737,11 +742,6 @@
     "clan": "LJMT"
    },
    "PigsKing32": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "LJMT"
-   },
-   "• Roby D •": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "LJMT"
@@ -773,7 +773,7 @@
    },
    "Hope": {
     "lega": "Electro 33",
-    "trofei": 54,
+    "trofei": 94,
     "clan": "LJMT"
    },
    "Gladiatore": {
@@ -803,7 +803,7 @@
    },
    "michele10": {
     "lega": "Dragon 29",
-    "trofei": 0,
+    "trofei": 30,
     "clan": "LJMT"
    },
    "Temistocle25": {
@@ -893,7 +893,7 @@
    },
    "THE KRAKEN3": {
     "lega": "Dragon 30",
-    "trofei": 0,
+    "trofei": 25,
     "clan": "I Subarubaracca"
    },
    "Bruno": {
