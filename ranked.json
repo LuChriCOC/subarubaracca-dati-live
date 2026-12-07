@@ -666,6 +666,16 @@
     "trofei": 600,
     "clan": "I Subarubaracca"
    },
+   "MaChri": {
+    "lega": "Legend III",
+    "trofei": 469,
+    "clan": "I Subarubaracca"
+   },
+   "Luma": {
+    "lega": "Legend III",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
    "Cinghiale_32": {
     "lega": "Legend III",
     "trofei": 0,
@@ -688,7 +698,7 @@
    },
    "GG": {
     "lega": "Electro 33",
-    "trofei": 644,
+    "trofei": 684,
     "clan": "I Subarubaracca"
    },
    "hummer": {
@@ -713,6 +723,11 @@
    },
    "Alby_38": {
     "lega": "Dragon 28",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "Luma-2": {
+    "lega": "Witch 17",
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
@@ -756,17 +771,7 @@
     "trofei": 751,
     "clan": "LJMT"
    },
-   "MaChri": {
-    "lega": "Legend III",
-    "trofei": 469,
-    "clan": "LJMT"
-   },
    "PigsKing32": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "LJMT"
-   },
-   "Luma": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "LJMT"
@@ -794,11 +799,6 @@
    "Andrif94 II": {
     "lega": "Electro 33",
     "trofei": 0,
-    "clan": "LJMT"
-   },
-   "Hope": {
-    "lega": "Electro 32",
-    "trofei": 894,
     "clan": "LJMT"
    },
    "Pierone11": {
@@ -845,6 +845,11 @@
     "lega": "Dragon 28",
     "trofei": 545,
     "clan": "LJMT"
+   },
+   "Hope": {
+    "lega": "Electro 32",
+    "trofei": 894,
+    "clan": "I Subarubaracca"
    },
    "Davide": {
     "lega": "Electro 32",
@@ -933,11 +938,6 @@
    },
    "Banned_Paul": {
     "lega": "Unranked",
-    "trofei": 0,
-    "clan": "LJMT"
-   },
-   "Luma-2": {
-    "lega": "Witch 17",
     "trofei": 0,
     "clan": "LJMT"
    }
