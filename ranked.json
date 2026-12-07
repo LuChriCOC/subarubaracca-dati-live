@@ -606,11 +606,6 @@
     "trofei": 122,
     "clan": "I Subarubaracca"
    },
-   "Mast3rPlay": {
-    "lega": "Legend II",
-    "trofei": 19,
-    "clan": "I Subarubaracca"
-   },
    "Don Arox": {
     "lega": "Legend II",
     "trofei": 16,
@@ -628,7 +623,7 @@
    },
    "mementomori": {
     "lega": "Legend III",
-    "trofei": 288,
+    "trofei": 380,
     "clan": "I Subarubaracca"
    },
    "LoRyXD16": {
@@ -678,7 +673,7 @@
    },
    "DarkHawk": {
     "lega": "Electro 33",
-    "trofei": 177,
+    "trofei": 217,
     "clan": "I Subarubaracca"
    },
    "hummer": {
@@ -825,6 +820,11 @@
     "lega": "Unranked",
     "trofei": 0,
     "clan": "LJMT"
+   },
+   "Mast3rPlay": {
+    "lega": "Legend II",
+    "trofei": 19,
+    "clan": "I Subarubaracca"
    },
    "Andrea ? ? ? ?": {
     "lega": "Legend III",
