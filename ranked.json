@@ -638,7 +638,7 @@
    },
    "poa": {
     "lega": "Legend III",
-    "trofei": 13,
+    "trofei": 36,
     "clan": "I Subarubaracca"
    },
    "MaChri": {
@@ -673,7 +673,7 @@
    },
    "DarkHawk": {
     "lega": "Electro 33",
-    "trofei": 217,
+    "trofei": 377,
     "clan": "I Subarubaracca"
    },
    "hummer": {
@@ -696,11 +696,6 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "Luma-2": {
-    "lega": "Witch 17",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "Luma-3": {
     "lega": "Unranked",
     "trofei": 0,
@@ -716,6 +711,11 @@
     "trofei": 22,
     "clan": "LJMT"
    },
+   "Petos": {
+    "lega": "Legend III",
+    "trofei": 51,
+    "clan": "LJMT"
+   },
    "• Roby D •": {
     "lega": "Legend III",
     "trofei": 20,
@@ -724,11 +724,6 @@
    "Andrea": {
     "lega": "Legend III",
     "trofei": 14,
-    "clan": "LJMT"
-   },
-   "Petos": {
-    "lega": "Legend III",
-    "trofei": 11,
     "clan": "LJMT"
    },
    "Mal75": {
@@ -868,7 +863,7 @@
    },
    "Beast": {
     "lega": "Legend III",
-    "trofei": 50,
+    "trofei": 77,
     "clan": "LJMT"
    },
    "GG": {
@@ -940,6 +935,11 @@
     "lega": "Unranked",
     "trofei": 0,
     "clan": "LJMT"
+   },
+   "Luma-2": {
+    "lega": "Witch 17",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
    },
    "*,...,*": {
     "lega": "Legend III",
