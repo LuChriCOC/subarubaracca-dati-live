@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-07T06:37:25Z",
+ "aggiornato": "2026-12-07T07:07:21Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -8,18 +8,18 @@
   {
    "inizio": "20261204T070000.000Z",
    "fine": "20261207T070000.000Z",
-   "stato": "ongoing",
+   "stato": "ended",
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 1176671,
+     "oro": 1178713,
      "raid": 14,
      "completati": 11,
-     "attacchi": 281,
-     "distretti": 106,
+     "attacchi": 282,
+     "distretti": 107,
      "player": 47,
-     "med_att": 0,
-     "med_dif": 0
+     "med_att": 205,
+     "med_dif": 203
     },
     {
      "nome": "LJMT",
@@ -63,6 +63,16 @@
      "att": 6,
      "lim": 6,
      "oro": 30011
+    },
+    {
+     "nome": "hummer",
+     "tag": "#LQY0C88VJ",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 29975
     },
     {
      "nome": "Lam75",
@@ -133,16 +143,6 @@
      "att": 6,
      "lim": 6,
      "oro": 27987
-    },
-    {
-     "nome": "hummer",
-     "tag": "#LQY0C88VJ",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 5,
-     "lim": 6,
-     "oro": 27933
     },
     {
      "nome": "poa",
@@ -3646,7 +3646,7 @@
  "capitale": {
   "2Q9208QQV": {
    "nome": "I Subarubaracca",
-   "punti": 5158,
+   "punti": 5066,
    "lega": "Legend League",
    "storico": {
     "20261026": 5170,
@@ -3659,7 +3659,7 @@
   },
   "2R2L22YU2": {
    "nome": "LJMT",
-   "punti": 358,
+   "punti": 286,
    "lega": "Bronze League III",
    "storico": {
     "20261026": 367,
