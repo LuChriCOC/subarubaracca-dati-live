@@ -628,7 +628,7 @@
    },
    "mementomori": {
     "lega": "Legend III",
-    "trofei": 197,
+    "trofei": 208,
     "clan": "I Subarubaracca"
    },
    "LoRyXD16": {
@@ -803,7 +803,7 @@
    },
    "michele10": {
     "lega": "Dragon 29",
-    "trofei": 49,
+    "trofei": 122,
     "clan": "LJMT"
    },
    "Temistocle25": {
@@ -940,6 +940,11 @@
     "lega": "Unranked",
     "trofei": 0,
     "clan": "LJMT"
+   },
+   "*,...,*": {
+    "lega": "Legend III",
+    "trofei": 55,
+    "clan": "I Subarubaracca"
    }
   }
  }
