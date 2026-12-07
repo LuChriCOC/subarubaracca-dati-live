@@ -628,7 +628,7 @@
    },
    "mementomori": {
     "lega": "Legend III",
-    "trofei": 380,
+    "trofei": 400,
     "clan": "I Subarubaracca"
    },
    "LoRyXD16": {
@@ -687,11 +687,6 @@
     "clan": "I Subarubaracca"
    },
    "Broccolo FF": {
-    "lega": "Electro 33",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "⚔️Trouble⚔️": {
     "lega": "Electro 33",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -833,7 +828,7 @@
    },
    "SAM": {
     "lega": "Legend III",
-    "trofei": 14,
+    "trofei": 84,
     "clan": "LJMT"
    },
    "SIMO03": {
@@ -858,6 +853,11 @@
    },
    "TEAM Σ SIGMA": {
     "lega": "Unranked",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "⚔️Trouble⚔️": {
+    "lega": "Electro 33",
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
