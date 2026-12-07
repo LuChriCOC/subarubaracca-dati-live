@@ -641,11 +641,6 @@
     "trofei": 94,
     "clan": "I Subarubaracca"
    },
-   "Sandrone": {
-    "lega": "Legend III",
-    "trofei": 72,
-    "clan": "I Subarubaracca"
-   },
    "AtTiTuDePrObLeM": {
     "lega": "Legend III",
     "trofei": 15,
@@ -830,6 +825,11 @@
     "lega": "Legend III",
     "trofei": 14,
     "clan": "LJMT"
+   },
+   "Sandrone": {
+    "lega": "Legend III",
+    "trofei": 72,
+    "clan": "I Subarubaracca"
    },
    "SIMO03": {
     "lega": "Dragon 29",
