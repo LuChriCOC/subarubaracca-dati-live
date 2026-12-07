@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-07T06:07:22Z",
+ "aggiornato": "2026-12-07T06:37:25Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,11 +12,11 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 1158657,
+     "oro": 1176671,
      "raid": 14,
      "completati": 11,
-     "attacchi": 278,
-     "distretti": 104,
+     "attacchi": 281,
+     "distretti": 106,
      "player": 47,
      "med_att": 0,
      "med_dif": 0
@@ -133,6 +133,16 @@
      "att": 6,
      "lim": 6,
      "oro": 27987
+    },
+    {
+     "nome": "hummer",
+     "tag": "#LQY0C88VJ",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 5,
+     "lim": 6,
+     "oro": 27933
     },
     {
      "nome": "poa",
@@ -493,16 +503,6 @@
      "att": 6,
      "lim": 6,
      "oro": 17946
-    },
-    {
-     "nome": "hummer",
-     "tag": "#LQY0C88VJ",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 2,
-     "lim": 6,
-     "oro": 9919
     }
    ],
    "assenti": [

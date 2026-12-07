@@ -696,11 +696,6 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "DarkHawk": {
-    "lega": "Electro 33",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "il Greco": {
     "lega": "Electro 32",
     "trofei": 0,
@@ -835,6 +830,11 @@
     "lega": "Unranked",
     "trofei": 0,
     "clan": "LJMT"
+   },
+   "DarkHawk": {
+    "lega": "Electro 33",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
    },
    "SAM": {
     "lega": "Legend III",
