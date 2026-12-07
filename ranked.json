@@ -608,7 +608,7 @@
    },
    "PIER": {
     "lega": "Legend II",
-    "trofei": 0,
+    "trofei": 10,
     "clan": "I Subarubaracca"
    },
    "Mast3rPlay": {
@@ -626,6 +626,11 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "mementomori": {
+    "lega": "Legend III",
+    "trofei": 124,
+    "clan": "I Subarubaracca"
+   },
    "LoRyXD16": {
     "lega": "Legend III",
     "trofei": 40,
@@ -633,12 +638,7 @@
    },
    "Sandrone": {
     "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "mementomori": {
-    "lega": "Legend III",
-    "trofei": 0,
+    "trofei": 15,
     "clan": "I Subarubaracca"
    },
    "poa": {
@@ -676,17 +676,17 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "DarkHawk": {
+    "lega": "Electro 33",
+    "trofei": 17,
+    "clan": "I Subarubaracca"
+   },
    "Broccolo FF": {
     "lega": "Electro 33",
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
    "hummer": {
-    "lega": "Electro 33",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "DarkHawk": {
     "lega": "Electro 33",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -727,11 +727,6 @@
     "clan": "LJMT"
    },
    "Petos": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "LJMT"
-   },
-   "Andrea ? ? ? ?": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "LJMT"
@@ -778,7 +773,7 @@
    },
    "Hope": {
     "lega": "Electro 33",
-    "trofei": 14,
+    "trofei": 54,
     "clan": "LJMT"
    },
    "Gladiatore": {
@@ -831,6 +826,11 @@
     "trofei": 0,
     "clan": "LJMT"
    },
+   "Andrea ? ? ? ?": {
+    "lega": "Legend III",
+    "trofei": 0,
+    "clan": "LJMT"
+   },
    "SAM": {
     "lega": "Legend III",
     "trofei": 0,
@@ -868,7 +868,7 @@
    },
    "Beast": {
     "lega": "Legend III",
-    "trofei": 0,
+    "trofei": 39,
     "clan": "LJMT"
    },
    "GG": {
