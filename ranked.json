@@ -721,6 +721,11 @@
     "trofei": 0,
     "clan": "LJMT"
    },
+   "Andrea": {
+    "lega": "Legend III",
+    "trofei": 14,
+    "clan": "LJMT"
+   },
    "Petos": {
     "lega": "Legend III",
     "trofei": 0,
@@ -737,11 +742,6 @@
     "clan": "LJMT"
    },
    "PigsKing32": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "LJMT"
-   },
-   "Andrea": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "LJMT"
@@ -776,12 +776,12 @@
     "trofei": 0,
     "clan": "LJMT"
    },
-   "Gladiatore": {
+   "Hope": {
     "lega": "Electro 33",
-    "trofei": 0,
+    "trofei": 14,
     "clan": "LJMT"
    },
-   "Hope": {
+   "Gladiatore": {
     "lega": "Electro 33",
     "trofei": 0,
     "clan": "LJMT"
