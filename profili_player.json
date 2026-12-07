@@ -6,11 +6,11 @@
    "th": 19,
    "ruolo": "coLeader",
    "pref_war": "in",
-   "stelle_war": 2524,
-   "att_vinti": 17,
+   "stelle_war": 2530,
+   "att_vinti": 30,
    "dif_vinte": 1,
-   "donate": 155,
-   "ricevute": 0,
+   "donate": 372,
+   "ricevute": 59,
    "capitale_dato": 1684856,
    "lega": "Legend League II",
    "eroi": [
@@ -48,17 +48,17 @@
    "perc": {
     "eroi": 95.1,
     "abilita": 98.1,
-    "pet": 84.0,
+    "pet": 84.7,
     "truppe": 59.8
    },
    "giochi_tot": 104470,
-   "cwl_stelle_tot": 409,
-   "donate_tot": 122290,
+   "cwl_stelle_tot": 412,
+   "donate_tot": 123226,
    "capitale_bottino_tot": 1362280,
    "capitale_dato_tot": 1684856,
-   "attacchi_vinti_tot": 29315,
+   "attacchi_vinti_tot": 29330,
    "difese_vinte_tot": 2737,
-   "letto": "2026-12-06T00:07:35Z"
+   "letto": "2026-12-07T00:07:30Z"
   },
   "#2C2UJQCC": {
    "nome": "PigsKing32",
@@ -66,11 +66,11 @@
    "th": 19,
    "ruolo": "coLeader",
    "pref_war": "in",
-   "stelle_war": 2331,
+   "stelle_war": 2334,
    "att_vinti": 0,
    "dif_vinte": 0,
    "donate": 219,
-   "ricevute": 0,
+   "ricevute": 92,
    "capitale_dato": 3007444,
    "lega": "Legend League III",
    "eroi": [
@@ -112,13 +112,13 @@
     "truppe": 55.1
    },
    "giochi_tot": 136640,
-   "cwl_stelle_tot": 630,
+   "cwl_stelle_tot": 633,
    "donate_tot": 64472,
    "capitale_bottino_tot": 2691985,
    "capitale_dato_tot": 3007444,
-   "attacchi_vinti_tot": 3566,
+   "attacchi_vinti_tot": 3567,
    "difese_vinte_tot": 660,
-   "letto": "2026-12-06T00:07:35Z"
+   "letto": "2026-12-07T00:07:30Z"
   },
   "#2JRC9Y9LP": {
    "nome": "zelda",
@@ -126,10 +126,10 @@
    "th": 19,
    "ruolo": "member",
    "pref_war": "in",
-   "stelle_war": 5158,
+   "stelle_war": 5161,
    "att_vinti": 0,
    "dif_vinte": 3,
-   "donate": 309,
+   "donate": 774,
    "ricevute": 0,
    "capitale_dato": 8665102,
    "lega": "Legend League III",
@@ -172,13 +172,13 @@
     "truppe": 66.3
    },
    "giochi_tot": 511435,
-   "cwl_stelle_tot": 1463,
-   "donate_tot": 849565,
+   "cwl_stelle_tot": 1466,
+   "donate_tot": 849835,
    "capitale_bottino_tot": 5909285,
    "capitale_dato_tot": 8665102,
-   "attacchi_vinti_tot": 28950,
+   "attacchi_vinti_tot": 28959,
    "difese_vinte_tot": 2091,
-   "letto": "2026-12-06T00:07:35Z"
+   "letto": "2026-12-07T00:07:30Z"
   },
   "#2PGQGV0YY": {
    "nome": "___Samu___",
@@ -239,7 +239,7 @@
    "capitale_dato_tot": 869964,
    "attacchi_vinti_tot": 4005,
    "difese_vinte_tot": 887,
-   "letto": "2026-12-06T00:07:35Z"
+   "letto": "2026-12-07T00:07:30Z"
   },
   "#2PY2YVYG9": {
    "nome": "Claude Monet",
@@ -250,7 +250,7 @@
    "stelle_war": 4402,
    "att_vinti": 0,
    "dif_vinte": 0,
-   "donate": 157,
+   "donate": 221,
    "ricevute": 133,
    "capitale_dato": 4366475,
    "lega": "Electro League 33",
@@ -294,12 +294,12 @@
    },
    "giochi_tot": 341855,
    "cwl_stelle_tot": 1417,
-   "donate_tot": 1756923,
+   "donate_tot": 1756983,
    "capitale_bottino_tot": 4061270,
    "capitale_dato_tot": 4366475,
    "attacchi_vinti_tot": 22683,
    "difese_vinte_tot": 5694,
-   "letto": "2026-12-06T00:07:35Z"
+   "letto": "2026-12-07T00:07:30Z"
   },
   "#2QQ90QU2C": {
    "nome": "Don Arox",
@@ -307,11 +307,11 @@
    "th": 19,
    "ruolo": "admin",
    "pref_war": "in",
-   "stelle_war": 2137,
+   "stelle_war": 2143,
    "att_vinti": 0,
    "dif_vinte": 0,
-   "donate": 737,
-   "ricevute": 1183,
+   "donate": 956,
+   "ricevute": 1439,
    "capitale_dato": 2914843,
    "lega": "Legend League II",
    "eroi": [
@@ -349,28 +349,28 @@
    "perc": {
     "eroi": 95.9,
     "abilita": 100.0,
-    "pet": 98.0,
+    "pet": 98.7,
     "truppe": 66.0
    },
    "giochi_tot": 164075,
-   "cwl_stelle_tot": 989,
-   "donate_tot": 217663,
-   "capitale_bottino_tot": 3036970,
+   "cwl_stelle_tot": 995,
+   "donate_tot": 217843,
+   "capitale_bottino_tot": 3056095,
    "capitale_dato_tot": 2914843,
-   "attacchi_vinti_tot": 9535,
+   "attacchi_vinti_tot": 9542,
    "difese_vinte_tot": 2247,
-   "letto": "2026-12-06T00:07:35Z"
+   "letto": "2026-12-07T00:07:30Z"
   },
   "#2VJ0LG80": {
    "nome": "Andrea ? ? ? ?",
-   "xp": 311,
+   "xp": 312,
    "th": 19,
    "ruolo": "member",
    "pref_war": "in",
-   "stelle_war": 5927,
+   "stelle_war": 5934,
    "att_vinti": 23,
    "dif_vinte": 2,
-   "donate": 0,
+   "donate": 124,
    "ricevute": 0,
    "capitale_dato": 7839733,
    "lega": "Legend League III",
@@ -413,13 +413,13 @@
     "truppe": 66.2
    },
    "giochi_tot": 530645,
-   "cwl_stelle_tot": 1612,
-   "donate_tot": 1390639,
+   "cwl_stelle_tot": 1614,
+   "donate_tot": 1390744,
    "capitale_bottino_tot": 5695140,
    "capitale_dato_tot": 7839733,
-   "attacchi_vinti_tot": 39016,
+   "attacchi_vinti_tot": 39022,
    "difese_vinte_tot": 2371,
-   "letto": "2026-12-06T00:07:35Z"
+   "letto": "2026-12-07T00:07:30Z"
   },
   "#2YUJGVCVV": {
    "nome": "DarkHawk",
@@ -427,11 +427,11 @@
    "th": 19,
    "ruolo": "admin",
    "pref_war": "in",
-   "stelle_war": 3261,
+   "stelle_war": 3263,
    "att_vinti": 0,
    "dif_vinte": 0,
-   "donate": 64,
-   "ricevute": 128,
+   "donate": 79,
+   "ricevute": 64,
    "capitale_dato": 7454154,
    "lega": "Legend League III",
    "eroi": [
@@ -462,24 +462,24 @@
     },
     {
      "n": "Dragon Duke",
-     "l": 29,
+     "l": 30,
      "max": 30
     }
    ],
    "perc": {
-    "eroi": 95.9,
+    "eroi": 96.1,
     "abilita": 100.0,
     "pet": 100.0,
-    "truppe": 68.1
+    "truppe": 67.6
    },
    "giochi_tot": 331380,
-   "cwl_stelle_tot": 881,
-   "donate_tot": 208348,
+   "cwl_stelle_tot": 883,
+   "donate_tot": 208448,
    "capitale_bottino_tot": 4049495,
    "capitale_dato_tot": 7454154,
-   "attacchi_vinti_tot": 16980,
+   "attacchi_vinti_tot": 16986,
    "difese_vinte_tot": 2563,
-   "letto": "2026-12-06T00:07:35Z"
+   "letto": "2026-12-07T00:07:30Z"
   },
   "#82808RUU": {
    "nome": "michele10",
@@ -491,8 +491,8 @@
    "stelle_war": 451,
    "att_vinti": 0,
    "dif_vinte": 0,
-   "donate": 68,
-   "ricevute": 88,
+   "donate": 74,
+   "ricevute": 206,
    "capitale_dato": 2089652,
    "lega": "Dragon League 28",
    "eroi": [
@@ -535,72 +535,12 @@
    },
    "giochi_tot": 69250,
    "cwl_stelle_tot": 213,
-   "donate_tot": 41279,
+   "donate_tot": 41284,
    "capitale_bottino_tot": 1524905,
    "capitale_dato_tot": 2089652,
-   "attacchi_vinti_tot": 5338,
-   "difese_vinte_tot": 2243,
-   "letto": "2026-12-06T00:07:35Z"
-  },
-  "#8990900CG": {
-   "nome": "-Amnesia-",
-   "xp": 283,
-   "th": 19,
-   "ruolo": "member",
-   "pref_war": "in",
-   "stelle_war": 3050,
-   "att_vinti": 18,
-   "dif_vinte": 1,
-   "donate": 0,
-   "ricevute": 0,
-   "capitale_dato": 5446829,
-   "lega": "Electro League 33",
-   "eroi": [
-    {
-     "n": "Barbarian King",
-     "l": 110,
-     "max": 115
-    },
-    {
-     "n": "Archer Queen",
-     "l": 110,
-     "max": 115
-    },
-    {
-     "n": "Grand Warden",
-     "l": 86,
-     "max": 90
-    },
-    {
-     "n": "Royal Champion",
-     "l": 55,
-     "max": 60
-    },
-    {
-     "n": "Minion Prince",
-     "l": 95,
-     "max": 100
-    },
-    {
-     "n": "Dragon Duke",
-     "l": 25,
-     "max": 30
-    }
-   ],
-   "perc": {
-    "eroi": 94.3,
-    "abilita": 99.0,
-    "pet": 97.3,
-    "truppe": 64.8
-   },
-   "giochi_tot": 299650,
-   "cwl_stelle_tot": 1003,
-   "donate_tot": 1138426,
-   "capitale_bottino_tot": 3964480,
-   "capitale_dato_tot": 5446829,
-   "attacchi_vinti_tot": 18480,
-   "difese_vinte_tot": 5035,
-   "letto": "2026-12-06T00:07:35Z"
+   "attacchi_vinti_tot": 5348,
+   "difese_vinte_tot": 2245,
+   "letto": "2026-12-07T00:07:30Z"
   },
   "#89QVG80GU": {
    "nome": "TEAM Γ GAMMA",
@@ -608,11 +548,11 @@
    "th": 19,
    "ruolo": "member",
    "pref_war": "in",
-   "stelle_war": 1869,
+   "stelle_war": 1872,
    "att_vinti": 0,
    "dif_vinte": 0,
    "donate": 2,
-   "ricevute": 85,
+   "ricevute": 90,
    "capitale_dato": 1760908,
    "lega": "Dragon League 29",
    "eroi": [
@@ -651,16 +591,16 @@
     "eroi": 81.8,
     "abilita": 94.6,
     "pet": 30.0,
-    "truppe": 48.8
+    "truppe": 47.6
    },
    "giochi_tot": 115560,
-   "cwl_stelle_tot": 815,
+   "cwl_stelle_tot": 818,
    "donate_tot": 86430,
    "capitale_bottino_tot": 1636660,
    "capitale_dato_tot": 1760908,
    "attacchi_vinti_tot": 6649,
    "difese_vinte_tot": 1671,
-   "letto": "2026-12-06T00:07:35Z"
+   "letto": "2026-12-07T00:07:30Z"
   },
   "#8CVG2UJC": {
    "nome": "Temistocle25",
@@ -671,8 +611,8 @@
    "stelle_war": 597,
    "att_vinti": 0,
    "dif_vinte": 0,
-   "donate": 40,
-   "ricevute": 0,
+   "donate": 86,
+   "ricevute": 206,
    "capitale_dato": 610754,
    "lega": "Titan League 26",
    "eroi": [
@@ -715,12 +655,12 @@
    },
    "giochi_tot": 30015,
    "cwl_stelle_tot": 11,
-   "donate_tot": 69374,
+   "donate_tot": 69419,
    "capitale_bottino_tot": 462760,
    "capitale_dato_tot": 610754,
-   "attacchi_vinti_tot": 5638,
-   "difese_vinte_tot": 1532,
-   "letto": "2026-12-06T00:07:35Z"
+   "attacchi_vinti_tot": 5643,
+   "difese_vinte_tot": 1534,
+   "letto": "2026-12-07T00:07:30Z"
   },
   "#8GV2CCU2V": {
    "nome": "LoRyXD16",
@@ -728,11 +668,11 @@
    "th": 19,
    "ruolo": "admin",
    "pref_war": "in",
-   "stelle_war": 1860,
+   "stelle_war": 1863,
    "att_vinti": 24,
-   "dif_vinte": 2,
-   "donate": 528,
-   "ricevute": 1111,
+   "dif_vinte": 3,
+   "donate": 530,
+   "ricevute": 1295,
    "capitale_dato": 4053859,
    "lega": "Legend League III",
    "eroi": [
@@ -771,16 +711,16 @@
     "eroi": 94.3,
     "abilita": 99.6,
     "pet": 97.3,
-    "truppe": 67.5
+    "truppe": 66.5
    },
    "giochi_tot": 221205,
-   "cwl_stelle_tot": 983,
+   "cwl_stelle_tot": 986,
    "donate_tot": 113496,
    "capitale_bottino_tot": 4200325,
    "capitale_dato_tot": 4053859,
    "attacchi_vinti_tot": 9390,
-   "difese_vinte_tot": 1583,
-   "letto": "2026-12-06T00:07:35Z"
+   "difese_vinte_tot": 1584,
+   "letto": "2026-12-07T00:07:30Z"
   },
   "#8U2VYJ80": {
    "nome": "Cinghiale32",
@@ -788,10 +728,10 @@
    "th": 19,
    "ruolo": "leader",
    "pref_war": "in",
-   "stelle_war": 3184,
+   "stelle_war": 3187,
    "att_vinti": 0,
    "dif_vinte": 0,
-   "donate": 836,
+   "donate": 925,
    "ricevute": 1730,
    "capitale_dato": 3814936,
    "lega": "Legend League III",
@@ -834,13 +774,13 @@
     "truppe": 68.0
    },
    "giochi_tot": 204895,
-   "cwl_stelle_tot": 854,
-   "donate_tot": 362778,
+   "cwl_stelle_tot": 857,
+   "donate_tot": 362833,
    "capitale_bottino_tot": 3107695,
    "capitale_dato_tot": 3814936,
    "attacchi_vinti_tot": 10168,
    "difese_vinte_tot": 1483,
-   "letto": "2026-12-06T00:07:35Z"
+   "letto": "2026-12-07T00:07:30Z"
   },
   "#9JV82UV8": {
    "nome": "THE KRAKEN",
@@ -848,17 +788,17 @@
    "th": 19,
    "ruolo": "coLeader",
    "pref_war": "in",
-   "stelle_war": 3929,
+   "stelle_war": 3932,
    "att_vinti": 0,
    "dif_vinte": 0,
-   "donate": 173,
-   "ricevute": 186,
-   "capitale_dato": 6361256,
+   "donate": 646,
+   "ricevute": 880,
+   "capitale_dato": 6396222,
    "lega": "Legend League III",
    "eroi": [
     {
      "n": "Barbarian King",
-     "l": 110,
+     "l": 111,
      "max": 115
     },
     {
@@ -888,19 +828,19 @@
     }
    ],
    "perc": {
-    "eroi": 95.9,
+    "eroi": 96.1,
     "abilita": 100.0,
     "pet": 100.0,
-    "truppe": 66.3
+    "truppe": 66.7
    },
    "giochi_tot": 271355,
-   "cwl_stelle_tot": 1391,
-   "donate_tot": 483320,
-   "capitale_bottino_tot": 3576037,
-   "capitale_dato_tot": 6361256,
-   "attacchi_vinti_tot": 14969,
+   "cwl_stelle_tot": 1394,
+   "donate_tot": 483715,
+   "capitale_bottino_tot": 3599472,
+   "capitale_dato_tot": 6396222,
+   "attacchi_vinti_tot": 14985,
    "difese_vinte_tot": 3803,
-   "letto": "2026-12-06T00:07:35Z"
+   "letto": "2026-12-07T00:07:30Z"
   },
   "#9QJJJ0URU": {
    "nome": "poa",
@@ -911,7 +851,7 @@
    "stelle_war": 4416,
    "att_vinti": 0,
    "dif_vinte": 0,
-   "donate": 799,
+   "donate": 922,
    "ricevute": 55,
    "capitale_dato": 7568595,
    "lega": "Electro League 33",
@@ -955,12 +895,12 @@
    },
    "giochi_tot": 436970,
    "cwl_stelle_tot": 1410,
-   "donate_tot": 721958,
+   "donate_tot": 722073,
    "capitale_bottino_tot": 5315170,
    "capitale_dato_tot": 7568595,
-   "attacchi_vinti_tot": 18081,
+   "attacchi_vinti_tot": 18083,
    "difese_vinte_tot": 790,
-   "letto": "2026-12-06T00:07:35Z"
+   "letto": "2026-12-07T00:07:30Z"
   },
   "#9VVV0VP": {
    "nome": "Petos",
@@ -968,12 +908,12 @@
    "th": 19,
    "ruolo": "member",
    "pref_war": "in",
-   "stelle_war": 4310,
+   "stelle_war": 4313,
    "att_vinti": 0,
    "dif_vinte": 0,
-   "donate": 0,
-   "ricevute": 0,
-   "capitale_dato": 7897746,
+   "donate": 115,
+   "ricevute": 469,
+   "capitale_dato": 7924589,
    "lega": "Legend League III",
    "eroi": [
     {
@@ -983,7 +923,7 @@
     },
     {
      "n": "Archer Queen",
-     "l": 112,
+     "l": 113,
      "max": 115
     },
     {
@@ -1008,19 +948,19 @@
     }
    ],
    "perc": {
-    "eroi": 96.5,
+    "eroi": 96.7,
     "abilita": 100.0,
     "pet": 98.7,
     "truppe": 68.9
    },
    "giochi_tot": 299080,
-   "cwl_stelle_tot": 1370,
-   "donate_tot": 346026,
+   "cwl_stelle_tot": 1373,
+   "donate_tot": 346081,
    "capitale_bottino_tot": 5309924,
-   "capitale_dato_tot": 7897746,
-   "attacchi_vinti_tot": 10619,
+   "capitale_dato_tot": 7924589,
+   "attacchi_vinti_tot": 10623,
    "difese_vinte_tot": 1646,
-   "letto": "2026-12-06T00:07:35Z"
+   "letto": "2026-12-07T00:07:30Z"
   },
   "#9YU8Q92GL": {
    "nome": "il Greco",
@@ -1080,7 +1020,7 @@
    "capitale_dato_tot": 3050014,
    "attacchi_vinti_tot": 9834,
    "difese_vinte_tot": 1607,
-   "letto": "2026-12-06T00:07:35Z"
+   "letto": "2026-12-07T00:07:30Z"
   },
   "#CCUVGGV9": {
    "nome": "AtTiTuDePrObLeM",
@@ -1088,11 +1028,11 @@
    "th": 19,
    "ruolo": "admin",
    "pref_war": "in",
-   "stelle_war": 3991,
+   "stelle_war": 3994,
    "att_vinti": 0,
    "dif_vinte": 0,
-   "donate": 901,
-   "ricevute": 192,
+   "donate": 1128,
+   "ricevute": 988,
    "capitale_dato": 2204217,
    "lega": "Legend League III",
    "eroi": [
@@ -1129,18 +1069,18 @@
    ],
    "perc": {
     "eroi": 94.1,
-    "abilita": 94.8,
+    "abilita": 98.5,
     "pet": 94.7,
     "truppe": 66.8
    },
    "giochi_tot": 353115,
-   "cwl_stelle_tot": 1426,
-   "donate_tot": 723577,
+   "cwl_stelle_tot": 1429,
+   "donate_tot": 723762,
    "capitale_bottino_tot": 3993720,
    "capitale_dato_tot": 2204217,
-   "attacchi_vinti_tot": 18633,
+   "attacchi_vinti_tot": 18648,
    "difese_vinte_tot": 2577,
-   "letto": "2026-12-06T00:07:35Z"
+   "letto": "2026-12-07T00:07:30Z"
   },
   "#G00LQVU0C": {
    "nome": "BH⚔️ClashLegend",
@@ -1201,7 +1141,7 @@
    "capitale_dato_tot": 1747328,
    "attacchi_vinti_tot": 1169,
    "difese_vinte_tot": 193,
-   "letto": "2026-12-06T00:07:35Z"
+   "letto": "2026-12-07T00:07:30Z"
   },
   "#G22G800GJ": {
    "nome": "Lam75",
@@ -1209,11 +1149,11 @@
    "th": 19,
    "ruolo": "admin",
    "pref_war": "in",
-   "stelle_war": 2089,
+   "stelle_war": 2092,
    "att_vinti": 0,
    "dif_vinte": 0,
-   "donate": 417,
-   "ricevute": 589,
+   "donate": 1155,
+   "ricevute": 941,
    "capitale_dato": 5520913,
    "lega": "Legend League III",
    "eroi": [
@@ -1255,13 +1195,13 @@
     "truppe": 58.6
    },
    "giochi_tot": 163300,
-   "cwl_stelle_tot": 625,
-   "donate_tot": 133872,
+   "cwl_stelle_tot": 628,
+   "donate_tot": 134457,
    "capitale_bottino_tot": 4643305,
    "capitale_dato_tot": 5520913,
-   "attacchi_vinti_tot": 6396,
+   "attacchi_vinti_tot": 6405,
    "difese_vinte_tot": 242,
-   "letto": "2026-12-06T00:07:35Z"
+   "letto": "2026-12-07T00:07:30Z"
   },
   "#G2VULPRUV": {
    "nome": "Andrif94 II",
@@ -1269,11 +1209,11 @@
    "th": 19,
    "ruolo": "member",
    "pref_war": "in",
-   "stelle_war": 1181,
+   "stelle_war": 1183,
    "att_vinti": 0,
    "dif_vinte": 0,
-   "donate": 175,
-   "ricevute": 94,
+   "donate": 354,
+   "ricevute": 308,
    "capitale_dato": 1961667,
    "lega": "Electro League 33",
    "eroi": [
@@ -1315,13 +1255,13 @@
     "truppe": 41.0
    },
    "giochi_tot": 71150,
-   "cwl_stelle_tot": 354,
-   "donate_tot": 84271,
+   "cwl_stelle_tot": 356,
+   "donate_tot": 84386,
    "capitale_bottino_tot": 1546890,
    "capitale_dato_tot": 1961667,
-   "attacchi_vinti_tot": 2434,
-   "difese_vinte_tot": 145,
-   "letto": "2026-12-06T00:07:35Z"
+   "attacchi_vinti_tot": 2435,
+   "difese_vinte_tot": 146,
+   "letto": "2026-12-07T00:07:30Z"
   },
   "#G8LJUR0JG": {
    "nome": "Mal75",
@@ -1329,11 +1269,11 @@
    "th": 19,
    "ruolo": "member",
    "pref_war": "in",
-   "stelle_war": 2420,
+   "stelle_war": 2423,
    "att_vinti": 0,
    "dif_vinte": 0,
-   "donate": 530,
-   "ricevute": 233,
+   "donate": 1045,
+   "ricevute": 881,
    "capitale_dato": 5798538,
    "lega": "Legend League III",
    "eroi": [
@@ -1372,16 +1312,77 @@
     "eroi": 92.5,
     "abilita": 100.0,
     "pet": 78.0,
-    "truppe": 60.3
+    "truppe": 60.5
    },
    "giochi_tot": 172850,
-   "cwl_stelle_tot": 718,
-   "donate_tot": 154327,
+   "cwl_stelle_tot": 721,
+   "donate_tot": 154762,
    "capitale_bottino_tot": 4900686,
    "capitale_dato_tot": 5798538,
-   "attacchi_vinti_tot": 6633,
+   "attacchi_vinti_tot": 6641,
    "difese_vinte_tot": 283,
-   "letto": "2026-12-06T00:07:35Z"
+   "letto": "2026-12-07T00:07:30Z"
+  },
+  "#GC9QQV9CV": {
+   "nome": "THE KRAKEN3",
+   "xp": 168,
+   "th": 17,
+   "th_arma": 1,
+   "ruolo": "coLeader",
+   "pref_war": "in",
+   "stelle_war": 712,
+   "att_vinti": 0,
+   "dif_vinte": 0,
+   "donate": 64,
+   "ricevute": 85,
+   "capitale_dato": 2049646,
+   "lega": "Dragon League 30",
+   "eroi": [
+    {
+     "n": "Barbarian King",
+     "l": 100,
+     "max": 115
+    },
+    {
+     "n": "Archer Queen",
+     "l": 100,
+     "max": 115
+    },
+    {
+     "n": "Grand Warden",
+     "l": 75,
+     "max": 90
+    },
+    {
+     "n": "Royal Champion",
+     "l": 50,
+     "max": 60
+    },
+    {
+     "n": "Minion Prince",
+     "l": 90,
+     "max": 100
+    },
+    {
+     "n": "Dragon Duke",
+     "l": 20,
+     "max": 30
+    }
+   ],
+   "perc": {
+    "eroi": 85.3,
+    "abilita": 100.0,
+    "pet": 75.3,
+    "truppe": 54.9
+   },
+   "giochi_tot": 28400,
+   "cwl_stelle_tot": 301,
+   "donate_tot": 11182,
+   "capitale_bottino_tot": 1709265,
+   "capitale_dato_tot": 2049646,
+   "attacchi_vinti_tot": 2461,
+   "difese_vinte_tot": 141,
+   "letto": "2026-12-07T00:07:30Z"
   },
   "#GL0U2Y8CR": {
    "nome": "LJMT",
@@ -1405,7 +1406,7 @@
     },
     {
      "n": "Archer Queen",
-     "l": 63,
+     "l": 64,
      "max": 115
     },
     {
@@ -1420,7 +1421,7 @@
     }
    ],
    "perc": {
-    "eroi": 33.8,
+    "eroi": 34.0,
     "abilita": 71.3,
     "truppe": 24.9
    },
@@ -1431,7 +1432,7 @@
    "capitale_dato_tot": 1833733,
    "attacchi_vinti_tot": 225,
    "difese_vinte_tot": 200,
-   "letto": "2026-12-06T00:07:35Z"
+   "letto": "2026-12-07T00:07:30Z"
   },
   "#GPCG8PRRG": {
    "nome": "Cinghiale_32",
@@ -1439,10 +1440,10 @@
    "th": 19,
    "ruolo": "coLeader",
    "pref_war": "in",
-   "stelle_war": 2227,
+   "stelle_war": 2229,
    "att_vinti": 0,
    "dif_vinte": 0,
-   "donate": 1077,
+   "donate": 1137,
    "ricevute": 628,
    "capitale_dato": 3736029,
    "lega": "Legend League III",
@@ -1482,16 +1483,16 @@
     "eroi": 94.7,
     "abilita": 100.0,
     "pet": 72.7,
-    "truppe": 62.6
+    "truppe": 62.4
    },
    "giochi_tot": 148050,
-   "cwl_stelle_tot": 705,
-   "donate_tot": 229816,
+   "cwl_stelle_tot": 707,
+   "donate_tot": 229876,
    "capitale_bottino_tot": 3067100,
    "capitale_dato_tot": 3736029,
    "attacchi_vinti_tot": 4126,
    "difese_vinte_tot": 226,
-   "letto": "2026-12-06T00:07:35Z"
+   "letto": "2026-12-07T00:07:30Z"
   },
   "#GQP8U8UC9": {
    "nome": "Luma-3",
@@ -1535,7 +1536,7 @@
    "capitale_dato_tot": 272446,
    "attacchi_vinti_tot": 179,
    "difese_vinte_tot": 21,
-   "letto": "2026-12-06T00:07:35Z"
+   "letto": "2026-12-07T00:07:30Z"
   },
   "#GRJ90UY2U": {
    "nome": "PetoKappa",
@@ -1543,7 +1544,7 @@
    "th": 19,
    "ruolo": "member",
    "pref_war": "out",
-   "stelle_war": 882,
+   "stelle_war": 885,
    "att_vinti": 0,
    "dif_vinte": 0,
    "donate": 144,
@@ -1589,13 +1590,13 @@
     "truppe": 65.6
    },
    "giochi_tot": 130350,
-   "cwl_stelle_tot": 379,
+   "cwl_stelle_tot": 382,
    "donate_tot": 70299,
    "capitale_bottino_tot": 2384120,
    "capitale_dato_tot": 3049405,
    "attacchi_vinti_tot": 5899,
    "difese_vinte_tot": 106,
-   "letto": "2026-12-06T00:07:35Z"
+   "letto": "2026-12-07T00:07:30Z"
   },
   "#GRRGQGPJ": {
    "nome": "TEAM ★ ALPHA",
@@ -1603,10 +1604,10 @@
    "th": 19,
    "ruolo": "member",
    "pref_war": "in",
-   "stelle_war": 2694,
+   "stelle_war": 2697,
    "att_vinti": 0,
    "dif_vinte": 0,
-   "donate": 85,
+   "donate": 24,
    "ricevute": 0,
    "capitale_dato": 4204178,
    "lega": "Legend League III",
@@ -1646,16 +1647,16 @@
     "eroi": 95.5,
     "abilita": 100.0,
     "pet": 95.3,
-    "truppe": 63.5
+    "truppe": 62.0
    },
    "giochi_tot": 116550,
-   "cwl_stelle_tot": 752,
-   "donate_tot": 250319,
+   "cwl_stelle_tot": 755,
+   "donate_tot": 250339,
    "capitale_bottino_tot": 3637085,
    "capitale_dato_tot": 4204178,
    "attacchi_vinti_tot": 10628,
    "difese_vinte_tot": 1700,
-   "letto": "2026-12-06T00:07:35Z"
+   "letto": "2026-12-07T00:07:30Z"
   },
   "#L82QJY9Y9": {
    "nome": "bupalo",
@@ -1663,10 +1664,10 @@
    "th": 19,
    "ruolo": "admin",
    "pref_war": "in",
-   "stelle_war": 3487,
+   "stelle_war": 3490,
    "att_vinti": 0,
    "dif_vinte": 0,
-   "donate": 1007,
+   "donate": 1069,
    "ricevute": 0,
    "capitale_dato": 6092998,
    "lega": "Legend League III",
@@ -1709,13 +1710,13 @@
     "truppe": 68.0
    },
    "giochi_tot": 424945,
-   "cwl_stelle_tot": 1381,
-   "donate_tot": 563006,
+   "cwl_stelle_tot": 1384,
+   "donate_tot": 563066,
    "capitale_bottino_tot": 4104790,
    "capitale_dato_tot": 6092998,
-   "attacchi_vinti_tot": 19774,
-   "difese_vinte_tot": 764,
-   "letto": "2026-12-06T00:07:35Z"
+   "attacchi_vinti_tot": 19779,
+   "difese_vinte_tot": 765,
+   "letto": "2026-12-07T00:07:30Z"
   },
   "#LQ2VVG8J": {
    "nome": "Pierone11",
@@ -1775,19 +1776,79 @@
    "capitale_dato_tot": 2932540,
    "attacchi_vinti_tot": 8416,
    "difese_vinte_tot": 1832,
-   "letto": "2026-12-06T00:07:35Z"
+   "letto": "2026-12-07T00:07:30Z"
+  },
+  "#LQY0C88VJ": {
+   "nome": "hummer",
+   "xp": 252,
+   "th": 19,
+   "ruolo": "admin",
+   "pref_war": "in",
+   "stelle_war": 1607,
+   "att_vinti": 13,
+   "dif_vinte": 0,
+   "donate": 155,
+   "ricevute": 0,
+   "capitale_dato": 2922441,
+   "lega": "Electro League 33",
+   "eroi": [
+    {
+     "n": "Barbarian King",
+     "l": 108,
+     "max": 115
+    },
+    {
+     "n": "Archer Queen",
+     "l": 110,
+     "max": 115
+    },
+    {
+     "n": "Grand Warden",
+     "l": 85,
+     "max": 90
+    },
+    {
+     "n": "Royal Champion",
+     "l": 55,
+     "max": 60
+    },
+    {
+     "n": "Minion Prince",
+     "l": 95,
+     "max": 100
+    },
+    {
+     "n": "Dragon Duke",
+     "l": 25,
+     "max": 30
+    }
+   ],
+   "perc": {
+    "eroi": 93.7,
+    "abilita": 97.3,
+    "pet": 94.0,
+    "truppe": 58.0
+   },
+   "giochi_tot": 55925,
+   "cwl_stelle_tot": 835,
+   "donate_tot": 175463,
+   "capitale_bottino_tot": 4026885,
+   "capitale_dato_tot": 2922441,
+   "attacchi_vinti_tot": 7677,
+   "difese_vinte_tot": 612,
+   "letto": "2026-12-07T00:07:30Z"
   },
   "#LRC22VRP": {
    "nome": "Broccolo FF",
    "xp": 265,
    "th": 19,
-   "ruolo": "admin",
+   "ruolo": "member",
    "pref_war": "in",
    "stelle_war": 3496,
    "att_vinti": 0,
    "dif_vinte": 0,
-   "donate": 188,
-   "ricevute": 252,
+   "donate": 59,
+   "ricevute": 0,
    "capitale_dato": 3021518,
    "lega": "Electro League 33",
    "eroi": [
@@ -1813,7 +1874,7 @@
     },
     {
      "n": "Minion Prince",
-     "l": 96,
+     "l": 97,
      "max": 100
     },
     {
@@ -1823,19 +1884,19 @@
     }
    ],
    "perc": {
-    "eroi": 94.3,
+    "eroi": 94.5,
     "abilita": 100.0,
     "pet": 98.0,
-    "truppe": 65.5
+    "truppe": 67.6
    },
    "giochi_tot": 194430,
    "cwl_stelle_tot": 957,
-   "donate_tot": 396276,
+   "donate_tot": 396631,
    "capitale_bottino_tot": 3600017,
    "capitale_dato_tot": 3021518,
-   "attacchi_vinti_tot": 9939,
+   "attacchi_vinti_tot": 9951,
    "difese_vinte_tot": 2121,
-   "letto": "2026-12-06T00:07:35Z"
+   "letto": "2026-12-07T00:07:30Z"
   },
   "#LUPU8GJ9L": {
    "nome": "bupalo2",
@@ -1843,10 +1904,10 @@
    "th": 19,
    "ruolo": "member",
    "pref_war": "in",
-   "stelle_war": 2968,
+   "stelle_war": 2969,
    "att_vinti": 0,
    "dif_vinte": 0,
-   "donate": 220,
+   "donate": 494,
    "ricevute": 0,
    "capitale_dato": 5369283,
    "lega": "Legend League III",
@@ -1885,17 +1946,17 @@
    "perc": {
     "eroi": 95.7,
     "abilita": 100.0,
-    "pet": 96.7,
-    "truppe": 67.8
+    "pet": 97.3,
+    "truppe": 66.7
    },
    "giochi_tot": 371825,
-   "cwl_stelle_tot": 1113,
-   "donate_tot": 431839,
+   "cwl_stelle_tot": 1114,
+   "donate_tot": 432014,
    "capitale_bottino_tot": 4264215,
    "capitale_dato_tot": 5369283,
-   "attacchi_vinti_tot": 14674,
+   "attacchi_vinti_tot": 14678,
    "difese_vinte_tot": 759,
-   "letto": "2026-12-06T00:07:35Z"
+   "letto": "2026-12-07T00:07:30Z"
   },
   "#PGV0VJ9C9": {
    "nome": "Alby_38",
@@ -1908,7 +1969,7 @@
    "dif_vinte": 0,
    "donate": 0,
    "ricevute": 0,
-   "capitale_dato": 4715111,
+   "capitale_dato": 4738646,
    "lega": "Dragon League 28",
    "eroi": [
     {
@@ -1951,11 +2012,11 @@
    "giochi_tot": 197580,
    "cwl_stelle_tot": 804,
    "donate_tot": 119194,
-   "capitale_bottino_tot": 3883215,
-   "capitale_dato_tot": 4715111,
+   "capitale_bottino_tot": 3904195,
+   "capitale_dato_tot": 4738646,
    "attacchi_vinti_tot": 6811,
    "difese_vinte_tot": 906,
-   "letto": "2026-12-06T00:07:35Z"
+   "letto": "2026-12-07T00:07:30Z"
   },
   "#Q9JPRL9GQ": {
    "nome": "Luma",
@@ -2006,7 +2067,7 @@
     "eroi": 95.9,
     "abilita": 100.0,
     "pet": 96.7,
-    "truppe": 66.6
+    "truppe": 64.5
    },
    "giochi_tot": 199100,
    "cwl_stelle_tot": 768,
@@ -2015,7 +2076,67 @@
    "capitale_dato_tot": 6451444,
    "attacchi_vinti_tot": 6285,
    "difese_vinte_tot": 770,
-   "letto": "2026-12-06T00:07:35Z"
+   "letto": "2026-12-07T00:07:30Z"
+  },
+  "#QC282Y9U9": {
+   "nome": "GG",
+   "xp": 238,
+   "th": 19,
+   "ruolo": "admin",
+   "pref_war": "in",
+   "stelle_war": 1745,
+   "att_vinti": 0,
+   "dif_vinte": 0,
+   "donate": 0,
+   "ricevute": 385,
+   "capitale_dato": 5192752,
+   "lega": "Electro League 33",
+   "eroi": [
+    {
+     "n": "Barbarian King",
+     "l": 110,
+     "max": 115
+    },
+    {
+     "n": "Archer Queen",
+     "l": 110,
+     "max": 115
+    },
+    {
+     "n": "Grand Warden",
+     "l": 85,
+     "max": 90
+    },
+    {
+     "n": "Royal Champion",
+     "l": 55,
+     "max": 60
+    },
+    {
+     "n": "Minion Prince",
+     "l": 95,
+     "max": 100
+    },
+    {
+     "n": "Dragon Duke",
+     "l": 27,
+     "max": 30
+    }
+   ],
+   "perc": {
+    "eroi": 94.5,
+    "abilita": 96.4,
+    "pet": 94.7,
+    "truppe": 52.8
+   },
+   "giochi_tot": 207850,
+   "cwl_stelle_tot": 631,
+   "donate_tot": 55980,
+   "capitale_bottino_tot": 4135753,
+   "capitale_dato_tot": 5192752,
+   "attacchi_vinti_tot": 7179,
+   "difese_vinte_tot": 422,
+   "letto": "2026-12-07T00:07:30Z"
   },
   "#QGQYR999P": {
    "nome": "THE KRAKEN2",
@@ -2023,11 +2144,11 @@
    "th": 19,
    "ruolo": "coLeader",
    "pref_war": "in",
-   "stelle_war": 1710,
+   "stelle_war": 1713,
    "att_vinti": 0,
    "dif_vinte": 0,
-   "donate": 278,
-   "ricevute": 184,
+   "donate": 493,
+   "ricevute": 440,
    "capitale_dato": 4272817,
    "lega": "Legend League III",
    "eroi": [
@@ -2066,76 +2187,16 @@
     "eroi": 95.9,
     "abilita": 100.0,
     "pet": 98.7,
-    "truppe": 66.0
+    "truppe": 66.3
    },
    "giochi_tot": 95800,
-   "cwl_stelle_tot": 680,
-   "donate_tot": 85486,
-   "capitale_bottino_tot": 3243140,
+   "cwl_stelle_tot": 683,
+   "donate_tot": 85661,
+   "capitale_bottino_tot": 3270225,
    "capitale_dato_tot": 4272817,
-   "attacchi_vinti_tot": 5138,
+   "attacchi_vinti_tot": 5152,
    "difese_vinte_tot": 508,
-   "letto": "2026-12-06T00:07:35Z"
-  },
-  "#QJLUJG0CJ": {
-   "nome": "Gladiatore",
-   "xp": 226,
-   "th": 18,
-   "ruolo": "admin",
-   "pref_war": "out",
-   "stelle_war": 1802,
-   "att_vinti": 11,
-   "dif_vinte": 1,
-   "donate": 256,
-   "ricevute": 443,
-   "capitale_dato": 4429439,
-   "lega": "Electro League 32",
-   "eroi": [
-    {
-     "n": "Barbarian King",
-     "l": 97,
-     "max": 115
-    },
-    {
-     "n": "Archer Queen",
-     "l": 99,
-     "max": 115
-    },
-    {
-     "n": "Grand Warden",
-     "l": 76,
-     "max": 90
-    },
-    {
-     "n": "Royal Champion",
-     "l": 53,
-     "max": 60
-    },
-    {
-     "n": "Minion Prince",
-     "l": 94,
-     "max": 100
-    },
-    {
-     "n": "Dragon Duke",
-     "l": 24,
-     "max": 30
-    }
-   ],
-   "perc": {
-    "eroi": 86.9,
-    "abilita": 97.0,
-    "pet": 82.7,
-    "truppe": 54.8
-   },
-   "giochi_tot": 177500,
-   "cwl_stelle_tot": 419,
-   "donate_tot": 146298,
-   "capitale_bottino_tot": 3749610,
-   "capitale_dato_tot": 4429439,
-   "attacchi_vinti_tot": 5117,
-   "difese_vinte_tot": 193,
-   "letto": "2026-12-06T00:07:35Z"
+   "letto": "2026-12-07T00:07:30Z"
   },
   "#QQRQ9YGYQ": {
    "nome": "mementomori",
@@ -2143,11 +2204,11 @@
    "th": 19,
    "ruolo": "coLeader",
    "pref_war": "in",
-   "stelle_war": 2737,
+   "stelle_war": 2740,
    "att_vinti": 24,
-   "dif_vinte": 1,
-   "donate": 552,
-   "ricevute": 224,
+   "dif_vinte": 2,
+   "donate": 1075,
+   "ricevute": 498,
    "capitale_dato": 4017469,
    "lega": "Legend League III",
    "eroi": [
@@ -2173,7 +2234,7 @@
     },
     {
      "n": "Minion Prince",
-     "l": 95,
+     "l": 96,
      "max": 100
     },
     {
@@ -2183,23 +2244,23 @@
     }
    ],
    "perc": {
-    "eroi": 95.9,
+    "eroi": 96.1,
     "abilita": 100.0,
-    "pet": 98.0,
+    "pet": 98.7,
     "truppe": 66.5
    },
    "giochi_tot": 279450,
-   "cwl_stelle_tot": 874,
-   "donate_tot": 259636,
+   "cwl_stelle_tot": 877,
+   "donate_tot": 260045,
    "capitale_bottino_tot": 4520125,
    "capitale_dato_tot": 4017469,
-   "attacchi_vinti_tot": 12955,
-   "difese_vinte_tot": 340,
-   "letto": "2026-12-06T00:07:35Z"
+   "attacchi_vinti_tot": 12960,
+   "difese_vinte_tot": 341,
+   "letto": "2026-12-07T00:07:30Z"
   },
   "#R8280LQU2": {
    "nome": "Andreableee",
-   "xp": 26,
+   "xp": 27,
    "th": 9,
    "ruolo": "coLeader",
    "pref_war": "in",
@@ -2208,7 +2269,7 @@
    "dif_vinte": 0,
    "donate": 0,
    "ricevute": 0,
-   "capitale_dato": 35000,
+   "capitale_dato": 68782,
    "lega": "Unranked",
    "eroi": [
     {
@@ -2225,20 +2286,20 @@
    "perc": {
     "eroi": 1.7,
     "abilita": 24.7,
-    "truppe": 12.6
+    "truppe": 12.8
    },
    "giochi_tot": 400,
    "cwl_stelle_tot": 0,
    "donate_tot": 0,
-   "capitale_bottino_tot": 45575,
-   "capitale_dato_tot": 35000,
-   "attacchi_vinti_tot": 55,
+   "capitale_bottino_tot": 72650,
+   "capitale_dato_tot": 68782,
+   "attacchi_vinti_tot": 58,
    "difese_vinte_tot": 1,
-   "letto": "2026-12-06T00:07:35Z"
+   "letto": "2026-12-07T00:07:30Z"
   },
   "#R9L9RC9V9": {
    "nome": "Andreableeee",
-   "xp": 26,
+   "xp": 27,
    "th": 9,
    "ruolo": "coLeader",
    "pref_war": "in",
@@ -2247,7 +2308,7 @@
    "dif_vinte": 0,
    "donate": 0,
    "ricevute": 0,
-   "capitale_dato": 25218,
+   "capitale_dato": 59296,
    "lega": "Unranked",
    "eroi": [
     {
@@ -2264,16 +2325,16 @@
    "perc": {
     "eroi": 1.7,
     "abilita": 27.8,
-    "truppe": 12.6
+    "truppe": 12.8
    },
    "giochi_tot": 800,
    "cwl_stelle_tot": 0,
    "donate_tot": 0,
-   "capitale_bottino_tot": 50345,
-   "capitale_dato_tot": 25218,
-   "attacchi_vinti_tot": 49,
+   "capitale_bottino_tot": 77815,
+   "capitale_dato_tot": 59296,
+   "attacchi_vinti_tot": 51,
    "difese_vinte_tot": 2,
-   "letto": "2026-12-06T00:07:35Z"
+   "letto": "2026-12-07T00:07:30Z"
   },
   "#RLGJR8QY": {
    "nome": "Sandrone",
@@ -2281,12 +2342,12 @@
    "th": 19,
    "ruolo": "coLeader",
    "pref_war": "in",
-   "stelle_war": 1752,
+   "stelle_war": 1755,
    "att_vinti": 0,
    "dif_vinte": 0,
    "donate": 0,
-   "ricevute": 0,
-   "capitale_dato": 4336399,
+   "ricevute": 61,
+   "capitale_dato": 4369112,
    "lega": "Legend League III",
    "eroi": [
     {
@@ -2324,16 +2385,16 @@
     "eroi": 94.9,
     "abilita": 97.5,
     "pet": 98.7,
-    "truppe": 68.7
+    "truppe": 68.9
    },
    "giochi_tot": 245185,
-   "cwl_stelle_tot": 626,
-   "donate_tot": 331911,
-   "capitale_bottino_tot": 2809120,
-   "capitale_dato_tot": 4336399,
-   "attacchi_vinti_tot": 9334,
+   "cwl_stelle_tot": 629,
+   "donate_tot": 332396,
+   "capitale_bottino_tot": 2837805,
+   "capitale_dato_tot": 4369112,
+   "attacchi_vinti_tot": 9344,
    "difese_vinte_tot": 2268,
-   "letto": "2026-12-06T00:07:35Z"
+   "letto": "2026-12-07T00:07:30Z"
   },
   "#RPPUJJGU": {
    "nome": "Andrea",
@@ -2341,11 +2402,11 @@
    "th": 19,
    "ruolo": "admin",
    "pref_war": "in",
-   "stelle_war": 3955,
+   "stelle_war": 3958,
    "att_vinti": 0,
    "dif_vinte": 0,
-   "donate": 443,
-   "ricevute": 511,
+   "donate": 392,
+   "ricevute": 377,
    "capitale_dato": 6570242,
    "lega": "Legend League III",
    "eroi": [
@@ -2387,13 +2448,13 @@
     "truppe": 66.5
    },
    "giochi_tot": 228125,
-   "cwl_stelle_tot": 916,
-   "donate_tot": 373638,
+   "cwl_stelle_tot": 919,
+   "donate_tot": 374033,
    "capitale_bottino_tot": 4672270,
    "capitale_dato_tot": 6570242,
-   "attacchi_vinti_tot": 13598,
+   "attacchi_vinti_tot": 13609,
    "difese_vinte_tot": 1579,
-   "letto": "2026-12-06T00:07:35Z"
+   "letto": "2026-12-07T00:07:30Z"
   },
   "#UUGJP0RL": {
    "nome": "PIER",
@@ -2401,12 +2462,12 @@
    "th": 19,
    "ruolo": "admin",
    "pref_war": "in",
-   "stelle_war": 1255,
+   "stelle_war": 1258,
    "att_vinti": 0,
    "dif_vinte": 0,
-   "donate": 1405,
-   "ricevute": 1874,
-   "capitale_dato": 3258085,
+   "donate": 202,
+   "ricevute": 188,
+   "capitale_dato": 3285167,
    "lega": "Legend League II",
    "eroi": [
     {
@@ -2447,13 +2508,13 @@
     "truppe": 68.6
    },
    "giochi_tot": 151575,
-   "cwl_stelle_tot": 489,
-   "donate_tot": 126371,
+   "cwl_stelle_tot": 492,
+   "donate_tot": 126706,
    "capitale_bottino_tot": 2629060,
-   "capitale_dato_tot": 3258085,
-   "attacchi_vinti_tot": 8777,
+   "capitale_dato_tot": 3285167,
+   "attacchi_vinti_tot": 8783,
    "difese_vinte_tot": 1546,
-   "letto": "2026-12-06T00:07:35Z"
+   "letto": "2026-12-07T00:07:30Z"
   },
   "#V9CPPV8G": {
    "nome": "• Roby D •",
@@ -2461,11 +2522,11 @@
    "th": 19,
    "ruolo": "member",
    "pref_war": "in",
-   "stelle_war": 3086,
+   "stelle_war": 3089,
    "att_vinti": 0,
    "dif_vinte": 0,
-   "donate": 0,
-   "ricevute": 7,
+   "donate": 3,
+   "ricevute": 71,
    "capitale_dato": 4205947,
    "lega": "Legend League III",
    "eroi": [
@@ -2504,16 +2565,16 @@
     "eroi": 96.1,
     "abilita": 93.9,
     "pet": 96.7,
-    "truppe": 67.5
+    "truppe": 66.5
    },
    "giochi_tot": 331375,
-   "cwl_stelle_tot": 1115,
+   "cwl_stelle_tot": 1118,
    "donate_tot": 462572,
    "capitale_bottino_tot": 3873816,
    "capitale_dato_tot": 4205947,
-   "attacchi_vinti_tot": 13951,
+   "attacchi_vinti_tot": 13952,
    "difese_vinte_tot": 630,
-   "letto": "2026-12-06T00:07:35Z"
+   "letto": "2026-12-07T00:07:30Z"
   },
   "#VJRJUUVC": {
    "nome": "Hope",
@@ -2521,12 +2582,12 @@
    "th": 19,
    "ruolo": "member",
    "pref_war": "in",
-   "stelle_war": 2781,
+   "stelle_war": 2784,
    "att_vinti": 0,
    "dif_vinte": 0,
-   "donate": 149,
-   "ricevute": 466,
-   "capitale_dato": 2333881,
+   "donate": 230,
+   "ricevute": 645,
+   "capitale_dato": 2368116,
    "lega": "Electro League 32",
    "eroi": [
     {
@@ -2563,17 +2624,17 @@
    "perc": {
     "eroi": 94.7,
     "abilita": 97.9,
-    "pet": 82.0,
-    "truppe": 66.0
+    "pet": 82.7,
+    "truppe": 66.8
    },
    "giochi_tot": 206685,
-   "cwl_stelle_tot": 1055,
-   "donate_tot": 241048,
+   "cwl_stelle_tot": 1058,
+   "donate_tot": 241208,
    "capitale_bottino_tot": 1164220,
-   "capitale_dato_tot": 2333881,
-   "attacchi_vinti_tot": 7814,
-   "difese_vinte_tot": 1528,
-   "letto": "2026-12-06T00:07:35Z"
+   "capitale_dato_tot": 2368116,
+   "attacchi_vinti_tot": 7821,
+   "difese_vinte_tot": 1530,
+   "letto": "2026-12-07T00:07:30Z"
   },
   "#YJU8VVRY2": {
    "nome": "Damiano",
@@ -2581,12 +2642,12 @@
    "th": 19,
    "ruolo": "admin",
    "pref_war": "in",
-   "stelle_war": 2179,
+   "stelle_war": 2182,
    "att_vinti": 0,
    "dif_vinte": 0,
-   "donate": 981,
+   "donate": 1510,
    "ricevute": 252,
-   "capitale_dato": 4989808,
+   "capitale_dato": 5016763,
    "lega": "Legend League II",
    "eroi": [
     {
@@ -2624,16 +2685,16 @@
     "eroi": 95.1,
     "abilita": 98.9,
     "pet": 98.7,
-    "truppe": 67.8
+    "truppe": 68.0
    },
    "giochi_tot": 227160,
-   "cwl_stelle_tot": 881,
-   "donate_tot": 265263,
-   "capitale_bottino_tot": 5068643,
-   "capitale_dato_tot": 4989808,
-   "attacchi_vinti_tot": 8845,
-   "difese_vinte_tot": 1207,
-   "letto": "2026-12-06T00:07:35Z"
+   "cwl_stelle_tot": 884,
+   "donate_tot": 265738,
+   "capitale_bottino_tot": 5083738,
+   "capitale_dato_tot": 5016763,
+   "attacchi_vinti_tot": 8848,
+   "difese_vinte_tot": 1208,
+   "letto": "2026-12-07T00:07:30Z"
   },
   "#YLLQ9RJ9Y": {
    "nome": "MaChri",
@@ -2644,7 +2705,7 @@
    "stelle_war": 2359,
    "att_vinti": 0,
    "dif_vinte": 0,
-   "donate": 60,
+   "donate": 0,
    "ricevute": 0,
    "capitale_dato": 7187123,
    "lega": "Legend League III",
@@ -2688,12 +2749,12 @@
    },
    "giochi_tot": 207825,
    "cwl_stelle_tot": 841,
-   "donate_tot": 584238,
-   "capitale_bottino_tot": 5074675,
+   "donate_tot": 584408,
+   "capitale_bottino_tot": 5094635,
    "capitale_dato_tot": 7187123,
-   "attacchi_vinti_tot": 9483,
-   "difese_vinte_tot": 554,
-   "letto": "2026-12-06T00:07:35Z"
+   "attacchi_vinti_tot": 9486,
+   "difese_vinte_tot": 555,
+   "letto": "2026-12-07T00:07:30Z"
   },
   "#YPG8VVPL": {
    "nome": "Andrif94",
@@ -2701,11 +2762,11 @@
    "th": 19,
    "ruolo": "admin",
    "pref_war": "in",
-   "stelle_war": 3766,
+   "stelle_war": 3769,
    "att_vinti": 0,
    "dif_vinte": 0,
-   "donate": 601,
-   "ricevute": 680,
+   "donate": 965,
+   "ricevute": 742,
    "capitale_dato": 5183471,
    "lega": "Legend League II",
    "eroi": [
@@ -2747,13 +2808,13 @@
     "truppe": 64.6
    },
    "giochi_tot": 380585,
-   "cwl_stelle_tot": 1078,
-   "donate_tot": 1040392,
+   "cwl_stelle_tot": 1081,
+   "donate_tot": 1040687,
    "capitale_bottino_tot": 3165385,
    "capitale_dato_tot": 5183471,
-   "attacchi_vinti_tot": 24329,
+   "attacchi_vinti_tot": 24330,
    "difese_vinte_tot": 5699,
-   "letto": "2026-12-06T00:07:35Z"
+   "letto": "2026-12-07T00:07:30Z"
   },
   "#YU8YURG2Y": {
    "nome": "☠️☠️IT☠️☠️FF",
@@ -2813,7 +2874,7 @@
    "capitale_dato_tot": 2238799,
    "attacchi_vinti_tot": 11656,
    "difese_vinte_tot": 913,
-   "letto": "2026-12-06T00:07:35Z"
+   "letto": "2026-12-07T00:07:30Z"
   }
  }
 }

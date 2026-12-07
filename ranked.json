@@ -681,9 +681,14 @@
     "trofei": 870,
     "clan": "I Subarubaracca"
    },
+   "Broccolo FF": {
+    "lega": "Electro 33",
+    "trofei": 693,
+    "clan": "I Subarubaracca"
+   },
    "GG": {
     "lega": "Electro 33",
-    "trofei": 573,
+    "trofei": 613,
     "clan": "I Subarubaracca"
    },
    "hummer": {
@@ -753,7 +758,7 @@
    },
    "MaChri": {
     "lega": "Legend III",
-    "trofei": 365,
+    "trofei": 445,
     "clan": "LJMT"
    },
    "PigsKing32": {
@@ -830,11 +835,6 @@
     "lega": "Unranked",
     "trofei": 0,
     "clan": "LJMT"
-   },
-   "Broccolo FF": {
-    "lega": "Electro 33",
-    "trofei": 693,
-    "clan": "I Subarubaracca"
    },
    "SAM": {
     "lega": "Legend III",
