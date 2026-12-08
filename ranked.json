@@ -613,7 +613,7 @@
    },
    "Don Arox": {
     "lega": "Legend II",
-    "trofei": 16,
+    "trofei": 31,
     "clan": "I Subarubaracca"
    },
    "Cinghiale32": {
@@ -689,6 +689,11 @@
    "hummer": {
     "lega": "Electro 33",
     "trofei": 12,
+    "clan": "I Subarubaracca"
+   },
+   "Claude Monet": {
+    "lega": "Electro 32",
+    "trofei": 0,
     "clan": "I Subarubaracca"
    },
    "il Greco": {
@@ -773,7 +778,7 @@
    },
    "Hope": {
     "lega": "Electro 33",
-    "trofei": 306,
+    "trofei": 346,
     "clan": "LJMT"
    },
    "Gladiatore": {
@@ -783,11 +788,6 @@
    },
    "Andrif94 II": {
     "lega": "Electro 33",
-    "trofei": 0,
-    "clan": "LJMT"
-   },
-   "Claude Monet": {
-    "lega": "Electro 32",
     "trofei": 0,
     "clan": "LJMT"
    },
