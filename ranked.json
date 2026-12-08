@@ -671,14 +671,9 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "THE KRAKEN2": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "hummer": {
     "lega": "Electro 33",
-    "trofei": 202,
+    "trofei": 224,
     "clan": "I Subarubaracca"
    },
    "Broccolo FF": {
@@ -698,7 +693,7 @@
    },
    "Mast3rPlay 2nd": {
     "lega": "Dragon 29",
-    "trofei": 8,
+    "trofei": 17,
     "clan": "I Subarubaracca"
    },
    "Luma-3": {
@@ -773,7 +768,7 @@
    },
    "Hope": {
     "lega": "Electro 33",
-    "trofei": 479,
+    "trofei": 519,
     "clan": "LJMT"
    },
    "Andrif94 II": {
@@ -820,6 +815,11 @@
     "lega": "Unranked",
     "trofei": 0,
     "clan": "LJMT"
+   },
+   "THE KRAKEN2": {
+    "lega": "Legend III",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
    },
    "DarkHawk": {
     "lega": "Electro 33",
