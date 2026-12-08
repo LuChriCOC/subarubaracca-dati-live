@@ -636,6 +636,11 @@
     "trofei": 273,
     "clan": "I Subarubaracca"
    },
+   "poa": {
+    "lega": "Legend III",
+    "trofei": 228,
+    "clan": "I Subarubaracca"
+   },
    "Cinghiale_32": {
     "lega": "Legend III",
     "trofei": 220,
@@ -644,11 +649,6 @@
    "LoRyXD16": {
     "lega": "Legend III",
     "trofei": 219,
-    "clan": "I Subarubaracca"
-   },
-   "poa": {
-    "lega": "Legend III",
-    "trofei": 200,
     "clan": "I Subarubaracca"
    },
    "MaChri": {
@@ -713,7 +713,7 @@
    },
    "• Roby D •": {
     "lega": "Legend III",
-    "trofei": 283,
+    "trofei": 350,
     "clan": "LJMT"
    },
    "Petos": {
@@ -768,7 +768,7 @@
    },
    "Hope": {
     "lega": "Electro 33",
-    "trofei": 346,
+    "trofei": 426,
     "clan": "LJMT"
    },
    "Andrif94 II": {
