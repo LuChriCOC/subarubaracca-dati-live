@@ -641,14 +641,14 @@
     "trofei": 403,
     "clan": "I Subarubaracca"
    },
+   "poa": {
+    "lega": "Legend III",
+    "trofei": 359,
+    "clan": "I Subarubaracca"
+   },
    "Cinghiale_32": {
     "lega": "Legend III",
     "trofei": 348,
-    "clan": "I Subarubaracca"
-   },
-   "poa": {
-    "lega": "Legend III",
-    "trofei": 319,
     "clan": "I Subarubaracca"
    },
    "LoRyXD16": {
@@ -718,7 +718,7 @@
    },
    "TEAM ★ ALPHA": {
     "lega": "Legend II",
-    "trofei": 178,
+    "trofei": 188,
     "clan": "LJMT"
    },
    "Petos": {
@@ -823,7 +823,7 @@
    },
    "SAM": {
     "lega": "Legend III",
-    "trofei": 421,
+    "trofei": 432,
     "clan": "LJMT"
    },
    "SIMO03": {
