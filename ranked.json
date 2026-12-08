@@ -661,6 +661,11 @@
     "trofei": 65,
     "clan": "I Subarubaracca"
    },
+   "MaChri": {
+    "lega": "Legend III",
+    "trofei": 59,
+    "clan": "I Subarubaracca"
+   },
    "bupalo": {
     "lega": "Legend III",
     "trofei": 0,
@@ -728,7 +733,7 @@
    },
    "Andrea ? ? ? ?": {
     "lega": "Legend III",
-    "trofei": 0,
+    "trofei": 8,
     "clan": "LJMT"
    },
    "Mal75": {
@@ -810,11 +815,6 @@
     "lega": "Unranked",
     "trofei": 0,
     "clan": "LJMT"
-   },
-   "MaChri": {
-    "lega": "Legend III",
-    "trofei": 59,
-    "clan": "I Subarubaracca"
    },
    "DarkHawk": {
     "lega": "Electro 33",
