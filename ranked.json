@@ -631,6 +631,11 @@
     "trofei": 705,
     "clan": "I Subarubaracca"
    },
+   "• Roby D •": {
+    "lega": "Legend III",
+    "trofei": 527,
+    "clan": "I Subarubaracca"
+   },
    "Sandrone": {
     "lega": "Legend III",
     "trofei": 403,
@@ -714,11 +719,6 @@
    "TEAM ★ ALPHA": {
     "lega": "Legend II",
     "trofei": 178,
-    "clan": "LJMT"
-   },
-   "• Roby D •": {
-    "lega": "Legend III",
-    "trofei": 527,
     "clan": "LJMT"
    },
    "Petos": {
@@ -903,7 +903,7 @@
    },
    "Mast3rPlay 2nd": {
     "lega": "Dragon 29",
-    "trofei": 17,
+    "trofei": 137,
     "clan": "LJMT"
    },
    "Giulia": {
