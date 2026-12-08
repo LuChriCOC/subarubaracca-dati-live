@@ -633,7 +633,7 @@
    },
    "Sandrone": {
     "lega": "Legend III",
-    "trofei": 348,
+    "trofei": 377,
     "clan": "I Subarubaracca"
    },
    "Cinghiale_32": {
@@ -736,11 +736,6 @@
     "trofei": 59,
     "clan": "LJMT"
    },
-   "Andrea ? ? ? ?": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "LJMT"
-   },
    "Mal75": {
     "lega": "Legend III",
     "trofei": 0,
@@ -821,6 +816,11 @@
     "trofei": 0,
     "clan": "LJMT"
    },
+   "Andrea ? ? ? ?": {
+    "lega": "Legend III",
+    "trofei": 0,
+    "clan": "LJMT"
+   },
    "DarkHawk": {
     "lega": "Electro 33",
     "trofei": 769,
@@ -893,7 +893,7 @@
    },
    "THE KRAKEN3": {
     "lega": "Dragon 30",
-    "trofei": 173,
+    "trofei": 213,
     "clan": "I Subarubaracca"
    },
    "Bruno": {
@@ -913,7 +913,7 @@
    },
    "milk": {
     "lega": "Titan 27",
-    "trofei": 17,
+    "trofei": 57,
     "clan": "LJMT"
    },
    "Matteo93ktm": {
