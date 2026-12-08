@@ -628,7 +628,7 @@
    },
    "mementomori": {
     "lega": "Legend III",
-    "trofei": 544,
+    "trofei": 590,
     "clan": "I Subarubaracca"
    },
    "Sandrone": {
@@ -678,7 +678,7 @@
    },
    "DarkHawk": {
     "lega": "Electro 33",
-    "trofei": 557,
+    "trofei": 569,
     "clan": "I Subarubaracca"
    },
    "hummer": {
@@ -728,12 +728,7 @@
    },
    "Petos": {
     "lega": "Legend III",
-    "trofei": 64,
-    "clan": "LJMT"
-   },
-   "PetoKappa": {
-    "lega": "Legend III",
-    "trofei": 27,
+    "trofei": 144,
     "clan": "LJMT"
    },
    "Andrea": {
@@ -826,6 +821,11 @@
     "trofei": 0,
     "clan": "LJMT"
    },
+   "PetoKappa": {
+    "lega": "Legend III",
+    "trofei": 27,
+    "clan": "LJMT"
+   },
    "SAM": {
     "lega": "Legend III",
     "trofei": 154,
@@ -908,7 +908,7 @@
    },
    "Giulia": {
     "lega": "Titan 26",
-    "trofei": 0,
+    "trofei": 21,
     "clan": "LJMT"
    },
    "milk": {
@@ -928,7 +928,7 @@
    },
    "Petonella": {
     "lega": "Titan 25",
-    "trofei": 10,
+    "trofei": 50,
     "clan": "LJMT"
    },
    "Banned_Paul": {
