@@ -628,7 +628,7 @@
    },
    "mementomori": {
     "lega": "Legend III",
-    "trofei": 412,
+    "trofei": 544,
     "clan": "I Subarubaracca"
    },
    "Sandrone": {
@@ -648,7 +648,7 @@
    },
    "LoRyXD16": {
     "lega": "Legend III",
-    "trofei": 142,
+    "trofei": 172,
     "clan": "I Subarubaracca"
    },
    "MaChri": {
@@ -681,14 +681,14 @@
     "trofei": 557,
     "clan": "I Subarubaracca"
    },
+   "hummer": {
+    "lega": "Electro 33",
+    "trofei": 39,
+    "clan": "I Subarubaracca"
+   },
    "Broccolo FF": {
     "lega": "Electro 33",
     "trofei": 28,
-    "clan": "I Subarubaracca"
-   },
-   "hummer": {
-    "lega": "Electro 33",
-    "trofei": 12,
     "clan": "I Subarubaracca"
    },
    "Claude Monet": {
