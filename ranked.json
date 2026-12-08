@@ -631,14 +631,19 @@
     "trofei": 693,
     "clan": "I Subarubaracca"
    },
-   "poa": {
+   "Sandrone": {
     "lega": "Legend III",
-    "trofei": 280,
+    "trofei": 348,
     "clan": "I Subarubaracca"
    },
    "Cinghiale_32": {
     "lega": "Legend III",
-    "trofei": 268,
+    "trofei": 348,
+    "clan": "I Subarubaracca"
+   },
+   "poa": {
+    "lega": "Legend III",
+    "trofei": 280,
     "clan": "I Subarubaracca"
    },
    "LoRyXD16": {
@@ -826,11 +831,6 @@
     "trofei": 372,
     "clan": "LJMT"
    },
-   "Sandrone": {
-    "lega": "Legend III",
-    "trofei": 348,
-    "clan": "I Subarubaracca"
-   },
    "SIMO03": {
     "lega": "Dragon 29",
     "trofei": 50,
@@ -893,7 +893,7 @@
    },
    "THE KRAKEN3": {
     "lega": "Dragon 30",
-    "trofei": 133,
+    "trofei": 173,
     "clan": "I Subarubaracca"
    },
    "Bruno": {
