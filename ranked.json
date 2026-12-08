@@ -601,6 +601,11 @@
     "trofei": 5000,
     "clan": "I Subarubaracca"
    },
+   "Mast3rPlay": {
+    "lega": "Legend II",
+    "trofei": 306,
+    "clan": "I Subarubaracca"
+   },
    "PIER": {
     "lega": "Legend II",
     "trofei": 217,
@@ -809,11 +814,6 @@
    "MaChri": {
     "lega": "Legend III",
     "trofei": 59,
-    "clan": "I Subarubaracca"
-   },
-   "Mast3rPlay": {
-    "lega": "Legend II",
-    "trofei": 306,
     "clan": "I Subarubaracca"
    },
    "DarkHawk": {
