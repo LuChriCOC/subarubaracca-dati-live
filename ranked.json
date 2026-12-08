@@ -628,7 +628,7 @@
    },
    "mementomori": {
     "lega": "Legend III",
-    "trofei": 693,
+    "trofei": 705,
     "clan": "I Subarubaracca"
    },
    "Sandrone": {
@@ -674,6 +674,11 @@
    "THE KRAKEN2": {
     "lega": "Legend III",
     "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "hummer": {
+    "lega": "Electro 33",
+    "trofei": 224,
     "clan": "I Subarubaracca"
    },
    "Broccolo FF": {
@@ -825,11 +830,6 @@
     "lega": "Legend III",
     "trofei": 372,
     "clan": "LJMT"
-   },
-   "hummer": {
-    "lega": "Electro 33",
-    "trofei": 224,
-    "clan": "I Subarubaracca"
    },
    "SIMO03": {
     "lega": "Dragon 29",
