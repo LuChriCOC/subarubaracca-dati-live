@@ -601,11 +601,6 @@
     "trofei": 5000,
     "clan": "I Subarubaracca"
    },
-   "Mast3rPlay": {
-    "lega": "Legend II",
-    "trofei": 306,
-    "clan": "I Subarubaracca"
-   },
    "PIER": {
     "lega": "Legend II",
     "trofei": 217,
@@ -656,14 +651,9 @@
     "trofei": 69,
     "clan": "I Subarubaracca"
    },
-   "MaChri": {
-    "lega": "Legend III",
-    "trofei": 59,
-    "clan": "I Subarubaracca"
-   },
    "AtTiTuDePrObLeM": {
     "lega": "Legend III",
-    "trofei": 40,
+    "trofei": 65,
     "clan": "I Subarubaracca"
    },
    "bupalo": {
@@ -694,11 +684,6 @@
    "☠️☠️IT☠️☠️FF": {
     "lega": "Electro 32",
     "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "Mast3rPlay 2nd": {
-    "lega": "Dragon 29",
-    "trofei": 17,
     "clan": "I Subarubaracca"
    },
    "Luma-3": {
@@ -821,6 +806,16 @@
     "trofei": 0,
     "clan": "LJMT"
    },
+   "MaChri": {
+    "lega": "Legend III",
+    "trofei": 59,
+    "clan": "I Subarubaracca"
+   },
+   "Mast3rPlay": {
+    "lega": "Legend II",
+    "trofei": 306,
+    "clan": "I Subarubaracca"
+   },
    "DarkHawk": {
     "lega": "Electro 33",
     "trofei": 797,
@@ -905,6 +900,11 @@
     "lega": "Electro 31",
     "trofei": 0,
     "clan": "I Subarubaracca"
+   },
+   "Mast3rPlay 2nd": {
+    "lega": "Dragon 29",
+    "trofei": 17,
+    "clan": "LJMT"
    },
    "Giulia": {
     "lega": "Titan 26",
