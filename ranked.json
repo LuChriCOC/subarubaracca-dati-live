@@ -676,19 +676,14 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "Broccolo FF": {
+    "lega": "Electro 33",
+    "trofei": 41,
+    "clan": "I Subarubaracca"
+   },
    "hummer": {
     "lega": "Electro 33",
     "trofei": 39,
-    "clan": "I Subarubaracca"
-   },
-   "Broccolo FF": {
-    "lega": "Electro 33",
-    "trofei": 28,
-    "clan": "I Subarubaracca"
-   },
-   "Claude Monet": {
-    "lega": "Electro 32",
-    "trofei": 0,
     "clan": "I Subarubaracca"
    },
    "il Greco": {
@@ -728,12 +723,12 @@
    },
    "PetoKappa": {
     "lega": "Legend III",
-    "trofei": 27,
+    "trofei": 58,
     "clan": "LJMT"
    },
    "Andrea": {
     "lega": "Legend III",
-    "trofei": 14,
+    "trofei": 45,
     "clan": "LJMT"
    },
    "Andrea ? ? ? ?": {
@@ -776,13 +771,13 @@
     "trofei": 346,
     "clan": "LJMT"
    },
-   "Gladiatore": {
-    "lega": "Electro 33",
-    "trofei": 22,
-    "clan": "LJMT"
-   },
    "Andrif94 II": {
     "lega": "Electro 33",
+    "trofei": 0,
+    "clan": "LJMT"
+   },
+   "Claude Monet": {
+    "lega": "Electro 32",
     "trofei": 0,
     "clan": "LJMT"
    },
@@ -828,12 +823,12 @@
    },
    "SAM": {
     "lega": "Legend III",
-    "trofei": 154,
+    "trofei": 170,
     "clan": "LJMT"
    },
    "SIMO03": {
     "lega": "Dragon 29",
-    "trofei": 31,
+    "trofei": 50,
     "clan": "LJMT"
    },
    "Davide": {
@@ -854,6 +849,11 @@
    "TEAM Σ SIGMA": {
     "lega": "Unranked",
     "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "Gladiatore": {
+    "lega": "Electro 33",
+    "trofei": 22,
     "clan": "I Subarubaracca"
    },
    "⚔️Trouble⚔️": {
