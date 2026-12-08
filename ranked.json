@@ -608,7 +608,7 @@
    },
    "PIER": {
     "lega": "Legend II",
-    "trofei": 199,
+    "trofei": 217,
     "clan": "I Subarubaracca"
    },
    "Don Arox": {
@@ -629,11 +629,6 @@
    "mementomori": {
     "lega": "Legend III",
     "trofei": 693,
-    "clan": "I Subarubaracca"
-   },
-   "Sandrone": {
-    "lega": "Legend III",
-    "trofei": 282,
     "clan": "I Subarubaracca"
    },
    "poa": {
@@ -658,7 +653,7 @@
    },
    "THE KRAKEN": {
     "lega": "Legend III",
-    "trofei": 43,
+    "trofei": 57,
     "clan": "I Subarubaracca"
    },
    "AtTiTuDePrObLeM": {
@@ -830,6 +825,11 @@
     "lega": "Legend III",
     "trofei": 372,
     "clan": "LJMT"
+   },
+   "Sandrone": {
+    "lega": "Legend III",
+    "trofei": 282,
+    "clan": "I Subarubaracca"
    },
    "SIMO03": {
     "lega": "Dragon 29",
