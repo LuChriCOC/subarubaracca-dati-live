@@ -601,6 +601,11 @@
     "trofei": 5000,
     "clan": "I Subarubaracca"
    },
+   "Mast3rPlay": {
+    "lega": "Legend II",
+    "trofei": 218,
+    "clan": "I Subarubaracca"
+   },
    "PIER": {
     "lega": "Legend II",
     "trofei": 184,
@@ -609,11 +614,6 @@
    "Don Arox": {
     "lega": "Legend II",
     "trofei": 89,
-    "clan": "I Subarubaracca"
-   },
-   "Mast3rPlay": {
-    "lega": "Legend II",
-    "trofei": 81,
     "clan": "I Subarubaracca"
    },
    "Cinghiale32": {
@@ -656,14 +656,14 @@
     "trofei": 44,
     "clan": "I Subarubaracca"
    },
+   "AtTiTuDePrObLeM": {
+    "lega": "Legend III",
+    "trofei": 40,
+    "clan": "I Subarubaracca"
+   },
    "THE KRAKEN": {
     "lega": "Legend III",
     "trofei": 29,
-    "clan": "I Subarubaracca"
-   },
-   "AtTiTuDePrObLeM": {
-    "lega": "Legend III",
-    "trofei": 15,
     "clan": "I Subarubaracca"
    },
    "bupalo": {
@@ -696,6 +696,11 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "Mast3rPlay 2nd": {
+    "lega": "Dragon 29",
+    "trofei": 8,
+    "clan": "I Subarubaracca"
+   },
    "Luma-3": {
     "lega": "Unranked",
     "trofei": 0,
@@ -708,7 +713,7 @@
    },
    "TEAM ★ ALPHA": {
     "lega": "Legend II",
-    "trofei": 120,
+    "trofei": 158,
     "clan": "LJMT"
    },
    "• Roby D •": {
@@ -718,7 +723,7 @@
    },
    "Petos": {
     "lega": "Legend III",
-    "trofei": 170,
+    "trofei": 186,
     "clan": "LJMT"
    },
    "PetoKappa": {
@@ -728,7 +733,7 @@
    },
    "Andrea": {
     "lega": "Legend III",
-    "trofei": 45,
+    "trofei": 59,
     "clan": "LJMT"
    },
    "Andrea ? ? ? ?": {
@@ -768,7 +773,7 @@
    },
    "Hope": {
     "lega": "Electro 33",
-    "trofei": 466,
+    "trofei": 479,
     "clan": "LJMT"
    },
    "Andrif94 II": {
@@ -798,7 +803,7 @@
    },
    "Temistocle25": {
     "lega": "Titan 27",
-    "trofei": 131,
+    "trofei": 171,
     "clan": "LJMT"
    },
    "___Samu___": {
@@ -900,11 +905,6 @@
     "lega": "Electro 31",
     "trofei": 0,
     "clan": "I Subarubaracca"
-   },
-   "Mast3rPlay 2nd": {
-    "lega": "Dragon 29",
-    "trofei": 0,
-    "clan": "LJMT"
    },
    "Giulia": {
     "lega": "Titan 26",
