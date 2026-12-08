@@ -651,14 +651,14 @@
     "trofei": 255,
     "clan": "I Subarubaracca"
    },
+   "THE KRAKEN": {
+    "lega": "Legend III",
+    "trofei": 69,
+    "clan": "I Subarubaracca"
+   },
    "MaChri": {
     "lega": "Legend III",
     "trofei": 59,
-    "clan": "I Subarubaracca"
-   },
-   "THE KRAKEN": {
-    "lega": "Legend III",
-    "trofei": 57,
     "clan": "I Subarubaracca"
    },
    "AtTiTuDePrObLeM": {
@@ -674,11 +674,6 @@
    "THE KRAKEN2": {
     "lega": "Legend III",
     "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "hummer": {
-    "lega": "Electro 33",
-    "trofei": 224,
     "clan": "I Subarubaracca"
    },
    "Broccolo FF": {
@@ -823,13 +818,18 @@
    },
    "DarkHawk": {
     "lega": "Electro 33",
-    "trofei": 769,
+    "trofei": 797,
     "clan": "I Subarubaracca"
    },
    "SAM": {
     "lega": "Legend III",
     "trofei": 372,
     "clan": "LJMT"
+   },
+   "hummer": {
+    "lega": "Electro 33",
+    "trofei": 224,
+    "clan": "I Subarubaracca"
    },
    "SIMO03": {
     "lega": "Dragon 29",
