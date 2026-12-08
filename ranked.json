@@ -661,11 +661,6 @@
     "trofei": 65,
     "clan": "I Subarubaracca"
    },
-   "MaChri": {
-    "lega": "Legend III",
-    "trofei": 59,
-    "clan": "I Subarubaracca"
-   },
    "bupalo": {
     "lega": "Legend III",
     "trofei": 0,
@@ -713,7 +708,7 @@
    },
    "• Roby D •": {
     "lega": "Legend III",
-    "trofei": 433,
+    "trofei": 499,
     "clan": "LJMT"
    },
    "Petos": {
@@ -727,6 +722,11 @@
     "clan": "LJMT"
    },
    "Andrea": {
+    "lega": "Legend III",
+    "trofei": 59,
+    "clan": "LJMT"
+   },
+   "MaChri": {
     "lega": "Legend III",
     "trofei": 59,
     "clan": "LJMT"
