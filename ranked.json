@@ -656,6 +656,11 @@
     "trofei": 281,
     "clan": "I Subarubaracca"
    },
+   "MaChri": {
+    "lega": "Legend III",
+    "trofei": 130,
+    "clan": "I Subarubaracca"
+   },
    "AtTiTuDePrObLeM": {
     "lega": "Legend III",
     "trofei": 110,
@@ -719,11 +724,6 @@
    "Andrea ? ? ? ?": {
     "lega": "Legend III",
     "trofei": 158,
-    "clan": "LJMT"
-   },
-   "MaChri": {
-    "lega": "Legend III",
-    "trofei": 130,
     "clan": "LJMT"
    },
    "Mal75": {
@@ -828,7 +828,7 @@
    },
    "SAM": {
     "lega": "Legend III",
-    "trofei": 496,
+    "trofei": 512,
     "clan": "LJMT"
    },
    "hummer": {
