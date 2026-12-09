@@ -636,6 +636,11 @@
     "trofei": 576,
     "clan": "I Subarubaracca"
    },
+   "Sandrone": {
+    "lega": "Legend III",
+    "trofei": 547,
+    "clan": "I Subarubaracca"
+   },
    "LoRyXD16": {
     "lega": "Legend III",
     "trofei": 405,
@@ -648,7 +653,7 @@
    },
    "MaChri": {
     "lega": "Legend III",
-    "trofei": 122,
+    "trofei": 130,
     "clan": "I Subarubaracca"
    },
    "THE KRAKEN": {
@@ -679,11 +684,6 @@
    "hummer": {
     "lega": "Electro 33",
     "trofei": 247,
-    "clan": "I Subarubaracca"
-   },
-   "Broccolo FF": {
-    "lega": "Electro 33",
-    "trofei": 106,
     "clan": "I Subarubaracca"
    },
    "il Greco": {
@@ -801,6 +801,11 @@
     "trofei": 0,
     "clan": "LJMT"
    },
+   "Broccolo FF": {
+    "lega": "Electro 33",
+    "trofei": 106,
+    "clan": "I Subarubaracca"
+   },
    "TEAM ★ ALPHA": {
     "lega": "Legend II",
     "trofei": 243,
@@ -818,13 +823,8 @@
    },
    "SAM": {
     "lega": "Legend III",
-    "trofei": 481,
+    "trofei": 496,
     "clan": "LJMT"
-   },
-   "Sandrone": {
-    "lega": "Legend III",
-    "trofei": 533,
-    "clan": "I Subarubaracca"
    },
    "SIMO03": {
     "lega": "Dragon 29",
