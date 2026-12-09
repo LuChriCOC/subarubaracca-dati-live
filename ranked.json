@@ -611,6 +611,11 @@
     "trofei": 249,
     "clan": "I Subarubaracca"
    },
+   "TEAM ★ ALPHA": {
+    "lega": "Legend II",
+    "trofei": 188,
+    "clan": "I Subarubaracca"
+   },
    "Don Arox": {
     "lega": "Legend II",
     "trofei": 188,
@@ -629,11 +634,6 @@
    "mementomori": {
     "lega": "Legend III",
     "trofei": 722,
-    "clan": "I Subarubaracca"
-   },
-   "Sandrone": {
-    "lega": "Legend III",
-    "trofei": 412,
     "clan": "I Subarubaracca"
    },
    "poa": {
@@ -701,6 +701,11 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "TEAM Γ GAMMA": {
+    "lega": "Dragon 30",
+    "trofei": 81,
+    "clan": "I Subarubaracca"
+   },
    "Luma-3": {
     "lega": "Unranked",
     "trofei": 0,
@@ -710,11 +715,6 @@
     "lega": "Unranked",
     "trofei": 0,
     "clan": "I Subarubaracca"
-   },
-   "TEAM ★ ALPHA": {
-    "lega": "Legend II",
-    "trofei": 188,
-    "clan": "LJMT"
    },
    "• Roby D •": {
     "lega": "Legend III",
@@ -781,11 +781,6 @@
     "trofei": 0,
     "clan": "LJMT"
    },
-   "TEAM Γ GAMMA": {
-    "lega": "Dragon 30",
-    "trofei": 81,
-    "clan": "LJMT"
-   },
    "Pierone11": {
     "lega": "Dragon 30",
     "trofei": 0,
@@ -825,6 +820,11 @@
     "lega": "Legend III",
     "trofei": 432,
     "clan": "LJMT"
+   },
+   "Sandrone": {
+    "lega": "Legend III",
+    "trofei": 412,
+    "clan": "I Subarubaracca"
    },
    "SIMO03": {
     "lega": "Dragon 29",
