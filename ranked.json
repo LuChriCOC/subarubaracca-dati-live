@@ -651,14 +651,9 @@
     "trofei": 388,
     "clan": "I Subarubaracca"
    },
-   "PetoKappa": {
-    "lega": "Legend III",
-    "trofei": 267,
-    "clan": "I Subarubaracca"
-   },
    "MaChri": {
     "lega": "Legend III",
-    "trofei": 114,
+    "trofei": 122,
     "clan": "I Subarubaracca"
    },
    "THE KRAKEN": {
@@ -726,6 +721,11 @@
     "trofei": 319,
     "clan": "LJMT"
    },
+   "PetoKappa": {
+    "lega": "Legend III",
+    "trofei": 267,
+    "clan": "LJMT"
+   },
    "Andrea": {
     "lega": "Legend III",
     "trofei": 165,
@@ -788,7 +788,7 @@
    },
    "Temistocle25": {
     "lega": "Titan 27",
-    "trofei": 171,
+    "trofei": 185,
     "clan": "LJMT"
    },
    "___Samu___": {
@@ -808,7 +808,7 @@
    },
    "TEAM ★ ALPHA": {
     "lega": "Legend II",
-    "trofei": 222,
+    "trofei": 243,
     "clan": "LJMT"
    },
    "TEAM Γ GAMMA": {
