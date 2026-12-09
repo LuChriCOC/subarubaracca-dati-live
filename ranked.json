@@ -631,14 +631,14 @@
     "trofei": 722,
     "clan": "I Subarubaracca"
    },
+   "poa": {
+    "lega": "Legend III",
+    "trofei": 455,
+    "clan": "I Subarubaracca"
+   },
    "Sandrone": {
     "lega": "Legend III",
     "trofei": 438,
-    "clan": "I Subarubaracca"
-   },
-   "poa": {
-    "lega": "Legend III",
-    "trofei": 387,
     "clan": "I Subarubaracca"
    },
    "Cinghiale_32": {
@@ -649,6 +649,11 @@
    "LoRyXD16": {
     "lega": "Legend III",
     "trofei": 352,
+    "clan": "I Subarubaracca"
+   },
+   "PetoKappa": {
+    "lega": "Legend III",
+    "trofei": 254,
     "clan": "I Subarubaracca"
    },
    "MaChri": {
@@ -713,17 +718,12 @@
    },
    "• Roby D •": {
     "lega": "Legend III",
-    "trofei": 658,
+    "trofei": 686,
     "clan": "LJMT"
    },
    "Petos": {
     "lega": "Legend III",
     "trofei": 253,
-    "clan": "LJMT"
-   },
-   "PetoKappa": {
-    "lega": "Legend III",
-    "trofei": 189,
     "clan": "LJMT"
    },
    "Andrea": {
