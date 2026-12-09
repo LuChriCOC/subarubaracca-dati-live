@@ -628,7 +628,7 @@
    },
    "poa": {
     "lega": "Legend III",
-    "trofei": 455,
+    "trofei": 555,
     "clan": "I Subarubaracca"
    },
    "Sandrone": {
@@ -666,6 +666,11 @@
     "trofei": 90,
     "clan": "I Subarubaracca"
    },
+   "PigsKing32": {
+    "lega": "Legend III",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
    "bupalo": {
     "lega": "Legend III",
     "trofei": 0,
@@ -678,7 +683,7 @@
    },
    "hummer": {
     "lega": "Electro 33",
-    "trofei": 238,
+    "trofei": 247,
     "clan": "I Subarubaracca"
    },
    "Broccolo FF": {
@@ -718,7 +723,7 @@
    },
    "Andrea": {
     "lega": "Legend III",
-    "trofei": 98,
+    "trofei": 138,
     "clan": "LJMT"
    },
    "Andrea ? ? ? ?": {
@@ -727,11 +732,6 @@
     "clan": "LJMT"
    },
    "Mal75": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "LJMT"
-   },
-   "PigsKing32": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "LJMT"
@@ -823,7 +823,7 @@
    },
    "SAM": {
     "lega": "Legend III",
-    "trofei": 432,
+    "trofei": 481,
     "clan": "LJMT"
    },
    "SIMO03": {
