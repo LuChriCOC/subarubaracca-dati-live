@@ -603,7 +603,7 @@
    },
    "Mast3rPlay": {
     "lega": "Legend II",
-    "trofei": 681,
+    "trofei": 710,
     "clan": "I Subarubaracca"
    },
    "Don Arox": {
@@ -684,11 +684,6 @@
    "THE KRAKEN2": {
     "lega": "Legend III",
     "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "hummer": {
-    "lega": "Electro 33",
-    "trofei": 247,
     "clan": "I Subarubaracca"
    },
    "Broccolo FF": {
@@ -835,6 +830,11 @@
     "lega": "Legend III",
     "trofei": 496,
     "clan": "LJMT"
+   },
+   "hummer": {
+    "lega": "Electro 33",
+    "trofei": 247,
+    "clan": "I Subarubaracca"
    },
    "SIMO03": {
     "lega": "Dragon 29",
