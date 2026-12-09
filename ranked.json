@@ -643,7 +643,7 @@
    },
    "LoRyXD16": {
     "lega": "Legend III",
-    "trofei": 405,
+    "trofei": 435,
     "clan": "I Subarubaracca"
    },
    "Cinghiale_32": {
@@ -659,11 +659,6 @@
    "MaChri": {
     "lega": "Legend III",
     "trofei": 130,
-    "clan": "I Subarubaracca"
-   },
-   "THE KRAKEN": {
-    "lega": "Legend III",
-    "trofei": 111,
     "clan": "I Subarubaracca"
    },
    "AtTiTuDePrObLeM": {
@@ -718,7 +713,7 @@
    },
    "• Roby D •": {
     "lega": "Legend III",
-    "trofei": 758,
+    "trofei": 772,
     "clan": "LJMT"
    },
    "Petos": {
@@ -810,6 +805,11 @@
     "lega": "Unranked",
     "trofei": 0,
     "clan": "LJMT"
+   },
+   "THE KRAKEN": {
+    "lega": "Legend III",
+    "trofei": 111,
+    "clan": "I Subarubaracca"
    },
    "TEAM ★ ALPHA": {
     "lega": "Legend II",
