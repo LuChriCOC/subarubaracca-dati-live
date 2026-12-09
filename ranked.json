@@ -681,11 +681,6 @@
     "trofei": 132,
     "clan": "I Subarubaracca"
    },
-   "⚔️Trouble⚔️": {
-    "lega": "Electro 33",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "il Greco": {
     "lega": "Electro 32",
     "trofei": 0,
@@ -869,6 +864,11 @@
    "Gladiatore": {
     "lega": "Electro 33",
     "trofei": 92,
+    "clan": "I Subarubaracca"
+   },
+   "⚔️Trouble⚔️": {
+    "lega": "Electro 33",
+    "trofei": 0,
     "clan": "I Subarubaracca"
    },
    "Beast": {
