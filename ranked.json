@@ -603,7 +603,7 @@
    },
    "Mast3rPlay": {
     "lega": "Legend II",
-    "trofei": 348,
+    "trofei": 388,
     "clan": "I Subarubaracca"
    },
    "Don Arox": {
@@ -666,11 +666,6 @@
     "trofei": 90,
     "clan": "I Subarubaracca"
    },
-   "Luma": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "bupalo": {
     "lega": "Legend III",
     "trofei": 0,
@@ -713,7 +708,7 @@
    },
    "• Roby D •": {
     "lega": "Legend III",
-    "trofei": 686,
+    "trofei": 727,
     "clan": "LJMT"
    },
    "Petos": {
@@ -737,6 +732,11 @@
     "clan": "LJMT"
    },
    "PigsKing32": {
+    "lega": "Legend III",
+    "trofei": 0,
+    "clan": "LJMT"
+   },
+   "Luma": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "LJMT"
