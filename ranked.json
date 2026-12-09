@@ -628,7 +628,7 @@
    },
    "mementomori": {
     "lega": "Legend III",
-    "trofei": 722,
+    "trofei": 734,
     "clan": "I Subarubaracca"
    },
    "poa": {
@@ -666,11 +666,6 @@
     "trofei": 110,
     "clan": "I Subarubaracca"
    },
-   "PigsKing32": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "bupalo": {
     "lega": "Legend III",
     "trofei": 0,
@@ -684,6 +679,11 @@
    "Broccolo FF": {
     "lega": "Electro 33",
     "trofei": 132,
+    "clan": "I Subarubaracca"
+   },
+   "⚔️Trouble⚔️": {
+    "lega": "Electro 33",
+    "trofei": 0,
     "clan": "I Subarubaracca"
    },
    "il Greco": {
@@ -732,6 +732,11 @@
     "clan": "LJMT"
    },
    "Mal75": {
+    "lega": "Legend III",
+    "trofei": 0,
+    "clan": "LJMT"
+   },
+   "PigsKing32": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "LJMT"
@@ -866,11 +871,6 @@
     "trofei": 92,
     "clan": "I Subarubaracca"
    },
-   "⚔️Trouble⚔️": {
-    "lega": "Electro 33",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "Beast": {
     "lega": "Legend III",
     "trofei": 245,
@@ -888,7 +888,7 @@
    },
    "♦️CIP♥️": {
     "lega": "Electro 31",
-    "trofei": 126,
+    "trofei": 140,
     "clan": "LJMT"
    },
    "Damiano2": {
