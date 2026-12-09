@@ -606,14 +606,14 @@
     "trofei": 388,
     "clan": "I Subarubaracca"
    },
+   "Don Arox": {
+    "lega": "Legend II",
+    "trofei": 337,
+    "clan": "I Subarubaracca"
+   },
    "PIER": {
     "lega": "Legend II",
     "trofei": 264,
-    "clan": "I Subarubaracca"
-   },
-   "Don Arox": {
-    "lega": "Legend II",
-    "trofei": 254,
     "clan": "I Subarubaracca"
    },
    "Cinghiale32": {
@@ -634,11 +634,6 @@
    "poa": {
     "lega": "Legend III",
     "trofei": 576,
-    "clan": "I Subarubaracca"
-   },
-   "Sandrone": {
-    "lega": "Legend III",
-    "trofei": 533,
     "clan": "I Subarubaracca"
    },
    "LoRyXD16": {
@@ -663,7 +658,7 @@
    },
    "AtTiTuDePrObLeM": {
     "lega": "Legend III",
-    "trofei": 90,
+    "trofei": 110,
     "clan": "I Subarubaracca"
    },
    "PigsKing32": {
@@ -713,7 +708,7 @@
    },
    "• Roby D •": {
     "lega": "Legend III",
-    "trofei": 727,
+    "trofei": 743,
     "clan": "LJMT"
    },
    "Petos": {
@@ -733,7 +728,7 @@
    },
    "Andrea ? ? ? ?": {
     "lega": "Legend III",
-    "trofei": 43,
+    "trofei": 51,
     "clan": "LJMT"
    },
    "Mal75": {
@@ -825,6 +820,11 @@
     "lega": "Legend III",
     "trofei": 481,
     "clan": "LJMT"
+   },
+   "Sandrone": {
+    "lega": "Legend III",
+    "trofei": 533,
+    "clan": "I Subarubaracca"
    },
    "SIMO03": {
     "lega": "Dragon 29",
