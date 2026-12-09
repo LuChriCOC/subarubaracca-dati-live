@@ -611,14 +611,14 @@
     "trofei": 249,
     "clan": "I Subarubaracca"
    },
+   "TEAM ★ ALPHA": {
+    "lega": "Legend II",
+    "trofei": 206,
+    "clan": "I Subarubaracca"
+   },
    "Don Arox": {
     "lega": "Legend II",
     "trofei": 199,
-    "clan": "I Subarubaracca"
-   },
-   "TEAM ★ ALPHA": {
-    "lega": "Legend II",
-    "trofei": 188,
     "clan": "I Subarubaracca"
    },
    "Cinghiale32": {
@@ -634,6 +634,11 @@
    "mementomori": {
     "lega": "Legend III",
     "trofei": 722,
+    "clan": "I Subarubaracca"
+   },
+   "Sandrone": {
+    "lega": "Legend III",
+    "trofei": 412,
     "clan": "I Subarubaracca"
    },
    "poa": {
@@ -820,11 +825,6 @@
     "lega": "Legend III",
     "trofei": 432,
     "clan": "LJMT"
-   },
-   "Sandrone": {
-    "lega": "Legend III",
-    "trofei": 412,
-    "clan": "I Subarubaracca"
    },
    "SIMO03": {
     "lega": "Dragon 29",
