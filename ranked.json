@@ -603,7 +603,7 @@
    },
    "Mast3rPlay": {
     "lega": "Legend II",
-    "trofei": 428,
+    "trofei": 521,
     "clan": "I Subarubaracca"
    },
    "Don Arox": {
@@ -704,6 +704,11 @@
    "☠️☠️IT☠️☠️FF": {
     "lega": "Electro 32",
     "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "Mast3rPlay 2nd": {
+    "lega": "Dragon 29",
+    "trofei": 137,
     "clan": "I Subarubaracca"
    },
    "Luma-3": {
@@ -893,7 +898,7 @@
    },
    "THE KRAKEN3": {
     "lega": "Dragon 30",
-    "trofei": 281,
+    "trofei": 309,
     "clan": "I Subarubaracca"
    },
    "Bruno": {
@@ -905,11 +910,6 @@
     "lega": "Electro 31",
     "trofei": 0,
     "clan": "I Subarubaracca"
-   },
-   "Mast3rPlay 2nd": {
-    "lega": "Dragon 29",
-    "trofei": 137,
-    "clan": "LJMT"
    },
    "Giulia": {
     "lega": "Titan 26",
