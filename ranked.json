@@ -606,9 +606,14 @@
     "trofei": 388,
     "clan": "I Subarubaracca"
    },
+   "PIER": {
+    "lega": "Legend II",
+    "trofei": 264,
+    "clan": "I Subarubaracca"
+   },
    "Don Arox": {
     "lega": "Legend II",
-    "trofei": 224,
+    "trofei": 254,
     "clan": "I Subarubaracca"
    },
    "Cinghiale32": {
@@ -658,7 +663,7 @@
    },
    "THE KRAKEN": {
     "lega": "Legend III",
-    "trofei": 97,
+    "trofei": 111,
     "clan": "I Subarubaracca"
    },
    "AtTiTuDePrObLeM": {
@@ -728,7 +733,7 @@
    },
    "Andrea ? ? ? ?": {
     "lega": "Legend III",
-    "trofei": 16,
+    "trofei": 43,
     "clan": "LJMT"
    },
    "Mal75": {
@@ -800,11 +805,6 @@
     "lega": "Unranked",
     "trofei": 0,
     "clan": "LJMT"
-   },
-   "PIER": {
-    "lega": "Legend II",
-    "trofei": 264,
-    "clan": "I Subarubaracca"
    },
    "TEAM ★ ALPHA": {
     "lega": "Legend II",
