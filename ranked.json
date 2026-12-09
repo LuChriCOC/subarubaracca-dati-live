@@ -611,14 +611,9 @@
     "trofei": 249,
     "clan": "I Subarubaracca"
    },
-   "TEAM ★ ALPHA": {
-    "lega": "Legend II",
-    "trofei": 206,
-    "clan": "I Subarubaracca"
-   },
    "Don Arox": {
     "lega": "Legend II",
-    "trofei": 199,
+    "trofei": 224,
     "clan": "I Subarubaracca"
    },
    "Cinghiale32": {
@@ -653,7 +648,7 @@
    },
    "LoRyXD16": {
     "lega": "Legend III",
-    "trofei": 310,
+    "trofei": 352,
     "clan": "I Subarubaracca"
    },
    "MaChri": {
@@ -706,11 +701,6 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "TEAM Γ GAMMA": {
-    "lega": "Dragon 30",
-    "trofei": 252,
-    "clan": "I Subarubaracca"
-   },
    "Luma-3": {
     "lega": "Unranked",
     "trofei": 0,
@@ -738,12 +728,12 @@
    },
    "Andrea": {
     "lega": "Legend III",
-    "trofei": 71,
+    "trofei": 98,
     "clan": "LJMT"
    },
    "Andrea ? ? ? ?": {
     "lega": "Legend III",
-    "trofei": 8,
+    "trofei": 16,
     "clan": "LJMT"
    },
    "Mal75": {
@@ -773,7 +763,7 @@
    },
    "Hope": {
     "lega": "Electro 33",
-    "trofei": 756,
+    "trofei": 764,
     "clan": "LJMT"
    },
    "Andrif94 II": {
@@ -814,6 +804,16 @@
    "BH⚔️ClashLegend": {
     "lega": "Unranked",
     "trofei": 0,
+    "clan": "LJMT"
+   },
+   "TEAM ★ ALPHA": {
+    "lega": "Legend II",
+    "trofei": 222,
+    "clan": "LJMT"
+   },
+   "TEAM Γ GAMMA": {
+    "lega": "Dragon 30",
+    "trofei": 252,
     "clan": "LJMT"
    },
    "DarkHawk": {
@@ -863,7 +863,7 @@
    },
    "Beast": {
     "lega": "Legend III",
-    "trofei": 171,
+    "trofei": 182,
     "clan": "LJMT"
    },
    "GG": {
