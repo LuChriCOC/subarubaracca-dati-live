@@ -611,6 +611,11 @@
     "trofei": 337,
     "clan": "I Subarubaracca"
    },
+   "PIER": {
+    "lega": "Legend II",
+    "trofei": 264,
+    "clan": "I Subarubaracca"
+   },
    "Cinghiale32": {
     "lega": "Legend II",
     "trofei": 0,
@@ -644,6 +649,11 @@
    "Cinghiale_32": {
     "lega": "Legend III",
     "trofei": 388,
+    "clan": "I Subarubaracca"
+   },
+   "PetoKappa": {
+    "lega": "Legend III",
+    "trofei": 267,
     "clan": "I Subarubaracca"
    },
    "MaChri": {
@@ -711,11 +721,6 @@
     "trofei": 319,
     "clan": "LJMT"
    },
-   "PetoKappa": {
-    "lega": "Legend III",
-    "trofei": 267,
-    "clan": "LJMT"
-   },
    "Andrea": {
     "lega": "Legend III",
     "trofei": 165,
@@ -723,7 +728,7 @@
    },
    "Andrea ? ? ? ?": {
     "lega": "Legend III",
-    "trofei": 51,
+    "trofei": 93,
     "clan": "LJMT"
    },
    "Mal75": {
@@ -795,11 +800,6 @@
     "lega": "Unranked",
     "trofei": 0,
     "clan": "LJMT"
-   },
-   "PIER": {
-    "lega": "Legend II",
-    "trofei": 264,
-    "clan": "I Subarubaracca"
    },
    "Broccolo FF": {
     "lega": "Electro 33",
