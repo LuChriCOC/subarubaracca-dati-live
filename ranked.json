@@ -606,11 +606,6 @@
     "trofei": 348,
     "clan": "I Subarubaracca"
    },
-   "PIER": {
-    "lega": "Legend II",
-    "trofei": 249,
-    "clan": "I Subarubaracca"
-   },
    "Don Arox": {
     "lega": "Legend II",
     "trofei": 224,
@@ -643,7 +638,7 @@
    },
    "Cinghiale_32": {
     "lega": "Legend III",
-    "trofei": 361,
+    "trofei": 388,
     "clan": "I Subarubaracca"
    },
    "LoRyXD16": {
@@ -661,14 +656,14 @@
     "trofei": 114,
     "clan": "I Subarubaracca"
    },
+   "THE KRAKEN": {
+    "lega": "Legend III",
+    "trofei": 97,
+    "clan": "I Subarubaracca"
+   },
    "AtTiTuDePrObLeM": {
     "lega": "Legend III",
     "trofei": 90,
-    "clan": "I Subarubaracca"
-   },
-   "THE KRAKEN": {
-    "lega": "Legend III",
-    "trofei": 69,
     "clan": "I Subarubaracca"
    },
    "Luma": {
@@ -723,7 +718,7 @@
    },
    "Petos": {
     "lega": "Legend III",
-    "trofei": 253,
+    "trofei": 293,
     "clan": "LJMT"
    },
    "Andrea": {
@@ -805,6 +800,11 @@
     "lega": "Unranked",
     "trofei": 0,
     "clan": "LJMT"
+   },
+   "PIER": {
+    "lega": "Legend II",
+    "trofei": 249,
+    "clan": "I Subarubaracca"
    },
    "TEAM ★ ALPHA": {
     "lega": "Legend II",
@@ -893,7 +893,7 @@
    },
    "Bruno": {
     "lega": "Titan 26",
-    "trofei": 13,
+    "trofei": 42,
     "clan": "LJMT"
    },
    "⚔️Trouble-2⚔️": {
