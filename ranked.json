@@ -706,14 +706,14 @@
     "trofei": 800,
     "clan": "I Subarubaracca"
    },
+   "Gladiatore": {
+    "lega": "Electro 33",
+    "trofei": 162,
+    "clan": "I Subarubaracca"
+   },
    "Broccolo FF": {
     "lega": "Electro 33",
     "trofei": 151,
-    "clan": "I Subarubaracca"
-   },
-   "Gladiatore": {
-    "lega": "Electro 33",
-    "trofei": 92,
     "clan": "I Subarubaracca"
    },
    "Andrif94 II": {
@@ -848,7 +848,7 @@
    },
    "SIMO03": {
     "lega": "Dragon 29",
-    "trofei": 140,
+    "trofei": 150,
     "clan": "LJMT"
    },
    "Davide": {
