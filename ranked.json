@@ -613,7 +613,7 @@
    },
    "PIER": {
     "lega": "Legend II",
-    "trofei": 292,
+    "trofei": 303,
     "clan": "I Subarubaracca"
    },
    "Cinghiale32": {
@@ -663,7 +663,7 @@
    },
    "Andrea": {
     "lega": "Legend III",
-    "trofei": 215,
+    "trofei": 325,
     "clan": "I Subarubaracca"
    },
    "Andrea ? ? ? ?": {
@@ -709,6 +709,11 @@
    "Broccolo FF": {
     "lega": "Electro 33",
     "trofei": 151,
+    "clan": "I Subarubaracca"
+   },
+   "Gladiatore": {
+    "lega": "Electro 33",
+    "trofei": 92,
     "clan": "I Subarubaracca"
    },
    "Andrif94 II": {
@@ -818,7 +823,7 @@
    },
    "TEAM ★ ALPHA": {
     "lega": "Legend II",
-    "trofei": 243,
+    "trofei": 254,
     "clan": "LJMT"
    },
    "TEAM Γ GAMMA": {
@@ -864,11 +869,6 @@
    "TEAM Σ SIGMA": {
     "lega": "Unranked",
     "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "Gladiatore": {
-    "lega": "Electro 33",
-    "trofei": 92,
     "clan": "I Subarubaracca"
    },
    "⚔️Trouble⚔️": {
