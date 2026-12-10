@@ -643,7 +643,7 @@
    },
    "LoRyXD16": {
     "lega": "Legend III",
-    "trofei": 475,
+    "trofei": 502,
     "clan": "I Subarubaracca"
    },
    "Cinghiale_32": {
@@ -667,6 +667,11 @@
     "clan": "I Subarubaracca"
    },
    "bupalo": {
+    "lega": "Legend III",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "bupalo2": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -723,7 +728,7 @@
    },
    "Andrea ? ? ? ?": {
     "lega": "Legend III",
-    "trofei": 158,
+    "trofei": 168,
     "clan": "LJMT"
    },
    "Mal75": {
@@ -737,11 +742,6 @@
     "clan": "LJMT"
    },
    "Luma": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "LJMT"
-   },
-   "bupalo2": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "LJMT"
@@ -818,7 +818,7 @@
    },
    "TEAM Γ GAMMA": {
     "lega": "Dragon 30",
-    "trofei": 252,
+    "trofei": 270,
     "clan": "LJMT"
    },
    "DarkHawk": {
