@@ -648,7 +648,7 @@
    },
    "LoRyXD16": {
     "lega": "Legend III",
-    "trofei": 622,
+    "trofei": 642,
     "clan": "I Subarubaracca"
    },
    "Petos": {
@@ -737,11 +737,6 @@
     "clan": "I Subarubaracca"
    },
    "Andrif94 II": {
-    "lega": "Electro 33",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "⚔️Trouble⚔️": {
     "lega": "Electro 33",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -898,6 +893,11 @@
    },
    "TEAM Σ SIGMA": {
     "lega": "Unranked",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "⚔️Trouble⚔️": {
+    "lega": "Electro 33",
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
