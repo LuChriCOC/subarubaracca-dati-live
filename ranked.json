@@ -648,7 +648,12 @@
    },
    "Cinghiale_32": {
     "lega": "Legend III",
-    "trofei": 411,
+    "trofei": 424,
+    "clan": "I Subarubaracca"
+   },
+   "Petos": {
+    "lega": "Legend III",
+    "trofei": 400,
     "clan": "I Subarubaracca"
    },
    "PetoKappa": {
@@ -716,14 +721,9 @@
     "trofei": 772,
     "clan": "LJMT"
    },
-   "Petos": {
-    "lega": "Legend III",
-    "trofei": 360,
-    "clan": "LJMT"
-   },
    "Andrea": {
     "lega": "Legend III",
-    "trofei": 203,
+    "trofei": 215,
     "clan": "LJMT"
    },
    "Andrea ? ? ? ?": {
@@ -808,7 +808,7 @@
    },
    "THE KRAKEN": {
     "lega": "Legend III",
-    "trofei": 279,
+    "trofei": 298,
     "clan": "I Subarubaracca"
    },
    "TEAM ★ ALPHA": {
