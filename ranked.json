@@ -718,7 +718,7 @@
    },
    "and66nav": {
     "lega": "Electro 33",
-    "trofei": 347,
+    "trofei": 376,
     "clan": "I Subarubaracca"
    },
    "hummer": {
@@ -799,6 +799,11 @@
    "Temistocle25": {
     "lega": "Titan 27",
     "trofei": 195,
+    "clan": "LJMT"
+   },
+   "milk": {
+    "lega": "Titan 27",
+    "trofei": 75,
     "clan": "LJMT"
    },
    "Damiano2": {
@@ -914,11 +919,6 @@
    "Giulia": {
     "lega": "Titan 26",
     "trofei": 21,
-    "clan": "LJMT"
-   },
-   "milk": {
-    "lega": "Titan 27",
-    "trofei": 75,
     "clan": "LJMT"
    },
    "Matteo93ktm": {
