@@ -608,7 +608,7 @@
    },
    "PIER": {
     "lega": "Legend II",
-    "trofei": 334,
+    "trofei": 364,
     "clan": "I Subarubaracca"
    },
    "Cinghiale32": {
@@ -636,19 +636,19 @@
     "trofei": 705,
     "clan": "I Subarubaracca"
    },
+   "Cinghiale_32": {
+    "lega": "Legend III",
+    "trofei": 680,
+    "clan": "I Subarubaracca"
+   },
    "LoRyXD16": {
     "lega": "Legend III",
     "trofei": 622,
     "clan": "I Subarubaracca"
    },
-   "Cinghiale_32": {
-    "lega": "Legend III",
-    "trofei": 600,
-    "clan": "I Subarubaracca"
-   },
    "PetoKappa": {
     "lega": "Legend III",
-    "trofei": 466,
+    "trofei": 517,
     "clan": "I Subarubaracca"
    },
    "Petos": {
@@ -658,7 +658,7 @@
    },
    "Andrea": {
     "lega": "Legend III",
-    "trofei": 365,
+    "trofei": 422,
     "clan": "I Subarubaracca"
    },
    "MaChri": {
@@ -728,7 +728,7 @@
    },
    "Gladiatore": {
     "lega": "Electro 33",
-    "trofei": 187,
+    "trofei": 214,
     "clan": "I Subarubaracca"
    },
    "Broccolo FF": {
@@ -898,7 +898,7 @@
    },
    "Beast": {
     "lega": "Legend III",
-    "trofei": 324,
+    "trofei": 348,
     "clan": "LJMT"
    },
    "GG": {
