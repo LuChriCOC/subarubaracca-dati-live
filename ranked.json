@@ -651,14 +651,19 @@
     "trofei": 642,
     "clan": "I Subarubaracca"
    },
-   "Petos": {
+   "Sandrone": {
     "lega": "Legend III",
-    "trofei": 457,
+    "trofei": 612,
     "clan": "I Subarubaracca"
    },
    "Andrea": {
     "lega": "Legend III",
-    "trofei": 451,
+    "trofei": 463,
+    "clan": "I Subarubaracca"
+   },
+   "Petos": {
+    "lega": "Legend III",
+    "trofei": 457,
     "clan": "I Subarubaracca"
    },
    "THE KRAKEN": {
@@ -890,11 +895,6 @@
     "lega": "Legend III",
     "trofei": 545,
     "clan": "LJMT"
-   },
-   "Sandrone": {
-    "lega": "Legend III",
-    "trofei": 612,
-    "clan": "I Subarubaracca"
    },
    "SIMO03": {
     "lega": "Dragon 29",
