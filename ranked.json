@@ -628,7 +628,7 @@
    },
    "mementomori": {
     "lega": "Legend III",
-    "trofei": 734,
+    "trofei": 747,
     "clan": "I Subarubaracca"
    },
    "poa": {
@@ -661,6 +661,11 @@
     "trofei": 321,
     "clan": "I Subarubaracca"
    },
+   "Andrea ? ? ? ?": {
+    "lega": "Legend III",
+    "trofei": 168,
+    "clan": "I Subarubaracca"
+   },
    "MaChri": {
     "lega": "Legend III",
     "trofei": 138,
@@ -669,6 +674,11 @@
    "AtTiTuDePrObLeM": {
     "lega": "Legend III",
     "trofei": 110,
+    "clan": "I Subarubaracca"
+   },
+   "PigsKing32": {
+    "lega": "Legend III",
+    "trofei": 0,
     "clan": "I Subarubaracca"
    },
    "bupalo": {
@@ -726,17 +736,7 @@
     "trofei": 215,
     "clan": "LJMT"
    },
-   "Andrea ? ? ? ?": {
-    "lega": "Legend III",
-    "trofei": 168,
-    "clan": "LJMT"
-   },
    "Mal75": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "LJMT"
-   },
-   "PigsKing32": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "LJMT"
