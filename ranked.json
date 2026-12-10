@@ -643,7 +643,7 @@
    },
    "LoRyXD16": {
     "lega": "Legend III",
-    "trofei": 525,
+    "trofei": 551,
     "clan": "I Subarubaracca"
    },
    "Cinghiale_32": {
@@ -694,6 +694,11 @@
    "THE KRAKEN2": {
     "lega": "Legend III",
     "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "Hope": {
+    "lega": "Electro 33",
+    "trofei": 784,
     "clan": "I Subarubaracca"
    },
    "Broccolo FF": {
@@ -840,11 +845,6 @@
     "lega": "Dragon 29",
     "trofei": 109,
     "clan": "LJMT"
-   },
-   "Hope": {
-    "lega": "Electro 33",
-    "trofei": 784,
-    "clan": "I Subarubaracca"
    },
    "Davide": {
     "lega": "Electro 32",
