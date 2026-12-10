@@ -623,7 +623,7 @@
    },
    "• Roby D •": {
     "lega": "Legend III",
-    "trofei": 800,
+    "trofei": 817,
     "clan": "I Subarubaracca"
    },
    "mementomori": {
@@ -836,6 +836,11 @@
     "trofei": 0,
     "clan": "LJMT"
    },
+   "Banned_Paul": {
+    "lega": "Unranked",
+    "trofei": 0,
+    "clan": "LJMT"
+   },
    "BH⚔️ClashLegend": {
     "lega": "Unranked",
     "trofei": 0,
@@ -934,11 +939,6 @@
    "Petonella": {
     "lega": "Titan 25",
     "trofei": 467,
-    "clan": "LJMT"
-   },
-   "Banned_Paul": {
-    "lega": "Unranked",
-    "trofei": 0,
     "clan": "LJMT"
    },
    "Luma-2": {
