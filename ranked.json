@@ -633,7 +633,7 @@
    },
    "Cinghiale_32": {
     "lega": "Legend III",
-    "trofei": 734,
+    "trofei": 749,
     "clan": "I Subarubaracca"
    },
    "PetoKappa": {
@@ -663,7 +663,7 @@
    },
    "THE KRAKEN": {
     "lega": "Legend III",
-    "trofei": 376,
+    "trofei": 391,
     "clan": "I Subarubaracca"
    },
    "MaChri": {
@@ -746,11 +746,6 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "⚔️Trouble⚔️": {
-    "lega": "Electro 33",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "il Greco": {
     "lega": "Electro 32",
     "trofei": 0,
@@ -783,6 +778,11 @@
    },
    "Lam75": {
     "lega": "Legend III",
+    "trofei": 0,
+    "clan": "LJMT"
+   },
+   "⚔️Trouble⚔️": {
+    "lega": "Electro 33",
     "trofei": 0,
     "clan": "LJMT"
    },
@@ -838,6 +838,11 @@
    },
    "___Samu___": {
     "lega": "P.E.K.K.A 23",
+    "trofei": 0,
+    "clan": "LJMT"
+   },
+   "Luma-2": {
+    "lega": "Witch 17",
     "trofei": 0,
     "clan": "LJMT"
    },
@@ -940,11 +945,6 @@
     "lega": "Titan 25",
     "trofei": 467,
     "clan": "LJMT"
-   },
-   "Luma-2": {
-    "lega": "Witch 17",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
    },
    "*,...,*": {
     "lega": "Legend III",
