@@ -636,14 +636,14 @@
     "trofei": 734,
     "clan": "I Subarubaracca"
    },
+   "PetoKappa": {
+    "lega": "Legend III",
+    "trofei": 716,
+    "clan": "I Subarubaracca"
+   },
    "poa": {
     "lega": "Legend III",
     "trofei": 705,
-    "clan": "I Subarubaracca"
-   },
-   "PetoKappa": {
-    "lega": "Legend III",
-    "trofei": 627,
     "clan": "I Subarubaracca"
    },
    "LoRyXD16": {
@@ -761,11 +761,6 @@
     "trofei": 243,
     "clan": "I Subarubaracca"
    },
-   "Mast3rPlay 2nd": {
-    "lega": "Dragon 29",
-    "trofei": 529,
-    "clan": "I Subarubaracca"
-   },
    "Luma-3": {
     "lega": "Unranked",
     "trofei": 0,
@@ -799,6 +794,11 @@
    "Pierone11": {
     "lega": "Dragon 30",
     "trofei": 0,
+    "clan": "LJMT"
+   },
+   "Mast3rPlay 2nd": {
+    "lega": "Dragon 29",
+    "trofei": 529,
     "clan": "LJMT"
    },
    "michele10": {
