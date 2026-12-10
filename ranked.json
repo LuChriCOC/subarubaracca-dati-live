@@ -638,7 +638,7 @@
    },
    "LoRyXD16": {
     "lega": "Legend III",
-    "trofei": 593,
+    "trofei": 601,
     "clan": "I Subarubaracca"
    },
    "Cinghiale_32": {
@@ -699,6 +699,11 @@
    "THE KRAKEN2": {
     "lega": "Legend III",
     "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "DarkHawk": {
+    "lega": "Electro 33",
+    "trofei": 830,
     "clan": "I Subarubaracca"
    },
    "Hope": {
@@ -836,11 +841,6 @@
     "trofei": 288,
     "clan": "LJMT"
    },
-   "DarkHawk": {
-    "lega": "Electro 33",
-    "trofei": 830,
-    "clan": "I Subarubaracca"
-   },
    "SAM": {
     "lega": "Legend III",
     "trofei": 512,
@@ -898,7 +898,7 @@
    },
    "THE KRAKEN3": {
     "lega": "Dragon 30",
-    "trofei": 309,
+    "trofei": 324,
     "clan": "I Subarubaracca"
    },
    "Bruno": {
