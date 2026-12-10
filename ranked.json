@@ -658,7 +658,7 @@
    },
    "PetoKappa": {
     "lega": "Legend III",
-    "trofei": 321,
+    "trofei": 337,
     "clan": "I Subarubaracca"
    },
    "Andrea ? ? ? ?": {
@@ -699,6 +699,11 @@
    "Broccolo FF": {
     "lega": "Electro 33",
     "trofei": 132,
+    "clan": "I Subarubaracca"
+   },
+   "Andrif94 II": {
+    "lega": "Electro 33",
+    "trofei": 0,
     "clan": "I Subarubaracca"
    },
    "il Greco": {
@@ -753,11 +758,6 @@
    },
    "Lam75": {
     "lega": "Legend III",
-    "trofei": 0,
-    "clan": "LJMT"
-   },
-   "Andrif94 II": {
-    "lega": "Electro 33",
     "trofei": 0,
     "clan": "LJMT"
    },
@@ -818,7 +818,7 @@
    },
    "DarkHawk": {
     "lega": "Electro 33",
-    "trofei": 815,
+    "trofei": 830,
     "clan": "I Subarubaracca"
    },
    "SAM": {
@@ -948,7 +948,7 @@
    },
    "*,...,*": {
     "lega": "Legend III",
-    "trofei": 226,
+    "trofei": 270,
     "clan": "I Subarubaracca"
    }
   }
