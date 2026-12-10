@@ -613,7 +613,7 @@
    },
    "PIER": {
     "lega": "Legend II",
-    "trofei": 264,
+    "trofei": 292,
     "clan": "I Subarubaracca"
    },
    "Cinghiale32": {
@@ -653,7 +653,7 @@
    },
    "Petos": {
     "lega": "Legend III",
-    "trofei": 400,
+    "trofei": 420,
     "clan": "I Subarubaracca"
    },
    "PetoKappa": {
@@ -718,7 +718,7 @@
    },
    "• Roby D •": {
     "lega": "Legend III",
-    "trofei": 772,
+    "trofei": 788,
     "clan": "LJMT"
    },
    "Andrea": {
@@ -754,11 +754,6 @@
    "Lam75": {
     "lega": "Legend III",
     "trofei": 0,
-    "clan": "LJMT"
-   },
-   "Hope": {
-    "lega": "Electro 33",
-    "trofei": 784,
     "clan": "LJMT"
    },
    "Andrif94 II": {
@@ -841,6 +836,11 @@
     "trofei": 109,
     "clan": "LJMT"
    },
+   "Hope": {
+    "lega": "Electro 33",
+    "trofei": 784,
+    "clan": "I Subarubaracca"
+   },
    "Davide": {
     "lega": "Electro 32",
     "trofei": 0,
@@ -918,7 +918,7 @@
    },
    "milk": {
     "lega": "Titan 27",
-    "trofei": 67,
+    "trofei": 75,
     "clan": "LJMT"
    },
    "Matteo93ktm": {
