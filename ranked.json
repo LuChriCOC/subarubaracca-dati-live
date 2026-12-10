@@ -643,7 +643,7 @@
    },
    "Cinghiale_32": {
     "lega": "Legend III",
-    "trofei": 548,
+    "trofei": 560,
     "clan": "I Subarubaracca"
    },
    "Petos": {
@@ -758,7 +758,7 @@
    },
    "Mast3rPlay 2nd": {
     "lega": "Dragon 29",
-    "trofei": 227,
+    "trofei": 358,
     "clan": "I Subarubaracca"
    },
    "Luma-3": {
@@ -801,6 +801,11 @@
     "trofei": 195,
     "clan": "LJMT"
    },
+   "Damiano2": {
+    "lega": "P.E.K.K.A 24",
+    "trofei": 0,
+    "clan": "LJMT"
+   },
    "___Samu___": {
     "lega": "P.E.K.K.A 23",
     "trofei": 0,
@@ -823,7 +828,7 @@
    },
    "THE KRAKEN": {
     "lega": "Legend III",
-    "trofei": 309,
+    "trofei": 322,
     "clan": "I Subarubaracca"
    },
    "Mast3rPlay": {
@@ -878,7 +883,7 @@
    },
    "Beast": {
     "lega": "Legend III",
-    "trofei": 265,
+    "trofei": 292,
     "clan": "LJMT"
    },
    "GG": {
@@ -888,11 +893,6 @@
    },
    "Alby_38": {
     "lega": "Dragon 28",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "Damiano2": {
-    "lega": "P.E.K.K.A 24",
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
