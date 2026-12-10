@@ -706,6 +706,11 @@
     "trofei": 800,
     "clan": "I Subarubaracca"
    },
+   "and66nav": {
+    "lega": "Electro 33",
+    "trofei": 199,
+    "clan": "I Subarubaracca"
+   },
    "Gladiatore": {
     "lega": "Electro 33",
     "trofei": 162,
@@ -861,11 +866,6 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "and66nav": {
-    "lega": "Electro 33",
-    "trofei": 199,
-    "clan": "I Subarubaracca"
-   },
    "TEAM Σ SIGMA": {
     "lega": "Unranked",
     "trofei": 0,
@@ -933,7 +933,7 @@
    },
    "Petonella": {
     "lega": "Titan 25",
-    "trofei": 438,
+    "trofei": 467,
     "clan": "LJMT"
    },
    "Banned_Paul": {
