@@ -643,7 +643,12 @@
    },
    "Cinghiale_32": {
     "lega": "Legend III",
-    "trofei": 560,
+    "trofei": 600,
+    "clan": "I Subarubaracca"
+   },
+   "PetoKappa": {
+    "lega": "Legend III",
+    "trofei": 466,
     "clan": "I Subarubaracca"
    },
    "Petos": {
@@ -651,14 +656,9 @@
     "trofei": 457,
     "clan": "I Subarubaracca"
    },
-   "PetoKappa": {
-    "lega": "Legend III",
-    "trofei": 435,
-    "clan": "I Subarubaracca"
-   },
    "Andrea": {
     "lega": "Legend III",
-    "trofei": 337,
+    "trofei": 365,
     "clan": "I Subarubaracca"
    },
    "MaChri": {
@@ -806,6 +806,16 @@
     "trofei": 75,
     "clan": "LJMT"
    },
+   "Bruno": {
+    "lega": "Titan 26",
+    "trofei": 57,
+    "clan": "LJMT"
+   },
+   "Giulia": {
+    "lega": "Titan 26",
+    "trofei": 21,
+    "clan": "LJMT"
+   },
    "Damiano2": {
     "lega": "P.E.K.K.A 24",
     "trofei": 0,
@@ -888,7 +898,7 @@
    },
    "Beast": {
     "lega": "Legend III",
-    "trofei": 292,
+    "trofei": 324,
     "clan": "LJMT"
    },
    "GG": {
@@ -906,20 +916,10 @@
     "trofei": 344,
     "clan": "I Subarubaracca"
    },
-   "Bruno": {
-    "lega": "Titan 26",
-    "trofei": 57,
-    "clan": "LJMT"
-   },
    "⚔️Trouble-2⚔️": {
     "lega": "Electro 31",
     "trofei": 0,
     "clan": "I Subarubaracca"
-   },
-   "Giulia": {
-    "lega": "Titan 26",
-    "trofei": 21,
-    "clan": "LJMT"
    },
    "Matteo93ktm": {
     "lega": "Unranked",
