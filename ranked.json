@@ -608,7 +608,7 @@
    },
    "PIER": {
     "lega": "Legend II",
-    "trofei": 509,
+    "trofei": 522,
     "clan": "I Subarubaracca"
    },
    "Cinghiale32": {
@@ -741,6 +741,11 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "⚔️Trouble⚔️": {
+    "lega": "Electro 33",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
    "il Greco": {
     "lega": "Electro 32",
     "trofei": 0,
@@ -762,6 +767,11 @@
     "clan": "I Subarubaracca"
    },
    "Luma-3": {
+    "lega": "Unranked",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "Banned_Paul": {
     "lega": "Unranked",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -836,11 +846,6 @@
     "trofei": 0,
     "clan": "LJMT"
    },
-   "Banned_Paul": {
-    "lega": "Unranked",
-    "trofei": 0,
-    "clan": "LJMT"
-   },
    "BH⚔️ClashLegend": {
     "lega": "Unranked",
     "trofei": 0,
@@ -893,11 +898,6 @@
    },
    "TEAM Σ SIGMA": {
     "lega": "Unranked",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "⚔️Trouble⚔️": {
-    "lega": "Electro 33",
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
