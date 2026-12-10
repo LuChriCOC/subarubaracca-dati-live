@@ -608,7 +608,7 @@
    },
    "PIER": {
     "lega": "Legend II",
-    "trofei": 364,
+    "trofei": 416,
     "clan": "I Subarubaracca"
    },
    "Cinghiale32": {
@@ -631,14 +631,14 @@
     "trofei": 761,
     "clan": "I Subarubaracca"
    },
+   "Cinghiale_32": {
+    "lega": "Legend III",
+    "trofei": 734,
+    "clan": "I Subarubaracca"
+   },
    "poa": {
     "lega": "Legend III",
     "trofei": 705,
-    "clan": "I Subarubaracca"
-   },
-   "Cinghiale_32": {
-    "lega": "Legend III",
-    "trofei": 680,
     "clan": "I Subarubaracca"
    },
    "LoRyXD16": {
@@ -648,7 +648,7 @@
    },
    "PetoKappa": {
     "lega": "Legend III",
-    "trofei": 517,
+    "trofei": 583,
     "clan": "I Subarubaracca"
    },
    "Petos": {
@@ -728,7 +728,7 @@
    },
    "Gladiatore": {
     "lega": "Electro 33",
-    "trofei": 214,
+    "trofei": 254,
     "clan": "I Subarubaracca"
    },
    "Broccolo FF": {
@@ -758,7 +758,7 @@
    },
    "Mast3rPlay 2nd": {
     "lega": "Dragon 29",
-    "trofei": 409,
+    "trofei": 489,
     "clan": "I Subarubaracca"
    },
    "Luma-3": {
