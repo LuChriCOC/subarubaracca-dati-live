@@ -608,7 +608,7 @@
    },
    "Don Arox": {
     "lega": "Legend II",
-    "trofei": 416,
+    "trofei": 489,
     "clan": "I Subarubaracca"
    },
    "PIER": {
@@ -633,17 +633,12 @@
    },
    "poa": {
     "lega": "Legend III",
-    "trofei": 635,
-    "clan": "I Subarubaracca"
-   },
-   "Sandrone": {
-    "lega": "Legend III",
-    "trofei": 589,
+    "trofei": 682,
     "clan": "I Subarubaracca"
    },
    "LoRyXD16": {
     "lega": "Legend III",
-    "trofei": 568,
+    "trofei": 583,
     "clan": "I Subarubaracca"
    },
    "Cinghiale_32": {
@@ -668,7 +663,7 @@
    },
    "Andrea ? ? ? ?": {
     "lega": "Legend III",
-    "trofei": 168,
+    "trofei": 182,
     "clan": "I Subarubaracca"
    },
    "MaChri": {
@@ -692,6 +687,11 @@
     "clan": "I Subarubaracca"
    },
    "bupalo2": {
+    "lega": "Legend III",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "zelda": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -766,11 +766,6 @@
     "trofei": 0,
     "clan": "LJMT"
    },
-   "zelda": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "LJMT"
-   },
    "Lam75": {
     "lega": "Legend III",
     "trofei": 0,
@@ -840,6 +835,11 @@
     "lega": "Legend III",
     "trofei": 512,
     "clan": "LJMT"
+   },
+   "Sandrone": {
+    "lega": "Legend III",
+    "trofei": 589,
+    "clan": "I Subarubaracca"
    },
    "hummer": {
     "lega": "Electro 33",
