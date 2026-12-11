@@ -603,12 +603,12 @@
    },
    "Don Arox": {
     "lega": "Legend II",
-    "trofei": 687,
+    "trofei": 725,
     "clan": "I Subarubaracca"
    },
    "PIER": {
     "lega": "Legend II",
-    "trofei": 564,
+    "trofei": 577,
     "clan": "I Subarubaracca"
    },
    "Cinghiale32": {
@@ -801,11 +801,6 @@
     "trofei": 0,
     "clan": "LJMT"
    },
-   "Claude Monet": {
-    "lega": "Electro 32",
-    "trofei": 0,
-    "clan": "LJMT"
-   },
    "⚔️Trouble-2⚔️": {
     "lega": "Electro 31",
     "trofei": 0,
@@ -904,6 +899,11 @@
    "TEAM ★ ALPHA": {
     "lega": "Legend II",
     "trofei": 295,
+    "clan": "LJMT"
+   },
+   "Claude Monet": {
+    "lega": "Electro 32",
+    "trofei": 0,
     "clan": "LJMT"
    },
    "TEAM Γ GAMMA": {
