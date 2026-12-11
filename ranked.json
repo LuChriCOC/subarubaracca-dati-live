@@ -656,6 +656,11 @@
     "trofei": 612,
     "clan": "I Subarubaracca"
    },
+   "Andrea": {
+    "lega": "Legend III",
+    "trofei": 530,
+    "clan": "I Subarubaracca"
+   },
    "Petos": {
     "lega": "Legend III",
     "trofei": 499,
@@ -664,11 +669,6 @@
    "THE KRAKEN": {
     "lega": "Legend III",
     "trofei": 475,
-    "clan": "I Subarubaracca"
-   },
-   "Andrea": {
-    "lega": "Legend III",
-    "trofei": 463,
     "clan": "I Subarubaracca"
    },
    "Beast": {
@@ -733,7 +733,7 @@
    },
    "and66nav": {
     "lega": "Electro 33",
-    "trofei": 376,
+    "trofei": 420,
     "clan": "I Subarubaracca"
    },
    "hummer": {
@@ -743,7 +743,7 @@
    },
    "Gladiatore": {
     "lega": "Electro 33",
-    "trofei": 254,
+    "trofei": 324,
     "clan": "I Subarubaracca"
    },
    "Broccolo FF": {
@@ -861,11 +861,6 @@
     "trofei": 0,
     "clan": "LJMT"
    },
-   "Luma-2": {
-    "lega": "Witch 17",
-    "trofei": 0,
-    "clan": "LJMT"
-   },
    "Spidey$": {
     "lega": "Unranked",
     "trofei": 0,
@@ -943,6 +938,11 @@
    },
    "Matteo93ktm": {
     "lega": "Unranked",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "Luma-2": {
+    "lega": "Witch 17",
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
