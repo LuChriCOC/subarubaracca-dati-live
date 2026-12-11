@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-11T19:47:43Z",
+ "aggiornato": "2026-12-11T19:57:31Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,17 +12,27 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 239859,
+     "oro": 254569,
      "raid": 2,
      "completati": 2,
-     "attacchi": 61,
-     "distretti": 20,
-     "player": 12,
+     "attacchi": 64,
+     "distretti": 22,
+     "player": 13,
      "med_att": 0,
      "med_dif": 0
     }
    ],
    "player": [
+    {
+     "nome": "ethan e noah",
+     "tag": "#JP9GP2PG",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 30146
+    },
     {
      "nome": "poa",
      "tag": "#9QJJJ0URU",
@@ -94,16 +104,6 @@
      "oro": 22283
     },
     {
-     "nome": "ethan e noah",
-     "tag": "#JP9GP2PG",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 4,
-     "lim": 6,
-     "oro": 19994
-    },
-    {
      "nome": "bupalo",
      "tag": "#L82QJY9Y9",
      "in": [
@@ -142,6 +142,16 @@
      "att": 1,
      "lim": 5,
      "oro": 5150
+    },
+    {
+     "nome": "Don Arox",
+     "tag": "#2QQ90QU2C",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 1,
+     "lim": 6,
+     "oro": 4558
     }
    ],
    "assenti": [
@@ -172,10 +182,6 @@
     {
      "nome": "Damiano",
      "tag": "#YJU8VVRY2"
-    },
-    {
-     "nome": "Don Arox",
-     "tag": "#2QQ90QU2C"
     },
     {
      "nome": "Gladiatore",
