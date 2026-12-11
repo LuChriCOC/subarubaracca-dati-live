@@ -641,9 +641,14 @@
     "trofei": 813,
     "clan": "I Subarubaracca"
    },
+   "Sandrone": {
+    "lega": "Legend III",
+    "trofei": 803,
+    "clan": "I Subarubaracca"
+   },
    "mementomori": {
     "lega": "Legend III",
-    "trofei": 781,
+    "trofei": 792,
     "clan": "I Subarubaracca"
    },
    "PetoKappa": {
@@ -651,14 +656,9 @@
     "trofei": 757,
     "clan": "I Subarubaracca"
    },
-   "Sandrone": {
-    "lega": "Legend III",
-    "trofei": 709,
-    "clan": "I Subarubaracca"
-   },
    "Petos": {
     "lega": "Legend III",
-    "trofei": 595,
+    "trofei": 620,
     "clan": "I Subarubaracca"
    },
    "Andrea": {
@@ -678,12 +678,12 @@
    },
    "Beast": {
     "lega": "Legend III",
-    "trofei": 376,
+    "trofei": 386,
     "clan": "I Subarubaracca"
    },
    "MaChri": {
     "lega": "Legend III",
-    "trofei": 284,
+    "trofei": 301,
     "clan": "I Subarubaracca"
    },
    "AtTiTuDePrObLeM": {
@@ -748,7 +748,7 @@
    },
    "Broccolo FF": {
     "lega": "Electro 33",
-    "trofei": 197,
+    "trofei": 317,
     "clan": "I Subarubaracca"
    },
    "ethan e noah": {
