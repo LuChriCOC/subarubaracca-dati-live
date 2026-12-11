@@ -786,6 +786,11 @@
     "trofei": 620,
     "clan": "LJMT"
    },
+   "SAM": {
+    "lega": "Legend III",
+    "trofei": 587,
+    "clan": "LJMT"
+   },
    "Mal75": {
     "lega": "Legend III",
     "trofei": 0,
@@ -909,11 +914,6 @@
    "TEAM Γ GAMMA": {
     "lega": "Dragon 30",
     "trofei": 288,
-    "clan": "LJMT"
-   },
-   "SAM": {
-    "lega": "Legend III",
-    "trofei": 587,
     "clan": "LJMT"
    },
    "SIMO03": {
