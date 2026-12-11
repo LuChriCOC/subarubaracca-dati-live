@@ -656,11 +656,6 @@
     "trofei": 757,
     "clan": "I Subarubaracca"
    },
-   "Petos": {
-    "lega": "Legend III",
-    "trofei": 620,
-    "clan": "I Subarubaracca"
-   },
    "Andrea": {
     "lega": "Legend III",
     "trofei": 550,
@@ -741,14 +736,14 @@
     "trofei": 364,
     "clan": "I Subarubaracca"
    },
+   "Broccolo FF": {
+    "lega": "Electro 33",
+    "trofei": 357,
+    "clan": "I Subarubaracca"
+   },
    "hummer": {
     "lega": "Electro 33",
     "trofei": 351,
-    "clan": "I Subarubaracca"
-   },
-   "Broccolo FF": {
-    "lega": "Electro 33",
-    "trofei": 317,
     "clan": "I Subarubaracca"
    },
    "ethan e noah": {
@@ -785,6 +780,11 @@
     "lega": "Unranked",
     "trofei": 0,
     "clan": "I Subarubaracca"
+   },
+   "Petos": {
+    "lega": "Legend III",
+    "trofei": 620,
+    "clan": "LJMT"
    },
    "Mal75": {
     "lega": "Legend III",
@@ -823,7 +823,7 @@
    },
    "michele10": {
     "lega": "Dragon 29",
-    "trofei": 162,
+    "trofei": 254,
     "clan": "LJMT"
    },
    "Temistocle25": {
@@ -913,7 +913,7 @@
    },
    "SAM": {
     "lega": "Legend III",
-    "trofei": 571,
+    "trofei": 587,
     "clan": "LJMT"
    },
    "SIMO03": {
