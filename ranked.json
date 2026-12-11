@@ -648,7 +648,7 @@
    },
    "PetoKappa": {
     "lega": "Legend III",
-    "trofei": 716,
+    "trofei": 732,
     "clan": "I Subarubaracca"
    },
    "Sandrone": {
@@ -656,19 +656,24 @@
     "trofei": 612,
     "clan": "I Subarubaracca"
    },
+   "Petos": {
+    "lega": "Legend III",
+    "trofei": 488,
+    "clan": "I Subarubaracca"
+   },
    "Andrea": {
     "lega": "Legend III",
     "trofei": 463,
     "clan": "I Subarubaracca"
    },
-   "Petos": {
-    "lega": "Legend III",
-    "trofei": 457,
-    "clan": "I Subarubaracca"
-   },
    "THE KRAKEN": {
     "lega": "Legend III",
-    "trofei": 407,
+    "trofei": 462,
+    "clan": "I Subarubaracca"
+   },
+   "Beast": {
+    "lega": "Legend III",
+    "trofei": 358,
     "clan": "I Subarubaracca"
    },
    "MaChri": {
@@ -841,6 +846,11 @@
     "trofei": 50,
     "clan": "LJMT"
    },
+   "Petonella": {
+    "lega": "Titan 25",
+    "trofei": 467,
+    "clan": "LJMT"
+   },
    "Damiano2": {
     "lega": "P.E.K.K.A 24",
     "trofei": 0,
@@ -853,6 +863,11 @@
    },
    "Luma-2": {
     "lega": "Witch 17",
+    "trofei": 0,
+    "clan": "LJMT"
+   },
+   "Spidey$": {
+    "lega": "Unranked",
     "trofei": 0,
     "clan": "LJMT"
    },
@@ -916,11 +931,6 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "Beast": {
-    "lega": "Legend III",
-    "trofei": 358,
-    "clan": "LJMT"
-   },
    "GG": {
     "lega": "Electro 33",
     "trofei": 0,
@@ -935,16 +945,6 @@
     "lega": "Unranked",
     "trofei": 0,
     "clan": "I Subarubaracca"
-   },
-   "Spidey$": {
-    "lega": "Unranked",
-    "trofei": 0,
-    "clan": "LJMT"
-   },
-   "Petonella": {
-    "lega": "Titan 25",
-    "trofei": 467,
-    "clan": "LJMT"
    },
    "*,...,*": {
     "lega": "Legend III",
