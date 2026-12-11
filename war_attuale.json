@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-11T22:37:31Z",
+  "visto": "2026-12-11T22:47:28Z",
   "stato": "preparation",
   "id": "20261210T224214.000Z",
   "inizio": "20261211T223345.000Z",
@@ -144,7 +144,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-11T22:37:31Z",
+  "visto": "2026-12-11T22:47:28Z",
   "stato": "inWar",
   "id": "20261210T223316.000Z",
   "inizio": "20261211T222419.000Z",
@@ -152,12 +152,12 @@
   "dimensione": 30,
   "attacchi_per_player": 2,
   "avversario": "I DEVASTATORI",
-  "stelle": 5,
-  "pc": 5.7,
-  "attacchi": 2,
-  "stelle_av": 10,
-  "pc_av": 11.9,
-  "attacchi_av": 5,
+  "stelle": 7,
+  "pc": 8.6,
+  "attacchi": 3,
+  "stelle_av": 16,
+  "pc_av": 19.4,
+  "attacchi_av": 8,
   "stemma_av": "6vwiQfg57UNF0EtF3BFYD53ALAIl9miWGqrDNnTNuQM",
   "livello_av": 34,
   "player": [
@@ -248,7 +248,15 @@
     "pos": 8,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 91,
+      "t": 123,
+      "da": 8,
+      "o": 9
+     }
+    ]
    },
    {
     "nome": "Don Arox",
@@ -264,7 +272,15 @@
     "pos": 10,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 84,
+      "t": 94,
+      "da": 10,
+      "o": 11
+     }
+    ]
    },
    {
     "nome": "THE KRAKEN2",
@@ -303,7 +319,16 @@
     "tag": "#GPCG8PRRG",
     "pos": 15,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 2,
+      "d": 85,
+      "t": 146,
+      "pa": 2,
+      "th": 19,
+      "o": 10
+     }
+    ],
     "dif": []
    },
    {
@@ -401,7 +426,15 @@
       "o": 2
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 50,
+      "t": 92,
+      "da": 25,
+      "o": 8
+     }
+    ]
    },
    {
     "nome": "bupalo",
