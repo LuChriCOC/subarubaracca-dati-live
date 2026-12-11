@@ -603,7 +603,7 @@
    },
    "Don Arox": {
     "lega": "Legend II",
-    "trofei": 668,
+    "trofei": 687,
     "clan": "I Subarubaracca"
    },
    "PIER": {
@@ -631,19 +631,19 @@
     "trofei": 831,
     "clan": "I Subarubaracca"
    },
+   "poa": {
+    "lega": "Legend III",
+    "trofei": 813,
+    "clan": "I Subarubaracca"
+   },
    "LoRyXD16": {
     "lega": "Legend III",
-    "trofei": 782,
+    "trofei": 805,
     "clan": "I Subarubaracca"
    },
    "mementomori": {
     "lega": "Legend III",
     "trofei": 771,
-    "clan": "I Subarubaracca"
-   },
-   "poa": {
-    "lega": "Legend III",
-    "trofei": 758,
     "clan": "I Subarubaracca"
    },
    "PetoKappa": {
@@ -653,7 +653,7 @@
    },
    "Sandrone": {
     "lega": "Legend III",
-    "trofei": 638,
+    "trofei": 678,
     "clan": "I Subarubaracca"
    },
    "Petos": {
@@ -663,7 +663,7 @@
    },
    "Andrea": {
     "lega": "Legend III",
-    "trofei": 530,
+    "trofei": 540,
     "clan": "I Subarubaracca"
    },
    "THE KRAKEN": {
@@ -948,7 +948,7 @@
    },
    "*,...,*": {
     "lega": "Legend III",
-    "trofei": 410,
+    "trofei": 420,
     "clan": "I Subarubaracca"
    }
   }
