@@ -631,14 +631,14 @@
     "trofei": 831,
     "clan": "I Subarubaracca"
    },
+   "LoRyXD16": {
+    "lega": "Legend III",
+    "trofei": 782,
+    "clan": "I Subarubaracca"
+   },
    "mementomori": {
     "lega": "Legend III",
     "trofei": 771,
-    "clan": "I Subarubaracca"
-   },
-   "LoRyXD16": {
-    "lega": "Legend III",
-    "trofei": 767,
     "clan": "I Subarubaracca"
    },
    "poa": {
@@ -658,7 +658,7 @@
    },
    "Petos": {
     "lega": "Legend III",
-    "trofei": 488,
+    "trofei": 499,
     "clan": "I Subarubaracca"
    },
    "THE KRAKEN": {
@@ -913,7 +913,7 @@
    },
    "SIMO03": {
     "lega": "Dragon 29",
-    "trofei": 150,
+    "trofei": 180,
     "clan": "LJMT"
    },
    "Davide": {
@@ -948,7 +948,7 @@
    },
    "*,...,*": {
     "lega": "Legend III",
-    "trofei": 359,
+    "trofei": 395,
     "clan": "I Subarubaracca"
    }
   }
