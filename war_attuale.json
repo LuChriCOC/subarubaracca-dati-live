@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-11T22:27:26Z",
+  "visto": "2026-12-11T22:37:31Z",
   "stato": "preparation",
   "id": "20261210T224214.000Z",
   "inizio": "20261211T223345.000Z",
@@ -144,7 +144,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-11T22:27:26Z",
+  "visto": "2026-12-11T22:37:31Z",
   "stato": "inWar",
   "id": "20261210T223316.000Z",
   "inizio": "20261211T222419.000Z",
@@ -152,12 +152,12 @@
   "dimensione": 30,
   "attacchi_per_player": 2,
   "avversario": "I DEVASTATORI",
-  "stelle": 0,
-  "pc": 0.0,
-  "attacchi": 0,
-  "stelle_av": 2,
-  "pc_av": 2.0,
-  "attacchi_av": 1,
+  "stelle": 5,
+  "pc": 5.7,
+  "attacchi": 2,
+  "stelle_av": 10,
+  "pc_av": 11.9,
+  "attacchi_av": 5,
   "stemma_av": "6vwiQfg57UNF0EtF3BFYD53ALAIl9miWGqrDNnTNuQM",
   "livello_av": 34,
   "player": [
@@ -174,7 +174,16 @@
     "tag": "#UUGJP0RL",
     "pos": 2,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 149,
+      "pa": 1,
+      "th": 19,
+      "o": 6
+     }
+    ],
     "dif": []
    },
    {
@@ -183,7 +192,15 @@
     "pos": 3,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 137,
+      "da": 3,
+      "o": 5
+     }
+    ]
    },
    {
     "nome": "Damiano",
@@ -351,7 +368,15 @@
     "pos": 23,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 68,
+      "t": 134,
+      "da": 23,
+      "o": 4
+     }
+    ]
    },
    {
     "nome": "PigsKing32",
@@ -366,7 +391,16 @@
     "tag": "#VJRJUUVC",
     "pos": 25,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 2,
+      "d": 72,
+      "t": 140,
+      "pa": 25,
+      "th": 19,
+      "o": 2
+     }
+    ],
     "dif": []
    },
    {
@@ -399,7 +433,15 @@
     "pos": 29,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 63,
+      "t": 99,
+      "da": 29,
+      "o": 3
+     }
+    ]
    },
    {
     "nome": "♦️CIP♥️",
@@ -407,7 +449,15 @@
     "pos": 30,
     "th": 17,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 1,
+      "d": 66,
+      "t": 99,
+      "da": 30,
+      "o": 7
+     }
+    ]
    }
   ]
  }
