@@ -608,7 +608,7 @@
    },
    "PIER": {
     "lega": "Legend II",
-    "trofei": 550,
+    "trofei": 564,
     "clan": "I Subarubaracca"
    },
    "Cinghiale32": {
@@ -631,14 +631,14 @@
     "trofei": 831,
     "clan": "I Subarubaracca"
    },
+   "LoRyXD16": {
+    "lega": "Legend III",
+    "trofei": 822,
+    "clan": "I Subarubaracca"
+   },
    "poa": {
     "lega": "Legend III",
     "trofei": 813,
-    "clan": "I Subarubaracca"
-   },
-   "LoRyXD16": {
-    "lega": "Legend III",
-    "trofei": 805,
     "clan": "I Subarubaracca"
    },
    "mementomori": {
@@ -653,7 +653,7 @@
    },
    "Sandrone": {
     "lega": "Legend III",
-    "trofei": 678,
+    "trofei": 709,
     "clan": "I Subarubaracca"
    },
    "Petos": {
