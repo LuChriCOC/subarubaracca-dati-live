@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-11T23:27:26Z",
+  "visto": "2026-12-11T23:37:26Z",
   "stato": "inWar",
   "id": "20261210T224214.000Z",
   "inizio": "20261211T223345.000Z",
@@ -144,7 +144,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-11T23:27:26Z",
+  "visto": "2026-12-11T23:37:26Z",
   "stato": "inWar",
   "id": "20261210T223316.000Z",
   "inizio": "20261211T222419.000Z",
@@ -155,9 +155,9 @@
   "stelle": 14,
   "pc": 15.7,
   "attacchi": 6,
-  "stelle_av": 22,
-  "pc_av": 27.1,
-  "attacchi_av": 11,
+  "stelle_av": 26,
+  "pc_av": 32.6,
+  "attacchi_av": 13,
   "stemma_av": "6vwiQfg57UNF0EtF3BFYD53ALAIl9miWGqrDNnTNuQM",
   "livello_av": 34,
   "player": [
@@ -361,7 +361,15 @@
       "o": 10
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 73,
+      "t": 104,
+      "da": 14,
+      "o": 19
+     }
+    ]
    },
    {
     "nome": "Andrea",
@@ -385,7 +393,15 @@
     "pos": 18,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 91,
+      "t": 180,
+      "da": 18,
+      "o": 18
+     }
+    ]
    },
    {
     "nome": "zelda",
