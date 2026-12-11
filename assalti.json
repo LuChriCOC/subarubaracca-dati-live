@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-11T14:37:32Z",
+ "aggiornato": "2026-12-11T15:07:34Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,17 +12,27 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 180278,
+     "oro": 192029,
      "raid": 1,
      "completati": 1,
-     "attacchi": 48,
-     "distretti": 15,
+     "attacchi": 50,
+     "distretti": 16,
      "player": 9,
      "med_att": 0,
      "med_dif": 0
     }
    ],
    "player": [
+    {
+     "nome": "poa",
+     "tag": "#9QJJJ0URU",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 27599
+    },
     {
      "nome": "and66nav",
      "tag": "#QJG9URP8G",
@@ -94,16 +104,6 @@
      "oro": 19073
     },
     {
-     "nome": "poa",
-     "tag": "#9QJJJ0URU",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 4,
-     "lim": 6,
-     "oro": 15848
-    },
-    {
      "nome": "PigsKing32",
      "tag": "#2C2UJQCC",
      "in": [
@@ -154,6 +154,10 @@
     {
      "nome": "Don Arox",
      "tag": "#2QQ90QU2C"
+    },
+    {
+     "nome": "ethan e noah",
+     "tag": "#JP9GP2PG"
     },
     {
      "nome": "Gladiatore",

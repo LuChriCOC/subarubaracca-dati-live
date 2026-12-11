@@ -723,7 +723,7 @@
    },
    "DarkHawk": {
     "lega": "Electro 33",
-    "trofei": 887,
+    "trofei": 901,
     "clan": "I Subarubaracca"
    },
    "Hope": {
@@ -748,7 +748,12 @@
    },
    "Broccolo FF": {
     "lega": "Electro 33",
-    "trofei": 170,
+    "trofei": 197,
+    "clan": "I Subarubaracca"
+   },
+   "ethan e noah": {
+    "lega": "Electro 33",
+    "trofei": 0,
     "clan": "I Subarubaracca"
    },
    "Andrif94 II": {
@@ -836,14 +841,14 @@
     "trofei": 75,
     "clan": "LJMT"
    },
+   "Giulia": {
+    "lega": "Titan 26",
+    "trofei": 71,
+    "clan": "LJMT"
+   },
    "Bruno": {
     "lega": "Titan 26",
     "trofei": 57,
-    "clan": "LJMT"
-   },
-   "Giulia": {
-    "lega": "Titan 26",
-    "trofei": 50,
     "clan": "LJMT"
    },
    "Petonella": {
@@ -918,11 +923,6 @@
    },
    "Davide": {
     "lega": "Electro 32",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "ethan e noah": {
-    "lega": "Electro 33",
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
