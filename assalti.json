@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-11T09:07:31Z",
+ "aggiornato": "2026-12-11T09:37:32Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,12 +12,12 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 92354,
-     "raid": 0,
-     "completati": 0,
-     "attacchi": 26,
-     "distretti": 8,
-     "player": 5,
+     "oro": 117981,
+     "raid": 1,
+     "completati": 1,
+     "attacchi": 32,
+     "distretti": 10,
+     "player": 7,
      "med_att": 0,
      "med_dif": 0
     }
@@ -32,6 +32,16 @@
      "att": 6,
      "lim": 6,
      "oro": 23339
+    },
+    {
+     "nome": "Cinghiale_32",
+     "tag": "#GPCG8PRRG",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 22375
     },
     {
      "nome": "Andrea ? ? ? ?",
@@ -64,21 +74,27 @@
      "oro": 19073
     },
     {
-     "nome": "Cinghiale_32",
-     "tag": "#GPCG8PRRG",
+     "nome": "PigsKing32",
+     "tag": "#2C2UJQCC",
      "in": [
       "I Subarubaracca"
      ],
      "att": 2,
      "lim": 6,
-     "oro": 8330
+     "oro": 11582
+    },
+    {
+     "nome": "and66nav",
+     "tag": "#QJG9URP8G",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 0,
+     "lim": 5,
+     "oro": 0
     }
    ],
    "assenti": [
-    {
-     "nome": "and66nav",
-     "tag": "#QJG9URP8G"
-    },
     {
      "nome": "Andrea",
      "tag": "#RPPUJJGU"
@@ -166,10 +182,6 @@
     {
      "nome": "PIER",
      "tag": "#UUGJP0RL"
-    },
-    {
-     "nome": "PigsKing32",
-     "tag": "#2C2UJQCC"
     },
     {
      "nome": "poa",
