@@ -663,7 +663,7 @@
    },
    "Petos": {
     "lega": "Legend III",
-    "trofei": 499,
+    "trofei": 519,
     "clan": "I Subarubaracca"
    },
    "THE KRAKEN": {
@@ -736,14 +736,14 @@
     "trofei": 420,
     "clan": "I Subarubaracca"
    },
+   "Gladiatore": {
+    "lega": "Electro 33",
+    "trofei": 364,
+    "clan": "I Subarubaracca"
+   },
    "hummer": {
     "lega": "Electro 33",
     "trofei": 325,
-    "clan": "I Subarubaracca"
-   },
-   "Gladiatore": {
-    "lega": "Electro 33",
-    "trofei": 324,
     "clan": "I Subarubaracca"
    },
    "Broccolo FF": {
