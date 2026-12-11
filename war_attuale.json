@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-11T22:07:33Z",
+  "visto": "2026-12-11T22:27:26Z",
   "stato": "preparation",
   "id": "20261210T224214.000Z",
   "inizio": "20261211T223345.000Z",
@@ -144,8 +144,8 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-11T22:07:33Z",
-  "stato": "preparation",
+  "visto": "2026-12-11T22:27:26Z",
+  "stato": "inWar",
   "id": "20261210T223316.000Z",
   "inizio": "20261211T222419.000Z",
   "fine": "20261212T222419.000Z",
@@ -155,9 +155,9 @@
   "stelle": 0,
   "pc": 0.0,
   "attacchi": 0,
-  "stelle_av": 0,
-  "pc_av": 0.0,
-  "attacchi_av": 0,
+  "stelle_av": 2,
+  "pc_av": 2.0,
+  "attacchi_av": 1,
   "stemma_av": "6vwiQfg57UNF0EtF3BFYD53ALAIl9miWGqrDNnTNuQM",
   "livello_av": 34,
   "player": [
@@ -191,7 +191,15 @@
     "pos": 4,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 61,
+      "t": 89,
+      "da": 2,
+      "o": 1
+     }
+    ]
    },
    {
     "nome": "MaChri",

@@ -608,7 +608,7 @@
    },
    "PIER": {
     "lega": "Legend II",
-    "trofei": 577,
+    "trofei": 607,
     "clan": "I Subarubaracca"
    },
    "Cinghiale32": {
@@ -619,6 +619,11 @@
    "Andrif94": {
     "lega": "Legend II",
     "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "Sandrone": {
+    "lega": "Legend III",
+    "trofei": 945,
     "clan": "I Subarubaracca"
    },
    "Cinghiale_32": {
@@ -641,11 +646,6 @@
     "trofei": 813,
     "clan": "I Subarubaracca"
    },
-   "Sandrone": {
-    "lega": "Legend III",
-    "trofei": 803,
-    "clan": "I Subarubaracca"
-   },
    "mementomori": {
     "lega": "Legend III",
     "trofei": 792,
@@ -658,7 +658,7 @@
    },
    "Andrea": {
     "lega": "Legend III",
-    "trofei": 580,
+    "trofei": 592,
     "clan": "I Subarubaracca"
    },
    "THE KRAKEN": {
