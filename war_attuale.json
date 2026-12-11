@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-11T23:47:28Z",
+  "visto": "2026-12-11T23:57:26Z",
   "stato": "inWar",
   "id": "20261210T224214.000Z",
   "inizio": "20261211T223345.000Z",
@@ -144,7 +144,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-11T23:47:28Z",
+  "visto": "2026-12-11T23:57:26Z",
   "stato": "inWar",
   "id": "20261210T223316.000Z",
   "inizio": "20261211T222419.000Z",
@@ -155,9 +155,9 @@
   "stelle": 14,
   "pc": 15.7,
   "attacchi": 6,
-  "stelle_av": 26,
-  "pc_av": 32.6,
-  "attacchi_av": 13,
+  "stelle_av": 29,
+  "pc_av": 35.9,
+  "attacchi_av": 14,
   "stemma_av": "6vwiQfg57UNF0EtF3BFYD53ALAIl9miWGqrDNnTNuQM",
   "livello_av": 34,
   "player": [
@@ -167,7 +167,15 @@
     "pos": 1,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 138,
+      "da": 1,
+      "o": 20
+     }
+    ]
    },
    {
     "nome": "PIER",
