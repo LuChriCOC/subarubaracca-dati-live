@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-11T22:37:32Z",
+ "aggiornato": "2026-12-11T22:57:33Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -18,6 +18,17 @@
      "attacchi": 76,
      "distretti": 26,
      "player": 15,
+     "med_att": 0,
+     "med_dif": 0
+    },
+    {
+     "nome": "LJMT",
+     "oro": 0,
+     "raid": 0,
+     "completati": null,
+     "attacchi": 0,
+     "distretti": 0,
+     "player": 0,
      "med_att": 0,
      "med_dif": 0
     }
@@ -176,6 +187,10 @@
    ],
    "assenti": [
     {
+     "nome": "___Samu___",
+     "tag": "#2PGQGV0YY"
+    },
+    {
      "nome": "Andrea",
      "tag": "#RPPUJJGU"
     },
@@ -184,16 +199,44 @@
      "tag": "#R8280LQU2"
     },
     {
+     "nome": "Andreableeee",
+     "tag": "#R9L9RC9V9"
+    },
+    {
      "nome": "AtTiTuDePrObLeM",
      "tag": "#CCUVGGV9"
+    },
+    {
+     "nome": "Banned_Paul",
+     "tag": "#GLVUJ99QG"
     },
     {
      "nome": "Beast",
      "tag": "#Q2JCV890C"
     },
     {
+     "nome": "Bhupsa88",
+     "tag": "#LQG998PLY"
+    },
+    {
+     "nome": "BH⚔️ClashLegend",
+     "tag": "#G00LQVU0C"
+    },
+    {
+     "nome": "Bruno",
+     "tag": "#2Y020CY2R"
+    },
+    {
      "nome": "Damiano",
      "tag": "#YJU8VVRY2"
+    },
+    {
+     "nome": "Damiano2",
+     "tag": "#QUY8JUR29"
+    },
+    {
+     "nome": "Giulia",
+     "tag": "#2Q9QCUU9U"
     },
     {
      "nome": "Gladiatore",
@@ -212,12 +255,20 @@
      "tag": "#9YU8Q92GL"
     },
     {
+     "nome": "Lam75",
+     "tag": "#G22G800GJ"
+    },
+    {
      "nome": "LoRyXD16",
      "tag": "#8GV2CCU2V"
     },
     {
      "nome": "Luma",
      "tag": "#Q9JPRL9GQ"
+    },
+    {
+     "nome": "Luma-2",
+     "tag": "#G98Q0C9UU"
     },
     {
      "nome": "Luma-3",
@@ -228,20 +279,56 @@
      "tag": "#YLLQ9RJ9Y"
     },
     {
+     "nome": "Mal75",
+     "tag": "#G8LJUR0JG"
+    },
+    {
+     "nome": "Mast3rPlay 2nd",
+     "tag": "#2L8YY9JY2"
+    },
+    {
      "nome": "mementomori",
      "tag": "#QQRQ9YGYQ"
+    },
+    {
+     "nome": "michele10",
+     "tag": "#82808RUU"
+    },
+    {
+     "nome": "milk",
+     "tag": "#QJL9P9P"
     },
     {
      "nome": "PetoKappa",
      "tag": "#GRJ90UY2U"
     },
     {
+     "nome": "Petonella",
+     "tag": "#GUQYVLPVU"
+    },
+    {
      "nome": "PIER",
      "tag": "#UUGJP0RL"
     },
     {
+     "nome": "Pierone11",
+     "tag": "#LQ2VVG8J"
+    },
+    {
+     "nome": "SAM",
+     "tag": "#80CPYL90Y"
+    },
+    {
      "nome": "Sandrone",
      "tag": "#RLGJR8QY"
+    },
+    {
+     "nome": "Spidey$",
+     "tag": "#GY00QVQQY"
+    },
+    {
+     "nome": "Temistocle25",
+     "tag": "#8CVG2UJC"
     },
     {
      "nome": "THE KRAKEN",
@@ -250,6 +337,10 @@
     {
      "nome": "THE KRAKEN2",
      "tag": "#QGQYR999P"
+    },
+    {
+     "nome": "THE KRAKEN3",
+     "tag": "#GC9QQV9CV"
     },
     {
      "nome": "zelda",
@@ -266,6 +357,14 @@
     {
      "nome": "♦️CIP♥️",
      "tag": "#V80C88G2"
+    },
+    {
+     "nome": "⚔️Trouble-2⚔️",
+     "tag": "#GQ08LJYC2"
+    },
+    {
+     "nome": "⚔️Trouble⚔️",
+     "tag": "#GLVLQ0U8C"
     }
    ]
   },
