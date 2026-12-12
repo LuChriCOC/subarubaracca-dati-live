@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-12T09:07:29Z",
+ "aggiornato": "2026-12-12T11:07:27Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,19 +12,19 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 330877,
+     "oro": 372009,
      "raid": 4,
      "completati": 3,
-     "attacchi": 83,
-     "distretti": 29,
-     "player": 17,
+     "attacchi": 96,
+     "distretti": 32,
+     "player": 19,
      "med_att": 0,
      "med_dif": 0
     },
     {
      "nome": "LJMT",
      "oro": 0,
-     "raid": 0,
+     "raid": 1,
      "completati": null,
      "attacchi": 0,
      "distretti": 0,
@@ -115,6 +115,16 @@
      "oro": 22686
     },
     {
+     "nome": "PIER",
+     "tag": "#UUGJP0RL",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 22658
+    },
+    {
      "nome": "Cinghiale_32",
      "tag": "#GPCG8PRRG",
      "in": [
@@ -155,14 +165,24 @@
      "oro": 19073
     },
     {
-     "nome": "PIER",
-     "tag": "#UUGJP0RL",
+     "nome": "• Roby D •",
+     "tag": "#V9CPPV8G",
      "in": [
       "I Subarubaracca"
      ],
-     "att": 4,
+     "att": 6,
      "lim": 6,
-     "oro": 13663
+     "oro": 17048
+    },
+    {
+     "nome": "mementomori",
+     "tag": "#QQRQ9YGYQ",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 5,
+     "lim": 6,
+     "oro": 15089
     },
     {
      "nome": "♦️CIP♥️",
@@ -247,6 +267,10 @@
      "tag": "#2Y020CY2R"
     },
     {
+     "nome": "Claude Monet",
+     "tag": "#2PY2YVYG9"
+    },
+    {
      "nome": "Damiano",
      "tag": "#YJU8VVRY2"
     },
@@ -311,10 +335,6 @@
      "tag": "#2L8YY9JY2"
     },
     {
-     "nome": "mementomori",
-     "tag": "#QQRQ9YGYQ"
-    },
-    {
      "nome": "michele10",
      "tag": "#82808RUU"
     },
@@ -365,10 +385,6 @@
     {
      "nome": "zelda",
      "tag": "#2JRC9Y9LP"
-    },
-    {
-     "nome": "• Roby D •",
-     "tag": "#V9CPPV8G"
     },
     {
      "nome": "☠️☠️IT☠️☠️FF",

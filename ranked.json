@@ -716,11 +716,6 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "DarkHawk": {
-    "lega": "Electro 33",
-    "trofei": 901,
-    "clan": "I Subarubaracca"
-   },
    "Hope": {
     "lega": "Electro 33",
     "trofei": 855,
@@ -729,6 +724,11 @@
    "and66nav": {
     "lega": "Electro 33",
     "trofei": 489,
+    "clan": "I Subarubaracca"
+   },
+   "Broccolo FF": {
+    "lega": "Electro 33",
+    "trofei": 397,
     "clan": "I Subarubaracca"
    },
    "hummer": {
@@ -741,11 +741,6 @@
     "trofei": 364,
     "clan": "I Subarubaracca"
    },
-   "Broccolo FF": {
-    "lega": "Electro 33",
-    "trofei": 357,
-    "clan": "I Subarubaracca"
-   },
    "ethan e noah": {
     "lega": "Electro 33",
     "trofei": 0,
@@ -753,6 +748,11 @@
    },
    "Andrif94 II": {
     "lega": "Electro 33",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "Claude Monet": {
+    "lega": "Electro 32",
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
@@ -911,15 +911,15 @@
     "trofei": 310,
     "clan": "LJMT"
    },
-   "Claude Monet": {
-    "lega": "Electro 32",
-    "trofei": 0,
-    "clan": "LJMT"
-   },
    "TEAM Γ GAMMA": {
     "lega": "Dragon 30",
     "trofei": 288,
     "clan": "LJMT"
+   },
+   "DarkHawk": {
+    "lega": "Electro 33",
+    "trofei": 901,
+    "clan": "I Subarubaracca"
    },
    "SIMO03": {
     "lega": "Dragon 29",

@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-12T10:07:31Z",
+  "visto": "2026-12-12T11:07:26Z",
   "stato": "inWar",
   "id": "20261210T224214.000Z",
   "inizio": "20261211T223345.000Z",
@@ -278,7 +278,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-12T10:07:31Z",
+  "visto": "2026-12-12T11:07:26Z",
   "stato": "inWar",
   "id": "20261210T223316.000Z",
   "inizio": "20261211T222419.000Z",
@@ -286,12 +286,12 @@
   "dimensione": 30,
   "attacchi_per_player": 2,
   "avversario": "I DEVASTATORI",
-  "stelle": 49,
-  "pc": 60.7,
-  "attacchi": 23,
-  "stelle_av": 54,
-  "pc_av": 66.1,
-  "attacchi_av": 27,
+  "stelle": 61,
+  "pc": 74.0,
+  "attacchi": 28,
+  "stelle_av": 60,
+  "pc_av": 75.1,
+  "attacchi_av": 30,
   "stemma_av": "6vwiQfg57UNF0EtF3BFYD53ALAIl9miWGqrDNnTNuQM",
   "livello_av": 34,
   "player": [
@@ -382,7 +382,16 @@
     "tag": "#YJU8VVRY2",
     "pos": 4,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 114,
+      "pa": 4,
+      "th": 19,
+      "o": 58
+     }
+    ],
     "dif": [
      {
       "s": 2,
@@ -447,7 +456,15 @@
     "pos": 7,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 92,
+      "t": 180,
+      "da": 4,
+      "o": 57
+     }
+    ]
    },
    {
     "nome": "Petos",
@@ -535,7 +552,24 @@
     "tag": "#V9CPPV8G",
     "pos": 12,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 2,
+      "d": 95,
+      "t": 180,
+      "pa": 11,
+      "th": 19,
+      "o": 51
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 173,
+      "pa": 16,
+      "th": 19,
+      "o": 54
+     }
+    ],
     "dif": [
      {
       "s": 2,
@@ -641,8 +675,33 @@
     "tag": "#LRC22VRP",
     "pos": 17,
     "th": 19,
-    "att": [],
-    "dif": []
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 119,
+      "pa": 14,
+      "th": 19,
+      "o": 53
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 124,
+      "pa": 19,
+      "th": 19,
+      "o": 56
+     }
+    ],
+    "dif": [
+     {
+      "s": 2,
+      "d": 88,
+      "t": 126,
+      "da": 17,
+      "o": 52
+     }
+    ]
    },
    {
     "nome": "PetoKappa",
@@ -700,7 +759,15 @@
       "o": 48
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 91,
+      "t": 124,
+      "da": 20,
+      "o": 55
+     }
+    ]
    },
    {
     "nome": "poa",
