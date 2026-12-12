@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-12T12:07:27Z",
+  "visto": "2026-12-12T13:07:29Z",
   "stato": "inWar",
   "id": "20261210T224214.000Z",
   "inizio": "20261211T223345.000Z",
@@ -13,9 +13,9 @@
   "stelle": 2,
   "pc": 4.5,
   "attacchi": 1,
-  "stelle_av": 38,
-  "pc_av": 90.2,
-  "attacchi_av": 18,
+  "stelle_av": 40,
+  "pc_av": 94.4,
+  "attacchi_av": 19,
   "stemma_av": "6lnSgEicJaeiL0oCCr5j26pmg2aU4AFVKxxEyebPaeg",
   "livello_av": 29,
   "player": [
@@ -142,7 +142,15 @@
     "pos": 7,
     "th": 18,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 63,
+      "t": 113,
+      "da": 14,
+      "o": 20
+     }
+    ]
    },
    {
     "nome": "⚔️Trouble-2⚔️",
@@ -293,7 +301,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-12T12:07:27Z",
+  "visto": "2026-12-12T13:07:29Z",
   "stato": "inWar",
   "id": "20261210T223316.000Z",
   "inizio": "20261211T222419.000Z",
@@ -304,9 +312,9 @@
   "stelle": 67,
   "pc": 80.8,
   "attacchi": 31,
-  "stelle_av": 68,
-  "pc_av": 84.7,
-  "attacchi_av": 34,
+  "stelle_av": 72,
+  "pc_av": 90.2,
+  "attacchi_av": 37,
   "stemma_av": "6vwiQfg57UNF0EtF3BFYD53ALAIl9miWGqrDNnTNuQM",
   "livello_av": 34,
   "player": [
@@ -780,7 +788,15 @@
       "o": 25
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 94,
+      "t": 151,
+      "da": 19,
+      "o": 66
+     }
+    ]
    },
    {
     "nome": "LoRyXD16",
@@ -878,7 +894,15 @@
     "pos": 24,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 60,
+      "t": 106,
+      "da": 25,
+      "o": 67
+     }
+    ]
    },
    {
     "nome": "Hope",
@@ -1015,6 +1039,13 @@
       "t": 117,
       "da": 29,
       "o": 47
+     },
+     {
+      "s": 2,
+      "d": 87,
+      "t": 180,
+      "da": 19,
+      "o": 68
      }
     ]
    },
