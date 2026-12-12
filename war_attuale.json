@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-12T11:07:26Z",
+  "visto": "2026-12-12T12:07:27Z",
   "stato": "inWar",
   "id": "20261210T224214.000Z",
   "inizio": "20261211T223345.000Z",
@@ -13,9 +13,9 @@
   "stelle": 2,
   "pc": 4.5,
   "attacchi": 1,
-  "stelle_av": 35,
-  "pc_av": 81.5,
-  "attacchi_av": 16,
+  "stelle_av": 38,
+  "pc_av": 90.2,
+  "attacchi_av": 18,
   "stemma_av": "6lnSgEicJaeiL0oCCr5j26pmg2aU4AFVKxxEyebPaeg",
   "livello_av": 29,
   "player": [
@@ -150,7 +150,15 @@
     "pos": 8,
     "th": 17,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 166,
+      "da": 12,
+      "o": 19
+     }
+    ]
    },
    {
     "nome": "Temistocle25",
@@ -174,6 +182,13 @@
       "t": 95,
       "da": 14,
       "o": 17
+     },
+     {
+      "s": 2,
+      "d": 92,
+      "t": 180,
+      "da": 12,
+      "o": 18
      }
     ]
    },
@@ -278,7 +293,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-12T11:07:26Z",
+  "visto": "2026-12-12T12:07:27Z",
   "stato": "inWar",
   "id": "20261210T223316.000Z",
   "inizio": "20261211T222419.000Z",
@@ -286,12 +301,12 @@
   "dimensione": 30,
   "attacchi_per_player": 2,
   "avversario": "I DEVASTATORI",
-  "stelle": 61,
-  "pc": 74.0,
-  "attacchi": 28,
-  "stelle_av": 60,
-  "pc_av": 75.1,
-  "attacchi_av": 30,
+  "stelle": 67,
+  "pc": 80.8,
+  "attacchi": 31,
+  "stelle_av": 68,
+  "pc_av": 84.7,
+  "attacchi_av": 34,
   "stemma_av": "6vwiQfg57UNF0EtF3BFYD53ALAIl9miWGqrDNnTNuQM",
   "livello_av": 34,
   "player": [
@@ -358,6 +373,13 @@
       "t": 134,
       "da": 5,
       "o": 21
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 139,
+      "da": 1,
+      "o": 60
      }
     ]
    },
@@ -390,6 +412,14 @@
       "pa": 4,
       "th": 19,
       "o": 58
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 164,
+      "pa": 7,
+      "th": 19,
+      "o": 59
      }
     ],
     "dif": [
@@ -619,7 +649,15 @@
       "o": 37
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 82,
+      "t": 180,
+      "da": 27,
+      "o": 64
+     }
+    ]
    },
    {
     "nome": "Cinghiale_32",
@@ -792,7 +830,15 @@
       "o": 17
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 82,
+      "t": 156,
+      "da": 21,
+      "o": 65
+     }
+    ]
    },
    {
     "nome": "hummer",
@@ -800,7 +846,15 @@
     "pos": 22,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 133,
+      "da": 23,
+      "o": 63
+     }
+    ]
    },
    {
     "nome": "AtTiTuDePrObLeM",
@@ -929,7 +983,24 @@
     "tag": "#QJG9URP8G",
     "pos": 28,
     "th": 18,
-    "att": [],
+    "att": [
+     {
+      "s": 2,
+      "d": 96,
+      "t": 180,
+      "pa": 29,
+      "th": 18,
+      "o": 61
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 133,
+      "pa": 26,
+      "th": 19,
+      "o": 62
+     }
+    ],
     "dif": [
      {
       "s": 2,
