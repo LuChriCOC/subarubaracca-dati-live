@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-12T09:07:27Z",
+  "visto": "2026-12-12T10:07:31Z",
   "stato": "inWar",
   "id": "20261210T224214.000Z",
   "inizio": "20261211T223345.000Z",
@@ -278,7 +278,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-12T09:07:27Z",
+  "visto": "2026-12-12T10:07:31Z",
   "stato": "inWar",
   "id": "20261210T223316.000Z",
   "inizio": "20261211T222419.000Z",
@@ -286,12 +286,12 @@
   "dimensione": 30,
   "attacchi_per_player": 2,
   "avversario": "I DEVASTATORI",
-  "stelle": 44,
-  "pc": 54.2,
-  "attacchi": 21,
-  "stelle_av": 52,
-  "pc_av": 63.6,
-  "attacchi_av": 26,
+  "stelle": 49,
+  "pc": 60.7,
+  "attacchi": 23,
+  "stelle_av": 54,
+  "pc_av": 66.1,
+  "attacchi_av": 27,
   "stemma_av": "6vwiQfg57UNF0EtF3BFYD53ALAIl9miWGqrDNnTNuQM",
   "livello_av": 34,
   "player": [
@@ -341,6 +341,14 @@
       "pa": 1,
       "th": 19,
       "o": 6
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 161,
+      "pa": 15,
+      "th": 19,
+      "o": 49
      }
     ],
     "dif": [
@@ -512,7 +520,15 @@
     "pos": 11,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 75,
+      "t": 166,
+      "da": 11,
+      "o": 50
+     }
+    ]
    },
    {
     "nome": "• Roby D •",
@@ -674,7 +690,16 @@
     "tag": "#8GV2CCU2V",
     "pos": 20,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 2,
+      "d": 97,
+      "t": 180,
+      "pa": 13,
+      "th": 19,
+      "o": 48
+     }
+    ],
     "dif": []
    },
    {
