@@ -603,12 +603,12 @@
    },
    "Don Arox": {
     "lega": "Legend II",
-    "trofei": 837,
+    "trofei": 866,
     "clan": "I Subarubaracca"
    },
    "PIER": {
     "lega": "Legend II",
-    "trofei": 607,
+    "trofei": 643,
     "clan": "I Subarubaracca"
    },
    "Cinghiale32": {
@@ -623,7 +623,7 @@
    },
    "Sandrone": {
     "lega": "Legend III",
-    "trofei": 985,
+    "trofei": 1012,
     "clan": "I Subarubaracca"
    },
    "Cinghiale_32": {
@@ -666,14 +666,14 @@
     "trofei": 515,
     "clan": "I Subarubaracca"
    },
+   "Andrea ? ? ? ?": {
+    "lega": "Legend III",
+    "trofei": 491,
+    "clan": "I Subarubaracca"
+   },
    "Beast": {
     "lega": "Legend III",
     "trofei": 473,
-    "clan": "I Subarubaracca"
-   },
-   "Andrea ? ? ? ?": {
-    "lega": "Legend III",
-    "trofei": 427,
     "clan": "I Subarubaracca"
    },
    "MaChri": {
@@ -728,7 +728,7 @@
    },
    "Broccolo FF": {
     "lega": "Electro 33",
-    "trofei": 397,
+    "trofei": 477,
     "clan": "I Subarubaracca"
    },
    "hummer": {
@@ -768,7 +768,12 @@
    },
    "♦️CIP♥️": {
     "lega": "Electro 31",
-    "trofei": 254,
+    "trofei": 265,
+    "clan": "I Subarubaracca"
+   },
+   "THE KRAKEN3": {
+    "lega": "Dragon 30",
+    "trofei": 344,
     "clan": "I Subarubaracca"
    },
    "Luma-3": {
@@ -783,7 +788,7 @@
    },
    "Petos": {
     "lega": "Legend III",
-    "trofei": 672,
+    "trofei": 712,
     "clan": "LJMT"
    },
    "SAM": {
@@ -816,11 +821,6 @@
     "trofei": 0,
     "clan": "LJMT"
    },
-   "THE KRAKEN3": {
-    "lega": "Dragon 30",
-    "trofei": 344,
-    "clan": "LJMT"
-   },
    "Pierone11": {
     "lega": "Dragon 30",
     "trofei": 0,
@@ -836,19 +836,19 @@
     "trofei": 452,
     "clan": "LJMT"
    },
+   "milk": {
+    "lega": "Titan 27",
+    "trofei": 350,
+    "clan": "LJMT"
+   },
    "Temistocle25": {
     "lega": "Titan 27",
     "trofei": 235,
     "clan": "LJMT"
    },
-   "milk": {
-    "lega": "Titan 27",
-    "trofei": 230,
-    "clan": "LJMT"
-   },
    "Bruno": {
     "lega": "Titan 26",
-    "trofei": 217,
+    "trofei": 248,
     "clan": "LJMT"
    },
    "Giulia": {
@@ -858,7 +858,7 @@
    },
    "Petonella": {
     "lega": "Titan 25",
-    "trofei": 467,
+    "trofei": 486,
     "clan": "LJMT"
    },
    "Damiano2": {
@@ -918,7 +918,7 @@
    },
    "DarkHawk": {
     "lega": "Electro 33",
-    "trofei": 901,
+    "trofei": 927,
     "clan": "I Subarubaracca"
    },
    "SIMO03": {
