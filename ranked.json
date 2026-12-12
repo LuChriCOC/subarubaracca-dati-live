@@ -701,11 +701,6 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "Claude Monet": {
-    "lega": "Electro 32",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "il Greco": {
     "lega": "Electro 32",
     "trofei": 0,
@@ -758,6 +753,11 @@
    },
    "⚔️Trouble⚔️": {
     "lega": "Electro 33",
+    "trofei": 0,
+    "clan": "LJMT"
+   },
+   "Claude Monet": {
+    "lega": "Electro 32",
     "trofei": 0,
     "clan": "LJMT"
    },

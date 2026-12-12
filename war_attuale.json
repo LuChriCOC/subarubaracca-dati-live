@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-12T19:47:27Z",
+  "visto": "2026-12-12T19:57:30Z",
   "stato": "inWar",
   "id": "20261210T224214.000Z",
   "inizio": "20261211T223345.000Z",
@@ -10,9 +10,9 @@
   "dimensione": 15,
   "attacchi_per_player": 2,
   "avversario": "SPARTANZZ",
-  "stelle": 34,
-  "pc": 82.3,
-  "attacchi": 18,
+  "stelle": 36,
+  "pc": 84.6,
+  "attacchi": 19,
   "stelle_av": 44,
   "pc_av": 99.7,
   "attacchi_av": 26,
@@ -40,7 +40,16 @@
     "tag": "#2PY2YVYG9",
     "pos": 2,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 138,
+      "pa": 7,
+      "th": 18,
+      "o": 45
+     }
+    ],
     "dif": [
      {
       "s": 2,
@@ -495,7 +504,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-12T19:47:27Z",
+  "visto": "2026-12-12T19:57:30Z",
   "stato": "inWar",
   "id": "20261210T223316.000Z",
   "inizio": "20261211T222419.000Z",
