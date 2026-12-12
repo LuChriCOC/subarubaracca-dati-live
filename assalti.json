@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-12T15:07:34Z",
+ "aggiornato": "2026-12-12T16:07:28Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,12 +12,12 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 410095,
-     "raid": 4,
-     "completati": 3,
-     "attacchi": 106,
-     "distretti": 35,
-     "player": 21,
+     "oro": 411744,
+     "raid": 5,
+     "completati": 4,
+     "attacchi": 107,
+     "distretti": 36,
+     "player": 22,
      "med_att": 0,
      "med_dif": 0
     },
@@ -243,6 +243,16 @@
      "att": 1,
      "lim": 6,
      "oro": 4558
+    },
+    {
+     "nome": "PetoKappa",
+     "tag": "#GRJ90UY2U",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 1,
+     "lim": 6,
+     "oro": 1649
     }
    ],
    "assenti": [
@@ -295,10 +305,6 @@
      "tag": "#QUY8JUR29"
     },
     {
-     "nome": "GG",
-     "tag": "#QC282Y9U9"
-    },
-    {
      "nome": "Giulia",
      "tag": "#2Q9QCUU9U"
     },
@@ -347,20 +353,12 @@
      "tag": "#G8LJUR0JG"
     },
     {
-     "nome": "Mast3rPlay 2nd",
-     "tag": "#2L8YY9JY2"
-    },
-    {
      "nome": "michele10",
      "tag": "#82808RUU"
     },
     {
      "nome": "milk",
      "tag": "#QJL9P9P"
-    },
-    {
-     "nome": "PetoKappa",
-     "tag": "#GRJ90UY2U"
     },
     {
      "nome": "Petonella",

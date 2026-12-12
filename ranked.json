@@ -601,11 +601,6 @@
     "trofei": 5000,
     "clan": "I Subarubaracca"
    },
-   "Don Arox": {
-    "lega": "Legend II",
-    "trofei": 866,
-    "clan": "I Subarubaracca"
-   },
    "PIER": {
     "lega": "Legend II",
     "trofei": 661,
@@ -641,6 +636,11 @@
     "trofei": 869,
     "clan": "I Subarubaracca"
    },
+   "PetoKappa": {
+    "lega": "Legend III",
+    "trofei": 847,
+    "clan": "I Subarubaracca"
+   },
    "poa": {
     "lega": "Legend III",
     "trofei": 832,
@@ -651,11 +651,6 @@
     "trofei": 808,
     "clan": "I Subarubaracca"
    },
-   "PetoKappa": {
-    "lega": "Legend III",
-    "trofei": 780,
-    "clan": "I Subarubaracca"
-   },
    "Andrea": {
     "lega": "Legend III",
     "trofei": 592,
@@ -663,7 +658,7 @@
    },
    "THE KRAKEN": {
     "lega": "Legend III",
-    "trofei": 515,
+    "trofei": 529,
     "clan": "I Subarubaracca"
    },
    "Andrea ? ? ? ?": {
@@ -796,11 +791,6 @@
     "trofei": 0,
     "clan": "LJMT"
    },
-   "GG": {
-    "lega": "Electro 33",
-    "trofei": 0,
-    "clan": "LJMT"
-   },
    "⚔️Trouble⚔️": {
     "lega": "Electro 33",
     "trofei": 0,
@@ -814,11 +804,6 @@
    "Pierone11": {
     "lega": "Dragon 30",
     "trofei": 0,
-    "clan": "LJMT"
-   },
-   "Mast3rPlay 2nd": {
-    "lega": "Dragon 29",
-    "trofei": 529,
     "clan": "LJMT"
    },
    "michele10": {
@@ -891,6 +876,11 @@
     "trofei": 0,
     "clan": "LJMT"
    },
+   "Don Arox": {
+    "lega": "Legend II",
+    "trofei": 866,
+    "clan": "I Subarubaracca"
+   },
    "Mast3rPlay": {
     "lega": "Legend II",
     "trofei": 924,
@@ -913,7 +903,7 @@
    },
    "TEAM Γ GAMMA": {
     "lega": "Dragon 30",
-    "trofei": 288,
+    "trofei": 308,
     "clan": "LJMT"
    },
    "DarkHawk": {
@@ -935,6 +925,16 @@
     "lega": "Unranked",
     "trofei": 0,
     "clan": "I Subarubaracca"
+   },
+   "GG": {
+    "lega": "Electro 33",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "Mast3rPlay 2nd": {
+    "lega": "Dragon 29",
+    "trofei": 529,
+    "clan": "LJMT"
    },
    "Matteo93ktm": {
     "lega": "Unranked",
