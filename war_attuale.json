@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-12T21:37:27Z",
+  "visto": "2026-12-12T21:47:28Z",
   "stato": "inWar",
   "id": "20261210T224214.000Z",
   "inizio": "20261211T223345.000Z",
@@ -10,9 +10,9 @@
   "dimensione": 15,
   "attacchi_per_player": 2,
   "avversario": "SPARTANZZ",
-  "stelle": 39,
-  "pc": 87.7,
-  "attacchi": 23,
+  "stelle": 40,
+  "pc": 88.1,
+  "attacchi": 24,
   "stelle_av": 44,
   "pc_av": 99.7,
   "attacchi_av": 26,
@@ -270,7 +270,16 @@
     "tag": "#GQ08LJYC2",
     "pos": 8,
     "th": 17,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 143,
+      "pa": 9,
+      "th": 17,
+      "o": 50
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -537,7 +546,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-12T21:37:27Z",
+  "visto": "2026-12-12T21:47:28Z",
   "stato": "inWar",
   "id": "20261210T223316.000Z",
   "inizio": "20261211T222419.000Z",
@@ -548,9 +557,9 @@
   "stelle": 90,
   "pc": 100.0,
   "attacchi": 54,
-  "stelle_av": 80,
-  "pc_av": 96.5,
-  "attacchi_av": 56,
+  "stelle_av": 81,
+  "pc_av": 97.1,
+  "attacchi_av": 57,
   "stemma_av": "6vwiQfg57UNF0EtF3BFYD53ALAIl9miWGqrDNnTNuQM",
   "livello_av": 34,
   "player": [
@@ -1632,6 +1641,13 @@
       "t": 103,
       "da": 22,
       "o": 109
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 142,
+      "da": 9,
+      "o": 111
      }
     ]
    },
