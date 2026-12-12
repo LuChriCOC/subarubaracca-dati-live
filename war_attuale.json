@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-12T07:07:27Z",
+  "visto": "2026-12-12T08:07:26Z",
   "stato": "inWar",
   "id": "20261210T224214.000Z",
   "inizio": "20261211T223345.000Z",
@@ -13,9 +13,9 @@
   "stelle": 0,
   "pc": 0.0,
   "attacchi": 0,
-  "stelle_av": 24,
-  "pc_av": 56.3,
-  "attacchi_av": 9,
+  "stelle_av": 29,
+  "pc_av": 68.3,
+  "attacchi_av": 11,
   "stemma_av": "6lnSgEicJaeiL0oCCr5j26pmg2aU4AFVKxxEyebPaeg",
   "livello_av": 29,
   "player": [
@@ -25,7 +25,15 @@
     "pos": 1,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 123,
+      "da": 5,
+      "o": 10
+     }
+    ]
    },
    {
     "nome": "Claude Monet",
@@ -33,7 +41,15 @@
     "pos": 2,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 80,
+      "t": 115,
+      "da": 5,
+      "o": 11
+     }
+    ]
    },
    {
     "nome": "Mal75",
@@ -216,7 +232,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-12T07:07:27Z",
+  "visto": "2026-12-12T08:07:26Z",
   "stato": "inWar",
   "id": "20261210T223316.000Z",
   "inizio": "20261211T222419.000Z",
@@ -224,12 +240,12 @@
   "dimensione": 30,
   "attacchi_per_player": 2,
   "avversario": "I DEVASTATORI",
-  "stelle": 23,
-  "pc": 28.6,
-  "attacchi": 10,
-  "stelle_av": 41,
-  "pc_av": 50.7,
-  "attacchi_av": 19,
+  "stelle": 40,
+  "pc": 48.2,
+  "attacchi": 19,
+  "stelle_av": 44,
+  "pc_av": 54.0,
+  "attacchi_av": 20,
   "stemma_av": "6vwiQfg57UNF0EtF3BFYD53ALAIl9miWGqrDNnTNuQM",
   "livello_av": 34,
   "player": [
@@ -416,7 +432,24 @@
     "tag": "#2VJ0LG80",
     "pos": 10,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 132,
+      "pa": 10,
+      "th": 19,
+      "o": 38
+     },
+     {
+      "s": 2,
+      "d": 91,
+      "t": 180,
+      "pa": 7,
+      "th": 19,
+      "o": 39
+     }
+    ],
     "dif": [
      {
       "s": 2,
@@ -464,7 +497,24 @@
     "tag": "#QQRQ9YGYQ",
     "pos": 14,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 150,
+      "pa": 8,
+      "th": 19,
+      "o": 36
+     },
+     {
+      "s": 2,
+      "d": 91,
+      "t": 180,
+      "pa": 9,
+      "th": 19,
+      "o": 37
+     }
+    ],
     "dif": []
    },
    {
@@ -480,6 +530,14 @@
       "pa": 2,
       "th": 19,
       "o": 10
+     },
+     {
+      "s": 2,
+      "d": 83,
+      "t": 131,
+      "pa": 5,
+      "th": 19,
+      "o": 33
      }
     ],
     "dif": [
@@ -498,7 +556,15 @@
     "pos": 16,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 127,
+      "da": 14,
+      "o": 32
+     }
+    ]
    },
    {
     "nome": "Broccolo FF",
@@ -644,7 +710,24 @@
     "tag": "#L82QJY9Y9",
     "pos": 26,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 2,
+      "d": 97,
+      "t": 180,
+      "pa": 4,
+      "th": 19,
+      "o": 31
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 96,
+      "pa": 6,
+      "th": 19,
+      "o": 34
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -660,7 +743,24 @@
     "tag": "#LUPU8GJ9L",
     "pos": 27,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 2,
+      "d": 81,
+      "t": 180,
+      "pa": 4,
+      "th": 19,
+      "o": 30
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 127,
+      "pa": 5,
+      "th": 19,
+      "o": 35
+     }
+    ],
     "dif": []
    },
    {
