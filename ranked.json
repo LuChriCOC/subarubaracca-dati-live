@@ -603,7 +603,7 @@
    },
    "Don Arox": {
     "lega": "Legend II",
-    "trofei": 820,
+    "trofei": 837,
     "clan": "I Subarubaracca"
    },
    "PIER": {
@@ -643,17 +643,17 @@
    },
    "poa": {
     "lega": "Legend III",
-    "trofei": 813,
+    "trofei": 823,
     "clan": "I Subarubaracca"
    },
    "mementomori": {
     "lega": "Legend III",
-    "trofei": 792,
+    "trofei": 808,
     "clan": "I Subarubaracca"
    },
    "PetoKappa": {
     "lega": "Legend III",
-    "trofei": 757,
+    "trofei": 780,
     "clan": "I Subarubaracca"
    },
    "Andrea": {
@@ -731,6 +731,11 @@
     "trofei": 489,
     "clan": "I Subarubaracca"
    },
+   "hummer": {
+    "lega": "Electro 33",
+    "trofei": 365,
+    "clan": "I Subarubaracca"
+   },
    "Gladiatore": {
     "lega": "Electro 33",
     "trofei": 364,
@@ -739,11 +744,6 @@
    "Broccolo FF": {
     "lega": "Electro 33",
     "trofei": 357,
-    "clan": "I Subarubaracca"
-   },
-   "hummer": {
-    "lega": "Electro 33",
-    "trofei": 351,
     "clan": "I Subarubaracca"
    },
    "ethan e noah": {
@@ -838,7 +838,7 @@
    },
    "milk": {
     "lega": "Titan 27",
-    "trofei": 75,
+    "trofei": 103,
     "clan": "LJMT"
    },
    "Giulia": {
@@ -943,7 +943,7 @@
    },
    "*,...,*": {
     "lega": "Legend III",
-    "trofei": 428,
+    "trofei": 512,
     "clan": "I Subarubaracca"
    }
   }

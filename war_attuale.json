@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-12T06:07:32Z",
+  "visto": "2026-12-12T07:07:27Z",
   "stato": "inWar",
   "id": "20261210T224214.000Z",
   "inizio": "20261211T223345.000Z",
@@ -13,9 +13,9 @@
   "stelle": 0,
   "pc": 0.0,
   "attacchi": 0,
-  "stelle_av": 23,
-  "pc_av": 52.0,
-  "attacchi_av": 8,
+  "stelle_av": 24,
+  "pc_av": 56.3,
+  "attacchi_av": 9,
   "stemma_av": "6lnSgEicJaeiL0oCCr5j26pmg2aU4AFVKxxEyebPaeg",
   "livello_av": 29,
   "player": [
@@ -81,7 +81,15 @@
     "pos": 6,
     "th": 18,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 1,
+      "d": 65,
+      "t": 152,
+      "da": 6,
+      "o": 9
+     }
+    ]
    },
    {
     "nome": "Bruno",
@@ -208,7 +216,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-12T06:07:32Z",
+  "visto": "2026-12-12T07:07:27Z",
   "stato": "inWar",
   "id": "20261210T223316.000Z",
   "inizio": "20261211T222419.000Z",
@@ -216,12 +224,12 @@
   "dimensione": 30,
   "attacchi_per_player": 2,
   "avversario": "I DEVASTATORI",
-  "stelle": 14,
-  "pc": 15.7,
-  "attacchi": 6,
-  "stelle_av": 29,
-  "pc_av": 35.9,
-  "attacchi_av": 14,
+  "stelle": 23,
+  "pc": 28.6,
+  "attacchi": 10,
+  "stelle_av": 41,
+  "pc_av": 50.7,
+  "attacchi_av": 19,
   "stemma_av": "6vwiQfg57UNF0EtF3BFYD53ALAIl9miWGqrDNnTNuQM",
   "livello_av": 34,
   "player": [
@@ -230,7 +238,24 @@
     "tag": "#2YUJGVCVV",
     "pos": 1,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 124,
+      "pa": 3,
+      "th": 19,
+      "o": 28
+     },
+     {
+      "s": 1,
+      "d": 90,
+      "t": 139,
+      "pa": 4,
+      "th": 19,
+      "o": 29
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -256,7 +281,15 @@
       "o": 6
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 77,
+      "t": 134,
+      "da": 5,
+      "o": 21
+     }
+    ]
    },
    {
     "nome": "Andrif94",
@@ -303,7 +336,15 @@
     "pos": 5,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 91,
+      "t": 130,
+      "da": 7,
+      "o": 23
+     }
+    ]
    },
    {
     "nome": "Cinghiale32",
@@ -320,7 +361,15 @@
       "o": 14
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 134,
+      "da": 6,
+      "o": 22
+     }
+    ]
    },
    {
     "nome": "Luma",
@@ -480,7 +529,24 @@
     "tag": "#2JRC9Y9LP",
     "pos": 19,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 92,
+      "pa": 18,
+      "th": 19,
+      "o": 24
+     },
+     {
+      "s": 2,
+      "d": 95,
+      "t": 156,
+      "pa": 17,
+      "th": 19,
+      "o": 25
+     }
+    ],
     "dif": []
    },
    {
@@ -579,7 +645,15 @@
     "pos": 26,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 110,
+      "da": 15,
+      "o": 27
+     }
+    ]
    },
    {
     "nome": "bupalo2",
@@ -595,7 +669,15 @@
     "pos": 28,
     "th": 18,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 75,
+      "t": 95,
+      "da": 28,
+      "o": 26
+     }
+    ]
    },
    {
     "nome": "Andrif94 II",
