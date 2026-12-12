@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-12T05:07:28Z",
+  "visto": "2026-12-12T06:07:32Z",
   "stato": "inWar",
   "id": "20261210T224214.000Z",
   "inizio": "20261211T223345.000Z",
@@ -13,9 +13,9 @@
   "stelle": 0,
   "pc": 0.0,
   "attacchi": 0,
-  "stelle_av": 17,
-  "pc_av": 38.7,
-  "attacchi_av": 6,
+  "stelle_av": 23,
+  "pc_av": 52.0,
+  "attacchi_av": 8,
   "stemma_av": "6lnSgEicJaeiL0oCCr5j26pmg2aU4AFVKxxEyebPaeg",
   "livello_av": 29,
   "player": [
@@ -177,7 +177,15 @@
     "pos": 14,
     "th": 15,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 87,
+      "da": 7,
+      "o": 8
+     }
+    ]
    },
    {
     "nome": "LJMT",
@@ -185,14 +193,22 @@
     "pos": 15,
     "th": 12,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 79,
+      "da": 7,
+      "o": 7
+     }
+    ]
    }
   ]
  },
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-12T05:07:28Z",
+  "visto": "2026-12-12T06:07:32Z",
   "stato": "inWar",
   "id": "20261210T223316.000Z",
   "inizio": "20261211T222419.000Z",
