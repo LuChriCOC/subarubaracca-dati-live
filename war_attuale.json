@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-12T17:07:27Z",
+  "visto": "2026-12-12T17:37:27Z",
   "stato": "inWar",
   "id": "20261210T224214.000Z",
   "inizio": "20261211T223345.000Z",
@@ -10,9 +10,9 @@
   "dimensione": 15,
   "attacchi_per_player": 2,
   "avversario": "SPARTANZZ",
-  "stelle": 13,
-  "pc": 33.3,
-  "attacchi": 6,
+  "stelle": 24,
+  "pc": 59.1,
+  "attacchi": 10,
   "stelle_av": 44,
   "pc_av": 99.7,
   "attacchi_av": 25,
@@ -77,7 +77,24 @@
     "tag": "#G8LJUR0JG",
     "pos": 3,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 148,
+      "pa": 2,
+      "th": 19,
+      "o": 33
+     },
+     {
+      "s": 2,
+      "d": 87,
+      "t": 180,
+      "pa": 1,
+      "th": 19,
+      "o": 35
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -93,7 +110,24 @@
     "tag": "#G22G800GJ",
     "pos": 4,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 152,
+      "pa": 4,
+      "th": 19,
+      "o": 32
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 146,
+      "pa": 3,
+      "th": 19,
+      "o": 34
+     }
+    ],
     "dif": [
      {
       "s": 2,
@@ -386,7 +420,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-12T17:07:27Z",
+  "visto": "2026-12-12T17:37:27Z",
   "stato": "inWar",
   "id": "20261210T223316.000Z",
   "inizio": "20261211T222419.000Z",
@@ -396,10 +430,10 @@
   "avversario": "I DEVASTATORI",
   "stelle": 90,
   "pc": 100.0,
-  "attacchi": 48,
+  "attacchi": 52,
   "stelle_av": 75,
-  "pc_av": 92.5,
-  "attacchi_av": 43,
+  "pc_av": 92.9,
+  "attacchi_av": 44,
   "stemma_av": "6vwiQfg57UNF0EtF3BFYD53ALAIl9miWGqrDNnTNuQM",
   "livello_av": 34,
   "player": [
@@ -592,6 +626,14 @@
       "pa": 2,
       "th": 19,
       "o": 14
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 145,
+      "pa": 10,
+      "th": 19,
+      "o": 95
      }
     ],
     "dif": [
@@ -879,7 +921,24 @@
     "tag": "#RPPUJJGU",
     "pos": 16,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 162,
+      "pa": 13,
+      "th": 19,
+      "o": 93
+     },
+     {
+      "s": 2,
+      "d": 97,
+      "t": 180,
+      "pa": 14,
+      "th": 19,
+      "o": 96
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -1009,6 +1068,14 @@
       "pa": 13,
       "th": 19,
       "o": 48
+     },
+     {
+      "s": 2,
+      "d": 75,
+      "t": 168,
+      "pa": 20,
+      "th": 19,
+      "o": 94
      }
     ],
     "dif": [
@@ -1340,6 +1407,13 @@
       "t": 100,
       "da": 30,
       "o": 45
+     },
+     {
+      "s": 2,
+      "d": 82,
+      "t": 125,
+      "da": 28,
+      "o": 92
      }
     ]
    },
