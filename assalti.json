@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-12T22:17:28Z",
+ "aggiornato": "2026-12-12T22:37:39Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,12 +12,12 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 583353,
-     "raid": 6,
-     "completati": 5,
-     "attacchi": 143,
-     "distretti": 52,
-     "player": 27,
+     "oro": 607463,
+     "raid": 7,
+     "completati": 6,
+     "attacchi": 148,
+     "distretti": 54,
+     "player": 28,
      "med_att": 0,
      "med_dif": 0
     },
@@ -123,6 +123,16 @@
      "att": 6,
      "lim": 6,
      "oro": 25395
+    },
+    {
+     "nome": "MaChri",
+     "tag": "#YLLQ9RJ9Y",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 5,
+     "lim": 6,
+     "oro": 24110
     },
     {
      "nome": "Claude Monet",
@@ -363,10 +373,6 @@
      "tag": "#GQP8U8UC9"
     },
     {
-     "nome": "MaChri",
-     "tag": "#YLLQ9RJ9Y"
-    },
-    {
      "nome": "Mal75",
      "tag": "#G8LJUR0JG"
     },
@@ -375,16 +381,8 @@
      "tag": "#82808RUU"
     },
     {
-     "nome": "Petonella",
-     "tag": "#GUQYVLPVU"
-    },
-    {
      "nome": "Pierone11",
      "tag": "#LQ2VVG8J"
-    },
-    {
-     "nome": "SAM",
-     "tag": "#80CPYL90Y"
     },
     {
      "nome": "Sandrone",

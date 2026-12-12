@@ -731,11 +731,6 @@
     "trofei": 818,
     "clan": "LJMT"
    },
-   "SAM": {
-    "lega": "Legend III",
-    "trofei": 623,
-    "clan": "LJMT"
-   },
    "Beast": {
     "lega": "Legend III",
     "trofei": 531,
@@ -764,11 +759,6 @@
    "Temistocle25": {
     "lega": "Titan 27",
     "trofei": 253,
-    "clan": "LJMT"
-   },
-   "Petonella": {
-    "lega": "Titan 25",
-    "trofei": 486,
     "clan": "LJMT"
    },
    "___Samu___": {
@@ -871,6 +861,11 @@
     "trofei": 927,
     "clan": "I Subarubaracca"
    },
+   "SAM": {
+    "lega": "Legend III",
+    "trofei": 623,
+    "clan": "LJMT"
+   },
    "SIMO03": {
     "lega": "Dragon 29",
     "trofei": 224,
@@ -935,6 +930,11 @@
     "lega": "Unranked",
     "trofei": 0,
     "clan": "I Subarubaracca"
+   },
+   "Petonella": {
+    "lega": "Titan 25",
+    "trofei": 486,
+    "clan": "LJMT"
    },
    "Luma-2": {
     "lega": "Witch 17",
