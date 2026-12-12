@@ -646,6 +646,11 @@
     "trofei": 201,
     "clan": "I Subarubaracca"
    },
+   "Luma": {
+    "lega": "Legend III",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
    "zelda": {
     "lega": "Legend III",
     "trofei": 0,
@@ -806,11 +811,6 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "Luma": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "LJMT"
-   },
    "Andrea ? ? ? ?": {
     "lega": "Legend III",
     "trofei": 517,
@@ -873,7 +873,7 @@
    },
    "Beast": {
     "lega": "Legend III",
-    "trofei": 531,
+    "trofei": 554,
     "clan": "LJMT"
    },
    "GG": {
