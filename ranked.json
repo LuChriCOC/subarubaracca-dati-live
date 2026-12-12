@@ -596,11 +596,6 @@
    }
   },
   "2026-12": {
-   "Damiano": {
-    "lega": "Legend I",
-    "trofei": 5000,
-    "clan": "I Subarubaracca"
-   },
    "Cinghiale32": {
     "lega": "Legend II",
     "trofei": 0,
@@ -726,9 +721,14 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "Damiano": {
+    "lega": "Legend I",
+    "trofei": 5000,
+    "clan": "LJMT"
+   },
    "Petos": {
     "lega": "Legend III",
-    "trofei": 738,
+    "trofei": 778,
     "clan": "LJMT"
    },
    "SAM": {
@@ -788,7 +788,7 @@
    },
    "Bruno": {
     "lega": "Titan 26",
-    "trofei": 381,
+    "trofei": 421,
     "clan": "LJMT"
    },
    "Giulia": {
@@ -838,7 +838,7 @@
    },
    "PIER": {
     "lega": "Legend II",
-    "trofei": 661,
+    "trofei": 687,
     "clan": "I Subarubaracca"
    },
    "Don Arox": {
