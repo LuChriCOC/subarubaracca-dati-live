@@ -638,7 +638,7 @@
    },
    "Andrea": {
     "lega": "Legend III",
-    "trofei": 692,
+    "trofei": 762,
     "clan": "I Subarubaracca"
    },
    "MaChri": {
@@ -671,6 +671,11 @@
     "trofei": 542,
     "clan": "I Subarubaracca"
    },
+   "hummer": {
+    "lega": "Electro 33",
+    "trofei": 479,
+    "clan": "I Subarubaracca"
+   },
    "Broccolo FF": {
     "lega": "Electro 33",
     "trofei": 477,
@@ -679,11 +684,6 @@
    "Gladiatore": {
     "lega": "Electro 33",
     "trofei": 434,
-    "clan": "I Subarubaracca"
-   },
-   "hummer": {
-    "lega": "Electro 33",
-    "trofei": 422,
     "clan": "I Subarubaracca"
    },
    "ethan e noah": {
@@ -743,7 +743,7 @@
    },
    "Beast": {
     "lega": "Legend III",
-    "trofei": 521,
+    "trofei": 531,
     "clan": "LJMT"
    },
    "Mal75": {
