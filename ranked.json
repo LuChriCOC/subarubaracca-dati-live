@@ -656,11 +656,6 @@
     "trofei": 592,
     "clan": "I Subarubaracca"
    },
-   "THE KRAKEN": {
-    "lega": "Legend III",
-    "trofei": 529,
-    "clan": "I Subarubaracca"
-   },
    "Andrea ? ? ? ?": {
     "lega": "Legend III",
     "trofei": 491,
@@ -696,11 +691,6 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "THE KRAKEN2": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "Hope": {
     "lega": "Electro 33",
     "trofei": 855,
@@ -718,7 +708,7 @@
    },
    "hummer": {
     "lega": "Electro 33",
-    "trofei": 365,
+    "trofei": 392,
     "clan": "I Subarubaracca"
    },
    "Gladiatore": {
@@ -756,11 +746,6 @@
     "trofei": 265,
     "clan": "I Subarubaracca"
    },
-   "THE KRAKEN3": {
-    "lega": "Dragon 30",
-    "trofei": 344,
-    "clan": "I Subarubaracca"
-   },
    "Luma-3": {
     "lega": "Unranked",
     "trofei": 0,
@@ -773,7 +758,7 @@
    },
    "Petos": {
     "lega": "Legend III",
-    "trofei": 712,
+    "trofei": 738,
     "clan": "LJMT"
    },
    "SAM": {
@@ -818,7 +803,7 @@
    },
    "Temistocle25": {
     "lega": "Titan 27",
-    "trofei": 235,
+    "trofei": 253,
     "clan": "LJMT"
    },
    "Bruno": {
@@ -881,6 +866,16 @@
     "trofei": 880,
     "clan": "I Subarubaracca"
    },
+   "THE KRAKEN": {
+    "lega": "Legend III",
+    "trofei": 529,
+    "clan": "I Subarubaracca"
+   },
+   "THE KRAKEN2": {
+    "lega": "Legend III",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
    "Mast3rPlay": {
     "lega": "Legend II",
     "trofei": 924,
@@ -903,7 +898,7 @@
    },
    "TEAM Γ GAMMA": {
     "lega": "Dragon 30",
-    "trofei": 308,
+    "trofei": 317,
     "clan": "LJMT"
    },
    "DarkHawk": {
@@ -929,6 +924,11 @@
    "GG": {
     "lega": "Electro 33",
     "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "THE KRAKEN3": {
+    "lega": "Dragon 30",
+    "trofei": 344,
     "clan": "I Subarubaracca"
    },
    "Mast3rPlay 2nd": {

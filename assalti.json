@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-12T16:37:28Z",
+ "aggiornato": "2026-12-12T17:07:28Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,12 +12,12 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 453998,
+     "oro": 504530,
      "raid": 5,
      "completati": 4,
-     "attacchi": 115,
-     "distretti": 40,
-     "player": 23,
+     "attacchi": 127,
+     "distretti": 44,
+     "player": 24,
      "med_att": 0,
      "med_dif": 0
     },
@@ -34,6 +34,16 @@
     }
    ],
    "player": [
+    {
+     "nome": "THE KRAKEN3",
+     "tag": "#GC9QQV9CV",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 31022
+    },
     {
      "nome": "ethan e noah",
      "tag": "#JP9GP2PG",
@@ -63,6 +73,16 @@
      "att": 6,
      "lim": 6,
      "oro": 27501
+    },
+    {
+     "nome": "THE KRAKEN",
+     "tag": "#9JV82UV8",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 25437
     },
     {
      "nome": "Andrif94 II",
@@ -155,6 +175,16 @@
      "oro": 22283
     },
     {
+     "nome": "THE KRAKEN2",
+     "tag": "#QGQYR999P",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 21006
+    },
+    {
      "nome": "mementomori",
      "tag": "#QQRQ9YGYQ",
      "in": [
@@ -205,16 +235,6 @@
      "oro": 17048
     },
     {
-     "nome": "THE KRAKEN3",
-     "tag": "#GC9QQV9CV",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 3,
-     "lim": 6,
-     "oro": 16402
-    },
-    {
      "nome": "Claude Monet",
      "tag": "#2PY2YVYG9",
      "in": [
@@ -233,16 +253,6 @@
      "att": 2,
      "lim": 6,
      "oro": 11582
-    },
-    {
-     "nome": "THE KRAKEN2",
-     "tag": "#QGQYR999P",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 3,
-     "lim": 6,
-     "oro": 10531
     },
     {
      "nome": "DarkHawk",
@@ -393,10 +403,6 @@
     {
      "nome": "Temistocle25",
      "tag": "#8CVG2UJC"
-    },
-    {
-     "nome": "THE KRAKEN",
-     "tag": "#9JV82UV8"
     },
     {
      "nome": "zelda",
