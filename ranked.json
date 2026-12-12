@@ -613,7 +613,7 @@
    },
    "LoRyXD16": {
     "lega": "Legend III",
-    "trofei": 908,
+    "trofei": 918,
     "clan": "I Subarubaracca"
    },
    "Cinghiale_32": {
@@ -641,19 +641,9 @@
     "trofei": 788,
     "clan": "I Subarubaracca"
    },
-   "MaChri": {
-    "lega": "Legend III",
-    "trofei": 317,
-    "clan": "I Subarubaracca"
-   },
    "AtTiTuDePrObLeM": {
     "lega": "Legend III",
     "trofei": 201,
-    "clan": "I Subarubaracca"
-   },
-   "Luma": {
-    "lega": "Legend III",
-    "trofei": 0,
     "clan": "I Subarubaracca"
    },
    "zelda": {
@@ -716,11 +706,6 @@
     "trofei": 265,
     "clan": "I Subarubaracca"
    },
-   "Luma-3": {
-    "lega": "Unranked",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "Andreableee": {
     "lega": "Unranked",
     "trofei": 0,
@@ -729,11 +714,6 @@
    "Petos": {
     "lega": "Legend III",
     "trofei": 818,
-    "clan": "LJMT"
-   },
-   "Beast": {
-    "lega": "Legend III",
-    "trofei": 531,
     "clan": "LJMT"
    },
    "Mal75": {
@@ -754,11 +734,6 @@
    "michele10": {
     "lega": "Dragon 29",
     "trofei": 467,
-    "clan": "LJMT"
-   },
-   "Temistocle25": {
-    "lega": "Titan 27",
-    "trofei": 253,
     "clan": "LJMT"
    },
    "___Samu___": {
@@ -790,6 +765,11 @@
     "lega": "Unranked",
     "trofei": 0,
     "clan": "LJMT"
+   },
+   "MaChri": {
+    "lega": "Legend III",
+    "trofei": 317,
+    "clan": "I Subarubaracca"
    },
    "Damiano": {
     "lega": "Legend I",
@@ -825,6 +805,11 @@
     "lega": "Legend III",
     "trofei": 0,
     "clan": "I Subarubaracca"
+   },
+   "Luma": {
+    "lega": "Legend III",
+    "trofei": 0,
+    "clan": "LJMT"
    },
    "Andrea ? ? ? ?": {
     "lega": "Legend III",
@@ -886,6 +871,11 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "Beast": {
+    "lega": "Legend III",
+    "trofei": 531,
+    "clan": "LJMT"
+   },
    "GG": {
     "lega": "Electro 33",
     "trofei": 0,
@@ -936,8 +926,18 @@
     "trofei": 486,
     "clan": "LJMT"
    },
+   "Temistocle25": {
+    "lega": "Titan 27",
+    "trofei": 253,
+    "clan": "LJMT"
+   },
    "Luma-2": {
     "lega": "Witch 17",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "Luma-3": {
+    "lega": "Unranked",
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
