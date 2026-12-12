@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-12T17:37:28Z",
+ "aggiornato": "2026-12-12T18:07:29Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,12 +12,12 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 504530,
-     "raid": 5,
-     "completati": 4,
-     "attacchi": 127,
-     "distretti": 44,
-     "player": 24,
+     "oro": 533932,
+     "raid": 6,
+     "completati": 5,
+     "attacchi": 134,
+     "distretti": 47,
+     "player": 26,
      "med_att": 0,
      "med_dif": 0
     },
@@ -73,6 +73,16 @@
      "att": 6,
      "lim": 6,
      "oro": 27501
+    },
+    {
+     "nome": "Andrea",
+     "tag": "#RPPUJJGU",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 26368
     },
     {
      "nome": "THE KRAKEN",
@@ -273,16 +283,22 @@
      "att": 1,
      "lim": 6,
      "oro": 4558
+    },
+    {
+     "nome": "Gladiatore",
+     "tag": "#QJLUJG0CJ",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 1,
+     "lim": 6,
+     "oro": 3034
     }
    ],
    "assenti": [
     {
      "nome": "___Samu___",
      "tag": "#2PGQGV0YY"
-    },
-    {
-     "nome": "Andrea",
-     "tag": "#RPPUJJGU"
     },
     {
      "nome": "Andreableee",
@@ -327,10 +343,6 @@
     {
      "nome": "Giulia",
      "tag": "#2Q9QCUU9U"
-    },
-    {
-     "nome": "Gladiatore",
-     "tag": "#QJLUJG0CJ"
     },
     {
      "nome": "Hope",
