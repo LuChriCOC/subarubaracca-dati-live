@@ -643,7 +643,7 @@
    },
    "poa": {
     "lega": "Legend III",
-    "trofei": 823,
+    "trofei": 832,
     "clan": "I Subarubaracca"
    },
    "mementomori": {
@@ -801,6 +801,11 @@
     "trofei": 0,
     "clan": "LJMT"
    },
+   "GG": {
+    "lega": "Electro 33",
+    "trofei": 0,
+    "clan": "LJMT"
+   },
    "⚔️Trouble⚔️": {
     "lega": "Electro 33",
     "trofei": 0,
@@ -841,14 +846,14 @@
     "trofei": 103,
     "clan": "LJMT"
    },
+   "Bruno": {
+    "lega": "Titan 26",
+    "trofei": 137,
+    "clan": "LJMT"
+   },
    "Giulia": {
     "lega": "Titan 26",
     "trofei": 71,
-    "clan": "LJMT"
-   },
-   "Bruno": {
-    "lega": "Titan 26",
-    "trofei": 57,
     "clan": "LJMT"
    },
    "Petonella": {
@@ -928,11 +933,6 @@
    },
    "TEAM Σ SIGMA": {
     "lega": "Unranked",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "GG": {
-    "lega": "Electro 33",
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
