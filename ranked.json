@@ -646,11 +646,6 @@
     "trofei": 692,
     "clan": "I Subarubaracca"
    },
-   "Beast": {
-    "lega": "Legend III",
-    "trofei": 473,
-    "clan": "I Subarubaracca"
-   },
    "MaChri": {
     "lega": "Legend III",
     "trofei": 317,
@@ -659,11 +654,6 @@
    "AtTiTuDePrObLeM": {
     "lega": "Legend III",
     "trofei": 201,
-    "clan": "I Subarubaracca"
-   },
-   "PigsKing32": {
-    "lega": "Legend III",
-    "trofei": 0,
     "clan": "I Subarubaracca"
    },
    "Luma": {
@@ -751,6 +741,11 @@
     "trofei": 623,
     "clan": "LJMT"
    },
+   "Beast": {
+    "lega": "Legend III",
+    "trofei": 521,
+    "clan": "LJMT"
+   },
    "Mal75": {
     "lega": "Legend III",
     "trofei": 0,
@@ -783,7 +778,7 @@
    },
    "milk": {
     "lega": "Titan 27",
-    "trofei": 443,
+    "trofei": 467,
     "clan": "LJMT"
    },
    "Temistocle25": {
@@ -813,11 +808,6 @@
    },
    "___Samu___": {
     "lega": "P.E.K.K.A 23",
-    "trofei": 0,
-    "clan": "LJMT"
-   },
-   "Luma-2": {
-    "lega": "Witch 17",
     "trofei": 0,
     "clan": "LJMT"
    },
@@ -868,7 +858,7 @@
    },
    "Mast3rPlay": {
     "lega": "Legend II",
-    "trofei": 924,
+    "trofei": 933,
     "clan": "I Subarubaracca"
    },
    "bupalo": {
@@ -889,6 +879,11 @@
    "PetoKappa": {
     "lega": "Legend III",
     "trofei": 847,
+    "clan": "LJMT"
+   },
+   "PigsKing32": {
+    "lega": "Legend III",
+    "trofei": 0,
     "clan": "LJMT"
    },
    "bupalo2": {
@@ -941,9 +936,14 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "Luma-2": {
+    "lega": "Witch 17",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
    "*,...,*": {
     "lega": "Legend III",
-    "trofei": 512,
+    "trofei": 577,
     "clan": "I Subarubaracca"
    }
   }

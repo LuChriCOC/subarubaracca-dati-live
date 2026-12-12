@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-12T18:37:40Z",
+  "visto": "2026-12-12T19:07:29Z",
   "stato": "inWar",
   "id": "20261210T224214.000Z",
   "inizio": "20261211T223345.000Z",
@@ -10,12 +10,12 @@
   "dimensione": 15,
   "attacchi_per_player": 2,
   "avversario": "SPARTANZZ",
-  "stelle": 27,
-  "pc": 65.8,
-  "attacchi": 12,
+  "stelle": 34,
+  "pc": 82.3,
+  "attacchi": 17,
   "stelle_av": 44,
   "pc_av": 99.7,
-  "attacchi_av": 25,
+  "attacchi_av": 26,
   "stemma_av": "6lnSgEicJaeiL0oCCr5j26pmg2aU4AFVKxxEyebPaeg",
   "livello_av": 29,
   "player": [
@@ -69,6 +69,13 @@
       "t": 124,
       "da": 10,
       "o": 26
+     },
+     {
+      "s": 1,
+      "d": 86,
+      "t": 171,
+      "da": 2,
+      "o": 42
      }
     ]
    },
@@ -158,6 +165,14 @@
       "pa": 5,
       "th": 18,
       "o": 29
+     },
+     {
+      "s": 2,
+      "d": 96,
+      "t": 180,
+      "pa": 10,
+      "th": 17,
+      "o": 41
      }
     ],
     "dif": [
@@ -358,7 +373,24 @@
     "tag": "#GLVUJ99QG",
     "pos": 13,
     "th": 15,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 126,
+      "pa": 14,
+      "th": 15,
+      "o": 38
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 113,
+      "pa": 15,
+      "th": 15,
+      "o": 40
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -381,7 +413,24 @@
     "tag": "#G98Q0C9UU",
     "pos": 14,
     "th": 15,
-    "att": [],
+    "att": [
+     {
+      "s": 2,
+      "d": 97,
+      "t": 155,
+      "pa": 15,
+      "th": 15,
+      "o": 39
+     },
+     {
+      "s": 2,
+      "d": 53,
+      "t": 115,
+      "pa": 8,
+      "th": 18,
+      "o": 43
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -437,7 +486,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-12T18:37:40Z",
+  "visto": "2026-12-12T19:07:29Z",
   "stato": "inWar",
   "id": "20261210T223316.000Z",
   "inizio": "20261211T222419.000Z",
@@ -448,9 +497,9 @@
   "stelle": 90,
   "pc": 100.0,
   "attacchi": 52,
-  "stelle_av": 77,
-  "pc_av": 93.8,
-  "attacchi_av": 48,
+  "stelle_av": 78,
+  "pc_av": 94.3,
+  "attacchi_av": 49,
   "stemma_av": "6vwiQfg57UNF0EtF3BFYD53ALAIl9miWGqrDNnTNuQM",
   "livello_av": 34,
   "player": [
@@ -1412,6 +1461,13 @@
       "t": 180,
       "da": 19,
       "o": 68
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 116,
+      "da": 20,
+      "o": 101
      }
     ]
    },
