@@ -608,7 +608,7 @@
    },
    "PIER": {
     "lega": "Legend II",
-    "trofei": 643,
+    "trofei": 661,
     "clan": "I Subarubaracca"
    },
    "Cinghiale32": {
@@ -626,14 +626,14 @@
     "trofei": 1012,
     "clan": "I Subarubaracca"
    },
+   "LoRyXD16": {
+    "lega": "Legend III",
+    "trofei": 908,
+    "clan": "I Subarubaracca"
+   },
    "Cinghiale_32": {
     "lega": "Legend III",
     "trofei": 893,
-    "clan": "I Subarubaracca"
-   },
-   "LoRyXD16": {
-    "lega": "Legend III",
-    "trofei": 885,
     "clan": "I Subarubaracca"
    },
    "• Roby D •": {
@@ -678,7 +678,7 @@
    },
    "MaChri": {
     "lega": "Legend III",
-    "trofei": 301,
+    "trofei": 317,
     "clan": "I Subarubaracca"
    },
    "AtTiTuDePrObLeM": {
@@ -692,16 +692,6 @@
     "clan": "I Subarubaracca"
    },
    "Luma": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "bupalo": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "bupalo2": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -833,12 +823,12 @@
    },
    "michele10": {
     "lega": "Dragon 29",
-    "trofei": 452,
+    "trofei": 467,
     "clan": "LJMT"
    },
    "milk": {
     "lega": "Titan 27",
-    "trofei": 350,
+    "trofei": 443,
     "clan": "LJMT"
    },
    "Temistocle25": {
@@ -848,7 +838,7 @@
    },
    "Bruno": {
     "lega": "Titan 26",
-    "trofei": 248,
+    "trofei": 351,
     "clan": "LJMT"
    },
    "Giulia": {
@@ -906,9 +896,19 @@
     "trofei": 924,
     "clan": "I Subarubaracca"
    },
+   "bupalo": {
+    "lega": "Legend III",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
    "TEAM ★ ALPHA": {
     "lega": "Legend II",
     "trofei": 310,
+    "clan": "LJMT"
+   },
+   "bupalo2": {
+    "lega": "Legend III",
+    "trofei": 0,
     "clan": "LJMT"
    },
    "TEAM Γ GAMMA": {
