@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-12T16:07:27Z",
+  "visto": "2026-12-12T16:37:28Z",
   "stato": "inWar",
   "id": "20261210T224214.000Z",
   "inizio": "20261211T223345.000Z",
@@ -386,7 +386,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-12T16:07:27Z",
+  "visto": "2026-12-12T16:37:28Z",
   "stato": "inWar",
   "id": "20261210T223316.000Z",
   "inizio": "20261211T222419.000Z",
@@ -394,12 +394,12 @@
   "dimensione": 30,
   "attacchi_per_player": 2,
   "avversario": "I DEVASTATORI",
-  "stelle": 88,
-  "pc": 99.7,
-  "attacchi": 44,
-  "stelle_av": 74,
-  "pc_av": 91.5,
-  "attacchi_av": 42,
+  "stelle": 89,
+  "pc": 99.8,
+  "attacchi": 47,
+  "stelle_av": 75,
+  "pc_av": 92.5,
+  "attacchi_av": 43,
   "stemma_av": "6vwiQfg57UNF0EtF3BFYD53ALAIl9miWGqrDNnTNuQM",
   "livello_av": 34,
   "player": [
@@ -489,6 +489,14 @@
       "pa": 21,
       "th": 19,
       "o": 86
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 170,
+      "pa": 1,
+      "th": 19,
+      "o": 89
      }
     ],
     "dif": [
@@ -1092,6 +1100,13 @@
       "t": 134,
       "da": 23,
       "o": 4
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 160,
+      "da": 11,
+      "o": 90
      }
     ]
    },
@@ -1285,7 +1300,24 @@
     "tag": "#G2VULPRUV",
     "pos": 29,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 105,
+      "pa": 29,
+      "th": 18,
+      "o": 87
+     },
+     {
+      "s": 2,
+      "d": 94,
+      "t": 180,
+      "pa": 21,
+      "th": 19,
+      "o": 88
+     }
+    ],
     "dif": [
      {
       "s": 2,

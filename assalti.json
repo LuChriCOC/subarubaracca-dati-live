@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-12T16:07:28Z",
+ "aggiornato": "2026-12-12T16:37:28Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,12 +12,12 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 411744,
+     "oro": 453998,
      "raid": 5,
      "completati": 4,
-     "attacchi": 107,
-     "distretti": 36,
-     "player": 22,
+     "attacchi": 115,
+     "distretti": 40,
+     "player": 23,
      "med_att": 0,
      "med_dif": 0
     },
@@ -53,6 +53,16 @@
      "att": 6,
      "lim": 6,
      "oro": 27599
+    },
+    {
+     "nome": "PetoKappa",
+     "tag": "#GRJ90UY2U",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 27501
     },
     {
      "nome": "Andrif94 II",
@@ -195,6 +205,16 @@
      "oro": 17048
     },
     {
+     "nome": "THE KRAKEN3",
+     "tag": "#GC9QQV9CV",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 3,
+     "lim": 6,
+     "oro": 16402
+    },
+    {
      "nome": "Claude Monet",
      "tag": "#2PY2YVYG9",
      "in": [
@@ -243,16 +263,6 @@
      "att": 1,
      "lim": 6,
      "oro": 4558
-    },
-    {
-     "nome": "PetoKappa",
-     "tag": "#GRJ90UY2U",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 1,
-     "lim": 6,
-     "oro": 1649
     }
    ],
    "assenti": [
@@ -387,10 +397,6 @@
     {
      "nome": "THE KRAKEN",
      "tag": "#9JV82UV8"
-    },
-    {
-     "nome": "THE KRAKEN3",
-     "tag": "#GC9QQV9CV"
     },
     {
      "nome": "zelda",
