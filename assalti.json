@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-13T15:07:30Z",
+ "aggiornato": "2026-12-13T16:07:30Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,12 +12,12 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 781527,
-     "raid": 9,
-     "completati": 7,
-     "attacchi": 190,
-     "distretti": 69,
-     "player": 36,
+     "oro": 811401,
+     "raid": 10,
+     "completati": 8,
+     "attacchi": 199,
+     "distretti": 72,
+     "player": 37,
      "med_att": 0,
      "med_dif": 0
     },
@@ -205,6 +205,16 @@
      "oro": 23339
     },
     {
+     "nome": "Davide",
+     "tag": "#9CYLG928",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 23106
+    },
+    {
      "nome": "Petos",
      "tag": "#9VVV0VP",
      "in": [
@@ -305,6 +315,16 @@
      "oro": 19073
     },
     {
+     "nome": "Mast3rPlay 2nd",
+     "tag": "#2L8YY9JY2",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 18381
+    },
+    {
      "nome": "Temistocle25",
      "tag": "#8CVG2UJC",
      "in": [
@@ -343,16 +363,6 @@
      "att": 3,
      "lim": 6,
      "oro": 12168
-    },
-    {
-     "nome": "Davide",
-     "tag": "#9CYLG928",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 3,
-     "lim": 6,
-     "oro": 11613
     },
     {
      "nome": "PigsKing32",
@@ -447,10 +457,6 @@
     {
      "nome": "Mal75",
      "tag": "#G8LJUR0JG"
-    },
-    {
-     "nome": "Mast3rPlay 2nd",
-     "tag": "#2L8YY9JY2"
     },
     {
      "nome": "michele10",
