@@ -628,17 +628,17 @@
    },
    "LoRyXD16": {
     "lega": "Legend III",
-    "trofei": 941,
+    "trofei": 958,
     "clan": "I Subarubaracca"
    },
    "Andrea": {
     "lega": "Legend III",
-    "trofei": 916,
+    "trofei": 930,
     "clan": "I Subarubaracca"
    },
    "• Roby D •": {
     "lega": "Legend III",
-    "trofei": 906,
+    "trofei": 923,
     "clan": "I Subarubaracca"
    },
    "Cinghiale_32": {
@@ -658,7 +658,7 @@
    },
    "Andrea ? ? ? ?": {
     "lega": "Legend III",
-    "trofei": 652,
+    "trofei": 730,
     "clan": "I Subarubaracca"
    },
    "MaChri": {
@@ -668,7 +668,12 @@
    },
    "AtTiTuDePrObLeM": {
     "lega": "Legend III",
-    "trofei": 211,
+    "trofei": 251,
+    "clan": "I Subarubaracca"
+   },
+   "PigsKing32": {
+    "lega": "Legend III",
+    "trofei": 0,
     "clan": "I Subarubaracca"
    },
    "Luma": {
@@ -693,7 +698,7 @@
    },
    "hummer": {
     "lega": "Electro 33",
-    "trofei": 581,
+    "trofei": 604,
     "clan": "I Subarubaracca"
    },
    "Gladiatore": {
@@ -746,11 +751,6 @@
     "trofei": 529,
     "clan": "I Subarubaracca"
    },
-   "Temistocle25": {
-    "lega": "Titan 27",
-    "trofei": 267,
-    "clan": "I Subarubaracca"
-   },
    "Luma-2": {
     "lega": "Witch 17",
     "trofei": 0,
@@ -768,7 +768,7 @@
    },
    "Petos": {
     "lega": "Legend III",
-    "trofei": 846,
+    "trofei": 860,
     "clan": "LJMT"
    },
    "Mal75": {
@@ -833,7 +833,7 @@
    },
    "Mast3rPlay": {
     "lega": "Legend II",
-    "trofei": 990,
+    "trofei": 1344,
     "clan": "I Subarubaracca"
    },
    "bupalo": {
@@ -849,11 +849,6 @@
    "PetoKappa": {
     "lega": "Legend III",
     "trofei": 871,
-    "clan": "LJMT"
-   },
-   "PigsKing32": {
-    "lega": "Legend III",
-    "trofei": 0,
     "clan": "LJMT"
    },
    "bupalo2": {
@@ -878,7 +873,7 @@
    },
    "SAM": {
     "lega": "Legend III",
-    "trofei": 642,
+    "trofei": 655,
     "clan": "LJMT"
    },
    "SIMO03": {
@@ -934,6 +929,11 @@
    "Petonella": {
     "lega": "Titan 25",
     "trofei": 486,
+    "clan": "LJMT"
+   },
+   "Temistocle25": {
+    "lega": "Titan 27",
+    "trofei": 267,
     "clan": "LJMT"
    },
    "Luma-3": {
