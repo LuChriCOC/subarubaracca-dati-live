@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-13T22:47:33Z",
+  "visto": "2026-12-13T22:57:28Z",
   "stato": "warEnded",
   "id": "20261210T224214.000Z",
   "inizio": "20261211T223345.000Z",
@@ -579,7 +579,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-13T22:47:33Z",
+  "visto": "2026-12-13T22:57:28Z",
   "stato": "inWar",
   "id": "20261212T225514.000Z",
   "inizio": "20261213T215514.000Z",
@@ -587,12 +587,12 @@
   "dimensione": 20,
   "attacchi_per_player": 2,
   "avversario": "h£ll..4..£v£r",
-  "stelle": 18,
-  "pc": 33.4,
-  "attacchi": 7,
-  "stelle_av": 0,
-  "pc_av": 0.0,
-  "attacchi_av": 0,
+  "stelle": 21,
+  "pc": 38.4,
+  "attacchi": 8,
+  "stelle_av": 5,
+  "pc_av": 9.4,
+  "attacchi_av": 2,
   "stemma_av": "vXFQwzoRUpZaJ-opwW06oPIUoHB-kUh-3nsXxxPynPg",
   "livello_av": 32,
   "player": [
@@ -675,7 +675,16 @@
     "tag": "#GPCG8PRRG",
     "pos": 6,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 149,
+      "pa": 1,
+      "th": 19,
+      "o": 9
+     }
+    ],
     "dif": []
    },
    {
@@ -684,7 +693,15 @@
     "pos": 7,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 154,
+      "da": 10,
+      "o": 8
+     }
+    ]
    },
    {
     "nome": "Sandrone",
@@ -692,7 +709,15 @@
     "pos": 8,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 89,
+      "t": 108,
+      "da": 10,
+      "o": 10
+     }
+    ]
    },
    {
     "nome": "LoRyXD16",
@@ -821,7 +846,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-13T22:47:33Z",
+  "visto": "2026-12-13T22:57:28Z",
   "stato": "inWar",
   "id": "20261212T231558.000Z",
   "inizio": "20261213T221558.000Z",
@@ -829,9 +854,9 @@
   "dimensione": 30,
   "attacchi_per_player": 2,
   "avversario": "La FrencH 2",
-  "stelle": 16,
-  "pc": 18.9,
-  "attacchi": 9,
+  "stelle": 18,
+  "pc": 20.0,
+  "attacchi": 10,
   "stelle_av": 8,
   "pc_av": 11.7,
   "attacchi_av": 4,
@@ -1092,6 +1117,14 @@
       "pa": 28,
       "th": 14,
       "o": 13
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 132,
+      "pa": 27,
+      "th": 14,
+      "o": 14
      }
     ],
     "dif": []
