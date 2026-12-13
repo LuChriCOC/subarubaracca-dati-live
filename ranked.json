@@ -651,12 +651,22 @@
     "trofei": 858,
     "clan": "I Subarubaracca"
    },
+   "MaChri": {
+    "lega": "Legend III",
+    "trofei": 420,
+    "clan": "I Subarubaracca"
+   },
    "AtTiTuDePrObLeM": {
     "lega": "Legend III",
-    "trofei": 346,
+    "trofei": 386,
     "clan": "I Subarubaracca"
    },
    "Mal75": {
+    "lega": "Legend III",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "Luma": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -786,11 +796,6 @@
     "trofei": 0,
     "clan": "LJMT"
    },
-   "MaChri": {
-    "lega": "Legend III",
-    "trofei": 420,
-    "clan": "I Subarubaracca"
-   },
    "PIER": {
     "lega": "Legend II",
     "trofei": 1003,
@@ -821,11 +826,6 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "Luma": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "LJMT"
-   },
    "Andrea ? ? ? ?": {
     "lega": "Legend III",
     "trofei": 762,
@@ -833,7 +833,7 @@
    },
    "TEAM ★ ALPHA": {
     "lega": "Legend II",
-    "trofei": 400,
+    "trofei": 419,
     "clan": "LJMT"
    },
    "PetoKappa": {

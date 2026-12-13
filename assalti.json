@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-13T23:47:31Z",
+ "aggiornato": "2026-12-13T23:57:31Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,23 +12,23 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 1152120,
+     "oro": 1165757,
      "raid": 13,
      "completati": 11,
-     "attacchi": 284,
-     "distretti": 101,
+     "attacchi": 287,
+     "distretti": 102,
      "player": 50,
      "med_att": 0,
      "med_dif": 0
     },
     {
      "nome": "LJMT",
-     "oro": 0,
+     "oro": 11996,
      "raid": 2,
-     "completati": null,
-     "attacchi": 0,
-     "distretti": 0,
-     "player": 0,
+     "completati": 0,
+     "attacchi": 3,
+     "distretti": 1,
+     "player": 1,
      "med_att": 0,
      "med_dif": 0
     }
@@ -193,6 +193,16 @@
      "att": 6,
      "lim": 6,
      "oro": 25838
+    },
+    {
+     "nome": "Lam75",
+     "tag": "#G22G800GJ",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 25527
     },
     {
      "nome": "THE KRAKEN",
@@ -495,14 +505,14 @@
      "oro": 16079
     },
     {
-     "nome": "Lam75",
-     "tag": "#G22G800GJ",
+     "nome": "Banned_Paul",
+     "tag": "#GLVUJ99QG",
      "in": [
-      "I Subarubaracca"
+      "LJMT"
      ],
      "att": 3,
      "lim": 6,
-     "oro": 11890
+     "oro": 11996
     },
     {
      "nome": "PigsKing32",
@@ -539,10 +549,6 @@
     {
      "nome": "___Samu___",
      "tag": "#2PGQGV0YY"
-    },
-    {
-     "nome": "Banned_Paul",
-     "tag": "#GLVUJ99QG"
     },
     {
      "nome": "Bhupsa88",
