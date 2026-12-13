@@ -741,16 +741,6 @@
     "trofei": 355,
     "clan": "I Subarubaracca"
    },
-   "milk": {
-    "lega": "Titan 27",
-    "trofei": 547,
-    "clan": "I Subarubaracca"
-   },
-   "Giulia": {
-    "lega": "Titan 26",
-    "trofei": 111,
-    "clan": "I Subarubaracca"
-   },
    "Damiano2": {
     "lega": "P.E.K.K.A 24",
     "trofei": 0,
@@ -843,7 +833,7 @@
    },
    "Andrea ? ? ? ?": {
     "lega": "Legend III",
-    "trofei": 753,
+    "trofei": 762,
     "clan": "LJMT"
    },
    "TEAM ★ ALPHA": {
@@ -914,6 +904,16 @@
    "Mast3rPlay 2nd": {
     "lega": "Dragon 29",
     "trofei": 529,
+    "clan": "LJMT"
+   },
+   "Giulia": {
+    "lega": "Titan 26",
+    "trofei": 111,
+    "clan": "LJMT"
+   },
+   "milk": {
+    "lega": "Titan 27",
+    "trofei": 547,
     "clan": "LJMT"
    },
    "Matteo93ktm": {

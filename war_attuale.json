@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-13T22:27:30Z",
+  "visto": "2026-12-13T22:37:32Z",
   "stato": "warEnded",
   "id": "20261210T224214.000Z",
   "inizio": "20261211T223345.000Z",
@@ -579,7 +579,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-13T22:27:30Z",
+  "visto": "2026-12-13T22:37:32Z",
   "stato": "inWar",
   "id": "20261212T225514.000Z",
   "inizio": "20261213T215514.000Z",
@@ -587,9 +587,9 @@
   "dimensione": 20,
   "attacchi_per_player": 2,
   "avversario": "h£ll..4..£v£r",
-  "stelle": 14,
-  "pc": 24.1,
-  "attacchi": 5,
+  "stelle": 17,
+  "pc": 29.1,
+  "attacchi": 6,
   "stelle_av": 0,
   "pc_av": 0.0,
   "attacchi_av": 0,
@@ -650,6 +650,14 @@
       "pa": 3,
       "th": 19,
       "o": 5
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 128,
+      "pa": 4,
+      "th": 19,
+      "o": 6
      }
     ],
     "dif": []
@@ -804,7 +812,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-13T22:27:30Z",
+  "visto": "2026-12-13T22:37:32Z",
   "stato": "inWar",
   "id": "20261212T231558.000Z",
   "inizio": "20261213T221558.000Z",
@@ -812,12 +820,12 @@
   "dimensione": 30,
   "attacchi_per_player": 2,
   "avversario": "La FrencH 2",
-  "stelle": 6,
-  "pc": 6.7,
-  "attacchi": 2,
-  "stelle_av": 5,
-  "pc_av": 8.4,
-  "attacchi_av": 3,
+  "stelle": 13,
+  "pc": 15.8,
+  "attacchi": 7,
+  "stelle_av": 8,
+  "pc_av": 11.7,
+  "attacchi_av": 4,
   "stemma_av": "1kl5vsZagCkGX-LeqH6VtA3wEYKQ4X5iyXdb5Xa0u2Q",
   "livello_av": 32,
   "player": [
@@ -1042,6 +1050,14 @@
       "pa": 24,
       "th": 17,
       "o": 2
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 164,
+      "pa": 25,
+      "th": 15,
+      "o": 9
      }
     ],
     "dif": []
@@ -1067,7 +1083,16 @@
     "tag": "#GL0U2Y8CR",
     "pos": 28,
     "th": 12,
-    "att": [],
+    "att": [
+     {
+      "s": 1,
+      "d": 73,
+      "t": 143,
+      "pa": 28,
+      "th": 14,
+      "o": 11
+     }
+    ],
     "dif": []
    },
    {
@@ -1075,8 +1100,33 @@
     "tag": "#GC2CUG92R",
     "pos": 29,
     "th": 11,
-    "att": [],
-    "dif": []
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 158,
+      "pa": 29,
+      "th": 11,
+      "o": 8
+     },
+     {
+      "s": 0,
+      "d": 39,
+      "t": 78,
+      "pa": 28,
+      "th": 14,
+      "o": 10
+     }
+    ],
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 113,
+      "da": 29,
+      "o": 7
+     }
+    ]
    },
    {
     "nome": "Luma-3",
@@ -1091,6 +1141,14 @@
       "pa": 30,
       "th": 10,
       "o": 5
+     },
+     {
+      "s": 2,
+      "d": 73,
+      "t": 70,
+      "pa": 29,
+      "th": 11,
+      "o": 6
      }
     ],
     "dif": [
