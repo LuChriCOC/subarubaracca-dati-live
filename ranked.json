@@ -661,11 +661,6 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "PigsKing32": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "zelda": {
     "lega": "Legend III",
     "trofei": 0,
@@ -844,6 +839,11 @@
    "PetoKappa": {
     "lega": "Legend III",
     "trofei": 900,
+    "clan": "LJMT"
+   },
+   "PigsKing32": {
+    "lega": "Legend III",
+    "trofei": 0,
     "clan": "LJMT"
    },
    "bupalo2": {
