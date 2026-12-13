@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-13T12:07:29Z",
+ "aggiornato": "2026-12-13T13:07:30Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,12 +12,12 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 669582,
-     "raid": 8,
-     "completati": 6,
-     "attacchi": 161,
-     "distretti": 60,
-     "player": 30,
+     "oro": 727102,
+     "raid": 9,
+     "completati": 7,
+     "attacchi": 175,
+     "distretti": 65,
+     "player": 34,
      "med_att": 0,
      "med_dif": 0
     },
@@ -53,6 +53,16 @@
      "att": 6,
      "lim": 6,
      "oro": 31022
+    },
+    {
+     "nome": "Luma",
+     "tag": "#Q9JPRL9GQ",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 30391
     },
     {
      "nome": "ethan e noah",
@@ -255,16 +265,6 @@
      "oro": 20694
     },
     {
-     "nome": "Luma",
-     "tag": "#Q9JPRL9GQ",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 4,
-     "lim": 6,
-     "oro": 20286
-    },
-    {
      "nome": "bupalo",
      "tag": "#L82QJY9Y9",
      "in": [
@@ -295,6 +295,26 @@
      "oro": 17048
     },
     {
+     "nome": "⚔️Trouble⚔️",
+     "tag": "#GLVLQ0U8C",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 4,
+     "lim": 6,
+     "oro": 13780
+    },
+    {
+     "nome": "⚔️Trouble-2⚔️",
+     "tag": "#GQ08LJYC2",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 3,
+     "lim": 6,
+     "oro": 12168
+    },
+    {
      "nome": "Davide",
      "tag": "#9CYLG928",
      "in": [
@@ -313,6 +333,26 @@
      "att": 2,
      "lim": 6,
      "oro": 11582
+    },
+    {
+     "nome": "Luma-2",
+     "tag": "#G98Q0C9UU",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 2,
+     "lim": 6,
+     "oro": 10862
+    },
+    {
+     "nome": "hummer",
+     "tag": "#LQY0C88VJ",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 3,
+     "lim": 6,
+     "oro": 10605
     },
     {
      "nome": "DarkHawk",
@@ -373,10 +413,6 @@
      "tag": "#VJRJUUVC"
     },
     {
-     "nome": "hummer",
-     "tag": "#LQY0C88VJ"
-    },
-    {
      "nome": "il Greco",
      "tag": "#9YU8Q92GL"
     },
@@ -391,6 +427,10 @@
     {
      "nome": "Mal75",
      "tag": "#G8LJUR0JG"
+    },
+    {
+     "nome": "Mast3rPlay 2nd",
+     "tag": "#2L8YY9JY2"
     },
     {
      "nome": "michele10",
@@ -415,10 +455,6 @@
     {
      "nome": "☠️☠️IT☠️☠️FF",
      "tag": "#YU8YURG2Y"
-    },
-    {
-     "nome": "⚔️Trouble⚔️",
-     "tag": "#GLVLQ0U8C"
     }
    ]
   },

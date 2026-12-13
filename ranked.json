@@ -608,7 +608,7 @@
    },
    "PIER": {
     "lega": "Legend II",
-    "trofei": 857,
+    "trofei": 884,
     "clan": "I Subarubaracca"
    },
    "Cinghiale32": {
@@ -688,17 +688,17 @@
    },
    "and66nav": {
     "lega": "Electro 33",
-    "trofei": 582,
+    "trofei": 684,
+    "clan": "I Subarubaracca"
+   },
+   "hummer": {
+    "lega": "Electro 33",
+    "trofei": 581,
     "clan": "I Subarubaracca"
    },
    "Gladiatore": {
     "lega": "Electro 33",
     "trofei": 580,
-    "clan": "I Subarubaracca"
-   },
-   "hummer": {
-    "lega": "Electro 33",
-    "trofei": 504,
     "clan": "I Subarubaracca"
    },
    "ethan e noah": {
@@ -734,6 +734,21 @@
    "♦️CIP♥️": {
     "lega": "Electro 31",
     "trofei": 332,
+    "clan": "I Subarubaracca"
+   },
+   "⚔️Trouble-2⚔️": {
+    "lega": "Electro 31",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "Mast3rPlay 2nd": {
+    "lega": "Dragon 29",
+    "trofei": 529,
+    "clan": "I Subarubaracca"
+   },
+   "Luma-2": {
+    "lega": "Witch 17",
+    "trofei": 0,
     "clan": "I Subarubaracca"
    },
    "Spidey$": {
@@ -896,16 +911,6 @@
     "trofei": 525,
     "clan": "LJMT"
    },
-   "⚔️Trouble-2⚔️": {
-    "lega": "Electro 31",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "Mast3rPlay 2nd": {
-    "lega": "Dragon 29",
-    "trofei": 529,
-    "clan": "LJMT"
-   },
    "Giulia": {
     "lega": "Titan 26",
     "trofei": 71,
@@ -930,11 +935,6 @@
     "lega": "Titan 27",
     "trofei": 267,
     "clan": "LJMT"
-   },
-   "Luma-2": {
-    "lega": "Witch 17",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
    },
    "Luma-3": {
     "lega": "Unranked",
