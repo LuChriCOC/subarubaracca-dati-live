@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-13T18:37:30Z",
+ "aggiornato": "2026-12-13T19:07:31Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,10 +12,10 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 860135,
+     "oro": 879375,
      "raid": 10,
      "completati": 8,
-     "attacchi": 212,
+     "attacchi": 216,
      "distretti": 76,
      "player": 41,
      "med_att": 0,
@@ -375,6 +375,16 @@
      "oro": 13780
     },
     {
+     "nome": "Giulia",
+     "tag": "#2Q9QCUU9U",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 3,
+     "lim": 5,
+     "oro": 12430
+    },
+    {
      "nome": "⚔️Trouble-2⚔️",
      "tag": "#GQ08LJYC2",
      "in": [
@@ -405,6 +415,16 @@
      "oro": 10862
     },
     {
+     "nome": "AtTiTuDePrObLeM",
+     "tag": "#CCUVGGV9",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 2,
+     "lim": 5,
+     "oro": 10055
+    },
+    {
      "nome": "DarkHawk",
      "tag": "#2YUJGVCVV",
      "in": [
@@ -423,26 +443,6 @@
      "att": 1,
      "lim": 6,
      "oro": 4558
-    },
-    {
-     "nome": "AtTiTuDePrObLeM",
-     "tag": "#CCUVGGV9",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 1,
-     "lim": 5,
-     "oro": 3245
-    },
-    {
-     "nome": "Giulia",
-     "tag": "#2Q9QCUU9U",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 0,
-     "lim": 5,
-     "oro": 0
     }
    ],
    "assenti": [
