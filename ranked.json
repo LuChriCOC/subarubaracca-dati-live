@@ -626,6 +626,11 @@
     "trofei": 976,
     "clan": "I Subarubaracca"
    },
+   "Cinghiale_32": {
+    "lega": "Legend III",
+    "trofei": 963,
+    "clan": "I Subarubaracca"
+   },
    "Andrea": {
     "lega": "Legend III",
     "trofei": 959,
@@ -634,11 +639,6 @@
    "• Roby D •": {
     "lega": "Legend III",
     "trofei": 951,
-    "clan": "I Subarubaracca"
-   },
-   "Cinghiale_32": {
-    "lega": "Legend III",
-    "trofei": 934,
     "clan": "I Subarubaracca"
    },
    "mementomori": {
@@ -653,7 +653,7 @@
    },
    "AtTiTuDePrObLeM": {
     "lega": "Legend III",
-    "trofei": 262,
+    "trofei": 275,
     "clan": "I Subarubaracca"
    },
    "Mal75": {

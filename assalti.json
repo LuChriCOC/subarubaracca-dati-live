@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-13T22:57:29Z",
+ "aggiornato": "2026-12-13T23:07:31Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,11 +12,11 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 1103371,
-     "raid": 12,
-     "completati": 10,
-     "attacchi": 271,
-     "distretti": 98,
+     "oro": 1125993,
+     "raid": 13,
+     "completati": 11,
+     "attacchi": 277,
+     "distretti": 99,
      "player": 49,
      "med_att": 0,
      "med_dif": 0
@@ -123,6 +123,16 @@
      "att": 6,
      "lim": 6,
      "oro": 28115
+    },
+    {
+     "nome": "AtTiTuDePrObLeM",
+     "tag": "#CCUVGGV9",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 27827
     },
     {
      "nome": "Andreableee",
@@ -395,6 +405,16 @@
      "oro": 20694
     },
     {
+     "nome": "Don Arox",
+     "tag": "#2QQ90QU2C",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 20144
+    },
+    {
      "nome": "bupalo",
      "tag": "#L82QJY9Y9",
      "in": [
@@ -465,16 +485,6 @@
      "oro": 16079
     },
     {
-     "nome": "Don Arox",
-     "tag": "#2QQ90QU2C",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 4,
-     "lim": 6,
-     "oro": 15294
-    },
-    {
      "nome": "Mal75",
      "tag": "#G8LJUR0JG",
      "in": [
@@ -493,16 +503,6 @@
      "att": 2,
      "lim": 6,
      "oro": 11582
-    },
-    {
-     "nome": "AtTiTuDePrObLeM",
-     "tag": "#CCUVGGV9",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 2,
-     "lim": 5,
-     "oro": 10055
     },
     {
      "nome": "Sandrone",
