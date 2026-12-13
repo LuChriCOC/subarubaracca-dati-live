@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-13T21:37:35Z",
+ "aggiornato": "2026-12-13T21:57:42Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,12 +12,12 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 951584,
+     "oro": 1007486,
      "raid": 11,
      "completati": 9,
-     "attacchi": 236,
-     "distretti": 84,
-     "player": 43,
+     "attacchi": 248,
+     "distretti": 88,
+     "player": 45,
      "med_att": 0,
      "med_dif": 0
     },
@@ -93,6 +93,26 @@
      "att": 6,
      "lim": 6,
      "oro": 28515
+    },
+    {
+     "nome": "zelda",
+     "tag": "#2JRC9Y9LP",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 28115
+    },
+    {
+     "nome": "Andreableee",
+     "tag": "#R8280LQU2",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 27636
     },
     {
      "nome": "poa",
@@ -415,6 +435,16 @@
      "oro": 17048
     },
     {
+     "nome": "Mal75",
+     "tag": "#G8LJUR0JG",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 2,
+     "lim": 6,
+     "oro": 11601
+    },
+    {
      "nome": "PigsKing32",
      "tag": "#2C2UJQCC",
      "in": [
@@ -423,16 +453,6 @@
      "att": 2,
      "lim": 6,
      "oro": 11582
-    },
-    {
-     "nome": "zelda",
-     "tag": "#2JRC9Y9LP",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 2,
-     "lim": 6,
-     "oro": 11450
     },
     {
      "nome": "AtTiTuDePrObLeM",
@@ -471,10 +491,6 @@
      "tag": "#2PGQGV0YY"
     },
     {
-     "nome": "Andreableee",
-     "tag": "#R8280LQU2"
-    },
-    {
      "nome": "Andreableeee",
      "tag": "#R9L9RC9V9"
     },
@@ -509,10 +525,6 @@
     {
      "nome": "LoRyXD16",
      "tag": "#8GV2CCU2V"
-    },
-    {
-     "nome": "Mal75",
-     "tag": "#G8LJUR0JG"
     },
     {
      "nome": "michele10",

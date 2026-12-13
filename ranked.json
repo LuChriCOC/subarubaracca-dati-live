@@ -631,14 +631,14 @@
     "trofei": 951,
     "clan": "I Subarubaracca"
    },
+   "Andrea": {
+    "lega": "Legend III",
+    "trofei": 947,
+    "clan": "I Subarubaracca"
+   },
    "Cinghiale_32": {
     "lega": "Legend III",
     "trofei": 934,
-    "clan": "I Subarubaracca"
-   },
-   "Andrea": {
-    "lega": "Legend III",
-    "trofei": 930,
     "clan": "I Subarubaracca"
    },
    "mementomori": {
@@ -736,11 +736,6 @@
     "trofei": 355,
     "clan": "I Subarubaracca"
    },
-   "Mast3rPlay 2nd": {
-    "lega": "Dragon 29",
-    "trofei": 529,
-    "clan": "I Subarubaracca"
-   },
    "milk": {
     "lega": "Titan 27",
     "trofei": 547,
@@ -761,6 +756,11 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "Andreableeee": {
+    "lega": "Unranked",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
    "Andreableee": {
     "lega": "Unranked",
     "trofei": 0,
@@ -776,6 +776,11 @@
     "trofei": 0,
     "clan": "LJMT"
    },
+   "Mast3rPlay 2nd": {
+    "lega": "Dragon 29",
+    "trofei": 529,
+    "clan": "LJMT"
+   },
    "michele10": {
     "lega": "Dragon 29",
     "trofei": 467,
@@ -783,11 +788,6 @@
    },
    "___Samu___": {
     "lega": "P.E.K.K.A 23",
-    "trofei": 0,
-    "clan": "LJMT"
-   },
-   "Andreableeee": {
-    "lega": "Unranked",
     "trofei": 0,
     "clan": "LJMT"
    },
