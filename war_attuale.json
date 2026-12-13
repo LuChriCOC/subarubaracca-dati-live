@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-13T23:07:30Z",
+  "visto": "2026-12-13T23:17:30Z",
   "stato": "warEnded",
   "id": "20261210T224214.000Z",
   "inizio": "20261211T223345.000Z",
@@ -579,7 +579,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-13T23:07:30Z",
+  "visto": "2026-12-13T23:17:30Z",
   "stato": "inWar",
   "id": "20261212T225514.000Z",
   "inizio": "20261213T215514.000Z",
@@ -861,7 +861,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-13T23:07:30Z",
+  "visto": "2026-12-13T23:17:30Z",
   "stato": "inWar",
   "id": "20261212T231558.000Z",
   "inizio": "20261213T221558.000Z",
@@ -869,9 +869,9 @@
   "dimensione": 30,
   "attacchi_per_player": 2,
   "avversario": "La FrencH 2",
-  "stelle": 20,
-  "pc": 23.1,
-  "attacchi": 11,
+  "stelle": 23,
+  "pc": 26.5,
+  "attacchi": 12,
   "stelle_av": 8,
   "pc_av": 11.7,
   "attacchi_av": 4,
@@ -932,7 +932,16 @@
     "tag": "#Q9JPRL9GQ",
     "pos": 4,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 173,
+      "pa": 2,
+      "th": 19,
+      "o": 16
+     }
+    ],
     "dif": []
    },
    {
