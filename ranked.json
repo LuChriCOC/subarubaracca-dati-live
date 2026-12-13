@@ -751,12 +751,12 @@
     "trofei": 111,
     "clan": "I Subarubaracca"
    },
-   "Spidey$": {
-    "lega": "Unranked",
+   "Damiano2": {
+    "lega": "P.E.K.K.A 24",
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "Andreableeee": {
+   "Spidey$": {
     "lega": "Unranked",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -776,11 +776,6 @@
     "trofei": 0,
     "clan": "LJMT"
    },
-   "Mast3rPlay 2nd": {
-    "lega": "Dragon 29",
-    "trofei": 529,
-    "clan": "LJMT"
-   },
    "michele10": {
     "lega": "Dragon 29",
     "trofei": 467,
@@ -788,6 +783,11 @@
    },
    "___Samu___": {
     "lega": "P.E.K.K.A 23",
+    "trofei": 0,
+    "clan": "LJMT"
+   },
+   "Andreableeee": {
+    "lega": "Unranked",
     "trofei": 0,
     "clan": "LJMT"
    },
@@ -858,7 +858,7 @@
    },
    "PetoKappa": {
     "lega": "Legend III",
-    "trofei": 871,
+    "trofei": 900,
     "clan": "LJMT"
    },
    "bupalo2": {
@@ -901,11 +901,6 @@
     "trofei": 620,
     "clan": "LJMT"
    },
-   "Damiano2": {
-    "lega": "P.E.K.K.A 24",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "THE KRAKEN3": {
     "lega": "Dragon 30",
     "trofei": 344,
@@ -915,6 +910,11 @@
     "lega": "Electro 31",
     "trofei": 0,
     "clan": "I Subarubaracca"
+   },
+   "Mast3rPlay 2nd": {
+    "lega": "Dragon 29",
+    "trofei": 529,
+    "clan": "LJMT"
    },
    "Matteo93ktm": {
     "lega": "Unranked",
@@ -943,7 +943,7 @@
    },
    "*,...,*": {
     "lega": "Legend III",
-    "trofei": 716,
+    "trofei": 730,
     "clan": "I Subarubaracca"
    }
   }
