@@ -651,11 +651,6 @@
     "trofei": 858,
     "clan": "I Subarubaracca"
    },
-   "MaChri": {
-    "lega": "Legend III",
-    "trofei": 420,
-    "clan": "I Subarubaracca"
-   },
    "AtTiTuDePrObLeM": {
     "lega": "Legend III",
     "trofei": 262,
@@ -711,11 +706,6 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "GG": {
-    "lega": "Electro 33",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "⚔️Trouble⚔️": {
     "lega": "Electro 33",
     "trofei": 0,
@@ -747,6 +737,11 @@
     "clan": "I Subarubaracca"
    },
    "Spidey$": {
+    "lega": "Unranked",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "Luma-3": {
     "lega": "Unranked",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -796,6 +791,11 @@
     "trofei": 0,
     "clan": "LJMT"
    },
+   "MaChri": {
+    "lega": "Legend III",
+    "trofei": 420,
+    "clan": "I Subarubaracca"
+   },
    "PIER": {
     "lega": "Legend II",
     "trofei": 1003,
@@ -808,7 +808,7 @@
    },
    "THE KRAKEN": {
     "lega": "Legend III",
-    "trofei": 558,
+    "trofei": 572,
     "clan": "I Subarubaracca"
    },
    "THE KRAKEN2": {
@@ -886,6 +886,11 @@
     "trofei": 658,
     "clan": "LJMT"
    },
+   "GG": {
+    "lega": "Electro 33",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
    "THE KRAKEN3": {
     "lega": "Dragon 30",
     "trofei": 344,
@@ -933,11 +938,6 @@
    },
    "Luma-2": {
     "lega": "Witch 17",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "Luma-3": {
-    "lega": "Unranked",
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
