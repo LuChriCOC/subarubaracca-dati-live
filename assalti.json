@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-13T20:07:31Z",
+ "aggiornato": "2026-12-13T20:37:31Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,11 +12,11 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 887905,
-     "raid": 10,
-     "completati": 8,
-     "attacchi": 219,
-     "distretti": 78,
+     "oro": 916653,
+     "raid": 11,
+     "completati": 9,
+     "attacchi": 228,
+     "distretti": 81,
      "player": 41,
      "med_att": 0,
      "med_dif": 0
@@ -165,6 +165,16 @@
      "oro": 25395
     },
     {
+     "nome": "Luma-2",
+     "tag": "#G98Q0C9UU",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 24880
+    },
+    {
      "nome": "Spidey$",
      "tag": "#GY00QVQQY",
      "in": [
@@ -275,6 +285,16 @@
      "oro": 22375
     },
     {
+     "nome": "⚔️Trouble-2⚔️",
+     "tag": "#GQ08LJYC2",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 22357
+    },
+    {
      "nome": "Andrea ? ? ? ?",
      "tag": "#2VJ0LG80",
      "in": [
@@ -355,6 +375,16 @@
      "oro": 18381
     },
     {
+     "nome": "⚔️Trouble⚔️",
+     "tag": "#GLVLQ0U8C",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 18321
+    },
+    {
      "nome": "Temistocle25",
      "tag": "#8CVG2UJC",
      "in": [
@@ -375,26 +405,6 @@
      "oro": 17048
     },
     {
-     "nome": "⚔️Trouble⚔️",
-     "tag": "#GLVLQ0U8C",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 4,
-     "lim": 6,
-     "oro": 13780
-    },
-    {
-     "nome": "⚔️Trouble-2⚔️",
-     "tag": "#GQ08LJYC2",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 3,
-     "lim": 6,
-     "oro": 12168
-    },
-    {
      "nome": "PigsKing32",
      "tag": "#2C2UJQCC",
      "in": [
@@ -403,16 +413,6 @@
      "att": 2,
      "lim": 6,
      "oro": 11582
-    },
-    {
-     "nome": "Luma-2",
-     "tag": "#G98Q0C9UU",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 2,
-     "lim": 6,
-     "oro": 10862
     },
     {
      "nome": "AtTiTuDePrObLeM",
