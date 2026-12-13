@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-13T18:07:32Z",
+ "aggiornato": "2026-12-13T18:37:30Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,12 +12,12 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 829708,
+     "oro": 860135,
      "raid": 10,
      "completati": 8,
-     "attacchi": 203,
-     "distretti": 73,
-     "player": 38,
+     "attacchi": 212,
+     "distretti": 76,
+     "player": 41,
      "med_att": 0,
      "med_dif": 0
     },
@@ -195,6 +195,16 @@
      "oro": 23648
     },
     {
+     "nome": "milk",
+     "tag": "#QJL9P9P",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 23642
+    },
+    {
      "nome": "Cinghiale32",
      "tag": "#8U2VYJ80",
      "in": [
@@ -275,6 +285,16 @@
      "oro": 22283
     },
     {
+     "nome": "Bruno",
+     "tag": "#2Y020CY2R",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 21847
+    },
+    {
      "nome": "THE KRAKEN2",
      "tag": "#QGQYR999P",
      "in": [
@@ -323,16 +343,6 @@
      "att": 6,
      "lim": 6,
      "oro": 18381
-    },
-    {
-     "nome": "milk",
-     "tag": "#QJL9P9P",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 4,
-     "lim": 6,
-     "oro": 18307
     },
     {
      "nome": "Temistocle25",
@@ -413,6 +423,26 @@
      "att": 1,
      "lim": 6,
      "oro": 4558
+    },
+    {
+     "nome": "AtTiTuDePrObLeM",
+     "tag": "#CCUVGGV9",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 1,
+     "lim": 5,
+     "oro": 3245
+    },
+    {
+     "nome": "Giulia",
+     "tag": "#2Q9QCUU9U",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 0,
+     "lim": 5,
+     "oro": 0
     }
    ],
    "assenti": [
@@ -429,10 +459,6 @@
      "tag": "#R9L9RC9V9"
     },
     {
-     "nome": "AtTiTuDePrObLeM",
-     "tag": "#CCUVGGV9"
-    },
-    {
      "nome": "Banned_Paul",
      "tag": "#GLVUJ99QG"
     },
@@ -445,16 +471,8 @@
      "tag": "#G00LQVU0C"
     },
     {
-     "nome": "Bruno",
-     "tag": "#2Y020CY2R"
-    },
-    {
      "nome": "Damiano",
      "tag": "#YJU8VVRY2"
-    },
-    {
-     "nome": "Giulia",
-     "tag": "#2Q9QCUU9U"
     },
     {
      "nome": "Hope",
