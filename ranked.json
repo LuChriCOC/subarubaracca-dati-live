@@ -651,6 +651,11 @@
     "trofei": 858,
     "clan": "I Subarubaracca"
    },
+   "MaChri": {
+    "lega": "Legend III",
+    "trofei": 420,
+    "clan": "I Subarubaracca"
+   },
    "AtTiTuDePrObLeM": {
     "lega": "Legend III",
     "trofei": 262,
@@ -741,11 +746,6 @@
     "trofei": 547,
     "clan": "I Subarubaracca"
    },
-   "Bruno": {
-    "lega": "Titan 26",
-    "trofei": 525,
-    "clan": "I Subarubaracca"
-   },
    "Giulia": {
     "lega": "Titan 26",
     "trofei": 111,
@@ -805,11 +805,6 @@
     "lega": "Unranked",
     "trofei": 0,
     "clan": "LJMT"
-   },
-   "MaChri": {
-    "lega": "Legend III",
-    "trofei": 420,
-    "clan": "I Subarubaracca"
    },
    "PIER": {
     "lega": "Legend II",
@@ -898,13 +893,18 @@
    },
    "Beast": {
     "lega": "Legend III",
-    "trofei": 620,
+    "trofei": 658,
     "clan": "LJMT"
    },
    "THE KRAKEN3": {
     "lega": "Dragon 30",
     "trofei": 344,
     "clan": "I Subarubaracca"
+   },
+   "Bruno": {
+    "lega": "Titan 26",
+    "trofei": 525,
+    "clan": "LJMT"
    },
    "⚔️Trouble-2⚔️": {
     "lega": "Electro 31",

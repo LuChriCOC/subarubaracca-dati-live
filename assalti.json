@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-13T22:17:32Z",
+ "aggiornato": "2026-12-13T22:27:31Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -17,7 +17,7 @@
      "completati": 10,
      "attacchi": 254,
      "distretti": 90,
-     "player": 46,
+     "player": 47,
      "med_att": 0,
      "med_dif": 0
     },
@@ -493,6 +493,16 @@
      "att": 1,
      "lim": 6,
      "oro": 4558
+    },
+    {
+     "nome": "GG",
+     "tag": "#QC282Y9U9",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 0,
+     "lim": 5,
+     "oro": 0
     }
    ],
    "assenti": [
@@ -515,10 +525,6 @@
     {
      "nome": "Damiano2",
      "tag": "#QUY8JUR29"
-    },
-    {
-     "nome": "GG",
-     "tag": "#QC282Y9U9"
     },
     {
      "nome": "Hope",
