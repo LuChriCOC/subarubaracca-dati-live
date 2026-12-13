@@ -606,11 +606,6 @@
     "trofei": 1133,
     "clan": "I Subarubaracca"
    },
-   "PIER": {
-    "lega": "Legend II",
-    "trofei": 1003,
-    "clan": "I Subarubaracca"
-   },
    "Cinghiale32": {
     "lega": "Legend II",
     "trofei": 0,
@@ -701,14 +696,14 @@
     "trofei": 684,
     "clan": "I Subarubaracca"
    },
+   "Gladiatore": {
+    "lega": "Electro 33",
+    "trofei": 667,
+    "clan": "I Subarubaracca"
+   },
    "hummer": {
     "lega": "Electro 33",
     "trofei": 604,
-    "clan": "I Subarubaracca"
-   },
-   "Gladiatore": {
-    "lega": "Electro 33",
-    "trofei": 597,
     "clan": "I Subarubaracca"
    },
    "ethan e noah": {
@@ -821,6 +816,11 @@
     "trofei": 0,
     "clan": "LJMT"
    },
+   "PIER": {
+    "lega": "Legend II",
+    "trofei": 1003,
+    "clan": "I Subarubaracca"
+   },
    "Broccolo FF": {
     "lega": "Electro 33",
     "trofei": 931,
@@ -883,7 +883,7 @@
    },
    "SAM": {
     "lega": "Legend III",
-    "trofei": 685,
+    "trofei": 717,
     "clan": "LJMT"
    },
    "SIMO03": {
