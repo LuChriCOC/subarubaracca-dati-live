@@ -596,6 +596,11 @@
    }
   },
   "2026-12": {
+   "Don Arox": {
+    "lega": "Legend II",
+    "trofei": 980,
+    "clan": "I Subarubaracca"
+   },
    "Cinghiale32": {
     "lega": "Legend II",
     "trofei": 0,
@@ -618,7 +623,7 @@
    },
    "Cinghiale_32": {
     "lega": "Legend III",
-    "trofei": 893,
+    "trofei": 906,
     "clan": "I Subarubaracca"
    },
    "• Roby D •": {
@@ -628,7 +633,7 @@
    },
    "mementomori": {
     "lega": "Legend III",
-    "trofei": 835,
+    "trofei": 852,
     "clan": "I Subarubaracca"
    },
    "poa": {
@@ -666,11 +671,6 @@
     "trofei": 542,
     "clan": "I Subarubaracca"
    },
-   "Broccolo FF": {
-    "lega": "Electro 33",
-    "trofei": 531,
-    "clan": "I Subarubaracca"
-   },
    "Gladiatore": {
     "lega": "Electro 33",
     "trofei": 524,
@@ -688,11 +688,6 @@
    },
    "Andrif94 II": {
     "lega": "Electro 33",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "Claude Monet": {
-    "lega": "Electro 32",
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
@@ -718,7 +713,7 @@
    },
    "Petos": {
     "lega": "Legend III",
-    "trofei": 818,
+    "trofei": 829,
     "clan": "LJMT"
    },
    "Mal75": {
@@ -783,12 +778,12 @@
    },
    "PIER": {
     "lega": "Legend II",
-    "trofei": 687,
+    "trofei": 698,
     "clan": "I Subarubaracca"
    },
-   "Don Arox": {
-    "lega": "Legend II",
-    "trofei": 892,
+   "Broccolo FF": {
+    "lega": "Electro 33",
+    "trofei": 811,
     "clan": "I Subarubaracca"
    },
    "THE KRAKEN": {
@@ -803,7 +798,7 @@
    },
    "Mast3rPlay": {
     "lega": "Legend II",
-    "trofei": 933,
+    "trofei": 945,
     "clan": "I Subarubaracca"
    },
    "bupalo": {
@@ -823,7 +818,7 @@
    },
    "PetoKappa": {
     "lega": "Legend III",
-    "trofei": 847,
+    "trofei": 858,
     "clan": "LJMT"
    },
    "PigsKing32": {
@@ -833,6 +828,11 @@
    },
    "bupalo2": {
     "lega": "Legend III",
+    "trofei": 0,
+    "clan": "LJMT"
+   },
+   "Claude Monet": {
+    "lega": "Electro 32",
     "trofei": 0,
     "clan": "LJMT"
    },
@@ -848,7 +848,7 @@
    },
    "SAM": {
     "lega": "Legend III",
-    "trofei": 623,
+    "trofei": 642,
     "clan": "LJMT"
    },
    "SIMO03": {
@@ -943,7 +943,7 @@
    },
    "*,...,*": {
     "lega": "Legend III",
-    "trofei": 577,
+    "trofei": 589,
     "clan": "I Subarubaracca"
    }
   }
