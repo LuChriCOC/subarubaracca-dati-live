@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-13T13:07:30Z",
+ "aggiornato": "2026-12-13T14:07:30Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,12 +12,12 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 727102,
+     "oro": 763552,
      "raid": 9,
      "completati": 7,
-     "attacchi": 175,
-     "distretti": 65,
-     "player": 34,
+     "attacchi": 184,
+     "distretti": 68,
+     "player": 35,
      "med_att": 0,
      "med_dif": 0
     },
@@ -165,6 +165,16 @@
      "oro": 25395
     },
     {
+     "nome": "Spidey$",
+     "tag": "#GY00QVQQY",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 24558
+    },
+    {
      "nome": "Claude Monet",
      "tag": "#2PY2YVYG9",
      "in": [
@@ -223,6 +233,16 @@
      "att": 6,
      "lim": 6,
      "oro": 22658
+    },
+    {
+     "nome": "hummer",
+     "tag": "#LQY0C88VJ",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 22497
     },
     {
      "nome": "Cinghiale_32",
@@ -345,16 +365,6 @@
      "oro": 10862
     },
     {
-     "nome": "hummer",
-     "tag": "#LQY0C88VJ",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 3,
-     "lim": 6,
-     "oro": 10605
-    },
-    {
      "nome": "DarkHawk",
      "tag": "#2YUJGVCVV",
      "in": [
@@ -445,8 +455,8 @@
      "tag": "#RLGJR8QY"
     },
     {
-     "nome": "Spidey$",
-     "tag": "#GY00QVQQY"
+     "nome": "Temistocle25",
+     "tag": "#8CVG2UJC"
     },
     {
      "nome": "zelda",
