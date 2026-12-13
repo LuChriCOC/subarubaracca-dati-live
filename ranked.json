@@ -621,6 +621,11 @@
     "trofei": 941,
     "clan": "I Subarubaracca"
    },
+   "Andrea": {
+    "lega": "Legend III",
+    "trofei": 916,
+    "clan": "I Subarubaracca"
+   },
    "• Roby D •": {
     "lega": "Legend III",
     "trofei": 906,
@@ -641,14 +646,14 @@
     "trofei": 832,
     "clan": "I Subarubaracca"
    },
-   "Andrea": {
-    "lega": "Legend III",
-    "trofei": 806,
-    "clan": "I Subarubaracca"
-   },
    "Andrea ? ? ? ?": {
     "lega": "Legend III",
     "trofei": 652,
+    "clan": "I Subarubaracca"
+   },
+   "MaChri": {
+    "lega": "Legend III",
+    "trofei": 317,
     "clan": "I Subarubaracca"
    },
    "AtTiTuDePrObLeM": {
@@ -668,7 +673,7 @@
    },
    "Hope": {
     "lega": "Electro 33",
-    "trofei": 855,
+    "trofei": 864,
     "clan": "I Subarubaracca"
    },
    "Gladiatore": {
@@ -708,7 +713,7 @@
    },
    "♦️CIP♥️": {
     "lega": "Electro 31",
-    "trofei": 292,
+    "trofei": 332,
     "clan": "I Subarubaracca"
    },
    "Andreableee": {
@@ -718,7 +723,7 @@
    },
    "Petos": {
     "lega": "Legend III",
-    "trofei": 829,
+    "trofei": 846,
     "clan": "LJMT"
    },
    "Mal75": {
@@ -771,11 +776,6 @@
     "trofei": 0,
     "clan": "LJMT"
    },
-   "MaChri": {
-    "lega": "Legend III",
-    "trofei": 317,
-    "clan": "I Subarubaracca"
-   },
    "Damiano": {
     "lega": "Legend I",
     "trofei": 5000,
@@ -818,7 +818,7 @@
    },
    "PetoKappa": {
     "lega": "Legend III",
-    "trofei": 858,
+    "trofei": 871,
     "clan": "LJMT"
    },
    "PigsKing32": {
@@ -943,7 +943,7 @@
    },
    "*,...,*": {
     "lega": "Legend III",
-    "trofei": 658,
+    "trofei": 687,
     "clan": "I Subarubaracca"
    }
   }
