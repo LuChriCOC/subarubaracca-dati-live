@@ -623,7 +623,7 @@
    },
    "LoRyXD16": {
     "lega": "Legend III",
-    "trofei": 958,
+    "trofei": 976,
     "clan": "I Subarubaracca"
    },
    "• Roby D •": {
@@ -648,12 +648,7 @@
    },
    "poa": {
     "lega": "Legend III",
-    "trofei": 840,
-    "clan": "I Subarubaracca"
-   },
-   "MaChri": {
-    "lega": "Legend III",
-    "trofei": 420,
+    "trofei": 858,
     "clan": "I Subarubaracca"
    },
    "AtTiTuDePrObLeM": {
@@ -667,11 +662,6 @@
     "clan": "I Subarubaracca"
    },
    "PigsKing32": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "Luma": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -816,6 +806,11 @@
     "trofei": 0,
     "clan": "LJMT"
    },
+   "MaChri": {
+    "lega": "Legend III",
+    "trofei": 420,
+    "clan": "I Subarubaracca"
+   },
    "PIER": {
     "lega": "Legend II",
     "trofei": 1003,
@@ -823,7 +818,7 @@
    },
    "Broccolo FF": {
     "lega": "Electro 33",
-    "trofei": 931,
+    "trofei": 963,
     "clan": "I Subarubaracca"
    },
    "THE KRAKEN": {
@@ -845,6 +840,11 @@
     "lega": "Legend III",
     "trofei": 0,
     "clan": "I Subarubaracca"
+   },
+   "Luma": {
+    "lega": "Legend III",
+    "trofei": 0,
+    "clan": "LJMT"
    },
    "Andrea ? ? ? ?": {
     "lega": "Legend III",

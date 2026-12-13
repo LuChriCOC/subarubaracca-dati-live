@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-13T21:07:31Z",
+ "aggiornato": "2026-12-13T21:37:35Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,12 +12,12 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 916653,
+     "oro": 951584,
      "raid": 11,
      "completati": 9,
-     "attacchi": 228,
-     "distretti": 81,
-     "player": 41,
+     "attacchi": 236,
+     "distretti": 84,
+     "player": 43,
      "med_att": 0,
      "med_dif": 0
     },
@@ -213,6 +213,16 @@
      "att": 6,
      "lim": 6,
      "oro": 23642
+    },
+    {
+     "nome": "Damiano",
+     "tag": "#YJU8VVRY2",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 23481
     },
     {
      "nome": "Cinghiale32",
@@ -415,6 +425,16 @@
      "oro": 11582
     },
     {
+     "nome": "zelda",
+     "tag": "#2JRC9Y9LP",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 2,
+     "lim": 6,
+     "oro": 11450
+    },
+    {
      "nome": "AtTiTuDePrObLeM",
      "tag": "#CCUVGGV9",
      "in": [
@@ -471,10 +491,6 @@
      "tag": "#G00LQVU0C"
     },
     {
-     "nome": "Damiano",
-     "tag": "#YJU8VVRY2"
-    },
-    {
      "nome": "GG",
      "tag": "#QC282Y9U9"
     },
@@ -509,10 +525,6 @@
     {
      "nome": "Sandrone",
      "tag": "#RLGJR8QY"
-    },
-    {
-     "nome": "zelda",
-     "tag": "#2JRC9Y9LP"
     },
     {
      "nome": "☠️☠️IT☠️☠️FF",
