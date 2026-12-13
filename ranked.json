@@ -596,9 +596,19 @@
    }
   },
   "2026-12": {
+   "Damiano": {
+    "lega": "Legend I",
+    "trofei": 5000,
+    "clan": "I Subarubaracca"
+   },
    "Don Arox": {
     "lega": "Legend II",
-    "trofei": 1040,
+    "trofei": 1100,
+    "clan": "I Subarubaracca"
+   },
+   "PIER": {
+    "lega": "Legend II",
+    "trofei": 857,
     "clan": "I Subarubaracca"
    },
    "Cinghiale32": {
@@ -638,7 +648,7 @@
    },
    "mementomori": {
     "lega": "Legend III",
-    "trofei": 852,
+    "trofei": 866,
     "clan": "I Subarubaracca"
    },
    "poa": {
@@ -676,14 +686,14 @@
     "trofei": 864,
     "clan": "I Subarubaracca"
    },
+   "and66nav": {
+    "lega": "Electro 33",
+    "trofei": 582,
+    "clan": "I Subarubaracca"
+   },
    "Gladiatore": {
     "lega": "Electro 33",
     "trofei": 580,
-    "clan": "I Subarubaracca"
-   },
-   "and66nav": {
-    "lega": "Electro 33",
-    "trofei": 542,
     "clan": "I Subarubaracca"
    },
    "hummer": {
@@ -701,7 +711,17 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "⚔️Trouble⚔️": {
+    "lega": "Electro 33",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
    "il Greco": {
+    "lega": "Electro 32",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "Davide": {
     "lega": "Electro 32",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -714,6 +734,11 @@
    "♦️CIP♥️": {
     "lega": "Electro 31",
     "trofei": 332,
+    "clan": "I Subarubaracca"
+   },
+   "Spidey$": {
+    "lega": "Unranked",
+    "trofei": 0,
     "clan": "I Subarubaracca"
    },
    "Andreableee": {
@@ -751,11 +776,6 @@
     "trofei": 0,
     "clan": "LJMT"
    },
-   "Spidey$": {
-    "lega": "Unranked",
-    "trofei": 0,
-    "clan": "LJMT"
-   },
    "Andreableeee": {
     "lega": "Unranked",
     "trofei": 0,
@@ -775,16 +795,6 @@
     "lega": "Unranked",
     "trofei": 0,
     "clan": "LJMT"
-   },
-   "Damiano": {
-    "lega": "Legend I",
-    "trofei": 5000,
-    "clan": "I Subarubaracca"
-   },
-   "PIER": {
-    "lega": "Legend II",
-    "trofei": 753,
-    "clan": "I Subarubaracca"
    },
    "Broccolo FF": {
     "lega": "Electro 33",
@@ -843,7 +853,7 @@
    },
    "DarkHawk": {
     "lega": "Electro 33",
-    "trofei": 937,
+    "trofei": 957,
     "clan": "I Subarubaracca"
    },
    "SAM": {
@@ -856,18 +866,8 @@
     "trofei": 224,
     "clan": "LJMT"
    },
-   "Davide": {
-    "lega": "Electro 32",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "TEAM Σ SIGMA": {
     "lega": "Unranked",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "⚔️Trouble⚔️": {
-    "lega": "Electro 33",
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
@@ -928,7 +928,7 @@
    },
    "Temistocle25": {
     "lega": "Titan 27",
-    "trofei": 253,
+    "trofei": 267,
     "clan": "LJMT"
    },
    "Luma-2": {
