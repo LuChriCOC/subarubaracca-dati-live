@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-13T19:37:31Z",
+ "aggiornato": "2026-12-13T20:07:31Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,11 +12,11 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 879375,
+     "oro": 887905,
      "raid": 10,
      "completati": 8,
-     "attacchi": 216,
-     "distretti": 76,
+     "attacchi": 219,
+     "distretti": 78,
      "player": 41,
      "med_att": 0,
      "med_dif": 0
@@ -305,6 +305,16 @@
      "oro": 21006
     },
     {
+     "nome": "Giulia",
+     "tag": "#2Q9QCUU9U",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 20960
+    },
+    {
      "nome": "mementomori",
      "tag": "#QQRQ9YGYQ",
      "in": [
@@ -373,16 +383,6 @@
      "att": 4,
      "lim": 6,
      "oro": 13780
-    },
-    {
-     "nome": "Giulia",
-     "tag": "#2Q9QCUU9U",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 3,
-     "lim": 5,
-     "oro": 12430
     },
     {
      "nome": "⚔️Trouble-2⚔️",
@@ -473,6 +473,10 @@
     {
      "nome": "Damiano",
      "tag": "#YJU8VVRY2"
+    },
+    {
+     "nome": "GG",
+     "tag": "#QC282Y9U9"
     },
     {
      "nome": "Hope",
