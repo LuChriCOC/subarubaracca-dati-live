@@ -598,7 +598,7 @@
   "2026-12": {
    "Don Arox": {
     "lega": "Legend II",
-    "trofei": 104,
+    "trofei": 144,
     "clan": "I Subarubaracca"
    },
    "Cinghiale32": {
@@ -611,9 +611,9 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "PIER": {
+   "Hope": {
     "lega": "Legend III",
-    "trofei": 123,
+    "trofei": 91,
     "clan": "I Subarubaracca"
    },
    "MaChri": {
@@ -629,11 +629,6 @@
    "Andrea": {
     "lega": "Legend III",
     "trofei": 42,
-    "clan": "I Subarubaracca"
-   },
-   "Hope": {
-    "lega": "Legend III",
-    "trofei": 40,
     "clan": "I Subarubaracca"
    },
    "LoRyXD16": {
@@ -674,11 +669,6 @@
    "poa": {
     "lega": "Legend III",
     "trofei": 10,
-    "clan": "I Subarubaracca"
-   },
-   "Andrea ? ? ? ?": {
-    "lega": "Legend III",
-    "trofei": 0,
     "clan": "I Subarubaracca"
    },
    "Mal75": {
@@ -831,6 +821,11 @@
     "trofei": 5000,
     "clan": "I Subarubaracca"
    },
+   "PIER": {
+    "lega": "Legend III",
+    "trofei": 123,
+    "clan": "I Subarubaracca"
+   },
    "Cinghiale_32": {
     "lega": "Legend III",
     "trofei": 0,
@@ -840,6 +835,11 @@
     "lega": "Legend II",
     "trofei": 36,
     "clan": "I Subarubaracca"
+   },
+   "Andrea ? ? ? ?": {
+    "lega": "Legend III",
+    "trofei": 0,
+    "clan": "LJMT"
    },
    "TEAM ★ ALPHA": {
     "lega": "Legend III",
