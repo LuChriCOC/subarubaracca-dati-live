@@ -616,9 +616,29 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "PIER": {
+    "lega": "Legend III",
+    "trofei": 67,
+    "clan": "I Subarubaracca"
+   },
    "Andrea": {
     "lega": "Legend III",
     "trofei": 42,
+    "clan": "I Subarubaracca"
+   },
+   "LoRyXD16": {
+    "lega": "Legend III",
+    "trofei": 32,
+    "clan": "I Subarubaracca"
+   },
+   "MaChri": {
+    "lega": "Legend III",
+    "trofei": 30,
+    "clan": "I Subarubaracca"
+   },
+   "• Roby D •": {
+    "lega": "Legend III",
+    "trofei": 25,
     "clan": "I Subarubaracca"
    },
    "AtTiTuDePrObLeM": {
@@ -636,22 +656,12 @@
     "trofei": 10,
     "clan": "I Subarubaracca"
    },
-   "MaChri": {
+   "zelda": {
     "lega": "Legend III",
-    "trofei": 9,
+    "trofei": 10,
     "clan": "I Subarubaracca"
    },
    "Petos": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "LoRyXD16": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "PIER": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -672,11 +682,6 @@
     "clan": "I Subarubaracca"
    },
    "mementomori": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "• Roby D •": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -712,11 +717,6 @@
     "clan": "I Subarubaracca"
    },
    "DarkHawk": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "zelda": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -848,7 +848,7 @@
    },
    "Mast3rPlay": {
     "lega": "Legend II",
-    "trofei": 0,
+    "trofei": 12,
     "clan": "I Subarubaracca"
    },
    "TEAM ★ ALPHA": {
@@ -878,7 +878,7 @@
    },
    "SIMO03": {
     "lega": "Dragon 28",
-    "trofei": 0,
+    "trofei": 40,
     "clan": "LJMT"
    },
    "TEAM Σ SIGMA": {
