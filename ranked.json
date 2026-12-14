@@ -596,11 +596,6 @@
    }
   },
   "2026-12": {
-   "Damiano": {
-    "lega": "Legend I",
-    "trofei": 5000,
-    "clan": "I Subarubaracca"
-   },
    "Don Arox": {
     "lega": "Legend II",
     "trofei": 26,
@@ -618,7 +613,7 @@
    },
    "PIER": {
     "lega": "Legend III",
-    "trofei": 67,
+    "trofei": 107,
     "clan": "I Subarubaracca"
    },
    "Andrea": {
@@ -639,6 +634,16 @@
    "• Roby D •": {
     "lega": "Legend III",
     "trofei": 25,
+    "clan": "I Subarubaracca"
+   },
+   "PetoKappa": {
+    "lega": "Legend III",
+    "trofei": 19,
+    "clan": "I Subarubaracca"
+   },
+   "mementomori": {
+    "lega": "Legend III",
+    "trofei": 16,
     "clan": "I Subarubaracca"
    },
    "AtTiTuDePrObLeM": {
@@ -681,11 +686,6 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "mementomori": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "Broccolo FF": {
     "lega": "Legend III",
     "trofei": 0,
@@ -702,11 +702,6 @@
     "clan": "I Subarubaracca"
    },
    "bupalo": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "PetoKappa": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -846,6 +841,11 @@
     "trofei": 0,
     "clan": "LJMT"
    },
+   "Damiano": {
+    "lega": "Legend I",
+    "trofei": 5000,
+    "clan": "I Subarubaracca"
+   },
    "Mast3rPlay": {
     "lega": "Legend II",
     "trofei": 12,
@@ -853,7 +853,7 @@
    },
    "TEAM ★ ALPHA": {
     "lega": "Legend III",
-    "trofei": 17,
+    "trofei": 207,
     "clan": "LJMT"
    },
    "PigsKing32": {
@@ -913,7 +913,7 @@
    },
    "Mast3rPlay 2nd": {
     "lega": "Dragon 29",
-    "trofei": 0,
+    "trofei": 26,
     "clan": "LJMT"
    },
    "Giulia": {
@@ -943,7 +943,7 @@
    },
    "*,...,*": {
     "lega": "Electro 33",
-    "trofei": 0,
+    "trofei": 182,
     "clan": "I Subarubaracca"
    }
   }
