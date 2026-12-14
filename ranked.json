@@ -736,8 +736,8 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "⚔️Trouble⚔️": {
-    "lega": "Electro 33",
+   "Claude Monet": {
+    "lega": "Electro 32",
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
@@ -846,11 +846,6 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "Claude Monet": {
-    "lega": "Electro 32",
-    "trofei": 0,
-    "clan": "LJMT"
-   },
    "TEAM Γ GAMMA": {
     "lega": "Electro 31",
     "trofei": 17,
@@ -873,6 +868,11 @@
    },
    "TEAM Σ SIGMA": {
     "lega": "Unranked",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "⚔️Trouble⚔️": {
+    "lega": "Electro 33",
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
