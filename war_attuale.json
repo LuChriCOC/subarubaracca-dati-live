@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-14T21:17:33Z",
+  "visto": "2026-12-14T21:27:32Z",
   "stato": "warEnded",
   "id": "20261210T224214.000Z",
   "inizio": "20261211T223345.000Z",
@@ -579,7 +579,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-14T21:17:33Z",
+  "visto": "2026-12-14T21:27:32Z",
   "stato": "inWar",
   "id": "20261212T225514.000Z",
   "inizio": "20261213T215514.000Z",
@@ -589,7 +589,7 @@
   "avversario": "h£ll..4..£v£r",
   "stelle": 60,
   "pc": 100.0,
-  "attacchi": 36,
+  "attacchi": 37,
   "stelle_av": 60,
   "pc_av": 100.0,
   "attacchi_av": 32,
@@ -1088,6 +1088,14 @@
       "pa": 2,
       "th": 19,
       "o": 68
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 112,
+      "pa": 3,
+      "th": 19,
+      "o": 69
      }
     ],
     "dif": [
@@ -1312,7 +1320,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-14T21:17:33Z",
+  "visto": "2026-12-14T21:27:32Z",
   "stato": "inWar",
   "id": "20261212T231558.000Z",
   "inizio": "20261213T221558.000Z",
@@ -1322,10 +1330,10 @@
   "avversario": "La FrencH 2",
   "stelle": 90,
   "pc": 100.0,
-  "attacchi": 51,
-  "stelle_av": 88,
-  "pc_av": 99.2,
-  "attacchi_av": 47,
+  "attacchi": 52,
+  "stelle_av": 90,
+  "pc_av": 100.0,
+  "attacchi_av": 51,
   "stemma_av": "1kl5vsZagCkGX-LeqH6VtA3wEYKQ4X5iyXdb5Xa0u2Q",
   "livello_av": 32,
   "player": [
@@ -1373,6 +1381,13 @@
       "t": 148,
       "da": 10,
       "o": 80
+     },
+     {
+      "s": 1,
+      "d": 19,
+      "t": 40,
+      "da": 9,
+      "o": 103
      }
     ]
    },
@@ -1566,6 +1581,13 @@
       "t": 99,
       "da": 11,
       "o": 95
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 129,
+      "da": 9,
+      "o": 100
      }
     ]
    },
@@ -1653,6 +1675,20 @@
       "t": 180,
       "da": 2,
       "o": 96
+     },
+     {
+      "s": 1,
+      "d": 89,
+      "t": 137,
+      "da": 5,
+      "o": 101
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 116,
+      "da": 3,
+      "o": 102
      }
     ]
    },
@@ -1702,6 +1738,14 @@
       "pa": 7,
       "th": 19,
       "o": 98
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 145,
+      "pa": 9,
+      "th": 19,
+      "o": 99
      }
     ],
     "dif": [
