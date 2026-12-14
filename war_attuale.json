@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-14T16:07:32Z",
+  "visto": "2026-12-14T16:37:33Z",
   "stato": "warEnded",
   "id": "20261210T224214.000Z",
   "inizio": "20261211T223345.000Z",
@@ -579,7 +579,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-14T16:07:32Z",
+  "visto": "2026-12-14T16:37:33Z",
   "stato": "inWar",
   "id": "20261212T225514.000Z",
   "inizio": "20261213T215514.000Z",
@@ -590,9 +590,9 @@
   "stelle": 60,
   "pc": 100.0,
   "attacchi": 29,
-  "stelle_av": 50,
-  "pc_av": 92.3,
-  "attacchi_av": 23,
+  "stelle_av": 54,
+  "pc_av": 97.9,
+  "attacchi_av": 25,
   "stemma_av": "vXFQwzoRUpZaJ-opwW06oPIUoHB-kUh-3nsXxxPynPg",
   "livello_av": 32,
   "player": [
@@ -743,7 +743,15 @@
       "o": 34
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 137,
+      "da": 4,
+      "o": 53
+     }
+    ]
    },
    {
     "nome": "Cinghiale_32",
@@ -832,6 +840,13 @@
       "t": 57,
       "da": 14,
       "o": 11
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 148,
+      "da": 2,
+      "o": 54
      }
     ]
    },
@@ -1190,7 +1205,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-14T16:07:32Z",
+  "visto": "2026-12-14T16:37:33Z",
   "stato": "inWar",
   "id": "20261212T231558.000Z",
   "inizio": "20261213T221558.000Z",
@@ -1201,9 +1216,9 @@
   "stelle": 90,
   "pc": 100.0,
   "attacchi": 41,
-  "stelle_av": 63,
-  "pc_av": 76.8,
-  "attacchi_av": 26,
+  "stelle_av": 64,
+  "pc_av": 76.2,
+  "attacchi_av": 27,
   "stemma_av": "1kl5vsZagCkGX-LeqH6VtA3wEYKQ4X5iyXdb5Xa0u2Q",
   "livello_av": 32,
   "player": [
@@ -1623,6 +1638,13 @@
       "t": 119,
       "da": 12,
       "o": 45
+     },
+     {
+      "s": 2,
+      "d": 73,
+      "t": 140,
+      "da": 16,
+      "o": 68
      }
     ]
    },
