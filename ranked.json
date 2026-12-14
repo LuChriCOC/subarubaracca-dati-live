@@ -681,11 +681,6 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "Luma": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "bupalo": {
     "lega": "Legend III",
     "trofei": 0,
@@ -834,6 +829,11 @@
    "Mast3rPlay": {
     "lega": "Legend II",
     "trofei": 36,
+    "clan": "I Subarubaracca"
+   },
+   "Luma": {
+    "lega": "Legend III",
+    "trofei": 0,
     "clan": "I Subarubaracca"
    },
    "TEAM ★ ALPHA": {
