@@ -596,11 +596,6 @@
    }
   },
   "2026-12": {
-   "Damiano": {
-    "lega": "Legend I",
-    "trofei": 5000,
-    "clan": "I Subarubaracca"
-   },
    "Cinghiale32": {
     "lega": "Legend II",
     "trofei": 0,
@@ -835,6 +830,11 @@
     "lega": "Unranked",
     "trofei": 0,
     "clan": "LJMT"
+   },
+   "Damiano": {
+    "lega": "Legend I",
+    "trofei": 5000,
+    "clan": "I Subarubaracca"
    },
    "PIER": {
     "lega": "Legend III",
