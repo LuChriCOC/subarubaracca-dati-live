@@ -601,6 +601,11 @@
     "trofei": 5000,
     "clan": "I Subarubaracca"
    },
+   "Don Arox": {
+    "lega": "Legend II",
+    "trofei": 26,
+    "clan": "I Subarubaracca"
+   },
    "Cinghiale32": {
     "lega": "Legend II",
     "trofei": 0,
@@ -611,14 +616,9 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "Don Arox": {
-    "lega": "Legend II",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "Andrea": {
     "lega": "Legend III",
-    "trofei": 29,
+    "trofei": 42,
     "clan": "I Subarubaracca"
    },
    "Petos": {
@@ -731,12 +731,12 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "ethan e noah": {
+   "Gladiatore": {
     "lega": "Electro 33",
-    "trofei": 0,
+    "trofei": 23,
     "clan": "I Subarubaracca"
    },
-   "Gladiatore": {
+   "ethan e noah": {
     "lega": "Electro 33",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -873,7 +873,7 @@
    },
    "SAM": {
     "lega": "Legend III",
-    "trofei": 0,
+    "trofei": 21,
     "clan": "LJMT"
    },
    "SIMO03": {
