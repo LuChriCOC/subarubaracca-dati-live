@@ -598,7 +598,7 @@
   "2026-12": {
    "Don Arox": {
     "lega": "Legend II",
-    "trofei": 64,
+    "trofei": 81,
     "clan": "I Subarubaracca"
    },
    "Cinghiale32": {
@@ -646,6 +646,11 @@
     "trofei": 25,
     "clan": "I Subarubaracca"
    },
+   "zelda": {
+    "lega": "Legend III",
+    "trofei": 22,
+    "clan": "I Subarubaracca"
+   },
    "PetoKappa": {
     "lega": "Legend III",
     "trofei": 19,
@@ -656,9 +661,9 @@
     "trofei": 16,
     "clan": "I Subarubaracca"
    },
-   "DarkHawk": {
+   "Petos": {
     "lega": "Legend III",
-    "trofei": 15,
+    "trofei": 14,
     "clan": "I Subarubaracca"
    },
    "AtTiTuDePrObLeM": {
@@ -669,16 +674,6 @@
    "poa": {
     "lega": "Legend III",
     "trofei": 10,
-    "clan": "I Subarubaracca"
-   },
-   "zelda": {
-    "lega": "Legend III",
-    "trofei": 10,
-    "clan": "I Subarubaracca"
-   },
-   "Petos": {
-    "lega": "Legend III",
-    "trofei": 0,
     "clan": "I Subarubaracca"
    },
    "Andrea ? ? ? ?": {
@@ -865,6 +860,11 @@
     "lega": "Electro 31",
     "trofei": 17,
     "clan": "LJMT"
+   },
+   "DarkHawk": {
+    "lega": "Legend III",
+    "trofei": 15,
+    "clan": "I Subarubaracca"
    },
    "SAM": {
     "lega": "Legend III",
