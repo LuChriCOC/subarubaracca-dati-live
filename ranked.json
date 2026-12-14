@@ -601,17 +601,17 @@
     "trofei": 5000,
     "clan": "I Subarubaracca"
    },
-   "Don Arox": {
-    "lega": "Legend II",
-    "trofei": 1133,
-    "clan": "I Subarubaracca"
-   },
    "Cinghiale32": {
     "lega": "Legend II",
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
    "Andrif94": {
+    "lega": "Legend II",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "Don Arox": {
     "lega": "Legend II",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -812,8 +812,8 @@
     "clan": "LJMT"
    },
    "PIER": {
-    "lega": "Legend II",
-    "trofei": 1016,
+    "lega": "Legend III",
+    "trofei": 0,
     "clan": "I Subarubaracca"
    },
    "Broccolo FF": {
@@ -842,8 +842,8 @@
     "clan": "LJMT"
    },
    "TEAM ★ ALPHA": {
-    "lega": "Legend II",
-    "trofei": 432,
+    "lega": "Legend III",
+    "trofei": 0,
     "clan": "LJMT"
    },
    "PetoKappa": {
