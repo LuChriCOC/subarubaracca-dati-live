@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-14T21:47:32Z",
+  "visto": "2026-12-14T21:57:34Z",
   "stato": "warEnded",
   "id": "20261210T224214.000Z",
   "inizio": "20261211T223345.000Z",
@@ -579,8 +579,8 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-14T21:47:32Z",
-  "stato": "inWar",
+  "visto": "2026-12-14T21:57:34Z",
+  "stato": "warEnded",
   "id": "20261212T225514.000Z",
   "inizio": "20261213T215514.000Z",
   "fine": "20261214T215514.000Z",
@@ -589,7 +589,7 @@
   "avversario": "h£ll..4..£v£r",
   "stelle": 60,
   "pc": 100.0,
-  "attacchi": 39,
+  "attacchi": 40,
   "stelle_av": 60,
   "pc_av": 100.0,
   "attacchi_av": 32,
@@ -1073,6 +1073,14 @@
       "pa": 3,
       "th": 19,
       "o": 35
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 161,
+      "pa": 1,
+      "th": 19,
+      "o": 72
      }
     ],
     "dif": [
@@ -1337,7 +1345,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-14T21:47:32Z",
+  "visto": "2026-12-14T21:57:34Z",
   "stato": "inWar",
   "id": "20261212T231558.000Z",
   "inizio": "20261213T221558.000Z",
@@ -1347,7 +1355,7 @@
   "avversario": "La FrencH 2",
   "stelle": 90,
   "pc": 100.0,
-  "attacchi": 54,
+  "attacchi": 56,
   "stelle_av": 90,
   "pc_av": 100.0,
   "attacchi_av": 53,
@@ -2064,7 +2072,16 @@
     "tag": "#QJL9P9P",
     "pos": 18,
     "th": 18,
-    "att": [],
+    "att": [
+     {
+      "s": 2,
+      "d": 75,
+      "t": 161,
+      "pa": 22,
+      "th": 18,
+      "o": 108
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -2245,7 +2262,16 @@
     "tag": "#2Q9QCUU9U",
     "pos": 24,
     "th": 17,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 139,
+      "pa": 24,
+      "th": 17,
+      "o": 109
+     }
+    ],
     "dif": [
      {
       "s": 3,
