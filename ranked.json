@@ -696,7 +696,17 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "DarkHawk": {
+    "lega": "Legend III",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
    "zelda": {
+    "lega": "Legend III",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "THE KRAKEN2": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -722,6 +732,11 @@
     "clan": "I Subarubaracca"
    },
    "Andrif94 II": {
+    "lega": "Electro 33",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "THE KRAKEN": {
     "lega": "Electro 33",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -788,7 +803,7 @@
    },
    "michele10": {
     "lega": "Dragon 29",
-    "trofei": 467,
+    "trofei": 0,
     "clan": "LJMT"
    },
    "___Samu___": {
@@ -817,16 +832,6 @@
     "clan": "LJMT"
    },
    "PIER": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "THE KRAKEN": {
-    "lega": "Electro 33",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "THE KRAKEN2": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -860,11 +865,6 @@
     "lega": "Electro 31",
     "trofei": 0,
     "clan": "LJMT"
-   },
-   "DarkHawk": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
    },
    "SAM": {
     "lega": "Legend III",
@@ -908,12 +908,12 @@
    },
    "Mast3rPlay 2nd": {
     "lega": "Dragon 29",
-    "trofei": 529,
+    "trofei": 0,
     "clan": "LJMT"
    },
    "Giulia": {
-    "lega": "Titan 26",
-    "trofei": 111,
+    "lega": "Titan 25",
+    "trofei": 0,
     "clan": "LJMT"
    },
    "milk": {
@@ -928,12 +928,12 @@
    },
    "Petonella": {
     "lega": "Titan 25",
-    "trofei": 503,
+    "trofei": 0,
     "clan": "LJMT"
    },
    "Temistocle25": {
     "lega": "Titan 27",
-    "trofei": 267,
+    "trofei": 0,
     "clan": "LJMT"
    },
    "Luma-2": {
