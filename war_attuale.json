@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-14T07:07:35Z",
+  "visto": "2026-12-14T08:07:31Z",
   "stato": "warEnded",
   "id": "20261210T224214.000Z",
   "inizio": "20261211T223345.000Z",
@@ -579,7 +579,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-14T07:07:35Z",
+  "visto": "2026-12-14T08:07:31Z",
   "stato": "inWar",
   "id": "20261212T225514.000Z",
   "inizio": "20261213T215514.000Z",
@@ -587,12 +587,12 @@
   "dimensione": 20,
   "attacchi_per_player": 2,
   "avversario": "h£ll..4..£v£r",
-  "stelle": 24,
-  "pc": 43.4,
-  "attacchi": 9,
-  "stelle_av": 7,
-  "pc_av": 14.4,
-  "attacchi_av": 4,
+  "stelle": 39,
+  "pc": 68.4,
+  "attacchi": 14,
+  "stelle_av": 22,
+  "pc_av": 44.3,
+  "attacchi_av": 10,
   "stemma_av": "vXFQwzoRUpZaJ-opwW06oPIUoHB-kUh-3nsXxxPynPg",
   "livello_av": 32,
   "player": [
@@ -609,7 +609,24 @@
     "tag": "#8U2VYJ80",
     "pos": 2,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 145,
+      "pa": 9,
+      "th": 19,
+      "o": 17
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 177,
+      "pa": 12,
+      "th": 19,
+      "o": 19
+     }
+    ],
     "dif": []
    },
    {
@@ -740,8 +757,25 @@
     "tag": "#8GV2CCU2V",
     "pos": 9,
     "th": 19,
-    "att": [],
-    "dif": []
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 131,
+      "pa": 10,
+      "th": 19,
+      "o": 18
+     }
+    ],
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 132,
+      "da": 9,
+      "o": 14
+     }
+    ]
    },
    {
     "nome": "zelda",
@@ -766,7 +800,15 @@
       "o": 4
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 1,
+      "d": 99,
+      "t": 180,
+      "da": 5,
+      "o": 15
+     }
+    ]
    },
    {
     "nome": "poa",
@@ -783,7 +825,15 @@
       "o": 7
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 145,
+      "da": 5,
+      "o": 16
+     }
+    ]
    },
    {
     "nome": "Hope",
@@ -791,7 +841,15 @@
     "pos": 12,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 155,
+      "da": 9,
+      "o": 20
+     }
+    ]
    },
    {
     "nome": "hummer",
@@ -799,7 +857,15 @@
     "pos": 13,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 177,
+      "da": 8,
+      "o": 23
+     }
+    ]
    },
    {
     "nome": "AtTiTuDePrObLeM",
@@ -807,7 +873,15 @@
     "pos": 14,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 99,
+      "t": 180,
+      "da": 8,
+      "o": 24
+     }
+    ]
    },
    {
     "nome": "Claude Monet",
@@ -862,7 +936,24 @@
     "tag": "#V80C88G2",
     "pos": 20,
     "th": 17,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 130,
+      "pa": 20,
+      "th": 15,
+      "o": 21
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 103,
+      "pa": 19,
+      "th": 19,
+      "o": 22
+     }
+    ],
     "dif": []
    }
   ]
@@ -870,7 +961,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-14T07:07:35Z",
+  "visto": "2026-12-14T08:07:31Z",
   "stato": "inWar",
   "id": "20261212T231558.000Z",
   "inizio": "20261213T221558.000Z",
@@ -878,12 +969,12 @@
   "dimensione": 30,
   "attacchi_per_player": 2,
   "avversario": "La FrencH 2",
-  "stelle": 68,
-  "pc": 78.3,
-  "attacchi": 29,
-  "stelle_av": 47,
-  "pc_av": 58.6,
-  "attacchi_av": 19,
+  "stelle": 74,
+  "pc": 85.0,
+  "attacchi": 31,
+  "stelle_av": 50,
+  "pc_av": 61.9,
+  "attacchi_av": 20,
   "stemma_av": "1kl5vsZagCkGX-LeqH6VtA3wEYKQ4X5iyXdb5Xa0u2Q",
   "livello_av": 32,
   "player": [
@@ -1023,7 +1114,24 @@
     "tag": "#2VJ0LG80",
     "pos": 7,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 129,
+      "pa": 15,
+      "th": 19,
+      "o": 49
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 123,
+      "pa": 17,
+      "th": 19,
+      "o": 50
+     }
+    ],
     "dif": []
    },
    {
@@ -1303,7 +1411,15 @@
     "pos": 21,
     "th": 17,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 117,
+      "da": 17,
+      "o": 51
+     }
+    ]
    },
    {
     "nome": "Temistocle25",
