@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-14T06:07:28Z",
+  "visto": "2026-12-14T06:37:35Z",
   "stato": "warEnded",
   "id": "20261210T224214.000Z",
   "inizio": "20261211T223345.000Z",
@@ -579,7 +579,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-14T06:07:28Z",
+  "visto": "2026-12-14T06:37:35Z",
   "stato": "inWar",
   "id": "20261212T225514.000Z",
   "inizio": "20261213T215514.000Z",
@@ -870,7 +870,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-14T06:07:28Z",
+  "visto": "2026-12-14T06:37:35Z",
   "stato": "inWar",
   "id": "20261212T231558.000Z",
   "inizio": "20261213T221558.000Z",
@@ -878,12 +878,12 @@
   "dimensione": 30,
   "attacchi_per_player": 2,
   "avversario": "La FrencH 2",
-  "stelle": 62,
-  "pc": 71.6,
-  "attacchi": 27,
-  "stelle_av": 32,
-  "pc_av": 38.4,
-  "attacchi_av": 12,
+  "stelle": 68,
+  "pc": 78.3,
+  "attacchi": 29,
+  "stelle_av": 47,
+  "pc_av": 58.6,
+  "attacchi_av": 19,
   "stemma_av": "1kl5vsZagCkGX-LeqH6VtA3wEYKQ4X5iyXdb5Xa0u2Q",
   "livello_av": 32,
   "player": [
@@ -1066,7 +1066,15 @@
       "o": 37
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 176,
+      "da": 8,
+      "o": 41
+     }
+    ]
    },
    {
     "nome": "⚔️Trouble⚔️",
@@ -1107,15 +1115,48 @@
       "o": 17
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 55,
+      "t": 83,
+      "da": 13,
+      "o": 48
+     }
+    ]
    },
    {
     "nome": "Beast",
     "tag": "#Q2JCV890C",
     "pos": 14,
     "th": 19,
-    "att": [],
-    "dif": []
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 131,
+      "pa": 14,
+      "th": 19,
+      "o": 42
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 102,
+      "pa": 16,
+      "th": 19,
+      "o": 43
+     }
+    ],
+    "dif": [
+     {
+      "s": 1,
+      "d": 77,
+      "t": 104,
+      "da": 13,
+      "o": 47
+     }
+    ]
    },
    {
     "nome": "bupalo",
@@ -1140,7 +1181,15 @@
       "o": 23
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 1,
+      "d": 90,
+      "t": 119,
+      "da": 12,
+      "o": 45
+     }
+    ]
    },
    {
     "nome": "bupalo2",
@@ -1165,7 +1214,15 @@
       "o": 21
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 83,
+      "t": 128,
+      "da": 12,
+      "o": 46
+     }
+    ]
    },
    {
     "nome": "Davide",
@@ -1189,7 +1246,15 @@
     "pos": 18,
     "th": 18,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 159,
+      "da": 19,
+      "o": 40
+     }
+    ]
    },
    {
     "nome": "Bruno",
@@ -1222,7 +1287,15 @@
       "o": 39
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 137,
+      "da": 19,
+      "o": 44
+     }
+    ]
    },
    {
     "nome": "⚔️Trouble-2⚔️",
