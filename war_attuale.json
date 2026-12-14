@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-14T16:37:33Z",
+  "visto": "2026-12-14T17:07:36Z",
   "stato": "warEnded",
   "id": "20261210T224214.000Z",
   "inizio": "20261211T223345.000Z",
@@ -579,7 +579,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-14T16:37:33Z",
+  "visto": "2026-12-14T17:07:36Z",
   "stato": "inWar",
   "id": "20261212T225514.000Z",
   "inizio": "20261213T215514.000Z",
@@ -589,10 +589,10 @@
   "avversario": "h£ll..4..£v£r",
   "stelle": 60,
   "pc": 100.0,
-  "attacchi": 29,
-  "stelle_av": 54,
-  "pc_av": 97.9,
-  "attacchi_av": 25,
+  "attacchi": 31,
+  "stelle_av": 56,
+  "pc_av": 98.0,
+  "attacchi_av": 26,
   "stemma_av": "vXFQwzoRUpZaJ-opwW06oPIUoHB-kUh-3nsXxxPynPg",
   "livello_av": 32,
   "player": [
@@ -741,6 +741,14 @@
       "pa": 15,
       "th": 19,
       "o": 34
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 140,
+      "pa": 1,
+      "th": 19,
+      "o": 56
      }
     ],
     "dif": [
@@ -913,6 +921,13 @@
       "t": 180,
       "da": 5,
       "o": 15
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 122,
+      "da": 2,
+      "o": 55
      }
     ]
    },
@@ -1076,7 +1091,16 @@
     "tag": "#QJLUJG0CJ",
     "pos": 17,
     "th": 18,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 161,
+      "pa": 6,
+      "th": 19,
+      "o": 57
+     }
+    ],
     "dif": [
      {
       "s": 2,
@@ -1205,7 +1229,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-14T16:37:33Z",
+  "visto": "2026-12-14T17:07:36Z",
   "stato": "inWar",
   "id": "20261212T231558.000Z",
   "inizio": "20261213T221558.000Z",
@@ -1215,10 +1239,10 @@
   "avversario": "La FrencH 2",
   "stelle": 90,
   "pc": 100.0,
-  "attacchi": 41,
-  "stelle_av": 64,
-  "pc_av": 76.2,
-  "attacchi_av": 27,
+  "attacchi": 43,
+  "stelle_av": 71,
+  "pc_av": 84.3,
+  "attacchi_av": 32,
   "stemma_av": "1kl5vsZagCkGX-LeqH6VtA3wEYKQ4X5iyXdb5Xa0u2Q",
   "livello_av": 32,
   "player": [
@@ -1359,7 +1383,24 @@
     "tag": "#2QQ90QU2C",
     "pos": 5,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 175,
+      "pa": 1,
+      "th": 19,
+      "o": 73
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 107,
+      "pa": 2,
+      "th": 19,
+      "o": 74
+     }
+    ],
     "dif": []
    },
    {
@@ -1501,7 +1542,15 @@
       "o": 64
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 130,
+      "da": 20,
+      "o": 71
+     }
+    ]
    },
    {
     "nome": "SAM",
@@ -1645,6 +1694,13 @@
       "t": 140,
       "da": 16,
       "o": 68
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 159,
+      "da": 20,
+      "o": 75
      }
     ]
    },
@@ -1678,6 +1734,20 @@
       "t": 128,
       "da": 12,
       "o": 46
+     },
+     {
+      "s": 2,
+      "d": 98,
+      "t": 180,
+      "da": 23,
+      "o": 70
+     },
+     {
+      "s": 1,
+      "d": 72,
+      "t": 97,
+      "da": 22,
+      "o": 72
      }
     ]
    },
@@ -1793,7 +1863,15 @@
       "o": 29
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 124,
+      "da": 23,
+      "o": 69
+     }
+    ]
    },
    {
     "nome": "Damiano2",
