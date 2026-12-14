@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-14T14:07:34Z",
+  "visto": "2026-12-14T15:07:36Z",
   "stato": "warEnded",
   "id": "20261210T224214.000Z",
   "inizio": "20261211T223345.000Z",
@@ -579,7 +579,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-14T14:07:34Z",
+  "visto": "2026-12-14T15:07:36Z",
   "stato": "inWar",
   "id": "20261212T225514.000Z",
   "inizio": "20261213T215514.000Z",
@@ -589,7 +589,7 @@
   "avversario": "h£ll..4..£v£r",
   "stelle": 59,
   "pc": 99.9,
-  "attacchi": 24,
+  "attacchi": 25,
   "stelle_av": 39,
   "pc_av": 74.2,
   "attacchi_av": 19,
@@ -980,7 +980,16 @@
     "tag": "#JP9GP2PG",
     "pos": 16,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 2,
+      "d": 89,
+      "t": 172,
+      "pa": 3,
+      "th": 19,
+      "o": 44
+     }
+    ],
     "dif": [
      {
       "s": 2,
@@ -1115,7 +1124,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-14T14:07:34Z",
+  "visto": "2026-12-14T15:07:36Z",
   "stato": "inWar",
   "id": "20261212T231558.000Z",
   "inizio": "20261213T221558.000Z",
@@ -1126,9 +1135,9 @@
   "stelle": 90,
   "pc": 100.0,
   "attacchi": 41,
-  "stelle_av": 57,
-  "pc_av": 71.2,
-  "attacchi_av": 23,
+  "stelle_av": 62,
+  "pc_av": 75.3,
+  "attacchi_av": 25,
   "stemma_av": "1kl5vsZagCkGX-LeqH6VtA3wEYKQ4X5iyXdb5Xa0u2Q",
   "livello_av": 32,
   "player": [
@@ -1436,7 +1445,15 @@
       "o": 55
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 98,
+      "da": 14,
+      "o": 66
+     }
+    ]
    },
    {
     "nome": "PigsKing32",
@@ -1493,6 +1510,13 @@
       "t": 104,
       "da": 13,
       "o": 47
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 136,
+      "da": 14,
+      "o": 65
      }
     ]
    },
