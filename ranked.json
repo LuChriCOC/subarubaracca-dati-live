@@ -613,7 +613,17 @@
    },
    "PIER": {
     "lega": "Legend III",
-    "trofei": 107,
+    "trofei": 123,
+    "clan": "I Subarubaracca"
+   },
+   "MaChri": {
+    "lega": "Legend III",
+    "trofei": 48,
+    "clan": "I Subarubaracca"
+   },
+   "Sandrone": {
+    "lega": "Legend III",
+    "trofei": 43,
     "clan": "I Subarubaracca"
    },
    "Andrea": {
@@ -624,11 +634,6 @@
    "LoRyXD16": {
     "lega": "Legend III",
     "trofei": 32,
-    "clan": "I Subarubaracca"
-   },
-   "MaChri": {
-    "lega": "Legend III",
-    "trofei": 30,
     "clan": "I Subarubaracca"
    },
    "• Roby D •": {
@@ -649,11 +654,6 @@
    "AtTiTuDePrObLeM": {
     "lega": "Legend III",
     "trofei": 14,
-    "clan": "I Subarubaracca"
-   },
-   "Sandrone": {
-    "lega": "Legend III",
-    "trofei": 13,
     "clan": "I Subarubaracca"
    },
    "poa": {
@@ -786,11 +786,6 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "Damiano2": {
-    "lega": "P.E.K.K.A 24",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "Spidey$": {
     "lega": "Unranked",
     "trofei": 0,
@@ -893,6 +888,11 @@
    },
    "GG": {
     "lega": "Electro 33",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "Damiano2": {
+    "lega": "P.E.K.K.A 24",
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
