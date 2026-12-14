@@ -621,9 +621,19 @@
     "trofei": 118,
     "clan": "I Subarubaracca"
    },
+   "Andrea": {
+    "lega": "Legend III",
+    "trofei": 106,
+    "clan": "I Subarubaracca"
+   },
    "MaChri": {
     "lega": "Legend III",
     "trofei": 68,
+    "clan": "I Subarubaracca"
+   },
+   "PetoKappa": {
+    "lega": "Legend III",
+    "trofei": 59,
     "clan": "I Subarubaracca"
    },
    "LoRyXD16": {
@@ -636,11 +646,6 @@
     "trofei": 43,
     "clan": "I Subarubaracca"
    },
-   "Andrea": {
-    "lega": "Legend III",
-    "trofei": 42,
-    "clan": "I Subarubaracca"
-   },
    "Petos": {
     "lega": "Legend III",
     "trofei": 28,
@@ -649,11 +654,6 @@
    "zelda": {
     "lega": "Legend III",
     "trofei": 22,
-    "clan": "I Subarubaracca"
-   },
-   "PetoKappa": {
-    "lega": "Legend III",
-    "trofei": 19,
     "clan": "I Subarubaracca"
    },
    "Broccolo FF": {
@@ -701,16 +701,6 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "and66nav": {
-    "lega": "Electro 33",
-    "trofei": 32,
-    "clan": "I Subarubaracca"
-   },
-   "Gladiatore": {
-    "lega": "Electro 33",
-    "trofei": 23,
-    "clan": "I Subarubaracca"
-   },
    "ethan e noah": {
     "lega": "Electro 33",
     "trofei": 0,
@@ -754,11 +744,6 @@
    "♦️CIP♥️": {
     "lega": "Dragon 30",
     "trofei": 14,
-    "clan": "I Subarubaracca"
-   },
-   "Petonella": {
-    "lega": "Titan 25",
-    "trofei": 28,
     "clan": "I Subarubaracca"
    },
    "Spidey$": {
@@ -866,9 +851,19 @@
     "trofei": 70,
     "clan": "LJMT"
    },
+   "and66nav": {
+    "lega": "Electro 33",
+    "trofei": 112,
+    "clan": "I Subarubaracca"
+   },
    "TEAM Σ SIGMA": {
     "lega": "Unranked",
     "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "Gladiatore": {
+    "lega": "Electro 33",
+    "trofei": 23,
     "clan": "I Subarubaracca"
    },
    "⚔️Trouble⚔️": {
@@ -925,6 +920,11 @@
     "lega": "Unranked",
     "trofei": 0,
     "clan": "I Subarubaracca"
+   },
+   "Petonella": {
+    "lega": "Titan 25",
+    "trofei": 28,
+    "clan": "LJMT"
    },
    "Temistocle25": {
     "lega": "Titan 27",
