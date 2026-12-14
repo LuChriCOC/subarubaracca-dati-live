@@ -596,6 +596,11 @@
    }
   },
   "2026-12": {
+   "Damiano": {
+    "lega": "Legend I",
+    "trofei": 5000,
+    "clan": "I Subarubaracca"
+   },
    "Cinghiale32": {
     "lega": "Legend II",
     "trofei": 0,
@@ -627,11 +632,6 @@
     "clan": "I Subarubaracca"
    },
    "Mal75": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "PigsKing32": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -831,11 +831,6 @@
     "trofei": 0,
     "clan": "LJMT"
    },
-   "Damiano": {
-    "lega": "Legend I",
-    "trofei": 5000,
-    "clan": "I Subarubaracca"
-   },
    "PIER": {
     "lega": "Legend III",
     "trofei": 0,
@@ -855,6 +850,11 @@
     "lega": "Legend III",
     "trofei": 0,
     "clan": "LJMT"
+   },
+   "PigsKing32": {
+    "lega": "Legend III",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
    },
    "Claude Monet": {
     "lega": "Electro 32",
