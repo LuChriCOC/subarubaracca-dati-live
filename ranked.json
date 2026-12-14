@@ -671,11 +671,6 @@
     "trofei": 14,
     "clan": "I Subarubaracca"
    },
-   "poa": {
-    "lega": "Legend III",
-    "trofei": 10,
-    "clan": "I Subarubaracca"
-   },
    "Andrea ? ? ? ?": {
     "lega": "Legend III",
     "trofei": 0,
@@ -903,7 +898,7 @@
    },
    "Bruno": {
     "lega": "Titan 27",
-    "trofei": 0,
+    "trofei": 17,
     "clan": "LJMT"
    },
    "⚔️Trouble-2⚔️": {
@@ -939,6 +934,11 @@
    "Luma-2": {
     "lega": "Witch 17",
     "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "poa": {
+    "lega": "Legend III",
+    "trofei": 10,
     "clan": "I Subarubaracca"
    },
    "*,...,*": {
