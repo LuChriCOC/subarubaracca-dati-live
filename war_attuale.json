@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-14T19:37:33Z",
+  "visto": "2026-12-14T19:47:41Z",
   "stato": "warEnded",
   "id": "20261210T224214.000Z",
   "inizio": "20261211T223345.000Z",
@@ -579,7 +579,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-14T19:37:33Z",
+  "visto": "2026-12-14T19:47:41Z",
   "stato": "inWar",
   "id": "20261212T225514.000Z",
   "inizio": "20261213T215514.000Z",
@@ -592,7 +592,7 @@
   "attacchi": 32,
   "stelle_av": 60,
   "pc_av": 100.0,
-  "attacchi_av": 31,
+  "attacchi_av": 32,
   "stemma_av": "vXFQwzoRUpZaJ-opwW06oPIUoHB-kUh-3nsXxxPynPg",
   "livello_av": 32,
   "player": [
@@ -1191,6 +1191,13 @@
       "t": 97,
       "da": 7,
       "o": 38
+     },
+     {
+      "s": 1,
+      "d": 58,
+      "t": 103,
+      "da": 19,
+      "o": 64
      }
     ]
    },
@@ -1272,7 +1279,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-14T19:37:33Z",
+  "visto": "2026-12-14T19:47:41Z",
   "stato": "inWar",
   "id": "20261212T231558.000Z",
   "inizio": "20261213T221558.000Z",
@@ -1283,9 +1290,9 @@
   "stelle": 90,
   "pc": 100.0,
   "attacchi": 47,
-  "stelle_av": 85,
-  "pc_av": 96.6,
-  "attacchi_av": 40,
+  "stelle_av": 87,
+  "pc_av": 98.8,
+  "attacchi_av": 42,
   "stemma_av": "1kl5vsZagCkGX-LeqH6VtA3wEYKQ4X5iyXdb5Xa0u2Q",
   "livello_av": 32,
   "player": [
@@ -1505,6 +1512,13 @@
       "t": 144,
       "da": 2,
       "o": 82
+     },
+     {
+      "s": 2,
+      "d": 71,
+      "t": 146,
+      "da": 15,
+      "o": 89
      }
     ]
    },
@@ -1564,7 +1578,15 @@
       "o": 38
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 1,
+      "d": 93,
+      "t": 150,
+      "da": 15,
+      "o": 88
+     }
+    ]
    },
    {
     "nome": "PetoKappa",

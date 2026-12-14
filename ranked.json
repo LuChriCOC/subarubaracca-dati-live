@@ -631,6 +631,11 @@
     "trofei": 42,
     "clan": "I Subarubaracca"
    },
+   "Hope": {
+    "lega": "Legend III",
+    "trofei": 40,
+    "clan": "I Subarubaracca"
+   },
    "LoRyXD16": {
     "lega": "Legend III",
     "trofei": 32,
@@ -649,6 +654,11 @@
    "mementomori": {
     "lega": "Legend III",
     "trofei": 16,
+    "clan": "I Subarubaracca"
+   },
+   "DarkHawk": {
+    "lega": "Legend III",
+    "trofei": 15,
     "clan": "I Subarubaracca"
    },
    "AtTiTuDePrObLeM": {
@@ -681,11 +691,6 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "Hope": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "Broccolo FF": {
     "lega": "Legend III",
     "trofei": 0,
@@ -707,11 +712,6 @@
     "clan": "I Subarubaracca"
    },
    "bupalo2": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "DarkHawk": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -843,7 +843,7 @@
    },
    "Mast3rPlay": {
     "lega": "Legend II",
-    "trofei": 12,
+    "trofei": 36,
     "clan": "I Subarubaracca"
    },
    "TEAM ★ ALPHA": {
