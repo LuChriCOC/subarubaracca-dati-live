@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-14T05:07:34Z",
+  "visto": "2026-12-14T05:37:34Z",
   "stato": "warEnded",
   "id": "20261210T224214.000Z",
   "inizio": "20261211T223345.000Z",
@@ -579,7 +579,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-14T05:07:34Z",
+  "visto": "2026-12-14T05:37:34Z",
   "stato": "inWar",
   "id": "20261212T225514.000Z",
   "inizio": "20261213T215514.000Z",
@@ -587,9 +587,9 @@
   "dimensione": 20,
   "attacchi_per_player": 2,
   "avversario": "h£ll..4..£v£r",
-  "stelle": 21,
-  "pc": 38.4,
-  "attacchi": 8,
+  "stelle": 24,
+  "pc": 43.4,
+  "attacchi": 9,
   "stelle_av": 7,
   "pc_av": 14.4,
   "attacchi_av": 4,
@@ -692,7 +692,16 @@
     "tag": "#LRC22VRP",
     "pos": 7,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 121,
+      "pa": 5,
+      "th": 19,
+      "o": 13
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -861,7 +870,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-14T05:07:34Z",
+  "visto": "2026-12-14T05:37:34Z",
   "stato": "inWar",
   "id": "20261212T231558.000Z",
   "inizio": "20261213T221558.000Z",
@@ -869,12 +878,12 @@
   "dimensione": 30,
   "attacchi_per_player": 2,
   "avversario": "La FrencH 2",
-  "stelle": 44,
-  "pc": 49.5,
-  "attacchi": 20,
-  "stelle_av": 14,
-  "pc_av": 18.4,
-  "attacchi_av": 6,
+  "stelle": 46,
+  "pc": 52.4,
+  "attacchi": 21,
+  "stelle_av": 32,
+  "pc_av": 38.4,
+  "attacchi_av": 12,
   "stemma_av": "1kl5vsZagCkGX-LeqH6VtA3wEYKQ4X5iyXdb5Xa0u2Q",
   "livello_av": 32,
   "player": [
@@ -1121,7 +1130,15 @@
     "pos": 17,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 106,
+      "da": 21,
+      "o": 31
+     }
+    ]
    },
    {
     "nome": "milk",
@@ -1137,7 +1154,15 @@
     "pos": 19,
     "th": 18,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 87,
+      "da": 21,
+      "o": 30
+     }
+    ]
    },
    {
     "nome": "THE KRAKEN3",
@@ -1168,6 +1193,14 @@
       "pa": 26,
       "th": 15,
       "o": 26
+     },
+     {
+      "s": 2,
+      "d": 88,
+      "t": 121,
+      "pa": 23,
+      "th": 17,
+      "o": 29
      }
     ],
     "dif": []
@@ -1211,7 +1244,15 @@
       "o": 9
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 134,
+      "da": 26,
+      "o": 33
+     }
+    ]
    },
    {
     "nome": "Petonella",
@@ -1219,7 +1260,15 @@
     "pos": 26,
     "th": 15,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 166,
+      "da": 26,
+      "o": 32
+     }
+    ]
    },
    {
     "nome": "Luma-2",
@@ -1244,7 +1293,15 @@
       "o": 14
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 148,
+      "da": 28,
+      "o": 28
+     }
+    ]
    },
    {
     "nome": "LJMT",
@@ -1269,7 +1326,15 @@
       "o": 12
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 110,
+      "da": 28,
+      "o": 27
+     }
+    ]
    },
    {
     "nome": "SUBARU",
