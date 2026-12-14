@@ -621,6 +621,11 @@
     "trofei": 1115,
     "clan": "I Subarubaracca"
    },
+   "Andrea": {
+    "lega": "Legend III",
+    "trofei": 978,
+    "clan": "I Subarubaracca"
+   },
    "• Roby D •": {
     "lega": "Legend III",
     "trofei": 978,
@@ -636,19 +641,14 @@
     "trofei": 963,
     "clan": "I Subarubaracca"
    },
-   "Andrea": {
+   "MaChri": {
     "lega": "Legend III",
-    "trofei": 959,
+    "trofei": 904,
     "clan": "I Subarubaracca"
    },
    "mementomori": {
     "lega": "Legend III",
     "trofei": 894,
-    "clan": "I Subarubaracca"
-   },
-   "MaChri": {
-    "lega": "Legend III",
-    "trofei": 884,
     "clan": "I Subarubaracca"
    },
    "poa": {
@@ -843,7 +843,7 @@
    },
    "TEAM ★ ALPHA": {
     "lega": "Legend II",
-    "trofei": 419,
+    "trofei": 432,
     "clan": "LJMT"
    },
    "PetoKappa": {
@@ -943,7 +943,7 @@
    },
    "*,...,*": {
     "lega": "Legend III",
-    "trofei": 730,
+    "trofei": 743,
     "clan": "I Subarubaracca"
    }
   }
