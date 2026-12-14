@@ -653,7 +653,7 @@
    },
    "MaChri": {
     "lega": "Legend III",
-    "trofei": 420,
+    "trofei": 519,
     "clan": "I Subarubaracca"
    },
    "AtTiTuDePrObLeM": {
@@ -662,6 +662,11 @@
     "clan": "I Subarubaracca"
    },
    "Mal75": {
+    "lega": "Legend III",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "PigsKing32": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -839,11 +844,6 @@
    "PetoKappa": {
     "lega": "Legend III",
     "trofei": 900,
-    "clan": "LJMT"
-   },
-   "PigsKing32": {
-    "lega": "Legend III",
-    "trofei": 0,
     "clan": "LJMT"
    },
    "bupalo2": {
