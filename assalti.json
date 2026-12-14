@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-14T00:07:39Z",
+ "aggiornato": "2026-12-14T03:45:30Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,10 +12,10 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 1177491,
+     "oro": 1183066,
      "raid": 13,
      "completati": 11,
-     "attacchi": 290,
+     "attacchi": 291,
      "distretti": 103,
      "player": 50,
      "med_att": 0,
@@ -23,11 +23,11 @@
     },
     {
      "nome": "LJMT",
-     "oro": 11996,
+     "oro": 28847,
      "raid": 2,
      "completati": 0,
-     "attacchi": 3,
-     "distretti": 1,
+     "attacchi": 6,
+     "distretti": 2,
      "player": 1,
      "med_att": 0,
      "med_dif": 0
@@ -93,6 +93,26 @@
      "att": 6,
      "lim": 6,
      "oro": 30146
+    },
+    {
+     "nome": "PigsKing32",
+     "tag": "#2C2UJQCC",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 28891
+    },
+    {
+     "nome": "Banned_Paul",
+     "tag": "#GLVUJ99QG",
+     "in": [
+      "LJMT"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 28847
     },
     {
      "nome": "Gladiatore",
@@ -305,16 +325,6 @@
      "oro": 23339
     },
     {
-     "nome": "PigsKing32",
-     "tag": "#2C2UJQCC",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 5,
-     "lim": 6,
-     "oro": 23316
-    },
-    {
      "nome": "Davide",
      "tag": "#9CYLG928",
      "in": [
@@ -513,16 +523,6 @@
      "att": 6,
      "lim": 6,
      "oro": 16079
-    },
-    {
-     "nome": "Banned_Paul",
-     "tag": "#GLVUJ99QG",
-     "in": [
-      "LJMT"
-     ],
-     "att": 3,
-     "lim": 6,
-     "oro": 11996
     },
     {
      "nome": "Sandrone",
