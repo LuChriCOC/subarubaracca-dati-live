@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-14T06:37:37Z",
+ "aggiornato": "2026-12-14T07:07:36Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -8,18 +8,18 @@
   {
    "inizio": "20261211T070000.000Z",
    "fine": "20261214T070000.000Z",
-   "stato": "ongoing",
+   "stato": "ended",
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 1208538,
+     "oro": 1213288,
      "raid": 13,
      "completati": 11,
-     "attacchi": 299,
+     "attacchi": 300,
      "distretti": 107,
      "player": 50,
-     "med_att": 0,
-     "med_dif": 0
+     "med_att": 195,
+     "med_dif": 223
     },
     {
      "nome": "LJMT",
@@ -375,6 +375,16 @@
      "oro": 22497
     },
     {
+     "nome": "Sandrone",
+     "tag": "#RLGJR8QY",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 22489
+    },
+    {
      "nome": "Cinghiale_32",
      "tag": "#GPCG8PRRG",
      "in": [
@@ -513,16 +523,6 @@
      "att": 6,
      "lim": 6,
      "oro": 17975
-    },
-    {
-     "nome": "Sandrone",
-     "tag": "#RLGJR8QY",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 5,
-     "lim": 6,
-     "oro": 17739
     },
     {
      "nome": "• Roby D •",
@@ -4229,7 +4229,7 @@
  "capitale": {
   "2Q9208QQV": {
    "nome": "I Subarubaracca",
-   "punti": 5066,
+   "punti": 5055,
    "lega": "Legend League",
    "storico": {
     "20261026": 5170,
