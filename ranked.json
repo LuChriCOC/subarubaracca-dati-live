@@ -621,6 +621,11 @@
     "trofei": 408,
     "clan": "I Subarubaracca"
    },
+   "• Roby D •": {
+    "lega": "Legend III",
+    "trofei": 370,
+    "clan": "I Subarubaracca"
+   },
    "Andrea": {
     "lega": "Legend III",
     "trofei": 348,
@@ -633,12 +638,7 @@
    },
    "zelda": {
     "lega": "Legend III",
-    "trofei": 289,
-    "clan": "I Subarubaracca"
-   },
-   "• Roby D •": {
-    "lega": "Legend III",
-    "trofei": 266,
+    "trofei": 306,
     "clan": "I Subarubaracca"
    },
    "Petos": {
@@ -648,12 +648,17 @@
    },
    "Hope": {
     "lega": "Legend III",
-    "trofei": 172,
+    "trofei": 182,
     "clan": "I Subarubaracca"
    },
    "MaChri": {
     "lega": "Legend III",
     "trofei": 122,
+    "clan": "I Subarubaracca"
+   },
+   "Andrea ? ? ? ?": {
+    "lega": "Legend III",
+    "trofei": 115,
     "clan": "I Subarubaracca"
    },
    "PetoKappa": {
@@ -781,11 +786,6 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "Andrea ? ? ? ?": {
-    "lega": "Legend III",
-    "trofei": 115,
-    "clan": "LJMT"
-   },
    "Pierone11": {
     "lega": "Dragon 30",
     "trofei": 0,
@@ -833,7 +833,7 @@
    },
    "Mast3rPlay": {
     "lega": "Legend II",
-    "trofei": 387,
+    "trofei": 497,
     "clan": "I Subarubaracca"
    },
    "TEAM ★ ALPHA": {
@@ -878,7 +878,7 @@
    },
    "Beast": {
     "lega": "Electro 33",
-    "trofei": 55,
+    "trofei": 209,
     "clan": "LJMT"
    },
    "GG": {
