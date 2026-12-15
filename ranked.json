@@ -618,7 +618,7 @@
    },
    "LoRyXD16": {
     "lega": "Legend III",
-    "trofei": 210,
+    "trofei": 239,
     "clan": "I Subarubaracca"
    },
    "• Roby D •": {
@@ -646,6 +646,11 @@
     "trofei": 103,
     "clan": "I Subarubaracca"
    },
+   "mementomori": {
+    "lega": "Legend III",
+    "trofei": 65,
+    "clan": "I Subarubaracca"
+   },
    "PetoKappa": {
     "lega": "Legend III",
     "trofei": 59,
@@ -654,11 +659,6 @@
    "Broccolo FF": {
     "lega": "Legend III",
     "trofei": 52,
-    "clan": "I Subarubaracca"
-   },
-   "mementomori": {
-    "lega": "Legend III",
-    "trofei": 48,
     "clan": "I Subarubaracca"
    },
    "Petos": {
@@ -768,12 +768,7 @@
    },
    "♦️CIP♥️": {
     "lega": "Dragon 30",
-    "trofei": 26,
-    "clan": "I Subarubaracca"
-   },
-   "Petonella": {
-    "lega": "Titan 25",
-    "trofei": 272,
+    "trofei": 40,
     "clan": "I Subarubaracca"
    },
    "Spidey$": {
@@ -853,17 +848,17 @@
    },
    "TEAM Γ GAMMA": {
     "lega": "Electro 31",
-    "trofei": 17,
+    "trofei": 57,
     "clan": "LJMT"
    },
    "SAM": {
     "lega": "Legend III",
-    "trofei": 30,
+    "trofei": 102,
     "clan": "LJMT"
    },
    "SIMO03": {
     "lega": "Dragon 28",
-    "trofei": 99,
+    "trofei": 129,
     "clan": "LJMT"
    },
    "and66nav": {
@@ -888,7 +883,7 @@
    },
    "GG": {
     "lega": "Electro 33",
-    "trofei": 13,
+    "trofei": 53,
     "clan": "I Subarubaracca"
    },
    "Damiano2": {
@@ -908,7 +903,7 @@
    },
    "Mast3rPlay 2nd": {
     "lega": "Dragon 29",
-    "trofei": 26,
+    "trofei": 53,
     "clan": "LJMT"
    },
    "Giulia": {
@@ -925,6 +920,11 @@
     "lega": "Unranked",
     "trofei": 0,
     "clan": "I Subarubaracca"
+   },
+   "Petonella": {
+    "lega": "Titan 25",
+    "trofei": 458,
+    "clan": "LJMT"
    },
    "Temistocle25": {
     "lega": "Titan 27",
