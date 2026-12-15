@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-15T22:27:36Z",
+  "visto": "2026-12-15T22:37:36Z",
   "stato": "warEnded",
   "id": "20261210T224214.000Z",
   "inizio": "20261211T223345.000Z",
@@ -579,7 +579,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-15T22:27:36Z",
+  "visto": "2026-12-15T22:37:36Z",
   "stato": "inWar",
   "id": "20261214T222702.000Z",
   "inizio": "20261215T212702.000Z",
@@ -590,9 +590,9 @@
   "stelle": 24,
   "pc": 34.6,
   "attacchi": 9,
-  "stelle_av": 40,
-  "pc_av": 55.2,
-  "attacchi_av": 17,
+  "stelle_av": 46,
+  "pc_av": 63.2,
+  "attacchi_av": 19,
   "stemma_av": "H7W-HPIxIG3coi9_QWBZ3T7x2kZAvsRi1HvYkYZKVyY",
   "livello_av": 29,
   "player": [
@@ -785,7 +785,15 @@
     "pos": 9,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 157,
+      "da": 4,
+      "o": 27
+     }
+    ]
    },
    {
     "nome": "Andrea",
@@ -850,7 +858,15 @@
     "pos": 15,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 158,
+      "da": 4,
+      "o": 28
+     }
+    ]
    },
    {
     "nome": "Hope",
@@ -1011,7 +1027,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-15T22:27:36Z",
+  "visto": "2026-12-15T22:37:36Z",
   "stato": "inWar",
   "id": "20261214T224521.000Z",
   "inizio": "20261215T214521.000Z",
