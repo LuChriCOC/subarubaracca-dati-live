@@ -616,6 +616,11 @@
     "trofei": 408,
     "clan": "I Subarubaracca"
    },
+   "mementomori": {
+    "lega": "Legend III",
+    "trofei": 279,
+    "clan": "I Subarubaracca"
+   },
    "LoRyXD16": {
     "lega": "Legend III",
     "trofei": 264,
@@ -671,11 +676,6 @@
     "trofei": 77,
     "clan": "I Subarubaracca"
    },
-   "mementomori": {
-    "lega": "Legend III",
-    "trofei": 65,
-    "clan": "I Subarubaracca"
-   },
    "AtTiTuDePrObLeM": {
     "lega": "Legend III",
     "trofei": 50,
@@ -718,7 +718,7 @@
    },
    "hummer": {
     "lega": "Electro 33",
-    "trofei": 90,
+    "trofei": 115,
     "clan": "I Subarubaracca"
    },
    "ethan e noah": {
