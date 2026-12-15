@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-15T21:07:33Z",
+  "visto": "2026-12-15T21:37:47Z",
   "stato": "warEnded",
   "id": "20261210T224214.000Z",
   "inizio": "20261211T223345.000Z",
@@ -579,20 +579,20 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-15T21:07:33Z",
-  "stato": "preparation",
+  "visto": "2026-12-15T21:37:47Z",
+  "stato": "inWar",
   "id": "20261214T222702.000Z",
   "inizio": "20261215T212702.000Z",
   "fine": "20261216T212702.000Z",
   "dimensione": 25,
   "attacchi_per_player": 2,
   "avversario": "NEW PROJECT",
-  "stelle": 0,
-  "pc": 0.0,
-  "attacchi": 0,
-  "stelle_av": 0,
-  "pc_av": 0.0,
-  "attacchi_av": 0,
+  "stelle": 7,
+  "pc": 10.7,
+  "attacchi": 3,
+  "stelle_av": 6,
+  "pc_av": 8.0,
+  "attacchi_av": 2,
   "stemma_av": "H7W-HPIxIG3coi9_QWBZ3T7x2kZAvsRi1HvYkYZKVyY",
   "livello_av": 29,
   "player": [
@@ -641,7 +641,24 @@
     "tag": "#2VJ0LG80",
     "pos": 6,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 145,
+      "pa": 5,
+      "th": 19,
+      "o": 1
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 158,
+      "pa": 2,
+      "th": 19,
+      "o": 5
+     }
+    ],
     "dif": []
    },
    {
@@ -705,7 +722,16 @@
     "tag": "#8GV2CCU2V",
     "pos": 14,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 1,
+      "d": 68,
+      "t": 169,
+      "pa": 6,
+      "th": 19,
+      "o": 4
+     }
+    ],
     "dif": []
    },
    {
@@ -786,7 +812,15 @@
     "pos": 24,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 125,
+      "da": 21,
+      "o": 3
+     }
+    ]
    },
    {
     "nome": "♦️CIP♥️",
@@ -794,14 +828,22 @@
     "pos": 25,
     "th": 17,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 120,
+      "da": 21,
+      "o": 2
+     }
+    ]
    }
   ]
  },
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-15T21:07:33Z",
+  "visto": "2026-12-15T21:37:47Z",
   "stato": "preparation",
   "id": "20261214T224521.000Z",
   "inizio": "20261215T214521.000Z",
