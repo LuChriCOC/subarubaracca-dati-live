@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-15T21:57:36Z",
+  "visto": "2026-12-15T22:07:32Z",
   "stato": "warEnded",
   "id": "20261210T224214.000Z",
   "inizio": "20261211T223345.000Z",
@@ -579,7 +579,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-15T21:57:36Z",
+  "visto": "2026-12-15T22:07:32Z",
   "stato": "inWar",
   "id": "20261214T222702.000Z",
   "inizio": "20261215T212702.000Z",
@@ -587,12 +587,12 @@
   "dimensione": 25,
   "attacchi_per_player": 2,
   "avversario": "NEW PROJECT",
-  "stelle": 13,
-  "pc": 18.7,
-  "attacchi": 5,
-  "stelle_av": 26,
-  "pc_av": 35.4,
-  "attacchi_av": 10,
+  "stelle": 19,
+  "pc": 26.7,
+  "attacchi": 7,
+  "stelle_av": 29,
+  "pc_av": 39.4,
+  "attacchi_av": 12,
   "stemma_av": "H7W-HPIxIG3coi9_QWBZ3T7x2kZAvsRi1HvYkYZKVyY",
   "livello_av": 29,
   "player": [
@@ -632,6 +632,13 @@
       "t": 162,
       "da": 11,
       "o": 14
+     },
+     {
+      "s": 1,
+      "d": 77,
+      "t": 134,
+      "da": 1,
+      "o": 19
      }
     ]
    },
@@ -763,7 +770,15 @@
     "pos": 10,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 104,
+      "da": 9,
+      "o": 17
+     }
+    ]
    },
    {
     "nome": "Sandrone",
@@ -867,7 +882,16 @@
     "tag": "#G8LJUR0JG",
     "pos": 22,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 131,
+      "pa": 22,
+      "th": 19,
+      "o": 16
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -883,7 +907,16 @@
     "tag": "#G22G800GJ",
     "pos": 23,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 147,
+      "pa": 23,
+      "th": 19,
+      "o": 18
+     }
+    ],
     "dif": []
    },
    {
@@ -923,7 +956,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-15T21:57:36Z",
+  "visto": "2026-12-15T22:07:32Z",
   "stato": "inWar",
   "id": "20261214T224521.000Z",
   "inizio": "20261215T214521.000Z",
