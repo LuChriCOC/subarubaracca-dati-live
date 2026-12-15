@@ -598,7 +598,7 @@
   "2026-12": {
    "Don Arox": {
     "lega": "Legend II",
-    "trofei": 254,
+    "trofei": 283,
     "clan": "I Subarubaracca"
    },
    "Cinghiale32": {
@@ -613,7 +613,7 @@
    },
    "Sandrone": {
     "lega": "Legend III",
-    "trofei": 326,
+    "trofei": 382,
     "clan": "I Subarubaracca"
    },
    "LoRyXD16": {
@@ -648,7 +648,7 @@
    },
    "MaChri": {
     "lega": "Legend III",
-    "trofei": 103,
+    "trofei": 122,
     "clan": "I Subarubaracca"
    },
    "DarkHawk": {
@@ -666,6 +666,11 @@
     "trofei": 65,
     "clan": "I Subarubaracca"
    },
+   "Andrea ? ? ? ?": {
+    "lega": "Legend III",
+    "trofei": 53,
+    "clan": "I Subarubaracca"
+   },
    "Broccolo FF": {
     "lega": "Legend III",
     "trofei": 52,
@@ -674,11 +679,6 @@
    "AtTiTuDePrObLeM": {
     "lega": "Legend III",
     "trofei": 35,
-    "clan": "I Subarubaracca"
-   },
-   "Andrea ? ? ? ?": {
-    "lega": "Legend III",
-    "trofei": 28,
     "clan": "I Subarubaracca"
    },
    "Cinghiale_32": {
@@ -863,7 +863,7 @@
    },
    "and66nav": {
     "lega": "Electro 33",
-    "trofei": 186,
+    "trofei": 197,
     "clan": "I Subarubaracca"
    },
    "TEAM Σ SIGMA": {
