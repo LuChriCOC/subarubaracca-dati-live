@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-15T21:47:34Z",
+  "visto": "2026-12-15T21:57:36Z",
   "stato": "warEnded",
   "id": "20261210T224214.000Z",
   "inizio": "20261211T223345.000Z",
@@ -579,7 +579,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-15T21:47:34Z",
+  "visto": "2026-12-15T21:57:36Z",
   "stato": "inWar",
   "id": "20261214T222702.000Z",
   "inizio": "20261215T212702.000Z",
@@ -587,12 +587,12 @@
   "dimensione": 25,
   "attacchi_per_player": 2,
   "avversario": "NEW PROJECT",
-  "stelle": 7,
-  "pc": 10.7,
-  "attacchi": 3,
-  "stelle_av": 10,
-  "pc_av": 15.9,
-  "attacchi_av": 4,
+  "stelle": 13,
+  "pc": 18.7,
+  "attacchi": 5,
+  "stelle_av": 26,
+  "pc_av": 35.4,
+  "attacchi_av": 10,
   "stemma_av": "H7W-HPIxIG3coi9_QWBZ3T7x2kZAvsRi1HvYkYZKVyY",
   "livello_av": 29,
   "player": [
@@ -609,6 +609,13 @@
       "t": 131,
       "da": 17,
       "o": 6
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 126,
+      "da": 11,
+      "o": 12
      }
     ]
    },
@@ -618,14 +625,39 @@
     "pos": 2,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 85,
+      "t": 162,
+      "da": 11,
+      "o": 14
+     }
+    ]
    },
    {
     "nome": "Cinghiale32",
     "tag": "#8U2VYJ80",
     "pos": 3,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 137,
+      "pa": 1,
+      "th": 19,
+      "o": 10
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 166,
+      "pa": 3,
+      "th": 19,
+      "o": 15
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -642,7 +674,15 @@
     "pos": 4,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 138,
+      "da": 9,
+      "o": 9
+     }
+    ]
    },
    {
     "nome": "THE KRAKEN",
@@ -650,7 +690,15 @@
     "pos": 5,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 132,
+      "da": 18,
+      "o": 11
+     }
+    ]
    },
    {
     "nome": "Andrea ? ? ? ?",
@@ -683,7 +731,15 @@
     "pos": 7,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 161,
+      "da": 18,
+      "o": 13
+     }
+    ]
    },
    {
     "nome": "• Roby D •",
@@ -812,7 +868,15 @@
     "pos": 22,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 86,
+      "da": 22,
+      "o": 8
+     }
+    ]
    },
    {
     "nome": "Lam75",
@@ -859,7 +923,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-15T21:47:34Z",
+  "visto": "2026-12-15T21:57:36Z",
   "stato": "inWar",
   "id": "20261214T224521.000Z",
   "inizio": "20261215T214521.000Z",
