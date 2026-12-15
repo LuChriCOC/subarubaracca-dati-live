@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-15T21:37:47Z",
+  "visto": "2026-12-15T21:47:34Z",
   "stato": "warEnded",
   "id": "20261210T224214.000Z",
   "inizio": "20261211T223345.000Z",
@@ -579,7 +579,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-15T21:37:47Z",
+  "visto": "2026-12-15T21:47:34Z",
   "stato": "inWar",
   "id": "20261214T222702.000Z",
   "inizio": "20261215T212702.000Z",
@@ -590,9 +590,9 @@
   "stelle": 7,
   "pc": 10.7,
   "attacchi": 3,
-  "stelle_av": 6,
-  "pc_av": 8.0,
-  "attacchi_av": 2,
+  "stelle_av": 10,
+  "pc_av": 15.9,
+  "attacchi_av": 4,
   "stemma_av": "H7W-HPIxIG3coi9_QWBZ3T7x2kZAvsRi1HvYkYZKVyY",
   "livello_av": 29,
   "player": [
@@ -602,7 +602,15 @@
     "pos": 1,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 1,
+      "d": 97,
+      "t": 131,
+      "da": 17,
+      "o": 6
+     }
+    ]
    },
    {
     "nome": "Andrif94",
@@ -618,7 +626,15 @@
     "pos": 3,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 143,
+      "da": 17,
+      "o": 7
+     }
+    ]
    },
    {
     "nome": "Don Arox",
@@ -843,8 +859,8 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-15T21:37:47Z",
-  "stato": "preparation",
+  "visto": "2026-12-15T21:47:34Z",
+  "stato": "inWar",
   "id": "20261214T224521.000Z",
   "inizio": "20261215T214521.000Z",
   "fine": "20261216T214521.000Z",
