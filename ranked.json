@@ -656,6 +656,11 @@
     "trofei": 122,
     "clan": "I Subarubaracca"
    },
+   "PetoKappa": {
+    "lega": "Legend III",
+    "trofei": 98,
+    "clan": "I Subarubaracca"
+   },
    "Andrea ? ? ? ?": {
     "lega": "Legend III",
     "trofei": 92,
@@ -666,11 +671,6 @@
     "trofei": 89,
     "clan": "I Subarubaracca"
    },
-   "PetoKappa": {
-    "lega": "Legend III",
-    "trofei": 83,
-    "clan": "I Subarubaracca"
-   },
    "Broccolo FF": {
     "lega": "Legend III",
     "trofei": 77,
@@ -678,7 +678,7 @@
    },
    "AtTiTuDePrObLeM": {
     "lega": "Legend III",
-    "trofei": 50,
+    "trofei": 72,
     "clan": "I Subarubaracca"
    },
    "Cinghiale_32": {
