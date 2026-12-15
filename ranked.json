@@ -618,7 +618,7 @@
    },
    "Hope": {
     "lega": "Legend III",
-    "trofei": 136,
+    "trofei": 147,
     "clan": "I Subarubaracca"
    },
    "Andrea": {
@@ -631,14 +631,19 @@
     "trofei": 112,
     "clan": "I Subarubaracca"
    },
+   "zelda": {
+    "lega": "Legend III",
+    "trofei": 111,
+    "clan": "I Subarubaracca"
+   },
    "MaChri": {
     "lega": "Legend III",
-    "trofei": 95,
+    "trofei": 103,
     "clan": "I Subarubaracca"
    },
    "Sandrone": {
     "lega": "Legend III",
-    "trofei": 69,
+    "trofei": 90,
     "clan": "I Subarubaracca"
    },
    "PetoKappa": {
@@ -646,7 +651,17 @@
     "trofei": 59,
     "clan": "I Subarubaracca"
    },
+   "Broccolo FF": {
+    "lega": "Legend III",
+    "trofei": 52,
+    "clan": "I Subarubaracca"
+   },
    "Petos": {
+    "lega": "Legend III",
+    "trofei": 44,
+    "clan": "I Subarubaracca"
+   },
+   "DarkHawk": {
     "lega": "Legend III",
     "trofei": 44,
     "clan": "I Subarubaracca"
@@ -656,24 +671,9 @@
     "trofei": 30,
     "clan": "I Subarubaracca"
    },
-   "DarkHawk": {
-    "lega": "Legend III",
-    "trofei": 30,
-    "clan": "I Subarubaracca"
-   },
-   "Broccolo FF": {
-    "lega": "Legend III",
-    "trofei": 26,
-    "clan": "I Subarubaracca"
-   },
    "AtTiTuDePrObLeM": {
     "lega": "Legend III",
     "trofei": 23,
-    "clan": "I Subarubaracca"
-   },
-   "zelda": {
-    "lega": "Legend III",
-    "trofei": 22,
     "clan": "I Subarubaracca"
    },
    "Andrea ? ? ? ?": {
@@ -708,7 +708,7 @@
    },
    "hummer": {
     "lega": "Electro 33",
-    "trofei": 26,
+    "trofei": 51,
     "clan": "I Subarubaracca"
    },
    "ethan e noah": {
@@ -833,7 +833,7 @@
    },
    "TEAM ★ ALPHA": {
     "lega": "Legend III",
-    "trofei": 224,
+    "trofei": 251,
     "clan": "LJMT"
    },
    "PigsKing32": {
