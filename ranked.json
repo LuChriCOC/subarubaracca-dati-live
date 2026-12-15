@@ -598,7 +598,7 @@
   "2026-12": {
    "Don Arox": {
     "lega": "Legend II",
-    "trofei": 184,
+    "trofei": 196,
     "clan": "I Subarubaracca"
    },
    "Cinghiale32": {
@@ -616,14 +616,19 @@
     "trofei": 210,
     "clan": "I Subarubaracca"
    },
+   "Sandrone": {
+    "lega": "Legend III",
+    "trofei": 194,
+    "clan": "I Subarubaracca"
+   },
    "• Roby D •": {
     "lega": "Legend III",
     "trofei": 194,
     "clan": "I Subarubaracca"
    },
-   "Sandrone": {
+   "Andrea": {
     "lega": "Legend III",
-    "trofei": 154,
+    "trofei": 156,
     "clan": "I Subarubaracca"
    },
    "Hope": {
@@ -631,14 +636,9 @@
     "trofei": 147,
     "clan": "I Subarubaracca"
    },
-   "Andrea": {
-    "lega": "Legend III",
-    "trofei": 129,
-    "clan": "I Subarubaracca"
-   },
    "zelda": {
     "lega": "Legend III",
-    "trofei": 111,
+    "trofei": 125,
     "clan": "I Subarubaracca"
    },
    "MaChri": {
@@ -671,6 +671,11 @@
     "trofei": 30,
     "clan": "I Subarubaracca"
    },
+   "Cinghiale_32": {
+    "lega": "Legend III",
+    "trofei": 25,
+    "clan": "I Subarubaracca"
+   },
    "AtTiTuDePrObLeM": {
     "lega": "Legend III",
     "trofei": 23,
@@ -687,11 +692,6 @@
     "clan": "I Subarubaracca"
    },
    "Luma": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "Cinghiale_32": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -878,7 +878,7 @@
    },
    "Gladiatore": {
     "lega": "Electro 33",
-    "trofei": 23,
+    "trofei": 49,
     "clan": "I Subarubaracca"
    },
    "Beast": {
@@ -888,7 +888,7 @@
    },
    "GG": {
     "lega": "Electro 33",
-    "trofei": 0,
+    "trofei": 13,
     "clan": "I Subarubaracca"
    },
    "Damiano2": {
@@ -938,7 +938,7 @@
    },
    "poa": {
     "lega": "Legend III",
-    "trofei": 63,
+    "trofei": 92,
     "clan": "I Subarubaracca"
    }
   }

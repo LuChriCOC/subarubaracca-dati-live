@@ -9,7 +9,7 @@
       "pareggi": 85,
       "totale": 337,
       "serie": 19,
-      "posizione": 92,
+      "posizione": 93,
       "luogo": "Italy",
       "prima_war": "2023-11-26",
       "stemma": "img/clan/2Q9208QQV.png",
@@ -37,6 +37,24 @@
       "livello": 15,
       "eos_migliore": null,
       "descrizione": "Accademia di “I SUBARUBARACCA”. CWL a C1, C2, M2 e M3"
+    },
+    {
+      "nome": "Subaru-eSport",
+      "tag": "#2JQRJ2U2C",
+      "colore": "#E26BFF",
+      "vinte": 0,
+      "perse": 0,
+      "pareggi": 1,
+      "totale": 1,
+      "serie": 0,
+      "posizione": null,
+      "luogo": null,
+      "prima_war": null,
+      "stemma": null,
+      "stemma_h": "3OnlfbVzdN6DC3YiQ0rdEgpRjWMZT8s0r3-vegZjXwM",
+      "livello": 3,
+      "eos_migliore": null,
+      "descrizione": ""
     }
   ]
 }
