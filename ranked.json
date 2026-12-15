@@ -611,9 +611,19 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "LoRyXD16": {
+    "lega": "Legend III",
+    "trofei": 210,
+    "clan": "I Subarubaracca"
+   },
    "• Roby D •": {
     "lega": "Legend III",
-    "trofei": 175,
+    "trofei": 194,
+    "clan": "I Subarubaracca"
+   },
+   "Sandrone": {
+    "lega": "Legend III",
+    "trofei": 154,
     "clan": "I Subarubaracca"
    },
    "Hope": {
@@ -626,11 +636,6 @@
     "trofei": 129,
     "clan": "I Subarubaracca"
    },
-   "LoRyXD16": {
-    "lega": "Legend III",
-    "trofei": 112,
-    "clan": "I Subarubaracca"
-   },
    "zelda": {
     "lega": "Legend III",
     "trofei": 111,
@@ -639,11 +644,6 @@
    "MaChri": {
     "lega": "Legend III",
     "trofei": 103,
-    "clan": "I Subarubaracca"
-   },
-   "Sandrone": {
-    "lega": "Legend III",
-    "trofei": 90,
     "clan": "I Subarubaracca"
    },
    "PetoKappa": {
@@ -682,6 +682,16 @@
     "clan": "I Subarubaracca"
    },
    "Mal75": {
+    "lega": "Legend III",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "Luma": {
+    "lega": "Legend III",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "Cinghiale_32": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -726,6 +736,11 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "⚔️Trouble⚔️": {
+    "lega": "Electro 33",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
    "Claude Monet": {
     "lega": "Electro 32",
     "trofei": 0,
@@ -743,6 +758,11 @@
    },
    "☠️☠️IT☠️☠️FF": {
     "lega": "Electro 32",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "⚔️Trouble-2⚔️": {
+    "lega": "Electro 31",
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
@@ -816,24 +836,14 @@
     "trofei": 168,
     "clan": "I Subarubaracca"
    },
-   "Cinghiale_32": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "Mast3rPlay": {
     "lega": "Legend II",
     "trofei": 190,
     "clan": "I Subarubaracca"
    },
-   "Luma": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "TEAM ★ ALPHA": {
     "lega": "Legend III",
-    "trofei": 251,
+    "trofei": 272,
     "clan": "LJMT"
    },
    "PigsKing32": {
@@ -871,14 +881,9 @@
     "trofei": 23,
     "clan": "I Subarubaracca"
    },
-   "⚔️Trouble⚔️": {
-    "lega": "Electro 33",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "Beast": {
     "lega": "Electro 33",
-    "trofei": 0,
+    "trofei": 27,
     "clan": "LJMT"
    },
    "GG": {
@@ -900,11 +905,6 @@
     "lega": "Titan 27",
     "trofei": 17,
     "clan": "LJMT"
-   },
-   "⚔️Trouble-2⚔️": {
-    "lega": "Electro 31",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
    },
    "Mast3rPlay 2nd": {
     "lega": "Dragon 29",
