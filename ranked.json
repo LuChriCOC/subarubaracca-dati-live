@@ -598,7 +598,7 @@
   "2026-12": {
    "Don Arox": {
     "lega": "Legend II",
-    "trofei": 196,
+    "trofei": 254,
     "clan": "I Subarubaracca"
    },
    "Cinghiale32": {
@@ -613,12 +613,17 @@
    },
    "Sandrone": {
     "lega": "Legend III",
-    "trofei": 298,
+    "trofei": 326,
     "clan": "I Subarubaracca"
    },
    "LoRyXD16": {
     "lega": "Legend III",
-    "trofei": 239,
+    "trofei": 250,
+    "clan": "I Subarubaracca"
+   },
+   "Andrea": {
+    "lega": "Legend III",
+    "trofei": 196,
     "clan": "I Subarubaracca"
    },
    "• Roby D •": {
@@ -626,9 +631,14 @@
     "trofei": 194,
     "clan": "I Subarubaracca"
    },
-   "Andrea": {
+   "Petos": {
     "lega": "Legend III",
-    "trofei": 156,
+    "trofei": 190,
+    "clan": "I Subarubaracca"
+   },
+   "Hope": {
+    "lega": "Legend III",
+    "trofei": 158,
     "clan": "I Subarubaracca"
    },
    "zelda": {
@@ -636,14 +646,14 @@
     "trofei": 153,
     "clan": "I Subarubaracca"
    },
-   "Hope": {
-    "lega": "Legend III",
-    "trofei": 147,
-    "clan": "I Subarubaracca"
-   },
    "MaChri": {
     "lega": "Legend III",
     "trofei": 103,
+    "clan": "I Subarubaracca"
+   },
+   "DarkHawk": {
+    "lega": "Legend III",
+    "trofei": 89,
     "clan": "I Subarubaracca"
    },
    "mementomori": {
@@ -659,16 +669,6 @@
    "Broccolo FF": {
     "lega": "Legend III",
     "trofei": 52,
-    "clan": "I Subarubaracca"
-   },
-   "Petos": {
-    "lega": "Legend III",
-    "trofei": 44,
-    "clan": "I Subarubaracca"
-   },
-   "DarkHawk": {
-    "lega": "Legend III",
-    "trofei": 44,
     "clan": "I Subarubaracca"
    },
    "AtTiTuDePrObLeM": {
@@ -848,7 +848,7 @@
    },
    "TEAM Γ GAMMA": {
     "lega": "Electro 31",
-    "trofei": 57,
+    "trofei": 97,
     "clan": "LJMT"
    },
    "SAM": {
@@ -863,7 +863,7 @@
    },
    "and66nav": {
     "lega": "Electro 33",
-    "trofei": 122,
+    "trofei": 162,
     "clan": "I Subarubaracca"
    },
    "TEAM Σ SIGMA": {
