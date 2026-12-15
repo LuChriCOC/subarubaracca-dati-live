@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-15T23:47:33Z",
+  "visto": "2026-12-15T23:57:34Z",
   "stato": "warEnded",
   "id": "20261210T224214.000Z",
   "inizio": "20261211T223345.000Z",
@@ -579,7 +579,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-15T23:47:33Z",
+  "visto": "2026-12-15T23:57:34Z",
   "stato": "inWar",
   "id": "20261214T222702.000Z",
   "inizio": "20261215T212702.000Z",
@@ -587,9 +587,9 @@
   "dimensione": 25,
   "attacchi_per_player": 2,
   "avversario": "NEW PROJECT",
-  "stelle": 24,
-  "pc": 34.6,
-  "attacchi": 9,
+  "stelle": 26,
+  "pc": 38.2,
+  "attacchi": 10,
   "stelle_av": 50,
   "pc_av": 67.6,
   "attacchi_av": 21,
@@ -761,7 +761,16 @@
     "tag": "#V9CPPV8G",
     "pos": 8,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 2,
+      "d": 90,
+      "t": 180,
+      "pa": 7,
+      "th": 19,
+      "o": 31
+     }
+    ],
     "dif": [
      {
       "s": 1,
@@ -1043,7 +1052,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-15T23:47:33Z",
+  "visto": "2026-12-15T23:57:34Z",
   "stato": "inWar",
   "id": "20261214T224521.000Z",
   "inizio": "20261215T214521.000Z",
