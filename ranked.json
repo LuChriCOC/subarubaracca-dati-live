@@ -613,7 +613,7 @@
    },
    "Sandrone": {
     "lega": "Legend III",
-    "trofei": 221,
+    "trofei": 298,
     "clan": "I Subarubaracca"
    },
    "LoRyXD16": {
@@ -656,6 +656,11 @@
     "trofei": 52,
     "clan": "I Subarubaracca"
    },
+   "mementomori": {
+    "lega": "Legend III",
+    "trofei": 48,
+    "clan": "I Subarubaracca"
+   },
    "Petos": {
     "lega": "Legend III",
     "trofei": 44,
@@ -669,11 +674,6 @@
    "AtTiTuDePrObLeM": {
     "lega": "Legend III",
     "trofei": 35,
-    "clan": "I Subarubaracca"
-   },
-   "mementomori": {
-    "lega": "Legend III",
-    "trofei": 30,
     "clan": "I Subarubaracca"
    },
    "Cinghiale_32": {
@@ -718,7 +718,7 @@
    },
    "hummer": {
     "lega": "Electro 33",
-    "trofei": 51,
+    "trofei": 78,
     "clan": "I Subarubaracca"
    },
    "ethan e noah": {
@@ -843,7 +843,7 @@
    },
    "TEAM ★ ALPHA": {
     "lega": "Legend III",
-    "trofei": 272,
+    "trofei": 287,
     "clan": "LJMT"
    },
    "PigsKing32": {
@@ -878,7 +878,7 @@
    },
    "Gladiatore": {
     "lega": "Electro 33",
-    "trofei": 49,
+    "trofei": 66,
     "clan": "I Subarubaracca"
    },
    "Beast": {
@@ -913,7 +913,7 @@
    },
    "Giulia": {
     "lega": "Titan 25",
-    "trofei": 17,
+    "trofei": 33,
     "clan": "LJMT"
    },
    "milk": {
