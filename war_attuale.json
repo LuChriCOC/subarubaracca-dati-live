@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-15T22:07:32Z",
+  "visto": "2026-12-15T22:17:33Z",
   "stato": "warEnded",
   "id": "20261210T224214.000Z",
   "inizio": "20261211T223345.000Z",
@@ -579,7 +579,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-15T22:07:32Z",
+  "visto": "2026-12-15T22:17:33Z",
   "stato": "inWar",
   "id": "20261214T222702.000Z",
   "inizio": "20261215T212702.000Z",
@@ -587,12 +587,12 @@
   "dimensione": 25,
   "attacchi_per_player": 2,
   "avversario": "NEW PROJECT",
-  "stelle": 19,
-  "pc": 26.7,
-  "attacchi": 7,
-  "stelle_av": 29,
-  "pc_av": 39.4,
-  "attacchi_av": 12,
+  "stelle": 21,
+  "pc": 30.6,
+  "attacchi": 8,
+  "stelle_av": 33,
+  "pc_av": 47.0,
+  "attacchi_av": 14,
   "stemma_av": "H7W-HPIxIG3coi9_QWBZ3T7x2kZAvsRi1HvYkYZKVyY",
   "livello_av": 29,
   "player": [
@@ -754,7 +754,15 @@
     "pos": 8,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 1,
+      "d": 90,
+      "t": 148,
+      "da": 1,
+      "o": 21
+     }
+    ]
    },
    {
     "nome": "mementomori",
@@ -843,7 +851,15 @@
     "pos": 17,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 117,
+      "da": 22,
+      "o": 22
+     }
+    ]
    },
    {
     "nome": "Claude Monet",
@@ -890,6 +906,14 @@
       "pa": 22,
       "th": 19,
       "o": 16
+     },
+     {
+      "s": 2,
+      "d": 97,
+      "t": 180,
+      "pa": 21,
+      "th": 19,
+      "o": 20
      }
     ],
     "dif": [
@@ -956,7 +980,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-15T22:07:32Z",
+  "visto": "2026-12-15T22:17:33Z",
   "stato": "inWar",
   "id": "20261214T224521.000Z",
   "inizio": "20261215T214521.000Z",
