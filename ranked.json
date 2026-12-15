@@ -643,7 +643,7 @@
    },
    "Petos": {
     "lega": "Legend III",
-    "trofei": 190,
+    "trofei": 203,
     "clan": "I Subarubaracca"
    },
    "Hope": {
@@ -656,14 +656,14 @@
     "trofei": 122,
     "clan": "I Subarubaracca"
    },
+   "Andrea ? ? ? ?": {
+    "lega": "Legend III",
+    "trofei": 100,
+    "clan": "I Subarubaracca"
+   },
    "PetoKappa": {
     "lega": "Legend III",
     "trofei": 98,
-    "clan": "I Subarubaracca"
-   },
-   "Andrea ? ? ? ?": {
-    "lega": "Legend III",
-    "trofei": 92,
     "clan": "I Subarubaracca"
    },
    "Broccolo FF": {
@@ -828,7 +828,7 @@
    },
    "PIER": {
     "lega": "Legend III",
-    "trofei": 168,
+    "trofei": 195,
     "clan": "I Subarubaracca"
    },
    "Mast3rPlay": {
@@ -873,7 +873,7 @@
    },
    "Gladiatore": {
     "lega": "Electro 33",
-    "trofei": 97,
+    "trofei": 137,
     "clan": "I Subarubaracca"
    },
    "Beast": {
