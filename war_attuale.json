@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-15T22:17:33Z",
+  "visto": "2026-12-15T22:27:36Z",
   "stato": "warEnded",
   "id": "20261210T224214.000Z",
   "inizio": "20261211T223345.000Z",
@@ -579,7 +579,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-15T22:17:33Z",
+  "visto": "2026-12-15T22:27:36Z",
   "stato": "inWar",
   "id": "20261214T222702.000Z",
   "inizio": "20261215T212702.000Z",
@@ -587,12 +587,12 @@
   "dimensione": 25,
   "attacchi_per_player": 2,
   "avversario": "NEW PROJECT",
-  "stelle": 21,
-  "pc": 30.6,
-  "attacchi": 8,
-  "stelle_av": 33,
-  "pc_av": 47.0,
-  "attacchi_av": 14,
+  "stelle": 24,
+  "pc": 34.6,
+  "attacchi": 9,
+  "stelle_av": 40,
+  "pc_av": 55.2,
+  "attacchi_av": 17,
   "stemma_av": "H7W-HPIxIG3coi9_QWBZ3T7x2kZAvsRi1HvYkYZKVyY",
   "livello_av": 29,
   "player": [
@@ -730,7 +730,15 @@
       "o": 5
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 100,
+      "da": 7,
+      "o": 24
+     }
+    ]
    },
    {
     "nome": "THE KRAKEN2",
@@ -761,6 +769,13 @@
       "t": 148,
       "da": 1,
       "o": 21
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 125,
+      "da": 7,
+      "o": 26
      }
     ]
    },
@@ -875,7 +890,15 @@
     "pos": 19,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 96,
+      "t": 162,
+      "da": 16,
+      "o": 23
+     }
+    ]
    },
    {
     "nome": "bupalo",
@@ -939,6 +962,14 @@
       "pa": 23,
       "th": 19,
       "o": 18
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 108,
+      "pa": 24,
+      "th": 19,
+      "o": 25
      }
     ],
     "dif": []
@@ -980,7 +1011,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-15T22:17:33Z",
+  "visto": "2026-12-15T22:27:36Z",
   "stato": "inWar",
   "id": "20261214T224521.000Z",
   "inizio": "20261215T214521.000Z",
@@ -988,9 +1019,9 @@
   "dimensione": 20,
   "attacchi_per_player": 2,
   "avversario": "قوس صوران",
-  "stelle": 0,
-  "pc": 0.0,
-  "attacchi": 0,
+  "stelle": 6,
+  "pc": 10.0,
+  "attacchi": 2,
   "stelle_av": 0,
   "pc_av": 0.0,
   "attacchi_av": 0,
@@ -1010,7 +1041,24 @@
     "tag": "#YJU8VVRY2",
     "pos": 2,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 110,
+      "pa": 4,
+      "th": 19,
+      "o": 1
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 132,
+      "pa": 1,
+      "th": 19,
+      "o": 2
+     }
+    ],
     "dif": []
    },
    {
