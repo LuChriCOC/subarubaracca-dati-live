@@ -633,7 +633,7 @@
    },
    "MaChri": {
     "lega": "Legend III",
-    "trofei": 68,
+    "trofei": 84,
     "clan": "I Subarubaracca"
    },
    "PetoKappa": {
@@ -701,6 +701,11 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "hummer": {
+    "lega": "Electro 33",
+    "trofei": 26,
+    "clan": "I Subarubaracca"
+   },
    "ethan e noah": {
     "lega": "Electro 33",
     "trofei": 0,
@@ -712,11 +717,6 @@
     "clan": "I Subarubaracca"
    },
    "THE KRAKEN": {
-    "lega": "Electro 33",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "hummer": {
     "lega": "Electro 33",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -858,7 +858,7 @@
    },
    "and66nav": {
     "lega": "Electro 33",
-    "trofei": 112,
+    "trofei": 122,
     "clan": "I Subarubaracca"
    },
    "TEAM Σ SIGMA": {
@@ -939,11 +939,6 @@
    "poa": {
     "lega": "Legend III",
     "trofei": 37,
-    "clan": "I Subarubaracca"
-   },
-   "*,...,*": {
-    "lega": "Electro 33",
-    "trofei": 195,
     "clan": "I Subarubaracca"
    }
   }
