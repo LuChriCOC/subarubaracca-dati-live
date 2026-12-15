@@ -613,7 +613,7 @@
    },
    "mementomori": {
     "lega": "Legend III",
-    "trofei": 614,
+    "trofei": 667,
     "clan": "I Subarubaracca"
    },
    "Sandrone": {
@@ -623,7 +623,7 @@
    },
    "Andrea": {
     "lega": "Legend III",
-    "trofei": 321,
+    "trofei": 348,
     "clan": "I Subarubaracca"
    },
    "LoRyXD16": {
@@ -636,14 +636,14 @@
     "trofei": 235,
     "clan": "I Subarubaracca"
    },
+   "zelda": {
+    "lega": "Legend III",
+    "trofei": 222,
+    "clan": "I Subarubaracca"
+   },
    "Petos": {
     "lega": "Legend III",
     "trofei": 190,
-    "clan": "I Subarubaracca"
-   },
-   "zelda": {
-    "lega": "Legend III",
-    "trofei": 182,
     "clan": "I Subarubaracca"
    },
    "Hope": {
@@ -898,7 +898,7 @@
    },
    "Bruno": {
     "lega": "Titan 27",
-    "trofei": 17,
+    "trofei": 33,
     "clan": "LJMT"
    },
    "Mast3rPlay 2nd": {
