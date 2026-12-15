@@ -611,14 +611,19 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "mementomori": {
+    "lega": "Legend III",
+    "trofei": 614,
+    "clan": "I Subarubaracca"
+   },
    "Sandrone": {
     "lega": "Legend III",
     "trofei": 408,
     "clan": "I Subarubaracca"
    },
-   "mementomori": {
+   "Andrea": {
     "lega": "Legend III",
-    "trofei": 279,
+    "trofei": 321,
     "clan": "I Subarubaracca"
    },
    "LoRyXD16": {
@@ -629,11 +634,6 @@
    "• Roby D •": {
     "lega": "Legend III",
     "trofei": 235,
-    "clan": "I Subarubaracca"
-   },
-   "Andrea": {
-    "lega": "Legend III",
-    "trofei": 211,
     "clan": "I Subarubaracca"
    },
    "Petos": {
@@ -683,7 +683,7 @@
    },
    "Cinghiale_32": {
     "lega": "Legend III",
-    "trofei": 37,
+    "trofei": 45,
     "clan": "I Subarubaracca"
    },
    "Mal75": {
@@ -873,7 +873,7 @@
    },
    "Gladiatore": {
     "lega": "Electro 33",
-    "trofei": 66,
+    "trofei": 97,
     "clan": "I Subarubaracca"
    },
    "Beast": {
