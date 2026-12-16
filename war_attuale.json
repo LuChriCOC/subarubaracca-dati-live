@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-16T08:07:36Z",
+  "visto": "2026-12-16T09:07:36Z",
   "stato": "warEnded",
   "id": "20261210T224214.000Z",
   "inizio": "20261211T223345.000Z",
@@ -579,7 +579,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-16T08:07:36Z",
+  "visto": "2026-12-16T09:07:36Z",
   "stato": "inWar",
   "id": "20261214T222702.000Z",
   "inizio": "20261215T212702.000Z",
@@ -587,9 +587,9 @@
   "dimensione": 25,
   "attacchi_per_player": 2,
   "avversario": "NEW PROJECT",
-  "stelle": 47,
-  "pc": 71.4,
-  "attacchi": 21,
+  "stelle": 49,
+  "pc": 72.1,
+  "attacchi": 22,
   "stelle_av": 71,
   "pc_av": 98.7,
   "attacchi_av": 33,
@@ -852,7 +852,16 @@
     "tag": "#RPPUJJGU",
     "pos": 10,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 141,
+      "pa": 13,
+      "th": 19,
+      "o": 55
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -1238,7 +1247,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-16T08:07:36Z",
+  "visto": "2026-12-16T09:07:36Z",
   "stato": "inWar",
   "id": "20261214T224521.000Z",
   "inizio": "20261215T214521.000Z",
@@ -1246,12 +1255,12 @@
   "dimensione": 20,
   "attacchi_per_player": 2,
   "avversario": "قوس صوران",
-  "stelle": 20,
-  "pc": 33.0,
-  "attacchi": 7,
-  "stelle_av": 6,
-  "pc_av": 12.4,
-  "attacchi_av": 3,
+  "stelle": 25,
+  "pc": 42.8,
+  "attacchi": 9,
+  "stelle_av": 16,
+  "pc_av": 32.2,
+  "attacchi_av": 7,
   "stemma_av": "8Sl5ncQBoVK4qyw5l0QScYz8iZgR8EowCHvVE1S3xBU",
   "livello_av": 27,
   "player": [
@@ -1261,7 +1270,15 @@
     "pos": 1,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 1,
+      "d": 96,
+      "t": 180,
+      "da": 15,
+      "o": 15
+     }
+    ]
    },
    {
     "nome": "Damiano",
@@ -1286,7 +1303,15 @@
       "o": 2
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 163,
+      "da": 15,
+      "o": 14
+     }
+    ]
    },
    {
     "nome": "Luma",
@@ -1357,7 +1382,16 @@
     "tag": "#QJLUJG0CJ",
     "pos": 10,
     "th": 18,
-    "att": [],
+    "att": [
+     {
+      "s": 2,
+      "d": 95,
+      "t": 180,
+      "pa": 8,
+      "th": 18,
+      "o": 16
+     }
+    ],
     "dif": []
    },
    {
@@ -1414,7 +1448,15 @@
     "pos": 15,
     "th": 17,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 132,
+      "da": 16,
+      "o": 13
+     }
+    ]
    },
    {
     "nome": "Temistocle25",
@@ -1439,7 +1481,15 @@
       "o": 7
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 101,
+      "da": 16,
+      "o": 12
+     }
+    ]
    },
    {
     "nome": "Damiano2",
@@ -1495,6 +1545,14 @@
       "pa": 20,
       "th": 16,
       "o": 5
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 142,
+      "pa": 12,
+      "th": 17,
+      "o": 11
      }
     ],
     "dif": []
