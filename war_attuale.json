@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-16T00:07:37Z",
+  "visto": "2026-12-16T05:07:35Z",
   "stato": "warEnded",
   "id": "20261210T224214.000Z",
   "inizio": "20261211T223345.000Z",
@@ -579,7 +579,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-16T00:07:37Z",
+  "visto": "2026-12-16T05:07:35Z",
   "stato": "inWar",
   "id": "20261214T222702.000Z",
   "inizio": "20261215T212702.000Z",
@@ -587,12 +587,12 @@
   "dimensione": 25,
   "attacchi_per_player": 2,
   "avversario": "NEW PROJECT",
-  "stelle": 26,
-  "pc": 38.2,
-  "attacchi": 10,
-  "stelle_av": 50,
-  "pc_av": 67.6,
-  "attacchi_av": 21,
+  "stelle": 27,
+  "pc": 39.2,
+  "attacchi": 11,
+  "stelle_av": 64,
+  "pc_av": 89.8,
+  "attacchi_av": 29,
   "stemma_av": "H7W-HPIxIG3coi9_QWBZ3T7x2kZAvsRi1HvYkYZKVyY",
   "livello_av": 29,
   "player": [
@@ -769,6 +769,14 @@
       "pa": 7,
       "th": 19,
       "o": 31
+     },
+     {
+      "s": 2,
+      "d": 93,
+      "t": 180,
+      "pa": 6,
+      "th": 19,
+      "o": 32
      }
     ],
     "dif": [
@@ -826,7 +834,15 @@
     "pos": 11,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 167,
+      "da": 12,
+      "o": 33
+     }
+    ]
    },
    {
     "nome": "Broccolo FF",
@@ -842,7 +858,15 @@
     "pos": 13,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 159,
+      "da": 12,
+      "o": 34
+     }
+    ]
    },
    {
     "nome": "LoRyXD16",
@@ -883,7 +907,15 @@
     "pos": 16,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 82,
+      "t": 106,
+      "da": 15,
+      "o": 39
+     }
+    ]
    },
    {
     "nome": "AtTiTuDePrObLeM",
@@ -907,7 +939,22 @@
     "pos": 18,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 88,
+      "t": 180,
+      "da": 14,
+      "o": 36
+     },
+     {
+      "s": 1,
+      "d": 83,
+      "t": 83,
+      "da": 15,
+      "o": 40
+     }
+    ]
    },
    {
     "nome": "ethan e noah",
@@ -931,7 +978,15 @@
     "pos": 20,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 165,
+      "da": 19,
+      "o": 38
+     }
+    ]
    },
    {
     "nome": "bupalo2",
@@ -946,6 +1001,13 @@
       "t": 62,
       "da": 24,
       "o": 30
+     },
+     {
+      "s": 2,
+      "d": 95,
+      "t": 180,
+      "da": 19,
+      "o": 37
      }
     ]
    },
@@ -1012,6 +1074,13 @@
       "t": 66,
       "da": 24,
       "o": 29
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 108,
+      "da": 14,
+      "o": 35
      }
     ]
    },
@@ -1052,7 +1121,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-16T00:07:37Z",
+  "visto": "2026-12-16T05:07:35Z",
   "stato": "inWar",
   "id": "20261214T224521.000Z",
   "inizio": "20261215T214521.000Z",
@@ -1060,9 +1129,9 @@
   "dimensione": 20,
   "attacchi_per_player": 2,
   "avversario": "قوس صوران",
-  "stelle": 9,
-  "pc": 15.0,
-  "attacchi": 3,
+  "stelle": 12,
+  "pc": 20.0,
+  "attacchi": 4,
   "stelle_av": 0,
   "pc_av": 0.0,
   "attacchi_av": 0,
@@ -1243,6 +1312,14 @@
       "pa": 19,
       "th": 16,
       "o": 3
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 158,
+      "pa": 18,
+      "th": 17,
+      "o": 4
      }
     ],
     "dif": []
