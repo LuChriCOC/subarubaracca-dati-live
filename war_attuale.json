@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-16T20:27:43Z",
+  "visto": "2026-12-16T20:37:39Z",
   "stato": "warEnded",
   "id": "20261210T224214.000Z",
   "inizio": "20261211T223345.000Z",
@@ -579,7 +579,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-16T20:27:43Z",
+  "visto": "2026-12-16T20:37:39Z",
   "stato": "inWar",
   "id": "20261214T222702.000Z",
   "inizio": "20261215T212702.000Z",
@@ -587,9 +587,9 @@
   "dimensione": 25,
   "attacchi_per_player": 2,
   "avversario": "NEW PROJECT",
-  "stelle": 69,
-  "pc": 93.8,
-  "attacchi": 33,
+  "stelle": 75,
+  "pc": 100.0,
+  "attacchi": 37,
   "stelle_av": 75,
   "pc_av": 100.0,
   "attacchi_av": 47,
@@ -861,7 +861,24 @@
     "tag": "#QGQYR999P",
     "pos": 7,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 110,
+      "pa": 18,
+      "th": 19,
+      "o": 81
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 89,
+      "pa": 21,
+      "th": 19,
+      "o": 84
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -1169,7 +1186,16 @@
     "tag": "#CCUVGGV9",
     "pos": 17,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 148,
+      "pa": 19,
+      "th": 19,
+      "o": 83
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -1271,7 +1297,16 @@
     "tag": "#LUPU8GJ9L",
     "pos": 21,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 130,
+      "pa": 20,
+      "th": 19,
+      "o": 82
+     }
+    ],
     "dif": [
      {
       "s": 2,
@@ -1437,7 +1472,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-16T20:27:43Z",
+  "visto": "2026-12-16T20:37:39Z",
   "stato": "inWar",
   "id": "20261214T224521.000Z",
   "inizio": "20261215T214521.000Z",
@@ -1448,9 +1483,9 @@
   "stelle": 60,
   "pc": 100.0,
   "attacchi": 32,
-  "stelle_av": 55,
-  "pc_av": 96.6,
-  "attacchi_av": 35,
+  "stelle_av": 57,
+  "pc_av": 97.8,
+  "attacchi_av": 37,
   "stemma_av": "8Sl5ncQBoVK4qyw5l0QScYz8iZgR8EowCHvVE1S3xBU",
   "livello_av": 27,
   "player": [
@@ -1717,6 +1752,20 @@
       "t": 164,
       "da": 8,
       "o": 40
+     },
+     {
+      "s": 2,
+      "d": 82,
+      "t": 180,
+      "da": 5,
+      "o": 68
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 150,
+      "da": 7,
+      "o": 69
      }
     ]
    },
