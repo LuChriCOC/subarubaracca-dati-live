@@ -618,7 +618,7 @@
    },
    "mementomori": {
     "lega": "Legend III",
-    "trofei": 727,
+    "trofei": 753,
     "clan": "I Subarubaracca"
    },
    "• Roby D •": {
@@ -648,7 +648,7 @@
    },
    "Petos": {
     "lega": "Legend III",
-    "trofei": 268,
+    "trofei": 323,
     "clan": "I Subarubaracca"
    },
    "PIER": {
@@ -719,6 +719,11 @@
    "Lam75": {
     "lega": "Legend III",
     "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "and66nav": {
+    "lega": "Electro 33",
+    "trofei": 339,
     "clan": "I Subarubaracca"
    },
    "hummer": {
@@ -860,11 +865,6 @@
     "lega": "Dragon 28",
     "trofei": 160,
     "clan": "LJMT"
-   },
-   "and66nav": {
-    "lega": "Electro 33",
-    "trofei": 259,
-    "clan": "I Subarubaracca"
    },
    "TEAM Σ SIGMA": {
     "lega": "Unranked",
