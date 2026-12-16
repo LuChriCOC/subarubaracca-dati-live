@@ -638,7 +638,7 @@
    },
    "Petos": {
     "lega": "Legend III",
-    "trofei": 323,
+    "trofei": 344,
     "clan": "I Subarubaracca"
    },
    "Hope": {
@@ -654,11 +654,6 @@
    "DarkHawk": {
     "lega": "Legend III",
     "trofei": 180,
-    "clan": "I Subarubaracca"
-   },
-   "MaChri": {
-    "lega": "Legend III",
-    "trofei": 144,
     "clan": "I Subarubaracca"
    },
    "AtTiTuDePrObLeM": {
@@ -731,11 +726,6 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "Luma-3": {
-    "lega": "Unranked",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "Andreableee": {
     "lega": "Unranked",
     "trofei": 0,
@@ -776,6 +766,11 @@
     "trofei": 0,
     "clan": "LJMT"
    },
+   "MaChri": {
+    "lega": "Legend III",
+    "trofei": 144,
+    "clan": "I Subarubaracca"
+   },
    "Damiano": {
     "lega": "Legend I",
     "trofei": 5000,
@@ -788,7 +783,7 @@
    },
    "Cinghiale_32": {
     "lega": "Legend III",
-    "trofei": 263,
+    "trofei": 343,
     "clan": "I Subarubaracca"
    },
    "THE KRAKEN": {
@@ -813,7 +808,7 @@
    },
    "Andrea ? ? ? ?": {
     "lega": "Legend III",
-    "trofei": 249,
+    "trofei": 275,
     "clan": "LJMT"
    },
    "TEAM ★ ALPHA": {
@@ -853,7 +848,7 @@
    },
    "SIMO03": {
     "lega": "Dragon 28",
-    "trofei": 178,
+    "trofei": 207,
     "clan": "LJMT"
    },
    "TEAM Σ SIGMA": {
@@ -863,7 +858,7 @@
    },
    "Gladiatore": {
     "lega": "Electro 33",
-    "trofei": 263,
+    "trofei": 290,
     "clan": "I Subarubaracca"
    },
    "⚔️Trouble⚔️": {
@@ -939,6 +934,11 @@
    "poa": {
     "lega": "Legend III",
     "trofei": 184,
+    "clan": "I Subarubaracca"
+   },
+   "Luma-3": {
+    "lega": "Unranked",
+    "trofei": 0,
     "clan": "I Subarubaracca"
    }
   }
