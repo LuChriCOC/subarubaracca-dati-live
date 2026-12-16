@@ -633,7 +633,7 @@
    },
    "zelda": {
     "lega": "Legend III",
-    "trofei": 474,
+    "trofei": 493,
     "clan": "I Subarubaracca"
    },
    "LoRyXD16": {
@@ -723,7 +723,7 @@
    },
    "hummer": {
     "lega": "Electro 33",
-    "trofei": 115,
+    "trofei": 155,
     "clan": "I Subarubaracca"
    },
    "ethan e noah": {
@@ -737,11 +737,6 @@
     "clan": "I Subarubaracca"
    },
    "THE KRAKEN": {
-    "lega": "Electro 33",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "⚔️Trouble⚔️": {
     "lega": "Electro 33",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -763,11 +758,6 @@
    },
    "☠️☠️IT☠️☠️FF": {
     "lega": "Electro 32",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "⚔️Trouble-2⚔️": {
-    "lega": "Electro 31",
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
@@ -858,7 +848,7 @@
    },
    "SAM": {
     "lega": "Legend III",
-    "trofei": 154,
+    "trofei": 172,
     "clan": "LJMT"
    },
    "SIMO03": {
@@ -874,6 +864,11 @@
    "Gladiatore": {
     "lega": "Electro 33",
     "trofei": 263,
+    "clan": "I Subarubaracca"
+   },
+   "⚔️Trouble⚔️": {
+    "lega": "Electro 33",
+    "trofei": 0,
     "clan": "I Subarubaracca"
    },
    "Beast": {
@@ -900,6 +895,11 @@
     "lega": "Titan 27",
     "trofei": 89,
     "clan": "LJMT"
+   },
+   "⚔️Trouble-2⚔️": {
+    "lega": "Electro 31",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
    },
    "Mast3rPlay 2nd": {
     "lega": "Dragon 29",
