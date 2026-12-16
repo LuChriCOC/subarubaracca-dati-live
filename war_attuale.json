@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-16T18:37:36Z",
+  "visto": "2026-12-16T19:07:38Z",
   "stato": "warEnded",
   "id": "20261210T224214.000Z",
   "inizio": "20261211T223345.000Z",
@@ -579,7 +579,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-16T18:37:36Z",
+  "visto": "2026-12-16T19:07:38Z",
   "stato": "inWar",
   "id": "20261214T222702.000Z",
   "inizio": "20261215T212702.000Z",
@@ -587,12 +587,12 @@
   "dimensione": 25,
   "attacchi_per_player": 2,
   "avversario": "NEW PROJECT",
-  "stelle": 55,
-  "pc": 76.7,
-  "attacchi": 27,
+  "stelle": 58,
+  "pc": 80.7,
+  "attacchi": 28,
   "stelle_av": 75,
   "pc_av": 100.0,
-  "attacchi_av": 41,
+  "attacchi_av": 42,
   "stemma_av": "H7W-HPIxIG3coi9_QWBZ3T7x2kZAvsRi1HvYkYZKVyY",
   "livello_av": 29,
   "player": [
@@ -800,6 +800,13 @@
       "t": 100,
       "da": 7,
       "o": 24
+     },
+     {
+      "s": 1,
+      "d": 5,
+      "t": 15,
+      "da": 25,
+      "o": 69
      }
     ]
    },
@@ -937,7 +944,16 @@
     "tag": "#RLGJR8QY",
     "pos": 11,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 161,
+      "pa": 16,
+      "th": 19,
+      "o": 70
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -1344,7 +1360,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-16T18:37:36Z",
+  "visto": "2026-12-16T19:07:38Z",
   "stato": "inWar",
   "id": "20261214T224521.000Z",
   "inizio": "20261215T214521.000Z",
@@ -1352,12 +1368,12 @@
   "dimensione": 20,
   "attacchi_per_player": 2,
   "avversario": "قوس صوران",
-  "stelle": 51,
-  "pc": 91.8,
-  "attacchi": 21,
-  "stelle_av": 31,
-  "pc_av": 55.6,
-  "attacchi_av": 18,
+  "stelle": 54,
+  "pc": 95.7,
+  "attacchi": 23,
+  "stelle_av": 34,
+  "pc_av": 64.0,
+  "attacchi_av": 21,
   "stemma_av": "8Sl5ncQBoVK4qyw5l0QScYz8iZgR8EowCHvVE1S3xBU",
   "livello_av": 27,
   "player": [
@@ -1454,6 +1470,14 @@
       "pa": 5,
       "th": 19,
       "o": 30
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 146,
+      "pa": 7,
+      "th": 19,
+      "o": 44
      }
     ],
     "dif": [
@@ -1488,7 +1512,15 @@
     "pos": 5,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 1,
+      "d": 79,
+      "t": 180,
+      "da": 2,
+      "o": 43
+     }
+    ]
    },
    {
     "nome": "SAM",
@@ -1538,7 +1570,15 @@
     "pos": 9,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 1,
+      "d": 75,
+      "t": 164,
+      "da": 8,
+      "o": 40
+     }
+    ]
    },
    {
     "nome": "Gladiatore",
@@ -1742,6 +1782,14 @@
       "pa": 14,
       "th": 17,
       "o": 39
+     },
+     {
+      "s": 2,
+      "d": 73,
+      "t": 165,
+      "pa": 13,
+      "th": 17,
+      "o": 41
      }
     ],
     "dif": [
@@ -1791,6 +1839,13 @@
       "t": 160,
       "da": 20,
       "o": 33
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 124,
+      "da": 19,
+      "o": 42
      }
     ]
    },

@@ -656,6 +656,11 @@
     "trofei": 249,
     "clan": "I Subarubaracca"
    },
+   "PIER": {
+    "lega": "Legend III",
+    "trofei": 234,
+    "clan": "I Subarubaracca"
+   },
    "Hope": {
     "lega": "Legend III",
     "trofei": 219,
@@ -687,11 +692,6 @@
     "clan": "I Subarubaracca"
    },
    "Mal75": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "Luma": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -826,11 +826,6 @@
     "trofei": 0,
     "clan": "LJMT"
    },
-   "PIER": {
-    "lega": "Legend III",
-    "trofei": 234,
-    "clan": "I Subarubaracca"
-   },
    "Cinghiale_32": {
     "lega": "Legend III",
     "trofei": 183,
@@ -841,9 +836,14 @@
     "trofei": 670,
     "clan": "I Subarubaracca"
    },
+   "Luma": {
+    "lega": "Legend III",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
    "TEAM ★ ALPHA": {
     "lega": "Legend III",
-    "trofei": 486,
+    "trofei": 606,
     "clan": "LJMT"
    },
    "PigsKing32": {
