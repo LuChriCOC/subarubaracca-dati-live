@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-16T19:47:42Z",
+  "visto": "2026-12-16T19:57:35Z",
   "stato": "warEnded",
   "id": "20261210T224214.000Z",
   "inizio": "20261211T223345.000Z",
@@ -579,7 +579,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-16T19:47:42Z",
+  "visto": "2026-12-16T19:57:35Z",
   "stato": "inWar",
   "id": "20261214T222702.000Z",
   "inizio": "20261215T212702.000Z",
@@ -592,7 +592,7 @@
   "attacchi": 29,
   "stelle_av": 75,
   "pc_av": 100.0,
-  "attacchi_av": 45,
+  "attacchi_av": 46,
   "stemma_av": "H7W-HPIxIG3coi9_QWBZ3T7x2kZAvsRi1HvYkYZKVyY",
   "livello_av": 29,
   "player": [
@@ -1381,6 +1381,13 @@
       "t": 120,
       "da": 21,
       "o": 2
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 118,
+      "da": 10,
+      "o": 75
      }
     ]
    }
@@ -1389,7 +1396,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-16T19:47:42Z",
+  "visto": "2026-12-16T19:57:35Z",
   "stato": "inWar",
   "id": "20261214T224521.000Z",
   "inizio": "20261215T214521.000Z",
@@ -1397,12 +1404,12 @@
   "dimensione": 20,
   "attacchi_per_player": 2,
   "avversario": "قوس صوران",
-  "stelle": 57,
-  "pc": 97.5,
-  "attacchi": 27,
-  "stelle_av": 35,
-  "pc_av": 66.5,
-  "attacchi_av": 24,
+  "stelle": 58,
+  "pc": 98.8,
+  "attacchi": 28,
+  "stelle_av": 38,
+  "pc_av": 68.2,
+  "attacchi_av": 27,
   "stemma_av": "8Sl5ncQBoVK4qyw5l0QScYz8iZgR8EowCHvVE1S3xBU",
   "livello_av": 27,
   "player": [
@@ -1516,6 +1523,13 @@
       "t": 161,
       "da": 3,
       "o": 31
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 165,
+      "da": 1,
+      "o": 53
      }
     ]
    },
@@ -1565,6 +1579,13 @@
       "t": 180,
       "da": 2,
       "o": 43
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 168,
+      "da": 1,
+      "o": 54
      }
     ]
    },
@@ -1598,6 +1619,14 @@
       "pa": 7,
       "th": 19,
       "o": 23
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 94,
+      "pa": 13,
+      "th": 17,
+      "o": 52
      }
     ],
     "dif": []
@@ -1747,6 +1776,13 @@
       "t": 109,
       "da": 10,
       "o": 9
+     },
+     {
+      "s": 2,
+      "d": 80,
+      "t": 172,
+      "da": 14,
+      "o": 55
      }
     ]
    },
