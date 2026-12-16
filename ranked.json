@@ -656,11 +656,6 @@
     "trofei": 249,
     "clan": "I Subarubaracca"
    },
-   "PIER": {
-    "lega": "Legend III",
-    "trofei": 234,
-    "clan": "I Subarubaracca"
-   },
    "Hope": {
     "lega": "Legend III",
     "trofei": 219,
@@ -691,27 +686,12 @@
     "trofei": 90,
     "clan": "I Subarubaracca"
    },
-   "Mal75": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "bupalo": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
    "bupalo2": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "THE KRAKEN2": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "Lam75": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -816,9 +796,19 @@
     "trofei": 0,
     "clan": "LJMT"
    },
+   "PIER": {
+    "lega": "Legend III",
+    "trofei": 234,
+    "clan": "I Subarubaracca"
+   },
    "Cinghiale_32": {
     "lega": "Legend III",
     "trofei": 183,
+    "clan": "I Subarubaracca"
+   },
+   "THE KRAKEN2": {
+    "lega": "Legend III",
+    "trofei": 0,
     "clan": "I Subarubaracca"
    },
    "Mast3rPlay": {
@@ -845,6 +835,16 @@
     "lega": "Electro 31",
     "trofei": 217,
     "clan": "LJMT"
+   },
+   "Mal75": {
+    "lega": "Legend III",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "Lam75": {
+    "lega": "Legend III",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
    },
    "SAM": {
     "lega": "Legend III",
