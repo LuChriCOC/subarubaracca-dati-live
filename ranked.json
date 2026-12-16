@@ -633,7 +633,7 @@
    },
    "Andrea": {
     "lega": "Legend III",
-    "trofei": 397,
+    "trofei": 425,
     "clan": "I Subarubaracca"
    },
    "LoRyXD16": {
@@ -684,11 +684,6 @@
    "Broccolo FF": {
     "lega": "Legend III",
     "trofei": 90,
-    "clan": "I Subarubaracca"
-   },
-   "Cinghiale_32": {
-    "lega": "Legend III",
-    "trofei": 59,
     "clan": "I Subarubaracca"
    },
    "Mal75": {
@@ -831,6 +826,11 @@
     "trofei": 220,
     "clan": "I Subarubaracca"
    },
+   "Cinghiale_32": {
+    "lega": "Legend III",
+    "trofei": 168,
+    "clan": "I Subarubaracca"
+   },
    "Mast3rPlay": {
     "lega": "Legend II",
     "trofei": 587,
@@ -913,7 +913,7 @@
    },
    "milk": {
     "lega": "Dragon 28",
-    "trofei": 70,
+    "trofei": 92,
     "clan": "LJMT"
    },
    "Matteo93ktm": {
@@ -938,7 +938,7 @@
    },
    "poa": {
     "lega": "Legend III",
-    "trofei": 161,
+    "trofei": 172,
     "clan": "I Subarubaracca"
    }
   }
