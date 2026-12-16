@@ -621,11 +621,6 @@
     "trofei": 626,
     "clan": "I Subarubaracca"
    },
-   "Sandrone": {
-    "lega": "Legend III",
-    "trofei": 544,
-    "clan": "I Subarubaracca"
-   },
    "zelda": {
     "lega": "Legend III",
     "trofei": 493,
@@ -644,11 +639,6 @@
    "Petos": {
     "lega": "Legend III",
     "trofei": 323,
-    "clan": "I Subarubaracca"
-   },
-   "Andrea ? ? ? ?": {
-    "lega": "Legend III",
-    "trofei": 249,
     "clan": "I Subarubaracca"
    },
    "Hope": {
@@ -821,6 +811,11 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "Andrea ? ? ? ?": {
+    "lega": "Legend III",
+    "trofei": 249,
+    "clan": "LJMT"
+   },
    "TEAM ★ ALPHA": {
     "lega": "Legend III",
     "trofei": 606,
@@ -850,6 +845,11 @@
     "lega": "Legend III",
     "trofei": 172,
     "clan": "LJMT"
+   },
+   "Sandrone": {
+    "lega": "Legend III",
+    "trofei": 544,
+    "clan": "I Subarubaracca"
    },
    "SIMO03": {
     "lega": "Dragon 28",
