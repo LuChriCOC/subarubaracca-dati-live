@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-16T20:37:39Z",
+  "visto": "2026-12-16T20:47:41Z",
   "stato": "warEnded",
   "id": "20261210T224214.000Z",
   "inizio": "20261211T223345.000Z",
@@ -579,7 +579,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-16T20:37:39Z",
+  "visto": "2026-12-16T20:47:41Z",
   "stato": "inWar",
   "id": "20261214T222702.000Z",
   "inizio": "20261215T212702.000Z",
@@ -589,7 +589,7 @@
   "avversario": "NEW PROJECT",
   "stelle": 75,
   "pc": 100.0,
-  "attacchi": 37,
+  "attacchi": 39,
   "stelle_av": 75,
   "pc_av": 100.0,
   "attacchi_av": 47,
@@ -1194,6 +1194,14 @@
       "pa": 19,
       "th": 19,
       "o": 83
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 143,
+      "pa": 4,
+      "th": 19,
+      "o": 86
      }
     ],
     "dif": [
@@ -1305,6 +1313,14 @@
       "pa": 20,
       "th": 19,
       "o": 82
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 172,
+      "pa": 1,
+      "th": 19,
+      "o": 85
      }
     ],
     "dif": [
@@ -1472,7 +1488,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-16T20:37:39Z",
+  "visto": "2026-12-16T20:47:41Z",
   "stato": "inWar",
   "id": "20261214T224521.000Z",
   "inizio": "20261215T214521.000Z",
@@ -1482,10 +1498,10 @@
   "avversario": "قوس صوران",
   "stelle": 60,
   "pc": 100.0,
-  "attacchi": 32,
-  "stelle_av": 57,
-  "pc_av": 97.8,
-  "attacchi_av": 37,
+  "attacchi": 34,
+  "stelle_av": 59,
+  "pc_av": 99.3,
+  "attacchi_av": 38,
   "stemma_av": "8Sl5ncQBoVK4qyw5l0QScYz8iZgR8EowCHvVE1S3xBU",
   "livello_av": 27,
   "player": [
@@ -1614,7 +1630,16 @@
     "tag": "#GPCG8PRRG",
     "pos": 4,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 136,
+      "pa": 2,
+      "th": 19,
+      "o": 71
+     }
+    ],
     "dif": [
      {
       "s": 1,
@@ -1622,6 +1647,13 @@
       "t": 147,
       "da": 2,
       "o": 8
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 156,
+      "da": 4,
+      "o": 72
      }
     ]
    },
@@ -1728,7 +1760,16 @@
     "tag": "#2C2UJQCC",
     "pos": 8,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 143,
+      "pa": 1,
+      "th": 19,
+      "o": 70
+     }
+    ],
     "dif": [
      {
       "s": 2,
