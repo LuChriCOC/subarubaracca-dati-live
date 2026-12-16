@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-16T17:37:33Z",
+  "visto": "2026-12-16T18:07:35Z",
   "stato": "warEnded",
   "id": "20261210T224214.000Z",
   "inizio": "20261211T223345.000Z",
@@ -579,7 +579,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-16T17:37:33Z",
+  "visto": "2026-12-16T18:07:35Z",
   "stato": "inWar",
   "id": "20261214T222702.000Z",
   "inizio": "20261215T212702.000Z",
@@ -587,12 +587,12 @@
   "dimensione": 25,
   "attacchi_per_player": 2,
   "avversario": "NEW PROJECT",
-  "stelle": 54,
-  "pc": 76.6,
-  "attacchi": 25,
+  "stelle": 55,
+  "pc": 76.7,
+  "attacchi": 27,
   "stelle_av": 75,
   "pc_av": 100.0,
-  "attacchi_av": 38,
+  "attacchi_av": 39,
   "stemma_av": "H7W-HPIxIG3coi9_QWBZ3T7x2kZAvsRi1HvYkYZKVyY",
   "livello_av": 29,
   "player": [
@@ -601,7 +601,24 @@
     "tag": "#YLLQ9RJ9Y",
     "pos": 1,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 2,
+      "d": 66,
+      "t": 143,
+      "pa": 4,
+      "th": 19,
+      "o": 64
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 139,
+      "pa": 9,
+      "th": 19,
+      "o": 65
+     }
+    ],
     "dif": [
      {
       "s": 1,
@@ -623,6 +640,13 @@
       "t": 106,
       "da": 6,
       "o": 63
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 127,
+      "da": 8,
+      "o": 66
      }
     ]
    },
@@ -1306,7 +1330,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-16T17:37:33Z",
+  "visto": "2026-12-16T18:07:35Z",
   "stato": "inWar",
   "id": "20261214T224521.000Z",
   "inizio": "20261215T214521.000Z",
@@ -1314,12 +1338,12 @@
   "dimensione": 20,
   "attacchi_per_player": 2,
   "avversario": "قوس صوران",
-  "stelle": 44,
-  "pc": 77.2,
-  "attacchi": 16,
-  "stelle_av": 22,
-  "pc_av": 40.1,
-  "attacchi_av": 11,
+  "stelle": 47,
+  "pc": 82.2,
+  "attacchi": 17,
+  "stelle_av": 25,
+  "pc_av": 46.0,
+  "attacchi_av": 14,
   "stemma_av": "8Sl5ncQBoVK4qyw5l0QScYz8iZgR8EowCHvVE1S3xBU",
   "livello_av": 27,
   "player": [
@@ -1360,6 +1384,13 @@
       "t": 174,
       "da": 5,
       "o": 25
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 143,
+      "da": 3,
+      "o": 29
      }
     ]
    },
@@ -1401,8 +1432,25 @@
     "tag": "#Q9JPRL9GQ",
     "pos": 3,
     "th": 19,
-    "att": [],
-    "dif": []
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 160,
+      "pa": 5,
+      "th": 19,
+      "o": 30
+     }
+    ],
+    "dif": [
+     {
+      "s": 2,
+      "d": 90,
+      "t": 161,
+      "da": 3,
+      "o": 31
+     }
+    ]
    },
    {
     "nome": "Cinghiale_32",
@@ -1704,6 +1752,13 @@
       "t": 180,
       "da": 20,
       "o": 18
+     },
+     {
+      "s": 2,
+      "d": 92,
+      "t": 138,
+      "da": 18,
+      "o": 28
      }
     ]
    }
