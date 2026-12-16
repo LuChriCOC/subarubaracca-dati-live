@@ -621,14 +621,14 @@
     "trofei": 727,
     "clan": "I Subarubaracca"
    },
+   "• Roby D •": {
+    "lega": "Legend III",
+    "trofei": 609,
+    "clan": "I Subarubaracca"
+   },
    "Sandrone": {
     "lega": "Legend III",
     "trofei": 544,
-    "clan": "I Subarubaracca"
-   },
-   "• Roby D •": {
-    "lega": "Legend III",
-    "trofei": 529,
     "clan": "I Subarubaracca"
    },
    "Andrea": {
@@ -638,7 +638,7 @@
    },
    "LoRyXD16": {
     "lega": "Legend III",
-    "trofei": 380,
+    "trofei": 418,
     "clan": "I Subarubaracca"
    },
    "zelda": {
@@ -653,7 +653,12 @@
    },
    "Hope": {
     "lega": "Legend III",
-    "trofei": 192,
+    "trofei": 205,
+    "clan": "I Subarubaracca"
+   },
+   "PetoKappa": {
+    "lega": "Legend III",
+    "trofei": 159,
     "clan": "I Subarubaracca"
    },
    "DarkHawk": {
@@ -669,11 +674,6 @@
    "MaChri": {
     "lega": "Legend III",
     "trofei": 144,
-    "clan": "I Subarubaracca"
-   },
-   "PetoKappa": {
-    "lega": "Legend III",
-    "trofei": 139,
     "clan": "I Subarubaracca"
    },
    "AtTiTuDePrObLeM": {
@@ -833,12 +833,12 @@
    },
    "Mast3rPlay": {
     "lega": "Legend II",
-    "trofei": 627,
+    "trofei": 637,
     "clan": "I Subarubaracca"
    },
    "TEAM ★ ALPHA": {
     "lega": "Legend III",
-    "trofei": 353,
+    "trofei": 380,
     "clan": "LJMT"
    },
    "PigsKing32": {
