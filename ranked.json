@@ -638,7 +638,7 @@
    },
    "LoRyXD16": {
     "lega": "Legend III",
-    "trofei": 462,
+    "trofei": 477,
     "clan": "I Subarubaracca"
    },
    "Andrea": {
@@ -683,7 +683,7 @@
    },
    "Broccolo FF": {
     "lega": "Legend III",
-    "trofei": 90,
+    "trofei": 115,
     "clan": "I Subarubaracca"
    },
    "bupalo": {
@@ -712,11 +712,6 @@
     "clan": "I Subarubaracca"
    },
    "Andrif94 II": {
-    "lega": "Electro 33",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "THE KRAKEN": {
     "lega": "Electro 33",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -804,6 +799,11 @@
    "Cinghiale_32": {
     "lega": "Legend III",
     "trofei": 183,
+    "clan": "I Subarubaracca"
+   },
+   "THE KRAKEN": {
+    "lega": "Electro 33",
+    "trofei": 0,
     "clan": "I Subarubaracca"
    },
    "THE KRAKEN2": {
