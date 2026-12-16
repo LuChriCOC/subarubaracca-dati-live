@@ -633,7 +633,7 @@
    },
    "Andrea": {
     "lega": "Legend III",
-    "trofei": 369,
+    "trofei": 397,
     "clan": "I Subarubaracca"
    },
    "LoRyXD16": {
@@ -653,7 +653,12 @@
    },
    "Hope": {
     "lega": "Legend III",
-    "trofei": 182,
+    "trofei": 192,
+    "clan": "I Subarubaracca"
+   },
+   "Andrea ? ? ? ?": {
+    "lega": "Legend III",
+    "trofei": 145,
     "clan": "I Subarubaracca"
    },
    "PetoKappa": {
@@ -663,17 +668,12 @@
    },
    "DarkHawk": {
     "lega": "Legend III",
-    "trofei": 129,
+    "trofei": 138,
     "clan": "I Subarubaracca"
    },
    "MaChri": {
     "lega": "Legend III",
     "trofei": 122,
-    "clan": "I Subarubaracca"
-   },
-   "Andrea ? ? ? ?": {
-    "lega": "Legend III",
-    "trofei": 115,
     "clan": "I Subarubaracca"
    },
    "AtTiTuDePrObLeM": {
@@ -838,7 +838,7 @@
    },
    "TEAM ★ ALPHA": {
     "lega": "Legend III",
-    "trofei": 328,
+    "trofei": 337,
     "clan": "LJMT"
    },
    "PigsKing32": {
@@ -848,7 +848,7 @@
    },
    "TEAM Γ GAMMA": {
     "lega": "Electro 31",
-    "trofei": 113,
+    "trofei": 142,
     "clan": "LJMT"
    },
    "SAM": {
@@ -878,7 +878,7 @@
    },
    "Beast": {
     "lega": "Electro 33",
-    "trofei": 209,
+    "trofei": 236,
     "clan": "LJMT"
    },
    "GG": {
