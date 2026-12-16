@@ -618,7 +618,7 @@
    },
    "mementomori": {
     "lega": "Legend III",
-    "trofei": 753,
+    "trofei": 891,
     "clan": "I Subarubaracca"
    },
    "• Roby D •": {
@@ -631,6 +631,11 @@
     "trofei": 544,
     "clan": "I Subarubaracca"
    },
+   "zelda": {
+    "lega": "Legend III",
+    "trofei": 474,
+    "clan": "I Subarubaracca"
+   },
    "LoRyXD16": {
     "lega": "Legend III",
     "trofei": 462,
@@ -638,17 +643,17 @@
    },
    "Andrea": {
     "lega": "Legend III",
-    "trofei": 425,
-    "clan": "I Subarubaracca"
-   },
-   "zelda": {
-    "lega": "Legend III",
-    "trofei": 374,
+    "trofei": 434,
     "clan": "I Subarubaracca"
    },
    "Petos": {
     "lega": "Legend III",
     "trofei": 323,
+    "clan": "I Subarubaracca"
+   },
+   "Andrea ? ? ? ?": {
+    "lega": "Legend III",
+    "trofei": 241,
     "clan": "I Subarubaracca"
    },
    "PIER": {
@@ -664,11 +669,6 @@
    "PetoKappa": {
     "lega": "Legend III",
     "trofei": 199,
-    "clan": "I Subarubaracca"
-   },
-   "Andrea ? ? ? ?": {
-    "lega": "Legend III",
-    "trofei": 156,
     "clan": "I Subarubaracca"
    },
    "DarkHawk": {
