@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-16T19:57:35Z",
+  "visto": "2026-12-16T20:07:44Z",
   "stato": "warEnded",
   "id": "20261210T224214.000Z",
   "inizio": "20261211T223345.000Z",
@@ -579,7 +579,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-16T19:57:35Z",
+  "visto": "2026-12-16T20:07:44Z",
   "stato": "inWar",
   "id": "20261214T222702.000Z",
   "inizio": "20261215T212702.000Z",
@@ -1396,7 +1396,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-16T19:57:35Z",
+  "visto": "2026-12-16T20:07:44Z",
   "stato": "inWar",
   "id": "20261214T224521.000Z",
   "inizio": "20261215T214521.000Z",
@@ -1405,11 +1405,11 @@
   "attacchi_per_player": 2,
   "avversario": "قوس صوران",
   "stelle": 58,
-  "pc": 98.8,
-  "attacchi": 28,
-  "stelle_av": 38,
-  "pc_av": 68.2,
-  "attacchi_av": 27,
+  "pc": 99.1,
+  "attacchi": 29,
+  "stelle_av": 43,
+  "pc_av": 75.8,
+  "attacchi_av": 30,
   "stemma_av": "8Sl5ncQBoVK4qyw5l0QScYz8iZgR8EowCHvVE1S3xBU",
   "livello_av": 27,
   "player": [
@@ -1703,7 +1703,15 @@
       "o": 22
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 70,
+      "t": 134,
+      "da": 11,
+      "o": 59
+     }
+    ]
    },
    {
     "nome": "milk",
@@ -1727,6 +1735,13 @@
       "t": 94,
       "da": 12,
       "o": 26
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 124,
+      "da": 11,
+      "o": 57
      }
     ]
    },
@@ -1783,6 +1798,13 @@
       "t": 172,
       "da": 14,
       "o": 55
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 129,
+      "da": 13,
+      "o": 56
      }
     ]
    },
@@ -1857,7 +1879,16 @@
     "tag": "#QUY8JUR29",
     "pos": 17,
     "th": 17,
-    "att": [],
+    "att": [
+     {
+      "s": 2,
+      "d": 99,
+      "t": 180,
+      "pa": 14,
+      "th": 17,
+      "o": 58
+     }
+    ],
     "dif": [
      {
       "s": 2,
