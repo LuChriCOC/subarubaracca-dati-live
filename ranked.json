@@ -661,6 +661,11 @@
     "trofei": 464,
     "clan": "I Subarubaracca"
    },
+   "MaChri": {
+    "lega": "Legend III",
+    "trofei": 367,
+    "clan": "I Subarubaracca"
+   },
    "Hope": {
     "lega": "Legend III",
     "trofei": 356,
@@ -669,11 +674,6 @@
    "poa": {
     "lega": "Legend III",
     "trofei": 332,
-    "clan": "I Subarubaracca"
-   },
-   "MaChri": {
-    "lega": "Legend III",
-    "trofei": 316,
     "clan": "I Subarubaracca"
    },
    "AtTiTuDePrObLeM": {
@@ -903,7 +903,7 @@
    },
    "Mast3rPlay 2nd": {
     "lega": "Dragon 29",
-    "trofei": 268,
+    "trofei": 277,
     "clan": "LJMT"
    },
    "Giulia": {
