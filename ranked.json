@@ -598,7 +598,7 @@
   "2026-12": {
    "Don Arox": {
     "lega": "Legend II",
-    "trofei": 473,
+    "trofei": 486,
     "clan": "I Subarubaracca"
    },
    "Cinghiale32": {
@@ -621,14 +621,19 @@
     "trofei": 916,
     "clan": "I Subarubaracca"
    },
+   "LoRyXD16": {
+    "lega": "Legend III",
+    "trofei": 572,
+    "clan": "I Subarubaracca"
+   },
    "zelda": {
     "lega": "Legend III",
     "trofei": 531,
     "clan": "I Subarubaracca"
    },
-   "LoRyXD16": {
+   "Petos": {
     "lega": "Legend III",
-    "trofei": 530,
+    "trofei": 505,
     "clan": "I Subarubaracca"
    },
    "Cinghiale_32": {
@@ -636,19 +641,14 @@
     "trofei": 463,
     "clan": "I Subarubaracca"
    },
+   "Andrea ? ? ? ?": {
+    "lega": "Legend III",
+    "trofei": 453,
+    "clan": "I Subarubaracca"
+   },
    "Andrea": {
     "lega": "Legend III",
     "trofei": 448,
-    "clan": "I Subarubaracca"
-   },
-   "Petos": {
-    "lega": "Legend III",
-    "trofei": 404,
-    "clan": "I Subarubaracca"
-   },
-   "Andrea ? ? ? ?": {
-    "lega": "Legend III",
-    "trofei": 399,
     "clan": "I Subarubaracca"
    },
    "Hope": {
@@ -803,7 +803,7 @@
    },
    "Mast3rPlay": {
     "lega": "Legend II",
-    "trofei": 731,
+    "trofei": 1157,
     "clan": "I Subarubaracca"
    },
    "Luma": {
@@ -818,7 +818,7 @@
    },
    "TEAM Γ GAMMA": {
     "lega": "Electro 31",
-    "trofei": 217,
+    "trofei": 228,
     "clan": "LJMT"
    },
    "Mal75": {
@@ -898,7 +898,7 @@
    },
    "Mast3rPlay 2nd": {
     "lega": "Dragon 29",
-    "trofei": 61,
+    "trofei": 101,
     "clan": "LJMT"
    },
    "Giulia": {
@@ -908,7 +908,7 @@
    },
    "milk": {
     "lega": "Dragon 28",
-    "trofei": 110,
+    "trofei": 125,
     "clan": "LJMT"
    },
    "Matteo93ktm": {
@@ -933,7 +933,7 @@
    },
    "poa": {
     "lega": "Legend III",
-    "trofei": 224,
+    "trofei": 244,
     "clan": "I Subarubaracca"
    },
    "Luma-3": {
