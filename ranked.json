@@ -623,12 +623,12 @@
    },
    "Cinghiale_32": {
     "lega": "Legend III",
-    "trofei": 829,
+    "trofei": 909,
     "clan": "I Subarubaracca"
    },
    "PetoKappa": {
     "lega": "Legend III",
-    "trofei": 784,
+    "trofei": 864,
     "clan": "I Subarubaracca"
    },
    "LoRyXD16": {
@@ -644,6 +644,11 @@
    "zelda": {
     "lega": "Legend III",
     "trofei": 598,
+    "clan": "I Subarubaracca"
+   },
+   "Andrea ? ? ? ?": {
+    "lega": "Legend III",
+    "trofei": 597,
     "clan": "I Subarubaracca"
    },
    "Petos": {
@@ -815,11 +820,6 @@
     "lega": "Legend II",
     "trofei": 1172,
     "clan": "I Subarubaracca"
-   },
-   "Andrea ? ? ? ?": {
-    "lega": "Legend III",
-    "trofei": 597,
-    "clan": "LJMT"
    },
    "TEAM ★ ALPHA": {
     "lega": "Legend III",

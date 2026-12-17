@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-17T22:07:41Z",
+  "visto": "2026-12-17T22:17:41Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-17T22:07:41Z",
+  "visto": "2026-12-17T22:17:41Z",
   "stato": "inWar",
   "id": "20261216T224010.000Z",
   "inizio": "20261217T214010.000Z",
@@ -231,7 +231,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-17T22:07:41Z",
+  "visto": "2026-12-17T22:17:41Z",
   "stato": "inWar",
   "id": "20261216T230334.000Z",
   "inizio": "20261217T220334.000Z",
@@ -239,9 +239,9 @@
   "dimensione": 30,
   "attacchi_per_player": 2,
   "avversario": "LOS EXILIADOS",
-  "stelle": 0,
-  "pc": 0.0,
-  "attacchi": 0,
+  "stelle": 5,
+  "pc": 6.6,
+  "attacchi": 2,
   "stelle_av": 0,
   "pc_av": 0.0,
   "attacchi_av": 0,
@@ -293,7 +293,24 @@
     "tag": "#2VJ0LG80",
     "pos": 6,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 146,
+      "pa": 1,
+      "th": 19,
+      "o": 1
+     },
+     {
+      "s": 2,
+      "d": 98,
+      "t": 180,
+      "pa": 2,
+      "th": 19,
+      "o": 2
+     }
+    ],
     "dif": []
    },
    {
