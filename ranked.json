@@ -598,7 +598,7 @@
   "2026-12": {
    "Don Arox": {
     "lega": "Legend II",
-    "trofei": 486,
+    "trofei": 503,
     "clan": "I Subarubaracca"
    },
    "Cinghiale32": {
@@ -623,12 +623,17 @@
    },
    "LoRyXD16": {
     "lega": "Legend III",
-    "trofei": 572,
+    "trofei": 631,
+    "clan": "I Subarubaracca"
+   },
+   "Sandrone": {
+    "lega": "Legend III",
+    "trofei": 593,
     "clan": "I Subarubaracca"
    },
    "zelda": {
     "lega": "Legend III",
-    "trofei": 544,
+    "trofei": 559,
     "clan": "I Subarubaracca"
    },
    "Petos": {
@@ -723,7 +728,7 @@
    },
    "♦️CIP♥️": {
     "lega": "Dragon 30",
-    "trofei": 264,
+    "trofei": 279,
     "clan": "I Subarubaracca"
    },
    "Spidey$": {
@@ -840,11 +845,6 @@
     "lega": "Legend III",
     "trofei": 189,
     "clan": "LJMT"
-   },
-   "Sandrone": {
-    "lega": "Legend III",
-    "trofei": 593,
-    "clan": "I Subarubaracca"
    },
    "SIMO03": {
     "lega": "Dragon 28",
