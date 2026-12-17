@@ -608,7 +608,7 @@
    },
    "DarkHawk": {
     "lega": "Legend III",
-    "trofei": 1047,
+    "trofei": 1066,
     "clan": "I Subarubaracca"
    },
    "• Roby D •": {
@@ -643,7 +643,7 @@
    },
    "Petos": {
     "lega": "Legend III",
-    "trofei": 505,
+    "trofei": 545,
     "clan": "I Subarubaracca"
    },
    "Andrea": {
@@ -656,6 +656,11 @@
     "trofei": 463,
     "clan": "I Subarubaracca"
    },
+   "PetoKappa": {
+    "lega": "Legend III",
+    "trofei": 395,
+    "clan": "I Subarubaracca"
+   },
    "Hope": {
     "lega": "Legend III",
     "trofei": 356,
@@ -666,14 +671,9 @@
     "trofei": 332,
     "clan": "I Subarubaracca"
    },
-   "PetoKappa": {
-    "lega": "Legend III",
-    "trofei": 315,
-    "clan": "I Subarubaracca"
-   },
    "MaChri": {
     "lega": "Legend III",
-    "trofei": 183,
+    "trofei": 253,
     "clan": "I Subarubaracca"
    },
    "AtTiTuDePrObLeM": {
@@ -683,7 +683,7 @@
    },
    "Broccolo FF": {
     "lega": "Legend III",
-    "trofei": 125,
+    "trofei": 138,
     "clan": "I Subarubaracca"
    },
    "PigsKing32": {
@@ -818,7 +818,7 @@
    },
    "Mast3rPlay": {
     "lega": "Legend II",
-    "trofei": 1157,
+    "trofei": 1172,
     "clan": "I Subarubaracca"
    },
    "TEAM ★ ALPHA": {
@@ -848,7 +848,7 @@
    },
    "SAM": {
     "lega": "Legend III",
-    "trofei": 256,
+    "trofei": 269,
     "clan": "LJMT"
    },
    "SIMO03": {
@@ -893,7 +893,7 @@
    },
    "Bruno": {
     "lega": "Titan 27",
-    "trofei": 89,
+    "trofei": 129,
     "clan": "LJMT"
    },
    "⚔️Trouble-2⚔️": {
@@ -913,7 +913,7 @@
    },
    "milk": {
     "lega": "Dragon 28",
-    "trofei": 125,
+    "trofei": 205,
     "clan": "LJMT"
    },
    "Matteo93ktm": {
