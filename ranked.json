@@ -623,12 +623,17 @@
    },
    "LoRyXD16": {
     "lega": "Legend III",
-    "trofei": 631,
+    "trofei": 661,
     "clan": "I Subarubaracca"
    },
    "Sandrone": {
     "lega": "Legend III",
     "trofei": 593,
+    "clan": "I Subarubaracca"
+   },
+   "Andrea ? ? ? ?": {
+    "lega": "Legend III",
+    "trofei": 584,
     "clan": "I Subarubaracca"
    },
    "zelda": {
@@ -639,11 +644,6 @@
    "Petos": {
     "lega": "Legend III",
     "trofei": 505,
-    "clan": "I Subarubaracca"
-   },
-   "Andrea ? ? ? ?": {
-    "lega": "Legend III",
-    "trofei": 502,
     "clan": "I Subarubaracca"
    },
    "Andrea": {
@@ -661,9 +661,19 @@
     "trofei": 356,
     "clan": "I Subarubaracca"
    },
+   "poa": {
+    "lega": "Legend III",
+    "trofei": 332,
+    "clan": "I Subarubaracca"
+   },
    "PetoKappa": {
     "lega": "Legend III",
     "trofei": 235,
+    "clan": "I Subarubaracca"
+   },
+   "MaChri": {
+    "lega": "Legend III",
+    "trofei": 183,
     "clan": "I Subarubaracca"
    },
    "AtTiTuDePrObLeM": {
@@ -779,11 +789,6 @@
    "Andrif94": {
     "lega": "Legend II",
     "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "MaChri": {
-    "lega": "Legend III",
-    "trofei": 183,
     "clan": "I Subarubaracca"
    },
    "Damiano": {
@@ -929,11 +934,6 @@
    "Luma-2": {
     "lega": "Witch 17",
     "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "poa": {
-    "lega": "Legend III",
-    "trofei": 332,
     "clan": "I Subarubaracca"
    },
    "Luma-3": {
