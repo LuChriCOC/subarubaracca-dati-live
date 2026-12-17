@@ -631,11 +631,6 @@
     "trofei": 593,
     "clan": "I Subarubaracca"
    },
-   "Andrea ? ? ? ?": {
-    "lega": "Legend III",
-    "trofei": 584,
-    "clan": "I Subarubaracca"
-   },
    "zelda": {
     "lega": "Legend III",
     "trofei": 569,
@@ -673,7 +668,7 @@
    },
    "MaChri": {
     "lega": "Legend III",
-    "trofei": 253,
+    "trofei": 306,
     "clan": "I Subarubaracca"
    },
    "AtTiTuDePrObLeM": {
@@ -821,6 +816,11 @@
     "trofei": 1172,
     "clan": "I Subarubaracca"
    },
+   "Andrea ? ? ? ?": {
+    "lega": "Legend III",
+    "trofei": 584,
+    "clan": "LJMT"
+   },
    "TEAM ★ ALPHA": {
     "lega": "Legend III",
     "trofei": 606,
@@ -893,7 +893,7 @@
    },
    "Bruno": {
     "lega": "Titan 27",
-    "trofei": 129,
+    "trofei": 197,
     "clan": "LJMT"
    },
    "⚔️Trouble-2⚔️": {
