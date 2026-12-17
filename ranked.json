@@ -668,7 +668,7 @@
    },
    "PetoKappa": {
     "lega": "Legend III",
-    "trofei": 275,
+    "trofei": 315,
     "clan": "I Subarubaracca"
    },
    "MaChri": {
@@ -687,6 +687,11 @@
     "clan": "I Subarubaracca"
    },
    "PigsKing32": {
+    "lega": "Legend III",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "Luma": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -816,11 +821,6 @@
     "trofei": 1157,
     "clan": "I Subarubaracca"
    },
-   "Luma": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "TEAM ★ ALPHA": {
     "lega": "Legend III",
     "trofei": 606,
@@ -848,7 +848,7 @@
    },
    "SAM": {
     "lega": "Legend III",
-    "trofei": 229,
+    "trofei": 256,
     "clan": "LJMT"
    },
    "SIMO03": {
