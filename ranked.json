@@ -656,14 +656,14 @@
     "trofei": 561,
     "clan": "I Subarubaracca"
    },
+   "MaChri": {
+    "lega": "Legend III",
+    "trofei": 476,
+    "clan": "I Subarubaracca"
+   },
    "Andrea": {
     "lega": "Legend III",
     "trofei": 464,
-    "clan": "I Subarubaracca"
-   },
-   "MaChri": {
-    "lega": "Legend III",
-    "trofei": 452,
     "clan": "I Subarubaracca"
    },
    "Hope": {
@@ -687,11 +687,6 @@
     "clan": "I Subarubaracca"
    },
    "PigsKing32": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "Luma": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -821,6 +816,11 @@
     "trofei": 1172,
     "clan": "I Subarubaracca"
    },
+   "Luma": {
+    "lega": "Legend III",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
    "TEAM ★ ALPHA": {
     "lega": "Legend III",
     "trofei": 606,
@@ -908,7 +908,7 @@
    },
    "Giulia": {
     "lega": "Titan 25",
-    "trofei": 90,
+    "trofei": 105,
     "clan": "LJMT"
    },
    "milk": {
