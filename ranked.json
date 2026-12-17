@@ -626,6 +626,16 @@
     "trofei": 701,
     "clan": "I Subarubaracca"
    },
+   "Cinghiale_32": {
+    "lega": "Legend III",
+    "trofei": 663,
+    "clan": "I Subarubaracca"
+   },
+   "PetoKappa": {
+    "lega": "Legend III",
+    "trofei": 635,
+    "clan": "I Subarubaracca"
+   },
    "Sandrone": {
     "lega": "Legend III",
     "trofei": 604,
@@ -641,19 +651,9 @@
     "trofei": 545,
     "clan": "I Subarubaracca"
    },
-   "Cinghiale_32": {
-    "lega": "Legend III",
-    "trofei": 503,
-    "clan": "I Subarubaracca"
-   },
    "Andrea": {
     "lega": "Legend III",
     "trofei": 464,
-    "clan": "I Subarubaracca"
-   },
-   "PetoKappa": {
-    "lega": "Legend III",
-    "trofei": 395,
     "clan": "I Subarubaracca"
    },
    "Hope": {
@@ -828,7 +828,7 @@
    },
    "TEAM Γ GAMMA": {
     "lega": "Electro 31",
-    "trofei": 228,
+    "trofei": 241,
     "clan": "LJMT"
    },
    "Mal75": {
@@ -903,7 +903,7 @@
    },
    "Mast3rPlay 2nd": {
     "lega": "Dragon 29",
-    "trofei": 247,
+    "trofei": 268,
     "clan": "LJMT"
    },
    "Giulia": {
