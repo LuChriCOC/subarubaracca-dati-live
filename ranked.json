@@ -598,7 +598,7 @@
   "2026-12": {
    "Don Arox": {
     "lega": "Legend II",
-    "trofei": 413,
+    "trofei": 428,
     "clan": "I Subarubaracca"
    },
    "Cinghiale32": {
@@ -606,9 +606,9 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "Andrif94": {
-    "lega": "Legend II",
-    "trofei": 0,
+   "DarkHawk": {
+    "lega": "Legend III",
+    "trofei": 1028,
     "clan": "I Subarubaracca"
    },
    "mementomori": {
@@ -618,22 +618,17 @@
    },
    "• Roby D •": {
     "lega": "Legend III",
-    "trofei": 868,
+    "trofei": 881,
     "clan": "I Subarubaracca"
    },
-   "DarkHawk": {
+   "LoRyXD16": {
     "lega": "Legend III",
-    "trofei": 544,
+    "trofei": 504,
     "clan": "I Subarubaracca"
    },
    "zelda": {
     "lega": "Legend III",
     "trofei": 493,
-    "clan": "I Subarubaracca"
-   },
-   "LoRyXD16": {
-    "lega": "Legend III",
-    "trofei": 477,
     "clan": "I Subarubaracca"
    },
    "Andrea": {
@@ -653,7 +648,7 @@
    },
    "PetoKappa": {
     "lega": "Legend III",
-    "trofei": 199,
+    "trofei": 222,
     "clan": "I Subarubaracca"
    },
    "AtTiTuDePrObLeM": {
@@ -678,7 +673,7 @@
    },
    "and66nav": {
     "lega": "Electro 33",
-    "trofei": 339,
+    "trofei": 379,
     "clan": "I Subarubaracca"
    },
    "hummer": {
@@ -687,11 +682,6 @@
     "clan": "I Subarubaracca"
    },
    "ethan e noah": {
-    "lega": "Electro 33",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "Andrif94 II": {
     "lega": "Electro 33",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -766,9 +756,14 @@
     "trofei": 0,
     "clan": "LJMT"
    },
+   "Andrif94": {
+    "lega": "Legend II",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
    "MaChri": {
     "lega": "Legend III",
-    "trofei": 144,
+    "trofei": 155,
     "clan": "I Subarubaracca"
    },
    "Damiano": {
@@ -783,7 +778,7 @@
    },
    "Cinghiale_32": {
     "lega": "Legend III",
-    "trofei": 343,
+    "trofei": 357,
     "clan": "I Subarubaracca"
    },
    "THE KRAKEN": {
@@ -836,6 +831,11 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "Andrif94 II": {
+    "lega": "Electro 33",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
    "SAM": {
     "lega": "Legend III",
     "trofei": 172,
@@ -843,7 +843,7 @@
    },
    "Sandrone": {
     "lega": "Legend III",
-    "trofei": 544,
+    "trofei": 575,
     "clan": "I Subarubaracca"
    },
    "SIMO03": {
@@ -908,7 +908,7 @@
    },
    "milk": {
     "lega": "Dragon 28",
-    "trofei": 92,
+    "trofei": 110,
     "clan": "LJMT"
    },
    "Matteo93ktm": {
@@ -933,7 +933,7 @@
    },
    "poa": {
     "lega": "Legend III",
-    "trofei": 184,
+    "trofei": 224,
     "clan": "I Subarubaracca"
    },
    "Luma-3": {
