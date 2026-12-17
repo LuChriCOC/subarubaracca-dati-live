@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-17T23:07:47Z",
+  "visto": "2026-12-17T23:17:46Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-17T23:07:47Z",
+  "visto": "2026-12-17T23:17:46Z",
   "stato": "inWar",
   "id": "20261216T224010.000Z",
   "inizio": "20261217T214010.000Z",
@@ -31,12 +31,12 @@
   "dimensione": 20,
   "attacchi_per_player": 2,
   "avversario": "Polska Fun",
-  "stelle": 19,
-  "pc": 33.5,
-  "attacchi": 7,
-  "stelle_av": 1,
-  "pc_av": 4.2,
-  "attacchi_av": 1,
+  "stelle": 22,
+  "pc": 38.5,
+  "attacchi": 8,
+  "stelle_av": 3,
+  "pc_av": 8.4,
+  "attacchi_av": 2,
   "stemma_av": "3tN7FL2xdssRfx0ggH0bf4jvc2lnFvwrR4Q_oskutRo",
   "livello_av": 36,
   "player": [
@@ -201,7 +201,15 @@
     "pos": 14,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 85,
+      "t": 136,
+      "da": 9,
+      "o": 10
+     }
+    ]
    },
    {
     "nome": "bupalo2",
@@ -240,6 +248,14 @@
       "pa": 17,
       "th": 18,
       "o": 8
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 116,
+      "pa": 5,
+      "th": 19,
+      "o": 9
      }
     ],
     "dif": []
@@ -273,7 +289,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-17T23:07:47Z",
+  "visto": "2026-12-17T23:17:46Z",
   "stato": "inWar",
   "id": "20261216T230334.000Z",
   "inizio": "20261217T220334.000Z",
