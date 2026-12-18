@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-18T00:07:56Z",
+  "visto": "2026-12-18T05:07:57Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-18T00:07:56Z",
+  "visto": "2026-12-18T05:07:57Z",
   "stato": "inWar",
   "id": "20261216T224010.000Z",
   "inizio": "20261217T214010.000Z",
@@ -31,9 +31,9 @@
   "dimensione": 20,
   "attacchi_per_player": 2,
   "avversario": "Polska Fun",
-  "stelle": 25,
-  "pc": 43.5,
-  "attacchi": 9,
+  "stelle": 31,
+  "pc": 53.5,
+  "attacchi": 11,
   "stelle_av": 3,
   "pc_av": 8.4,
   "attacchi_av": 2,
@@ -111,7 +111,24 @@
     "tag": "#QQRQ9YGYQ",
     "pos": 5,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 134,
+      "pa": 10,
+      "th": 19,
+      "o": 12
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 112,
+      "pa": 11,
+      "th": 19,
+      "o": 13
+     }
+    ],
     "dif": []
    },
    {
@@ -298,7 +315,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-18T00:07:56Z",
+  "visto": "2026-12-18T05:07:57Z",
   "stato": "inWar",
   "id": "20261216T230334.000Z",
   "inizio": "20261217T220334.000Z",
@@ -306,9 +323,9 @@
   "dimensione": 30,
   "attacchi_per_player": 2,
   "avversario": "LOS EXILIADOS",
-  "stelle": 16,
-  "pc": 19.2,
-  "attacchi": 8,
+  "stelle": 21,
+  "pc": 25.5,
+  "attacchi": 10,
   "stelle_av": 0,
   "pc_av": 0.0,
   "attacchi_av": 0,
@@ -505,7 +522,24 @@
     "tag": "#8CVG2UJC",
     "pos": 22,
     "th": 18,
-    "att": [],
+    "att": [
+     {
+      "s": 2,
+      "d": 88,
+      "t": 148,
+      "pa": 24,
+      "th": 16,
+      "o": 9
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 142,
+      "pa": 25,
+      "th": 15,
+      "o": 10
+     }
+    ],
     "dif": []
    },
    {
