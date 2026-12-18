@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-18T14:08:00Z",
+  "visto": "2026-12-18T15:07:52Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-18T14:08:00Z",
+  "visto": "2026-12-18T15:07:52Z",
   "stato": "inWar",
   "id": "20261216T224010.000Z",
   "inizio": "20261217T214010.000Z",
@@ -31,12 +31,12 @@
   "dimensione": 20,
   "attacchi_per_player": 2,
   "avversario": "Polska Fun",
-  "stelle": 53,
-  "pc": 90.7,
-  "attacchi": 21,
-  "stelle_av": 34,
-  "pc_av": 63.9,
-  "attacchi_av": 15,
+  "stelle": 60,
+  "pc": 100.0,
+  "attacchi": 25,
+  "stelle_av": 39,
+  "pc_av": 72.8,
+  "attacchi_av": 17,
   "stemma_av": "3tN7FL2xdssRfx0ggH0bf4jvc2lnFvwrR4Q_oskutRo",
   "livello_av": 36,
   "player": [
@@ -268,7 +268,15 @@
       "o": 2
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 79,
+      "t": 162,
+      "da": 3,
+      "o": 42
+     }
+    ]
    },
    {
     "nome": "zelda",
@@ -293,7 +301,15 @@
       "o": 30
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 107,
+      "da": 3,
+      "o": 41
+     }
+    ]
    },
    {
     "nome": "Hope",
@@ -366,7 +382,24 @@
     "tag": "#LUPU8GJ9L",
     "pos": 15,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 121,
+      "pa": 7,
+      "th": 19,
+      "o": 37
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 103,
+      "pa": 14,
+      "th": 19,
+      "o": 38
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -382,7 +415,24 @@
     "tag": "#L82QJY9Y9",
     "pos": 16,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 130,
+      "pa": 15,
+      "th": 19,
+      "o": 39
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 119,
+      "pa": 18,
+      "th": 18,
+      "o": 40
+     }
+    ],
     "dif": [
      {
       "s": 1,
@@ -504,7 +554,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-18T14:08:00Z",
+  "visto": "2026-12-18T15:07:52Z",
   "stato": "inWar",
   "id": "20261216T230334.000Z",
   "inizio": "20261217T220334.000Z",
@@ -515,9 +565,9 @@
   "stelle": 51,
   "pc": 58.7,
   "attacchi": 26,
-  "stelle_av": 47,
-  "pc_av": 52.7,
-  "attacchi_av": 20,
+  "stelle_av": 60,
+  "pc_av": 68.4,
+  "attacchi_av": 25,
   "stemma_av": "_Gmf3if12hlIe2YBawbn3xlzOjhU2LUvY2QLuvZwSlw",
   "livello_av": 28,
   "player": [
@@ -598,7 +648,15 @@
     "pos": 4,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 79,
+      "t": 141,
+      "da": 5,
+      "o": 51
+     }
+    ]
    },
    {
     "nome": "THE KRAKEN",
@@ -623,7 +681,15 @@
       "o": 22
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 148,
+      "da": 5,
+      "o": 50
+     }
+    ]
    },
    {
     "nome": "Andrea ? ? ? ?",
@@ -730,7 +796,15 @@
     "pos": 10,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 93,
+      "t": 166,
+      "da": 8,
+      "o": 49
+     }
+    ]
    },
    {
     "nome": "SAM",
@@ -738,7 +812,15 @@
     "pos": 11,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 136,
+      "da": 16,
+      "o": 48
+     }
+    ]
    },
    {
     "nome": "GG",
@@ -746,7 +828,15 @@
     "pos": 12,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 166,
+      "da": 16,
+      "o": 47
+     }
+    ]
    },
    {
     "nome": "PigsKing32",
