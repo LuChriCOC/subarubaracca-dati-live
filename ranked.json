@@ -631,6 +631,11 @@
     "trofei": 720,
     "clan": "I Subarubaracca"
    },
+   "Petos": {
+    "lega": "Legend III",
+    "trofei": 610,
+    "clan": "I Subarubaracca"
+   },
    "Sandrone": {
     "lega": "Legend III",
     "trofei": 604,
@@ -644,11 +649,6 @@
    "Andrea ? ? ? ?": {
     "lega": "Legend III",
     "trofei": 597,
-    "clan": "I Subarubaracca"
-   },
-   "Petos": {
-    "lega": "Legend III",
-    "trofei": 570,
     "clan": "I Subarubaracca"
    },
    "MaChri": {
@@ -766,6 +766,11 @@
     "trofei": 29,
     "clan": "LJMT"
    },
+   "THE KRAKEN3": {
+    "lega": "Dragon 29",
+    "trofei": 0,
+    "clan": "LJMT"
+   },
    "___Samu___": {
     "lega": "P.E.K.K.A 23",
     "trofei": 0,
@@ -823,7 +828,7 @@
    },
    "PetoKappa": {
     "lega": "Legend III",
-    "trofei": 1011,
+    "trofei": 1027,
     "clan": "LJMT"
    },
    "TEAM Γ GAMMA": {
@@ -883,11 +888,6 @@
    },
    "Damiano2": {
     "lega": "P.E.K.K.A 24",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "THE KRAKEN3": {
-    "lega": "Dragon 29",
     "trofei": 0,
     "clan": "I Subarubaracca"
    },

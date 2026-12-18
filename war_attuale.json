@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-18T06:07:46Z",
+  "visto": "2026-12-18T07:07:48Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-18T06:07:46Z",
+  "visto": "2026-12-18T07:07:48Z",
   "stato": "inWar",
   "id": "20261216T224010.000Z",
   "inizio": "20261217T214010.000Z",
@@ -31,12 +31,12 @@
   "dimensione": 20,
   "attacchi_per_player": 2,
   "avversario": "Polska Fun",
-  "stelle": 31,
-  "pc": 53.5,
-  "attacchi": 11,
-  "stelle_av": 11,
-  "pc_av": 23.4,
-  "attacchi_av": 5,
+  "stelle": 34,
+  "pc": 58.5,
+  "attacchi": 12,
+  "stelle_av": 16,
+  "pc_av": 32.6,
+  "attacchi_av": 7,
   "stemma_av": "3tN7FL2xdssRfx0ggH0bf4jvc2lnFvwrR4Q_oskutRo",
   "livello_av": 36,
   "player": [
@@ -202,7 +202,16 @@
     "tag": "#2JRC9Y9LP",
     "pos": 10,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 105,
+      "pa": 12,
+      "th": 19,
+      "o": 19
+     }
+    ],
     "dif": []
    },
    {
@@ -324,7 +333,15 @@
     "pos": 19,
     "th": 17,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 85,
+      "t": 180,
+      "da": 15,
+      "o": 18
+     }
+    ]
    },
    {
     "nome": "Andreableee",
@@ -332,14 +349,22 @@
     "pos": 20,
     "th": 9,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 48,
+      "da": 15,
+      "o": 17
+     }
+    ]
    }
   ]
  },
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-18T06:07:46Z",
+  "visto": "2026-12-18T07:07:48Z",
   "stato": "inWar",
   "id": "20261216T230334.000Z",
   "inizio": "20261217T220334.000Z",
@@ -347,12 +372,12 @@
   "dimensione": 30,
   "attacchi_per_player": 2,
   "avversario": "LOS EXILIADOS",
-  "stelle": 36,
-  "pc": 41.5,
-  "attacchi": 16,
-  "stelle_av": 25,
-  "pc_av": 29.3,
-  "attacchi_av": 9,
+  "stelle": 40,
+  "pc": 47.5,
+  "attacchi": 18,
+  "stelle_av": 28,
+  "pc_av": 32.7,
+  "attacchi_av": 10,
   "stemma_av": "_Gmf3if12hlIe2YBawbn3xlzOjhU2LUvY2QLuvZwSlw",
   "livello_av": 28,
   "player": [
@@ -533,7 +558,15 @@
     "pos": 15,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 134,
+      "da": 14,
+      "o": 26
+     }
+    ]
    },
    {
     "nome": "Lam75",
@@ -604,7 +637,24 @@
     "tag": "#GC9QQV9CV",
     "pos": 20,
     "th": 17,
-    "att": [],
+    "att": [
+     {
+      "s": 2,
+      "d": 86,
+      "t": 150,
+      "pa": 6,
+      "th": 19,
+      "o": 27
+     },
+     {
+      "s": 2,
+      "d": 94,
+      "t": 147,
+      "pa": 20,
+      "th": 18,
+      "o": 28
+     }
+    ],
     "dif": []
    },
    {

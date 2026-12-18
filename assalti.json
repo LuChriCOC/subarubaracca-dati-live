@@ -1,10 +1,30 @@
 {
- "aggiornato": "2026-12-14T08:07:33Z",
+ "aggiornato": "2026-12-18T07:07:49Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
  },
  "weekend": [
+  {
+   "inizio": "20261218T070000.000Z",
+   "fine": "20261221T070000.000Z",
+   "stato": "ongoing",
+   "clan": [
+    {
+     "nome": "I Subarubaracca",
+     "oro": 0,
+     "raid": 0,
+     "completati": 0,
+     "attacchi": 0,
+     "distretti": 0,
+     "player": 0,
+     "med_att": 0,
+     "med_dif": 0
+    }
+   ],
+   "player": [],
+   "assenti": []
+  },
   {
    "inizio": "20261211T070000.000Z",
    "fine": "20261214T070000.000Z",
@@ -4178,37 +4198,6 @@
      "player": 0,
      "med_att": 225,
      "med_dif": 205
-    },
-    {
-     "nome": "LJMT",
-     "oro": 0,
-     "raid": 2,
-     "completati": null,
-     "attacchi": 0,
-     "distretti": 0,
-     "player": 0,
-     "med_att": 0,
-     "med_dif": 0
-    }
-   ],
-   "player": [],
-   "assenti": []
-  },
-  {
-   "inizio": "20260925T070000.000Z",
-   "fine": "20260928T070000.000Z",
-   "stato": "ended",
-   "clan": [
-    {
-     "nome": "I Subarubaracca",
-     "oro": 1152804,
-     "raid": 13,
-     "completati": null,
-     "attacchi": 273,
-     "distretti": 101,
-     "player": 0,
-     "med_att": 206,
-     "med_dif": 228
     },
     {
      "nome": "LJMT",
