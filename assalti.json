@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18T11:07:51Z",
+ "aggiornato": "2026-12-18T12:07:53Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,12 +12,12 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 80700,
-     "raid": 0,
+     "oro": 103074,
+     "raid": 1,
      "completati": 0,
-     "attacchi": 18,
-     "distretti": 7,
-     "player": 3,
+     "attacchi": 24,
+     "distretti": 8,
+     "player": 5,
      "med_att": 0,
      "med_dif": 0
     },
@@ -63,6 +63,26 @@
      "att": 6,
      "lim": 6,
      "oro": 23891
+    },
+    {
+     "nome": "MaChri",
+     "tag": "#YLLQ9RJ9Y",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 3,
+     "lim": 6,
+     "oro": 11324
+    },
+    {
+     "nome": "Petos",
+     "tag": "#9VVV0VP",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 3,
+     "lim": 5,
+     "oro": 11050
     }
    ],
    "assenti": [
@@ -151,20 +171,12 @@
      "tag": "#8GV2CCU2V"
     },
     {
-     "nome": "MaChri",
-     "tag": "#YLLQ9RJ9Y"
-    },
-    {
      "nome": "mementomori",
      "tag": "#QQRQ9YGYQ"
     },
     {
      "nome": "michele10",
      "tag": "#82808RUU"
-    },
-    {
-     "nome": "Petos",
-     "tag": "#9VVV0VP"
     },
     {
      "nome": "Pierone11",

@@ -618,7 +618,7 @@
    },
    "mementomori": {
     "lega": "Legend III",
-    "trofei": 943,
+    "trofei": 969,
     "clan": "I Subarubaracca"
    },
    "LoRyXD16": {
@@ -629,11 +629,6 @@
    "Andrea ? ? ? ?": {
     "lega": "Legend III",
     "trofei": 622,
-    "clan": "I Subarubaracca"
-   },
-   "Sandrone": {
-    "lega": "Legend III",
-    "trofei": 618,
     "clan": "I Subarubaracca"
    },
    "Petos": {
@@ -855,6 +850,11 @@
     "lega": "Legend III",
     "trofei": 269,
     "clan": "LJMT"
+   },
+   "Sandrone": {
+    "lega": "Legend III",
+    "trofei": 618,
+    "clan": "I Subarubaracca"
    },
    "SIMO03": {
     "lega": "Dragon 28",
