@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18T13:07:49Z",
+ "aggiornato": "2026-12-18T14:08:01Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,12 +12,12 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 192111,
-     "raid": 2,
-     "completati": 1,
-     "attacchi": 44,
-     "distretti": 17,
-     "player": 8,
+     "oro": 233386,
+     "raid": 3,
+     "completati": 2,
+     "attacchi": 53,
+     "distretti": 21,
+     "player": 9,
      "med_att": 0,
      "med_dif": 0
     },
@@ -34,6 +34,16 @@
     }
    ],
    "player": [
+    {
+     "nome": "mementomori",
+     "tag": "#QQRQ9YGYQ",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 31645
+    },
     {
      "nome": "Spidey$",
      "tag": "#GY00QVQQY",
@@ -63,6 +73,16 @@
      "att": 6,
      "lim": 6,
      "oro": 28157
+    },
+    {
+     "nome": "and66nav",
+     "tag": "#QJG9URP8G",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 26692
     },
     {
      "nome": "Petos",
@@ -95,24 +115,14 @@
      "oro": 23122
     },
     {
-     "nome": "and66nav",
-     "tag": "#QJG9URP8G",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 5,
-     "lim": 6,
-     "oro": 22722
-    },
-    {
      "nome": "MaChri",
      "tag": "#YLLQ9RJ9Y",
      "in": [
       "I Subarubaracca"
      ],
-     "att": 3,
+     "att": 5,
      "lim": 6,
-     "oro": 11324
+     "oro": 16984
     }
    ],
    "assenti": [
@@ -197,16 +207,16 @@
      "tag": "#8GV2CCU2V"
     },
     {
-     "nome": "mementomori",
-     "tag": "#QQRQ9YGYQ"
-    },
-    {
      "nome": "michele10",
      "tag": "#82808RUU"
     },
     {
      "nome": "Pierone11",
      "tag": "#LQ2VVG8J"
+    },
+    {
+     "nome": "PigsKing32",
+     "tag": "#2C2UJQCC"
     },
     {
      "nome": "THE KRAKEN",
