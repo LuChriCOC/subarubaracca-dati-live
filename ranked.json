@@ -598,7 +598,7 @@
   "2026-12": {
    "Don Arox": {
     "lega": "Legend II",
-    "trofei": 543,
+    "trofei": 557,
     "clan": "I Subarubaracca"
    },
    "Cinghiale32": {
@@ -623,22 +623,22 @@
    },
    "LoRyXD16": {
     "lega": "Legend III",
-    "trofei": 720,
+    "trofei": 729,
+    "clan": "I Subarubaracca"
+   },
+   "Petos": {
+    "lega": "Legend III",
+    "trofei": 678,
+    "clan": "I Subarubaracca"
+   },
+   "zelda": {
+    "lega": "Legend III",
+    "trofei": 651,
     "clan": "I Subarubaracca"
    },
    "Andrea ? ? ? ?": {
     "lega": "Legend III",
     "trofei": 622,
-    "clan": "I Subarubaracca"
-   },
-   "Petos": {
-    "lega": "Legend III",
-    "trofei": 610,
-    "clan": "I Subarubaracca"
-   },
-   "zelda": {
-    "lega": "Legend III",
-    "trofei": 598,
     "clan": "I Subarubaracca"
    },
    "MaChri": {
@@ -651,14 +651,14 @@
     "trofei": 480,
     "clan": "I Subarubaracca"
    },
+   "poa": {
+    "lega": "Legend III",
+    "trofei": 391,
+    "clan": "I Subarubaracca"
+   },
    "Hope": {
     "lega": "Legend III",
     "trofei": 365,
-    "clan": "I Subarubaracca"
-   },
-   "poa": {
-    "lega": "Legend III",
-    "trofei": 364,
     "clan": "I Subarubaracca"
    },
    "AtTiTuDePrObLeM": {
@@ -793,7 +793,7 @@
    },
    "Broccolo FF": {
     "lega": "Legend III",
-    "trofei": 138,
+    "trofei": 163,
     "clan": "I Subarubaracca"
    },
    "Cinghiale_32": {

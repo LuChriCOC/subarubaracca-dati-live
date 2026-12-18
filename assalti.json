@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18T12:07:53Z",
+ "aggiornato": "2026-12-18T13:07:49Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,12 +12,12 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 103074,
-     "raid": 1,
-     "completati": 0,
-     "attacchi": 24,
-     "distretti": 8,
-     "player": 5,
+     "oro": 192111,
+     "raid": 2,
+     "completati": 1,
+     "attacchi": 44,
+     "distretti": 17,
+     "player": 8,
      "med_att": 0,
      "med_dif": 0
     },
@@ -34,6 +34,16 @@
     }
    ],
    "player": [
+    {
+     "nome": "Spidey$",
+     "tag": "#GY00QVQQY",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 30214
+    },
     {
      "nome": "Andrea ? ? ? ?",
      "tag": "#2VJ0LG80",
@@ -55,6 +65,16 @@
      "oro": 28157
     },
     {
+     "nome": "Petos",
+     "tag": "#9VVV0VP",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 24029
+    },
+    {
      "nome": "Sandrone",
      "tag": "#RLGJR8QY",
      "in": [
@@ -65,6 +85,26 @@
      "oro": 23891
     },
     {
+     "nome": "poa",
+     "tag": "#9QJJJ0URU",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 23122
+    },
+    {
+     "nome": "and66nav",
+     "tag": "#QJG9URP8G",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 5,
+     "lim": 6,
+     "oro": 22722
+    },
+    {
      "nome": "MaChri",
      "tag": "#YLLQ9RJ9Y",
      "in": [
@@ -73,26 +113,12 @@
      "att": 3,
      "lim": 6,
      "oro": 11324
-    },
-    {
-     "nome": "Petos",
-     "tag": "#9VVV0VP",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 3,
-     "lim": 5,
-     "oro": 11050
     }
    ],
    "assenti": [
     {
      "nome": "___Samu___",
      "tag": "#2PGQGV0YY"
-    },
-    {
-     "nome": "and66nav",
-     "tag": "#QJG9URP8G"
     },
     {
      "nome": "Andrea",
@@ -181,14 +207,6 @@
     {
      "nome": "Pierone11",
      "tag": "#LQ2VVG8J"
-    },
-    {
-     "nome": "poa",
-     "tag": "#9QJJJ0URU"
-    },
-    {
-     "nome": "Spidey$",
-     "tag": "#GY00QVQQY"
     },
     {
      "nome": "THE KRAKEN",
