@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-18T21:27:56Z",
+  "visto": "2026-12-18T21:37:53Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-18T21:27:56Z",
+  "visto": "2026-12-18T21:37:53Z",
   "stato": "inWar",
   "id": "20261216T224010.000Z",
   "inizio": "20261217T214010.000Z",
@@ -781,7 +781,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-18T21:27:56Z",
+  "visto": "2026-12-18T21:37:53Z",
   "stato": "inWar",
   "id": "20261216T230334.000Z",
   "inizio": "20261217T220334.000Z",
@@ -791,10 +791,10 @@
   "avversario": "LOS EXILIADOS",
   "stelle": 90,
   "pc": 100.0,
-  "attacchi": 48,
-  "stelle_av": 75,
-  "pc_av": 83.3,
-  "attacchi_av": 42,
+  "attacchi": 49,
+  "stelle_av": 90,
+  "pc_av": 100.0,
+  "attacchi_av": 47,
   "stemma_av": "_Gmf3if12hlIe2YBawbn3xlzOjhU2LUvY2QLuvZwSlw",
   "livello_av": 28,
   "player": [
@@ -1221,7 +1221,16 @@
     "tag": "#80CPYL90Y",
     "pos": 11,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 136,
+      "pa": 6,
+      "th": 19,
+      "o": 96
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -1672,7 +1681,15 @@
       "o": 19
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 83,
+      "da": 17,
+      "o": 91
+     }
+    ]
    },
    {
     "nome": "Luma-2",
@@ -1697,7 +1714,15 @@
       "o": 8
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 87,
+      "da": 21,
+      "o": 92
+     }
+    ]
    },
    {
     "nome": "LJMT",
@@ -1722,7 +1747,15 @@
       "o": 7
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 66,
+      "da": 21,
+      "o": 93
+     }
+    ]
    },
    {
     "nome": "SUBARU",
@@ -1747,7 +1780,15 @@
       "o": 33
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 60,
+      "da": 25,
+      "o": 94
+     }
+    ]
    },
    {
     "nome": "Luma-3",
@@ -1764,7 +1805,15 @@
       "o": 4
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 50,
+      "da": 25,
+      "o": 95
+     }
+    ]
    }
   ]
  }
