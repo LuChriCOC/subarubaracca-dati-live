@@ -631,6 +631,11 @@
     "trofei": 763,
     "clan": "I Subarubaracca"
    },
+   "MaChri": {
+    "lega": "Legend III",
+    "trofei": 758,
+    "clan": "I Subarubaracca"
+   },
    "zelda": {
     "lega": "Legend III",
     "trofei": 735,
@@ -639,11 +644,6 @@
    "Petos": {
     "lega": "Legend III",
     "trofei": 678,
-    "clan": "I Subarubaracca"
-   },
-   "MaChri": {
-    "lega": "Legend III",
-    "trofei": 598,
     "clan": "I Subarubaracca"
    },
    "Andrea": {
@@ -666,9 +666,9 @@
     "trofei": 193,
     "clan": "I Subarubaracca"
    },
-   "PigsKing32": {
+   "Luma": {
     "lega": "Legend III",
-    "trofei": 55,
+    "trofei": 0,
     "clan": "I Subarubaracca"
    },
    "bupalo": {
@@ -793,7 +793,7 @@
    },
    "PIER": {
     "lega": "Legend III",
-    "trofei": 425,
+    "trofei": 436,
     "clan": "I Subarubaracca"
    },
    "Broccolo FF": {
@@ -811,11 +811,6 @@
     "trofei": 1226,
     "clan": "I Subarubaracca"
    },
-   "Luma": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "TEAM ★ ALPHA": {
     "lega": "Legend III",
     "trofei": 647,
@@ -825,6 +820,11 @@
     "lega": "Legend III",
     "trofei": 1027,
     "clan": "LJMT"
+   },
+   "PigsKing32": {
+    "lega": "Legend III",
+    "trofei": 55,
+    "clan": "I Subarubaracca"
    },
    "TEAM Γ GAMMA": {
     "lega": "Electro 31",
