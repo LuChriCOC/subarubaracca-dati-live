@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-18T21:17:57Z",
+  "visto": "2026-12-18T21:27:56Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-18T21:17:57Z",
+  "visto": "2026-12-18T21:27:56Z",
   "stato": "inWar",
   "id": "20261216T224010.000Z",
   "inizio": "20261217T214010.000Z",
@@ -33,7 +33,7 @@
   "avversario": "Polska Fun",
   "stelle": 60,
   "pc": 100.0,
-  "attacchi": 38,
+  "attacchi": 39,
   "stelle_av": 57,
   "pc_av": 96.5,
   "attacchi_av": 32,
@@ -119,6 +119,14 @@
       "pa": 1,
       "th": 19,
       "o": 43
+     },
+     {
+      "s": 1,
+      "d": 96,
+      "t": 140,
+      "pa": 2,
+      "th": 19,
+      "o": 71
      }
     ],
     "dif": [
@@ -773,7 +781,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-18T21:17:57Z",
+  "visto": "2026-12-18T21:27:56Z",
   "stato": "inWar",
   "id": "20261216T230334.000Z",
   "inizio": "20261217T220334.000Z",
@@ -783,10 +791,10 @@
   "avversario": "LOS EXILIADOS",
   "stelle": 90,
   "pc": 100.0,
-  "attacchi": 46,
-  "stelle_av": 69,
-  "pc_av": 78.5,
-  "attacchi_av": 38,
+  "attacchi": 48,
+  "stelle_av": 75,
+  "pc_av": 83.3,
+  "attacchi_av": 42,
   "stemma_av": "_Gmf3if12hlIe2YBawbn3xlzOjhU2LUvY2QLuvZwSlw",
   "livello_av": 28,
   "player": [
@@ -1135,6 +1143,13 @@
       "t": 180,
       "da": 3,
       "o": 56
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 158,
+      "da": 15,
+      "o": 86
      }
     ]
    },
@@ -1151,6 +1166,13 @@
       "t": 136,
       "da": 6,
       "o": 54
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 150,
+      "da": 9,
+      "o": 87
      }
     ]
    },
@@ -1167,6 +1189,14 @@
       "pa": 20,
       "th": 18,
       "o": 76
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 147,
+      "pa": 9,
+      "th": 19,
+      "o": 85
      }
     ],
     "dif": [
@@ -1176,6 +1206,13 @@
       "t": 166,
       "da": 8,
       "o": 49
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 123,
+      "da": 9,
+      "o": 88
      }
     ]
    },
@@ -1404,7 +1441,16 @@
     "tag": "#2Y020CY2R",
     "pos": 19,
     "th": 18,
-    "att": [],
+    "att": [
+     {
+      "s": 2,
+      "d": 66,
+      "t": 137,
+      "pa": 18,
+      "th": 19,
+      "o": 89
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -1593,7 +1639,15 @@
       "o": 66
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 102,
+      "da": 17,
+      "o": 90
+     }
+    ]
    },
    {
     "nome": "Petonella",
