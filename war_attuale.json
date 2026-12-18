@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-18T20:17:49Z",
+  "visto": "2026-12-18T20:27:57Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-18T20:17:49Z",
+  "visto": "2026-12-18T20:27:57Z",
   "stato": "inWar",
   "id": "20261216T224010.000Z",
   "inizio": "20261217T214010.000Z",
@@ -34,9 +34,9 @@
   "stelle": 60,
   "pc": 100.0,
   "attacchi": 35,
-  "stelle_av": 49,
-  "pc_av": 84.5,
-  "attacchi_av": 23,
+  "stelle_av": 51,
+  "pc_av": 89.7,
+  "attacchi_av": 25,
   "stemma_av": "3tN7FL2xdssRfx0ggH0bf4jvc2lnFvwrR4Q_oskutRo",
   "livello_av": 36,
   "player": [
@@ -418,7 +418,15 @@
       "o": 48
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 1,
+      "d": 90,
+      "t": 127,
+      "da": 5,
+      "o": 60
+     }
+    ]
    },
    {
     "nome": "ethan e noah",
@@ -450,6 +458,13 @@
       "t": 136,
       "da": 9,
       "o": 10
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 124,
+      "da": 16,
+      "o": 59
      }
     ]
    },
@@ -683,7 +698,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-18T20:17:49Z",
+  "visto": "2026-12-18T20:27:57Z",
   "stato": "inWar",
   "id": "20261216T230334.000Z",
   "inizio": "20261217T220334.000Z",
@@ -691,9 +706,9 @@
   "dimensione": 30,
   "attacchi_per_player": 2,
   "avversario": "LOS EXILIADOS",
-  "stelle": 83,
-  "pc": 95.4,
-  "attacchi": 40,
+  "stelle": 84,
+  "pc": 96.0,
+  "attacchi": 41,
   "stelle_av": 67,
   "pc_av": 77.8,
   "attacchi_av": 31,
@@ -1149,6 +1164,14 @@
       "pa": 17,
       "th": 19,
       "o": 69
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 155,
+      "pa": 15,
+      "th": 19,
+      "o": 72
      }
     ],
     "dif": [
