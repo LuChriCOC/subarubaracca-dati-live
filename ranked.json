@@ -641,19 +641,14 @@
     "trofei": 667,
     "clan": "I Subarubaracca"
    },
-   "MaChri": {
+   "poa": {
     "lega": "Legend III",
-    "trofei": 501,
+    "trofei": 486,
     "clan": "I Subarubaracca"
    },
    "Andrea": {
     "lega": "Legend III",
     "trofei": 480,
-    "clan": "I Subarubaracca"
-   },
-   "poa": {
-    "lega": "Legend III",
-    "trofei": 446,
     "clan": "I Subarubaracca"
    },
    "Hope": {
@@ -784,6 +779,11 @@
    "Andrif94": {
     "lega": "Legend II",
     "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "MaChri": {
+    "lega": "Legend III",
+    "trofei": 501,
     "clan": "I Subarubaracca"
    },
    "Damiano": {
