@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18T07:07:49Z",
+ "aggiornato": "2026-12-18T08:07:53Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,18 +12,166 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 0,
+     "oro": 80700,
      "raid": 0,
      "completati": 0,
-     "attacchi": 0,
-     "distretti": 0,
-     "player": 0,
+     "attacchi": 18,
+     "distretti": 7,
+     "player": 3,
      "med_att": 0,
      "med_dif": 0
     }
    ],
-   "player": [],
-   "assenti": []
+   "player": [
+    {
+     "nome": "Andrea ? ? ? ?",
+     "tag": "#2VJ0LG80",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 28652
+    },
+    {
+     "nome": "• Roby D •",
+     "tag": "#V9CPPV8G",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 28157
+    },
+    {
+     "nome": "Sandrone",
+     "tag": "#RLGJR8QY",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 23891
+    }
+   ],
+   "assenti": [
+    {
+     "nome": "and66nav",
+     "tag": "#QJG9URP8G"
+    },
+    {
+     "nome": "Andrea",
+     "tag": "#RPPUJJGU"
+    },
+    {
+     "nome": "Andreableee",
+     "tag": "#R8280LQU2"
+    },
+    {
+     "nome": "AtTiTuDePrObLeM",
+     "tag": "#CCUVGGV9"
+    },
+    {
+     "nome": "Broccolo FF",
+     "tag": "#LRC22VRP"
+    },
+    {
+     "nome": "bupalo",
+     "tag": "#L82QJY9Y9"
+    },
+    {
+     "nome": "bupalo2",
+     "tag": "#LUPU8GJ9L"
+    },
+    {
+     "nome": "Cinghiale32",
+     "tag": "#8U2VYJ80"
+    },
+    {
+     "nome": "Cinghiale_32",
+     "tag": "#GPCG8PRRG"
+    },
+    {
+     "nome": "Claude Monet",
+     "tag": "#2PY2YVYG9"
+    },
+    {
+     "nome": "DarkHawk",
+     "tag": "#2YUJGVCVV"
+    },
+    {
+     "nome": "Davide",
+     "tag": "#9CYLG928"
+    },
+    {
+     "nome": "Don Arox",
+     "tag": "#2QQ90QU2C"
+    },
+    {
+     "nome": "ethan e noah",
+     "tag": "#JP9GP2PG"
+    },
+    {
+     "nome": "Hope",
+     "tag": "#VJRJUUVC"
+    },
+    {
+     "nome": "hummer",
+     "tag": "#LQY0C88VJ"
+    },
+    {
+     "nome": "il Greco",
+     "tag": "#9YU8Q92GL"
+    },
+    {
+     "nome": "LoRyXD16",
+     "tag": "#8GV2CCU2V"
+    },
+    {
+     "nome": "MaChri",
+     "tag": "#YLLQ9RJ9Y"
+    },
+    {
+     "nome": "mementomori",
+     "tag": "#QQRQ9YGYQ"
+    },
+    {
+     "nome": "Petos",
+     "tag": "#9VVV0VP"
+    },
+    {
+     "nome": "PigsKing32",
+     "tag": "#2C2UJQCC"
+    },
+    {
+     "nome": "poa",
+     "tag": "#9QJJJ0URU"
+    },
+    {
+     "nome": "Spidey$",
+     "tag": "#GY00QVQQY"
+    },
+    {
+     "nome": "THE KRAKEN",
+     "tag": "#9JV82UV8"
+    },
+    {
+     "nome": "THE KRAKEN2",
+     "tag": "#QGQYR999P"
+    },
+    {
+     "nome": "zelda",
+     "tag": "#2JRC9Y9LP"
+    },
+    {
+     "nome": "☠️☠️IT☠️☠️FF",
+     "tag": "#YU8YURG2Y"
+    },
+    {
+     "nome": "♦️CIP♥️",
+     "tag": "#V80C88G2"
+    }
+   ]
   },
   {
    "inizio": "20261211T070000.000Z",
