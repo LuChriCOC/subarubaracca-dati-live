@@ -1,29 +1,8 @@
 {
- "LJMT": {
-  "clan": "LJMT",
-  "tag": "#2R2L22YU2",
-  "visto": "2026-12-18T20:27:57Z",
-  "stato": "notInWar",
-  "id": null,
-  "inizio": null,
-  "fine": null,
-  "dimensione": null,
-  "attacchi_per_player": null,
-  "avversario": "",
-  "stelle": 0,
-  "pc": 0.0,
-  "attacchi": 0,
-  "stelle_av": 0,
-  "pc_av": 0.0,
-  "attacchi_av": 0,
-  "stemma_av": "H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M",
-  "livello_av": 0,
-  "player": []
- },
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-18T20:27:57Z",
+  "visto": "2026-12-18T20:38:05Z",
   "stato": "inWar",
   "id": "20261216T224010.000Z",
   "inizio": "20261217T214010.000Z",
@@ -34,9 +13,9 @@
   "stelle": 60,
   "pc": 100.0,
   "attacchi": 35,
-  "stelle_av": 51,
-  "pc_av": 89.7,
-  "attacchi_av": 25,
+  "stelle_av": 55,
+  "pc_av": 95.2,
+  "attacchi_av": 27,
   "stemma_av": "3tN7FL2xdssRfx0ggH0bf4jvc2lnFvwrR4Q_oskutRo",
   "livello_av": 36,
   "player": [
@@ -393,7 +372,15 @@
       "o": 50
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 99,
+      "t": 117,
+      "da": 5,
+      "o": 61
+     }
+    ]
    },
    {
     "nome": "Claude Monet",
@@ -425,6 +412,13 @@
       "t": 127,
       "da": 5,
       "o": 60
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 124,
+      "da": 6,
+      "o": 62
      }
     ]
    },
@@ -698,7 +692,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-18T20:27:57Z",
+  "visto": "2026-12-18T20:38:05Z",
   "stato": "inWar",
   "id": "20261216T230334.000Z",
   "inizio": "20261217T220334.000Z",
@@ -706,9 +700,9 @@
   "dimensione": 30,
   "attacchi_per_player": 2,
   "avversario": "LOS EXILIADOS",
-  "stelle": 84,
-  "pc": 96.0,
-  "attacchi": 41,
+  "stelle": 88,
+  "pc": 99.4,
+  "attacchi": 43,
   "stelle_av": 67,
   "pc_av": 77.8,
   "attacchi_av": 31,
@@ -1303,7 +1297,24 @@
     "tag": "#GQ08LJYC2",
     "pos": 21,
     "th": 17,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 152,
+      "pa": 21,
+      "th": 18,
+      "o": 73
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 89,
+      "pa": 23,
+      "th": 17,
+      "o": 74
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -1546,5 +1557,26 @@
     "dif": []
    }
   ]
+ },
+ "LJMT": {
+  "clan": "LJMT",
+  "tag": "#2R2L22YU2",
+  "visto": "2026-12-18T20:38:05Z",
+  "stato": "notInWar",
+  "id": null,
+  "inizio": null,
+  "fine": null,
+  "dimensione": null,
+  "attacchi_per_player": null,
+  "avversario": "",
+  "stelle": 0,
+  "pc": 0.0,
+  "attacchi": 0,
+  "stelle_av": 0,
+  "pc_av": 0.0,
+  "attacchi_av": 0,
+  "stemma_av": "H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M",
+  "livello_av": 0,
+  "player": []
  }
 }
