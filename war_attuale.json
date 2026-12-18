@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-18T10:07:50Z",
+  "visto": "2026-12-18T11:07:51Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-18T10:07:50Z",
+  "visto": "2026-12-18T11:07:51Z",
   "stato": "inWar",
   "id": "20261216T224010.000Z",
   "inizio": "20261217T214010.000Z",
@@ -34,9 +34,9 @@
   "stelle": 43,
   "pc": 76.2,
   "attacchi": 16,
-  "stelle_av": 24,
-  "pc_av": 46.0,
-  "attacchi_av": 11,
+  "stelle_av": 30,
+  "pc_av": 56.0,
+  "attacchi_av": 13,
   "stemma_av": "3tN7FL2xdssRfx0ggH0bf4jvc2lnFvwrR4Q_oskutRo",
   "livello_av": 36,
   "player": [
@@ -79,7 +79,15 @@
     "pos": 2,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 135,
+      "da": 10,
+      "o": 28
+     }
+    ]
    },
    {
     "nome": "Don Arox",
@@ -145,7 +153,15 @@
       "o": 13
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 166,
+      "da": 10,
+      "o": 29
+     }
+    ]
    },
    {
     "nome": "Broccolo FF",
@@ -430,7 +446,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-18T10:07:50Z",
+  "visto": "2026-12-18T11:07:51Z",
   "stato": "inWar",
   "id": "20261216T230334.000Z",
   "inizio": "20261217T220334.000Z",
@@ -440,7 +456,7 @@
   "avversario": "LOS EXILIADOS",
   "stelle": 47,
   "pc": 57.5,
-  "attacchi": 21,
+  "attacchi": 23,
   "stelle_av": 28,
   "pc_av": 32.7,
   "attacchi_av": 10,
@@ -927,7 +943,24 @@
     "tag": "#GC2CUG92R",
     "pos": 29,
     "th": 11,
-    "att": [],
+    "att": [
+     {
+      "s": 2,
+      "d": 65,
+      "t": 105,
+      "pa": 29,
+      "th": 13,
+      "o": 32
+     },
+     {
+      "s": 0,
+      "d": 24,
+      "t": 73,
+      "pa": 24,
+      "th": 16,
+      "o": 33
+     }
+    ],
     "dif": []
    },
    {
