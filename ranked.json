@@ -661,6 +661,11 @@
     "trofei": 377,
     "clan": "I Subarubaracca"
    },
+   "SAM": {
+    "lega": "Legend III",
+    "trofei": 310,
+    "clan": "I Subarubaracca"
+   },
    "AtTiTuDePrObLeM": {
     "lega": "Legend III",
     "trofei": 193,
@@ -845,11 +850,6 @@
     "lega": "Electro 33",
     "trofei": 0,
     "clan": "I Subarubaracca"
-   },
-   "SAM": {
-    "lega": "Legend III",
-    "trofei": 285,
-    "clan": "LJMT"
    },
    "Sandrone": {
     "lega": "Legend III",

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18T22:07:55Z",
+ "aggiornato": "2026-12-18T22:25:05Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -233,6 +233,10 @@
     {
      "nome": "Pierone11",
      "tag": "#LQ2VVG8J"
+    },
+    {
+     "nome": "SAM",
+     "tag": "#80CPYL90Y"
     },
     {
      "nome": "THE KRAKEN",
