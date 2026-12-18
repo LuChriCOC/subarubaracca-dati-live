@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-18T05:07:57Z",
+  "visto": "2026-12-18T06:07:46Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-18T05:07:57Z",
+  "visto": "2026-12-18T06:07:46Z",
   "stato": "inWar",
   "id": "20261216T224010.000Z",
   "inizio": "20261217T214010.000Z",
@@ -34,9 +34,9 @@
   "stelle": 31,
   "pc": 53.5,
   "attacchi": 11,
-  "stelle_av": 3,
-  "pc_av": 8.4,
-  "attacchi_av": 2,
+  "stelle_av": 11,
+  "pc_av": 23.4,
+  "attacchi_av": 5,
   "stemma_av": "3tN7FL2xdssRfx0ggH0bf4jvc2lnFvwrR4Q_oskutRo",
   "livello_av": 36,
   "player": [
@@ -79,7 +79,15 @@
     "pos": 3,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 146,
+      "da": 2,
+      "o": 15
+     }
+    ]
    },
    {
     "nome": "• Roby D •",
@@ -243,7 +251,15 @@
     "pos": 15,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 153,
+      "da": 14,
+      "o": 16
+     }
+    ]
    },
    {
     "nome": "bupalo",
@@ -292,7 +308,15 @@
     "pos": 18,
     "th": 18,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 99,
+      "t": 165,
+      "da": 18,
+      "o": 14
+     }
+    ]
    },
    {
     "nome": "♦️CIP♥️",
@@ -315,7 +339,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-18T05:07:57Z",
+  "visto": "2026-12-18T06:07:46Z",
   "stato": "inWar",
   "id": "20261216T230334.000Z",
   "inizio": "20261217T220334.000Z",
@@ -323,12 +347,12 @@
   "dimensione": 30,
   "attacchi_per_player": 2,
   "avversario": "LOS EXILIADOS",
-  "stelle": 21,
-  "pc": 25.5,
-  "attacchi": 10,
-  "stelle_av": 0,
-  "pc_av": 0.0,
-  "attacchi_av": 0,
+  "stelle": 36,
+  "pc": 41.5,
+  "attacchi": 16,
+  "stelle_av": 25,
+  "pc_av": 29.3,
+  "attacchi_av": 9,
   "stemma_av": "_Gmf3if12hlIe2YBawbn3xlzOjhU2LUvY2QLuvZwSlw",
   "livello_av": 28,
   "player": [
@@ -369,7 +393,24 @@
     "tag": "#9JV82UV8",
     "pos": 5,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 101,
+      "pa": 3,
+      "th": 19,
+      "o": 21
+     },
+     {
+      "s": 2,
+      "d": 79,
+      "t": 112,
+      "pa": 4,
+      "th": 19,
+      "o": 22
+     }
+    ],
     "dif": []
    },
    {
@@ -402,7 +443,24 @@
     "tag": "#QGQYR999P",
     "pos": 7,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 113,
+      "pa": 2,
+      "th": 19,
+      "o": 23
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 122,
+      "pa": 5,
+      "th": 19,
+      "o": 25
+     }
+    ],
     "dif": []
    },
    {
@@ -459,7 +517,15 @@
     "pos": 14,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 92,
+      "t": 180,
+      "da": 14,
+      "o": 24
+     }
+    ]
    },
    {
     "nome": "Mal75",
@@ -475,7 +541,15 @@
     "pos": 16,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 111,
+      "da": 18,
+      "o": 20
+     }
+    ]
    },
    {
     "nome": "Gladiatore",
@@ -483,7 +557,15 @@
     "pos": 17,
     "th": 18,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 117,
+      "da": 18,
+      "o": 18
+     }
+    ]
    },
    {
     "nome": "milk",
@@ -491,7 +573,15 @@
     "pos": 18,
     "th": 18,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 124,
+      "da": 19,
+      "o": 17
+     }
+    ]
    },
    {
     "nome": "Bruno",
@@ -499,7 +589,15 @@
     "pos": 19,
     "th": 18,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 94,
+      "da": 19,
+      "o": 15
+     }
+    ]
    },
    {
     "nome": "THE KRAKEN3",
@@ -515,7 +613,15 @@
     "pos": 21,
     "th": 17,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 126,
+      "da": 22,
+      "o": 14
+     }
+    ]
    },
    {
     "nome": "Temistocle25",
@@ -540,7 +646,15 @@
       "o": 10
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 102,
+      "da": 22,
+      "o": 13
+     }
+    ]
    },
    {
     "nome": "Damiano2",
@@ -548,7 +662,15 @@
     "pos": 23,
     "th": 17,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 134,
+      "da": 23,
+      "o": 11
+     }
+    ]
    },
    {
     "nome": "Giulia",
@@ -556,7 +678,15 @@
     "pos": 24,
     "th": 17,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 88,
+      "t": 163,
+      "da": 23,
+      "o": 12
+     }
+    ]
    },
    {
     "nome": "Mast3rPlay 2nd",
@@ -580,7 +710,24 @@
     "tag": "#GUQYVLPVU",
     "pos": 26,
     "th": 15,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 142,
+      "pa": 26,
+      "th": 14,
+      "o": 16
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 117,
+      "pa": 27,
+      "th": 13,
+      "o": 19
+     }
+    ],
     "dif": []
    },
    {

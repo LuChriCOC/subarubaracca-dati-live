@@ -608,12 +608,7 @@
    },
    "DarkHawk": {
     "lega": "Legend III",
-    "trofei": 1066,
-    "clan": "I Subarubaracca"
-   },
-   "PetoKappa": {
-    "lega": "Legend III",
-    "trofei": 1011,
+    "trofei": 1093,
     "clan": "I Subarubaracca"
    },
    "• Roby D •": {
@@ -701,6 +696,11 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "THE KRAKEN2": {
+    "lega": "Legend III",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
    "and66nav": {
     "lega": "Electro 33",
     "trofei": 419,
@@ -712,6 +712,11 @@
     "clan": "I Subarubaracca"
    },
    "ethan e noah": {
+    "lega": "Electro 33",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "THE KRAKEN": {
     "lega": "Electro 33",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -801,16 +806,6 @@
     "trofei": 349,
     "clan": "I Subarubaracca"
    },
-   "THE KRAKEN": {
-    "lega": "Electro 33",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "THE KRAKEN2": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "Mast3rPlay": {
     "lega": "Legend II",
     "trofei": 1184,
@@ -824,6 +819,11 @@
    "TEAM ★ ALPHA": {
     "lega": "Legend III",
     "trofei": 623,
+    "clan": "LJMT"
+   },
+   "PetoKappa": {
+    "lega": "Legend III",
+    "trofei": 1011,
     "clan": "LJMT"
    },
    "TEAM Γ GAMMA": {
@@ -913,7 +913,7 @@
    },
    "milk": {
     "lega": "Dragon 28",
-    "trofei": 205,
+    "trofei": 233,
     "clan": "LJMT"
    },
    "Matteo93ktm": {
