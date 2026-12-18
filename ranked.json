@@ -613,7 +613,7 @@
    },
    "• Roby D •": {
     "lega": "Legend III",
-    "trofei": 976,
+    "trofei": 990,
     "clan": "I Subarubaracca"
    },
    "mementomori": {
@@ -649,11 +649,6 @@
    "Andrea": {
     "lega": "Legend III",
     "trofei": 480,
-    "clan": "I Subarubaracca"
-   },
-   "PIER": {
-    "lega": "Legend III",
-    "trofei": 409,
     "clan": "I Subarubaracca"
    },
    "Hope": {
@@ -794,6 +789,11 @@
    "Damiano": {
     "lega": "Legend I",
     "trofei": 5000,
+    "clan": "I Subarubaracca"
+   },
+   "PIER": {
+    "lega": "Legend III",
+    "trofei": 409,
     "clan": "I Subarubaracca"
    },
    "Broccolo FF": {

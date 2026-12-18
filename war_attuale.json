@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-18T20:47:55Z",
+  "visto": "2026-12-18T20:57:51Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-18T20:47:55Z",
+  "visto": "2026-12-18T20:57:51Z",
   "stato": "inWar",
   "id": "20261216T224010.000Z",
   "inizio": "20261217T214010.000Z",
@@ -33,10 +33,10 @@
   "avversario": "Polska Fun",
   "stelle": 60,
   "pc": 100.0,
-  "attacchi": 36,
-  "stelle_av": 55,
-  "pc_av": 96.0,
-  "attacchi_av": 29,
+  "attacchi": 38,
+  "stelle_av": 56,
+  "pc_av": 96.5,
+  "attacchi_av": 31,
   "stemma_av": "3tN7FL2xdssRfx0ggH0bf4jvc2lnFvwrR4Q_oskutRo",
   "livello_av": 36,
   "player": [
@@ -168,6 +168,13 @@
       "t": 127,
       "da": 6,
       "o": 65
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 114,
+      "da": 11,
+      "o": 69
      }
     ]
    },
@@ -234,6 +241,13 @@
       "t": 115,
       "da": 7,
       "o": 34
+     },
+     {
+      "s": 2,
+      "d": 83,
+      "t": 180,
+      "da": 8,
+      "o": 66
      }
     ]
    },
@@ -283,6 +297,14 @@
       "pa": 4,
       "th": 19,
       "o": 63
+     },
+     {
+      "s": 2,
+      "d": 95,
+      "t": 180,
+      "pa": 5,
+      "th": 19,
+      "o": 67
      }
     ],
     "dif": [
@@ -414,6 +436,14 @@
       "pa": 1,
       "th": 19,
       "o": 50
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 93,
+      "pa": 4,
+      "th": 19,
+      "o": 68
      }
     ],
     "dif": [
@@ -736,7 +766,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-18T20:47:55Z",
+  "visto": "2026-12-18T20:57:51Z",
   "stato": "inWar",
   "id": "20261216T230334.000Z",
   "inizio": "20261217T220334.000Z",
@@ -749,7 +779,7 @@
   "attacchi": 46,
   "stelle_av": 67,
   "pc_av": 77.8,
-  "attacchi_av": 31,
+  "attacchi_av": 32,
   "stemma_av": "_Gmf3if12hlIe2YBawbn3xlzOjhU2LUvY2QLuvZwSlw",
   "livello_av": 28,
   "player": [
@@ -844,6 +874,13 @@
       "t": 133,
       "da": 2,
       "o": 57
+     },
+     {
+      "s": 1,
+      "d": 76,
+      "t": 102,
+      "da": 1,
+      "o": 78
      }
     ]
    },
