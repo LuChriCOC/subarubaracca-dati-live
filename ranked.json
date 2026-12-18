@@ -616,11 +616,6 @@
     "trofei": 976,
     "clan": "I Subarubaracca"
    },
-   "Cinghiale_32": {
-    "lega": "Legend III",
-    "trofei": 949,
-    "clan": "I Subarubaracca"
-   },
    "mementomori": {
     "lega": "Legend III",
     "trofei": 943,
@@ -674,11 +669,6 @@
    "AtTiTuDePrObLeM": {
     "lega": "Legend III",
     "trofei": 193,
-    "clan": "I Subarubaracca"
-   },
-   "Broccolo FF": {
-    "lega": "Legend III",
-    "trofei": 138,
     "clan": "I Subarubaracca"
    },
    "bupalo": {
@@ -758,7 +748,7 @@
    },
    "michele10": {
     "lega": "Dragon 29",
-    "trofei": 29,
+    "trofei": 48,
     "clan": "LJMT"
    },
    "THE KRAKEN3": {
@@ -806,6 +796,16 @@
     "trofei": 349,
     "clan": "I Subarubaracca"
    },
+   "Broccolo FF": {
+    "lega": "Legend III",
+    "trofei": 138,
+    "clan": "I Subarubaracca"
+   },
+   "Cinghiale_32": {
+    "lega": "Legend III",
+    "trofei": 949,
+    "clan": "I Subarubaracca"
+   },
    "Mast3rPlay": {
     "lega": "Legend II",
     "trofei": 1201,
@@ -818,7 +818,7 @@
    },
    "TEAM ★ ALPHA": {
     "lega": "Legend III",
-    "trofei": 623,
+    "trofei": 647,
     "clan": "LJMT"
    },
    "PetoKappa": {

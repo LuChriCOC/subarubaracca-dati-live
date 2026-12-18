@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-18T09:07:49Z",
+  "visto": "2026-12-18T10:07:50Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-18T09:07:49Z",
+  "visto": "2026-12-18T10:07:50Z",
   "stato": "inWar",
   "id": "20261216T224010.000Z",
   "inizio": "20261217T214010.000Z",
@@ -31,9 +31,9 @@
   "dimensione": 20,
   "attacchi_per_player": 2,
   "avversario": "Polska Fun",
-  "stelle": 37,
-  "pc": 63.5,
-  "attacchi": 13,
+  "stelle": 43,
+  "pc": 76.2,
+  "attacchi": 16,
   "stelle_av": 24,
   "pc_av": 46.0,
   "attacchi_av": 11,
@@ -168,6 +168,14 @@
       "pa": 9,
       "th": 19,
       "o": 11
+     },
+     {
+      "s": 1,
+      "d": 88,
+      "t": 180,
+      "pa": 6,
+      "th": 19,
+      "o": 25
      }
     ],
     "dif": []
@@ -235,7 +243,16 @@
     "tag": "#VJRJUUVC",
     "pos": 11,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 2,
+      "d": 67,
+      "t": 123,
+      "pa": 14,
+      "th": 19,
+      "o": 26
+     }
+    ],
     "dif": [
      {
       "s": 2,
@@ -372,7 +389,16 @@
     "tag": "#V80C88G2",
     "pos": 19,
     "th": 17,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 168,
+      "pa": 19,
+      "th": 17,
+      "o": 27
+     }
+    ],
     "dif": [
      {
       "s": 2,
@@ -404,7 +430,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-18T09:07:49Z",
+  "visto": "2026-12-18T10:07:50Z",
   "stato": "inWar",
   "id": "20261216T230334.000Z",
   "inizio": "20261217T220334.000Z",
@@ -412,9 +438,9 @@
   "dimensione": 30,
   "attacchi_per_player": 2,
   "avversario": "LOS EXILIADOS",
-  "stelle": 40,
-  "pc": 47.5,
-  "attacchi": 18,
+  "stelle": 47,
+  "pc": 57.5,
+  "attacchi": 21,
   "stelle_av": 28,
   "pc_av": 32.7,
   "attacchi_av": 10,
@@ -533,7 +559,16 @@
     "tag": "#GPCG8PRRG",
     "pos": 8,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 1,
+      "d": 99,
+      "t": 180,
+      "pa": 9,
+      "th": 19,
+      "o": 31
+     }
+    ],
     "dif": []
    },
    {
@@ -573,7 +608,24 @@
     "tag": "#2C2UJQCC",
     "pos": 13,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 110,
+      "pa": 7,
+      "th": 19,
+      "o": 29
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 129,
+      "pa": 8,
+      "th": 19,
+      "o": 30
+     }
+    ],
     "dif": []
    },
    {
