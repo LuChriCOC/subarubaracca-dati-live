@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-18T15:07:52Z",
+  "visto": "2026-12-18T16:08:00Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-18T15:07:52Z",
+  "visto": "2026-12-18T16:08:00Z",
   "stato": "inWar",
   "id": "20261216T224010.000Z",
   "inizio": "20261217T214010.000Z",
@@ -33,7 +33,7 @@
   "avversario": "Polska Fun",
   "stelle": 60,
   "pc": 100.0,
-  "attacchi": 25,
+  "attacchi": 26,
   "stelle_av": 39,
   "pc_av": 72.8,
   "attacchi_av": 17,
@@ -111,7 +111,16 @@
     "tag": "#2QQ90QU2C",
     "pos": 3,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 101,
+      "pa": 1,
+      "th": 19,
+      "o": 43
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -554,7 +563,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-18T15:07:52Z",
+  "visto": "2026-12-18T16:08:00Z",
   "stato": "inWar",
   "id": "20261216T230334.000Z",
   "inizio": "20261217T220334.000Z",
@@ -565,9 +574,9 @@
   "stelle": 51,
   "pc": 58.7,
   "attacchi": 26,
-  "stelle_av": 60,
-  "pc_av": 68.4,
-  "attacchi_av": 25,
+  "stelle_av": 63,
+  "pc_av": 71.8,
+  "attacchi_av": 26,
   "stemma_av": "_Gmf3if12hlIe2YBawbn3xlzOjhU2LUvY2QLuvZwSlw",
   "livello_av": 28,
   "player": [
@@ -640,7 +649,15 @@
       "o": 36
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 137,
+      "da": 8,
+      "o": 52
+     }
+    ]
    },
    {
     "nome": "Luma",
