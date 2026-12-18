@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-18T08:07:52Z",
+  "visto": "2026-12-18T09:07:49Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-18T08:07:52Z",
+  "visto": "2026-12-18T09:07:49Z",
   "stato": "inWar",
   "id": "20261216T224010.000Z",
   "inizio": "20261217T214010.000Z",
@@ -31,12 +31,12 @@
   "dimensione": 20,
   "attacchi_per_player": 2,
   "avversario": "Polska Fun",
-  "stelle": 34,
-  "pc": 58.5,
-  "attacchi": 12,
-  "stelle_av": 16,
-  "pc_av": 32.6,
-  "attacchi_av": 7,
+  "stelle": 37,
+  "pc": 63.5,
+  "attacchi": 13,
+  "stelle_av": 24,
+  "pc_av": 46.0,
+  "attacchi_av": 11,
   "stemma_av": "3tN7FL2xdssRfx0ggH0bf4jvc2lnFvwrR4Q_oskutRo",
   "livello_av": 36,
   "player": [
@@ -63,7 +63,15 @@
       "o": 6
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 106,
+      "da": 13,
+      "o": 21
+     }
+    ]
    },
    {
     "nome": "Cinghiale32",
@@ -170,7 +178,15 @@
     "pos": 8,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 145,
+      "da": 13,
+      "o": 20
+     }
+    ]
    },
    {
     "nome": "PetoKappa",
@@ -220,7 +236,15 @@
     "pos": 11,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 68,
+      "t": 154,
+      "da": 17,
+      "o": 22
+     }
+    ]
    },
    {
     "nome": "AtTiTuDePrObLeM",
@@ -235,7 +259,16 @@
     "tag": "#2PY2YVYG9",
     "pos": 13,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 116,
+      "pa": 13,
+      "th": 19,
+      "o": 23
+     }
+    ],
     "dif": []
    },
    {
@@ -324,6 +357,13 @@
       "t": 165,
       "da": 18,
       "o": 14
+     },
+     {
+      "s": 2,
+      "d": 94,
+      "t": 147,
+      "da": 17,
+      "o": 24
      }
     ]
    },
@@ -364,7 +404,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-18T08:07:52Z",
+  "visto": "2026-12-18T09:07:49Z",
   "stato": "inWar",
   "id": "20261216T230334.000Z",
   "inizio": "20261217T220334.000Z",

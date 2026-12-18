@@ -631,14 +631,14 @@
     "trofei": 720,
     "clan": "I Subarubaracca"
    },
+   "Sandrone": {
+    "lega": "Legend III",
+    "trofei": 618,
+    "clan": "I Subarubaracca"
+   },
    "Petos": {
     "lega": "Legend III",
     "trofei": 610,
-    "clan": "I Subarubaracca"
-   },
-   "Sandrone": {
-    "lega": "Legend III",
-    "trofei": 604,
     "clan": "I Subarubaracca"
    },
    "zelda": {
@@ -668,7 +668,7 @@
    },
    "poa": {
     "lega": "Legend III",
-    "trofei": 347,
+    "trofei": 364,
     "clan": "I Subarubaracca"
    },
    "AtTiTuDePrObLeM": {
@@ -679,11 +679,6 @@
    "Broccolo FF": {
     "lega": "Legend III",
     "trofei": 138,
-    "clan": "I Subarubaracca"
-   },
-   "PigsKing32": {
-    "lega": "Legend III",
-    "trofei": 25,
     "clan": "I Subarubaracca"
    },
    "bupalo": {
@@ -708,7 +703,7 @@
    },
    "hummer": {
     "lega": "Electro 33",
-    "trofei": 199,
+    "trofei": 208,
     "clan": "I Subarubaracca"
    },
    "ethan e noah": {
@@ -831,6 +826,11 @@
     "trofei": 1027,
     "clan": "LJMT"
    },
+   "PigsKing32": {
+    "lega": "Legend III",
+    "trofei": 25,
+    "clan": "I Subarubaracca"
+   },
    "TEAM Γ GAMMA": {
     "lega": "Electro 31",
     "trofei": 241,
@@ -878,7 +878,7 @@
    },
    "Beast": {
     "lega": "Electro 33",
-    "trofei": 274,
+    "trofei": 288,
     "clan": "LJMT"
    },
    "GG": {
