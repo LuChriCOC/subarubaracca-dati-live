@@ -656,6 +656,11 @@
     "trofei": 377,
     "clan": "I Subarubaracca"
    },
+   "PIER": {
+    "lega": "Legend III",
+    "trofei": 369,
+    "clan": "I Subarubaracca"
+   },
    "AtTiTuDePrObLeM": {
     "lega": "Legend III",
     "trofei": 193,
@@ -789,11 +794,6 @@
    "Damiano": {
     "lega": "Legend I",
     "trofei": 5000,
-    "clan": "I Subarubaracca"
-   },
-   "PIER": {
-    "lega": "Legend III",
-    "trofei": 369,
     "clan": "I Subarubaracca"
    },
    "Broccolo FF": {

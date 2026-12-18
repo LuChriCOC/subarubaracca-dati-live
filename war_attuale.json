@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-18T17:37:57Z",
+  "visto": "2026-12-18T18:07:51Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-18T17:37:57Z",
+  "visto": "2026-12-18T18:07:51Z",
   "stato": "inWar",
   "id": "20261216T224010.000Z",
   "inizio": "20261217T214010.000Z",
@@ -33,7 +33,7 @@
   "avversario": "Polska Fun",
   "stelle": 60,
   "pc": 100.0,
-  "attacchi": 30,
+  "attacchi": 31,
   "stelle_av": 43,
   "pc_av": 78.1,
   "attacchi_av": 19,
@@ -375,7 +375,16 @@
     "tag": "#CCUVGGV9",
     "pos": 12,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 121,
+      "pa": 1,
+      "th": 19,
+      "o": 50
+     }
+    ],
     "dif": []
    },
    {
@@ -611,7 +620,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-18T17:37:57Z",
+  "visto": "2026-12-18T18:07:51Z",
   "stato": "inWar",
   "id": "20261216T230334.000Z",
   "inizio": "20261217T220334.000Z",
@@ -619,9 +628,9 @@
   "dimensione": 30,
   "attacchi_per_player": 2,
   "avversario": "LOS EXILIADOS",
-  "stelle": 63,
-  "pc": 72.0,
-  "attacchi": 30,
+  "stelle": 70,
+  "pc": 81.1,
+  "attacchi": 33,
   "stelle_av": 67,
   "pc_av": 77.8,
   "attacchi_av": 31,
@@ -760,7 +769,16 @@
     "tag": "#Q9JPRL9GQ",
     "pos": 4,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 2,
+      "d": 81,
+      "t": 167,
+      "pa": 15,
+      "th": 19,
+      "o": 62
+     }
+    ],
     "dif": [
      {
       "s": 2,
@@ -963,7 +981,24 @@
     "tag": "#QC282Y9U9",
     "pos": 12,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 135,
+      "pa": 16,
+      "th": 19,
+      "o": 63
+     },
+     {
+      "s": 2,
+      "d": 93,
+      "t": 157,
+      "pa": 14,
+      "th": 19,
+      "o": 64
+     }
+    ],
     "dif": [
      {
       "s": 3,
