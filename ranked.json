@@ -621,14 +621,14 @@
     "trofei": 969,
     "clan": "I Subarubaracca"
    },
+   "MaChri": {
+    "lega": "Legend III",
+    "trofei": 929,
+    "clan": "I Subarubaracca"
+   },
    "LoRyXD16": {
     "lega": "Legend III",
     "trofei": 840,
-    "clan": "I Subarubaracca"
-   },
-   "MaChri": {
-    "lega": "Legend III",
-    "trofei": 788,
     "clan": "I Subarubaracca"
    },
    "Andrea ? ? ? ?": {
@@ -658,7 +658,7 @@
    },
    "Hope": {
     "lega": "Legend III",
-    "trofei": 377,
+    "trofei": 391,
     "clan": "I Subarubaracca"
    },
    "SAM": {
@@ -737,6 +737,11 @@
     "clan": "I Subarubaracca"
    },
    "Spidey$": {
+    "lega": "Unranked",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "Luma-3": {
     "lega": "Unranked",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -868,7 +873,7 @@
    },
    "Gladiatore": {
     "lega": "Electro 33",
-    "trofei": 302,
+    "trofei": 315,
     "clan": "I Subarubaracca"
    },
    "⚔️Trouble⚔️": {
@@ -933,11 +938,6 @@
    },
    "Luma-2": {
     "lega": "Witch 17",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "Luma-3": {
-    "lega": "Unranked",
     "trofei": 0,
     "clan": "I Subarubaracca"
    }

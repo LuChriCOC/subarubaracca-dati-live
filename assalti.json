@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18T22:38:01Z",
+ "aggiornato": "2026-12-18T23:08:00Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -225,6 +225,10 @@
     {
      "nome": "Luma",
      "tag": "#Q9JPRL9GQ"
+    },
+    {
+     "nome": "Luma-3",
+     "tag": "#GQP8U8UC9"
     },
     {
      "nome": "michele10",
