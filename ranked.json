@@ -611,6 +611,11 @@
     "trofei": 1106,
     "clan": "I Subarubaracca"
    },
+   "mementomori": {
+    "lega": "Legend III",
+    "trofei": 1003,
+    "clan": "I Subarubaracca"
+   },
    "Cinghiale_32": {
     "lega": "Legend III",
     "trofei": 993,
@@ -621,11 +626,6 @@
     "trofei": 990,
     "clan": "I Subarubaracca"
    },
-   "mementomori": {
-    "lega": "Legend III",
-    "trofei": 978,
-    "clan": "I Subarubaracca"
-   },
    "MaChri": {
     "lega": "Legend III",
     "trofei": 954,
@@ -633,12 +633,17 @@
    },
    "LoRyXD16": {
     "lega": "Legend III",
-    "trofei": 840,
+    "trofei": 925,
     "clan": "I Subarubaracca"
    },
    "Andrea ? ? ? ?": {
     "lega": "Legend III",
     "trofei": 775,
+    "clan": "I Subarubaracca"
+   },
+   "Andrea": {
+    "lega": "Legend III",
+    "trofei": 768,
     "clan": "I Subarubaracca"
    },
    "zelda": {
@@ -649,11 +654,6 @@
    "Petos": {
     "lega": "Legend III",
     "trofei": 691,
-    "clan": "I Subarubaracca"
-   },
-   "Andrea": {
-    "lega": "Legend III",
-    "trofei": 537,
     "clan": "I Subarubaracca"
    },
    "poa": {
@@ -713,7 +713,12 @@
    },
    "hummer": {
     "lega": "Electro 33",
-    "trofei": 371,
+    "trofei": 451,
+    "clan": "I Subarubaracca"
+   },
+   "Gladiatore": {
+    "lega": "Electro 33",
+    "trofei": 380,
     "clan": "I Subarubaracca"
    },
    "ethan e noah": {
@@ -823,7 +828,7 @@
    },
    "TEAM ★ ALPHA": {
     "lega": "Legend III",
-    "trofei": 664,
+    "trofei": 680,
     "clan": "LJMT"
    },
    "PetoKappa": {
@@ -869,11 +874,6 @@
    "TEAM Σ SIGMA": {
     "lega": "Unranked",
     "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "Gladiatore": {
-    "lega": "Electro 33",
-    "trofei": 315,
     "clan": "I Subarubaracca"
    },
    "⚔️Trouble⚔️": {
