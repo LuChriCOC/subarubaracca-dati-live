@@ -613,7 +613,7 @@
    },
    "• Roby D •": {
     "lega": "Legend III",
-    "trofei": 1020,
+    "trofei": 1040,
     "clan": "I Subarubaracca"
    },
    "mementomori": {
@@ -626,14 +626,14 @@
     "trofei": 993,
     "clan": "I Subarubaracca"
    },
+   "LoRyXD16": {
+    "lega": "Legend III",
+    "trofei": 970,
+    "clan": "I Subarubaracca"
+   },
    "MaChri": {
     "lega": "Legend III",
     "trofei": 954,
-    "clan": "I Subarubaracca"
-   },
-   "LoRyXD16": {
-    "lega": "Legend III",
-    "trofei": 945,
     "clan": "I Subarubaracca"
    },
    "Andrea": {
@@ -643,7 +643,12 @@
    },
    "Andrea ? ? ? ?": {
     "lega": "Legend III",
-    "trofei": 775,
+    "trofei": 790,
+    "clan": "I Subarubaracca"
+   },
+   "Petos": {
+    "lega": "Legend III",
+    "trofei": 789,
     "clan": "I Subarubaracca"
    },
    "zelda": {
@@ -651,24 +656,24 @@
     "trofei": 746,
     "clan": "I Subarubaracca"
    },
-   "Petos": {
-    "lega": "Legend III",
-    "trofei": 718,
-    "clan": "I Subarubaracca"
-   },
    "poa": {
     "lega": "Legend III",
-    "trofei": 510,
+    "trofei": 531,
     "clan": "I Subarubaracca"
    },
    "Hope": {
     "lega": "Legend III",
-    "trofei": 470,
+    "trofei": 485,
     "clan": "I Subarubaracca"
    },
    "PIER": {
     "lega": "Legend III",
     "trofei": 450,
+    "clan": "I Subarubaracca"
+   },
+   "Broccolo FF": {
+    "lega": "Legend III",
+    "trofei": 379,
     "clan": "I Subarubaracca"
    },
    "AtTiTuDePrObLeM": {
@@ -678,12 +683,7 @@
    },
    "SAM": {
     "lega": "Legend III",
-    "trofei": 331,
-    "clan": "I Subarubaracca"
-   },
-   "Broccolo FF": {
-    "lega": "Legend III",
-    "trofei": 267,
+    "trofei": 345,
     "clan": "I Subarubaracca"
    },
    "PigsKing32": {
@@ -838,12 +838,12 @@
    },
    "PetoKappa": {
     "lega": "Legend III",
-    "trofei": 1075,
+    "trofei": 1095,
     "clan": "LJMT"
    },
    "TEAM Γ GAMMA": {
     "lega": "Electro 31",
-    "trofei": 282,
+    "trofei": 297,
     "clan": "LJMT"
    },
    "Mal75": {
@@ -913,7 +913,7 @@
    },
    "Giulia": {
     "lega": "Titan 25",
-    "trofei": 105,
+    "trofei": 213,
     "clan": "LJMT"
    },
    "milk": {

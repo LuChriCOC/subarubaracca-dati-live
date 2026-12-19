@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-19T15:08:05Z",
+ "aggiornato": "2026-12-19T16:07:55Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,12 +12,12 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 453180,
+     "oro": 494608,
      "raid": 5,
      "completati": 4,
-     "attacchi": 100,
-     "distretti": 39,
-     "player": 18,
+     "attacchi": 112,
+     "distretti": 44,
+     "player": 20,
      "med_att": 0,
      "med_dif": 0
     },
@@ -195,6 +195,26 @@
      "oro": 22102
     },
     {
+     "nome": "bupalo",
+     "tag": "#L82QJY9Y9",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 21138
+    },
+    {
+     "nome": "bupalo2",
+     "tag": "#LUPU8GJ9L",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 20290
+    },
+    {
      "nome": "Luma",
      "tag": "#Q9JPRL9GQ",
      "in": [
@@ -247,14 +267,6 @@
     {
      "nome": "BH⚔️ClashLegend",
      "tag": "#G00LQVU0C"
-    },
-    {
-     "nome": "bupalo",
-     "tag": "#L82QJY9Y9"
-    },
-    {
-     "nome": "bupalo2",
-     "tag": "#LUPU8GJ9L"
     },
     {
      "nome": "Claude Monet",
