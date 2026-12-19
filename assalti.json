@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-19T21:07:54Z",
+ "aggiornato": "2026-12-19T21:37:50Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,12 +12,12 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 568836,
-     "raid": 6,
-     "completati": 5,
-     "attacchi": 127,
-     "distretti": 50,
-     "player": 23,
+     "oro": 599923,
+     "raid": 7,
+     "completati": 6,
+     "attacchi": 134,
+     "distretti": 54,
+     "player": 25,
      "med_att": 0,
      "med_dif": 0
     },
@@ -225,6 +225,16 @@
      "oro": 21138
     },
     {
+     "nome": "THE KRAKEN2",
+     "tag": "#QGQYR999P",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 5,
+     "lim": 6,
+     "oro": 21018
+    },
+    {
      "nome": "bupalo2",
      "tag": "#LUPU8GJ9L",
      "in": [
@@ -253,6 +263,16 @@
      "att": 2,
      "lim": 6,
      "oro": 10789
+    },
+    {
+     "nome": "Beast",
+     "tag": "#Q2JCV890C",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 2,
+     "lim": 6,
+     "oro": 10069
     },
     {
      "nome": "Don Arox",
@@ -285,10 +305,6 @@
     {
      "nome": "Banned_Paul",
      "tag": "#GLVUJ99QG"
-    },
-    {
-     "nome": "Beast",
-     "tag": "#Q2JCV890C"
     },
     {
      "nome": "Bhupsa88",
@@ -341,10 +357,6 @@
     {
      "nome": "Pierone11",
      "tag": "#LQ2VVG8J"
-    },
-    {
-     "nome": "THE KRAKEN2",
-     "tag": "#QGQYR999P"
     },
     {
      "nome": "THE KRAKEN3",
