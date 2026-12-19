@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-19T14:07:51Z",
+ "aggiornato": "2026-12-19T15:08:05Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,12 +12,12 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 428866,
+     "oro": 453180,
      "raid": 5,
      "completati": 4,
-     "attacchi": 94,
-     "distretti": 37,
-     "player": 17,
+     "attacchi": 100,
+     "distretti": 39,
+     "player": 18,
      "med_att": 0,
      "med_dif": 0
     },
@@ -145,6 +145,16 @@
      "oro": 25438
     },
     {
+     "nome": "Broccolo FF",
+     "tag": "#LRC22VRP",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 24314
+    },
+    {
      "nome": "Petos",
      "tag": "#9VVV0VP",
      "in": [
@@ -237,10 +247,6 @@
     {
      "nome": "BH⚔️ClashLegend",
      "tag": "#G00LQVU0C"
-    },
-    {
-     "nome": "Broccolo FF",
-     "tag": "#LRC22VRP"
     },
     {
      "nome": "bupalo",
