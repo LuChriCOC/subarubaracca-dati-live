@@ -611,6 +611,11 @@
     "trofei": 1106,
     "clan": "I Subarubaracca"
    },
+   "Cinghiale_32": {
+    "lega": "Legend III",
+    "trofei": 993,
+    "clan": "I Subarubaracca"
+   },
    "• Roby D •": {
     "lega": "Legend III",
     "trofei": 990,
@@ -619,11 +624,6 @@
    "mementomori": {
     "lega": "Legend III",
     "trofei": 978,
-    "clan": "I Subarubaracca"
-   },
-   "Cinghiale_32": {
-    "lega": "Legend III",
-    "trofei": 967,
     "clan": "I Subarubaracca"
    },
    "MaChri": {
@@ -653,12 +653,12 @@
    },
    "Andrea": {
     "lega": "Legend III",
-    "trofei": 507,
+    "trofei": 537,
     "clan": "I Subarubaracca"
    },
    "poa": {
     "lega": "Legend III",
-    "trofei": 486,
+    "trofei": 495,
     "clan": "I Subarubaracca"
    },
    "PIER": {
@@ -678,7 +678,7 @@
    },
    "AtTiTuDePrObLeM": {
     "lega": "Legend III",
-    "trofei": 233,
+    "trofei": 273,
     "clan": "I Subarubaracca"
    },
    "PigsKing32": {
@@ -813,7 +813,7 @@
    },
    "Broccolo FF": {
     "lega": "Legend III",
-    "trofei": 163,
+    "trofei": 190,
     "clan": "I Subarubaracca"
    },
    "Mast3rPlay": {
@@ -883,12 +883,12 @@
    },
    "Beast": {
     "lega": "Electro 33",
-    "trofei": 313,
+    "trofei": 322,
     "clan": "LJMT"
    },
    "GG": {
     "lega": "Electro 33",
-    "trofei": 68,
+    "trofei": 245,
     "clan": "I Subarubaracca"
    },
    "Damiano2": {
