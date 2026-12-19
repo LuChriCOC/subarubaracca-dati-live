@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18T23:08:00Z",
+ "aggiornato": "2026-12-19T05:07:56Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,12 +12,12 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 301436,
+     "oro": 327210,
      "raid": 4,
      "completati": 3,
-     "attacchi": 66,
-     "distretti": 27,
-     "player": 11,
+     "attacchi": 72,
+     "distretti": 29,
+     "player": 12,
      "med_att": 0,
      "med_dif": 0
     },
@@ -105,6 +105,16 @@
      "oro": 26692
     },
     {
+     "nome": "Davide",
+     "tag": "#9CYLG928",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 25774
+    },
+    {
      "nome": "Petos",
      "tag": "#9VVV0VP",
      "in": [
@@ -187,16 +197,8 @@
      "tag": "#LUPU8GJ9L"
     },
     {
-     "nome": "Claude Monet",
-     "tag": "#2PY2YVYG9"
-    },
-    {
      "nome": "DarkHawk",
      "tag": "#2YUJGVCVV"
-    },
-    {
-     "nome": "Davide",
-     "tag": "#9CYLG928"
     },
     {
      "nome": "Don Arox",
