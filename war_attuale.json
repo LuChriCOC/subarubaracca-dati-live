@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-19T22:17:52Z",
+  "visto": "2026-12-19T22:27:53Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-19T22:17:52Z",
+  "visto": "2026-12-19T22:27:53Z",
   "stato": "inWar",
   "id": "20261218T225152.000Z",
   "inizio": "20261219T215152.000Z",
@@ -31,12 +31,12 @@
   "dimensione": 25,
   "attacchi_per_player": 2,
   "avversario": "#Canada",
-  "stelle": 9,
-  "pc": 12.0,
-  "attacchi": 3,
-  "stelle_av": 0,
-  "pc_av": 0.0,
-  "attacchi_av": 0,
+  "stelle": 12,
+  "pc": 16.0,
+  "attacchi": 4,
+  "stelle_av": 2,
+  "pc_av": 3.9,
+  "attacchi_av": 1,
   "stemma_av": "x8c_ybMLhI_tQlQjA2udAk8u7Si5OkLwnKuIWFVQ24c",
   "livello_av": 33,
   "player": [
@@ -53,9 +53,25 @@
       "pa": 2,
       "th": 19,
       "o": 2
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 99,
+      "pa": 4,
+      "th": 19,
+      "o": 4
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 98,
+      "t": 180,
+      "da": 4,
+      "o": 5
+     }
+    ]
    },
    {
     "nome": "MaChri",
@@ -271,7 +287,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-19T22:17:52Z",
+  "visto": "2026-12-19T22:27:53Z",
   "stato": "inWar",
   "id": "20261218T230432.000Z",
   "inizio": "20261219T220432.000Z",
@@ -279,9 +295,9 @@
   "dimensione": 20,
   "attacchi_per_player": 2,
   "avversario": "BA Mini War",
-  "stelle": 0,
-  "pc": 0.0,
-  "attacchi": 0,
+  "stelle": 2,
+  "pc": 4.8,
+  "attacchi": 1,
   "stelle_av": 0,
   "pc_av": 0.0,
   "attacchi_av": 0,
@@ -413,7 +429,16 @@
     "tag": "#8CVG2UJC",
     "pos": 16,
     "th": 18,
-    "att": [],
+    "att": [
+     {
+      "s": 2,
+      "d": 95,
+      "t": 149,
+      "pa": 18,
+      "th": 16,
+      "o": 1
+     }
+    ],
     "dif": []
    },
    {

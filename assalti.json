@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-19T22:17:54Z",
+ "aggiornato": "2026-12-19T22:27:54Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,12 +12,12 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 623220,
-     "raid": 7,
+     "oro": 661556,
+     "raid": 8,
      "completati": 6,
-     "attacchi": 138,
-     "distretti": 56,
-     "player": 26,
+     "attacchi": 147,
+     "distretti": 59,
+     "player": 27,
      "med_att": 0,
      "med_dif": 0
     },
@@ -95,6 +95,16 @@
      "oro": 29959
     },
     {
+     "nome": "THE KRAKEN3",
+     "tag": "#GC9QQV9CV",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 28836
+    },
+    {
      "nome": "Andrea ? ? ? ?",
      "tag": "#2VJ0LG80",
      "in": [
@@ -133,6 +143,16 @@
      "att": 6,
      "lim": 6,
      "oro": 27028
+    },
+    {
+     "nome": "DarkHawk",
+     "tag": "#2YUJGVCVV",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 26787
     },
     {
      "nome": "and66nav",
@@ -255,16 +275,6 @@
      "oro": 18223
     },
     {
-     "nome": "THE KRAKEN3",
-     "tag": "#GC9QQV9CV",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 3,
-     "lim": 6,
-     "oro": 17287
-    },
-    {
      "nome": "⚔️Trouble⚔️",
      "tag": "#GLVLQ0U8C",
      "in": [
@@ -327,10 +337,6 @@
     {
      "nome": "Claude Monet",
      "tag": "#2PY2YVYG9"
-    },
-    {
-     "nome": "DarkHawk",
-     "tag": "#2YUJGVCVV"
     },
     {
      "nome": "ethan e noah",
