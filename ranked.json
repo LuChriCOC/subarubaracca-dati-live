@@ -628,7 +628,7 @@
    },
    "LoRyXD16": {
     "lega": "Legend III",
-    "trofei": 970,
+    "trofei": 992,
     "clan": "I Subarubaracca"
    },
    "MaChri": {
@@ -716,6 +716,11 @@
     "trofei": 658,
     "clan": "I Subarubaracca"
    },
+   "Beast": {
+    "lega": "Electro 33",
+    "trofei": 540,
+    "clan": "I Subarubaracca"
+   },
    "hummer": {
     "lega": "Electro 33",
     "trofei": 518,
@@ -788,7 +793,7 @@
    },
    "michele10": {
     "lega": "Dragon 29",
-    "trofei": 62,
+    "trofei": 228,
     "clan": "LJMT"
    },
    "THE KRAKEN3": {
@@ -880,11 +885,6 @@
     "lega": "Unranked",
     "trofei": 0,
     "clan": "I Subarubaracca"
-   },
-   "Beast": {
-    "lega": "Electro 33",
-    "trofei": 460,
-    "clan": "LJMT"
    },
    "GG": {
     "lega": "Electro 33",
