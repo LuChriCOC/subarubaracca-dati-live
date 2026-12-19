@@ -611,6 +611,11 @@
     "trofei": 1106,
     "clan": "I Subarubaracca"
    },
+   "• Roby D •": {
+    "lega": "Legend III",
+    "trofei": 1020,
+    "clan": "I Subarubaracca"
+   },
    "mementomori": {
     "lega": "Legend III",
     "trofei": 1003,
@@ -621,11 +626,6 @@
     "trofei": 993,
     "clan": "I Subarubaracca"
    },
-   "• Roby D •": {
-    "lega": "Legend III",
-    "trofei": 990,
-    "clan": "I Subarubaracca"
-   },
    "MaChri": {
     "lega": "Legend III",
     "trofei": 954,
@@ -633,12 +633,12 @@
    },
    "LoRyXD16": {
     "lega": "Legend III",
-    "trofei": 925,
+    "trofei": 945,
     "clan": "I Subarubaracca"
    },
    "Andrea": {
     "lega": "Legend III",
-    "trofei": 797,
+    "trofei": 895,
     "clan": "I Subarubaracca"
    },
    "Andrea ? ? ? ?": {
@@ -648,7 +648,7 @@
    },
    "zelda": {
     "lega": "Legend III",
-    "trofei": 735,
+    "trofei": 746,
     "clan": "I Subarubaracca"
    },
    "Petos": {
@@ -661,14 +661,19 @@
     "trofei": 510,
     "clan": "I Subarubaracca"
    },
+   "Hope": {
+    "lega": "Legend III",
+    "trofei": 470,
+    "clan": "I Subarubaracca"
+   },
    "PIER": {
     "lega": "Legend III",
     "trofei": 450,
     "clan": "I Subarubaracca"
    },
-   "Hope": {
+   "AtTiTuDePrObLeM": {
     "lega": "Legend III",
-    "trofei": 442,
+    "trofei": 368,
     "clan": "I Subarubaracca"
    },
    "SAM": {
@@ -676,14 +681,14 @@
     "trofei": 331,
     "clan": "I Subarubaracca"
    },
-   "AtTiTuDePrObLeM": {
-    "lega": "Legend III",
-    "trofei": 288,
-    "clan": "I Subarubaracca"
-   },
    "PigsKing32": {
     "lega": "Legend III",
     "trofei": 220,
+    "clan": "I Subarubaracca"
+   },
+   "Broccolo FF": {
+    "lega": "Legend III",
+    "trofei": 190,
     "clan": "I Subarubaracca"
    },
    "Luma": {
@@ -708,12 +713,12 @@
    },
    "and66nav": {
     "lega": "Electro 33",
-    "trofei": 578,
+    "trofei": 618,
     "clan": "I Subarubaracca"
    },
    "hummer": {
     "lega": "Electro 33",
-    "trofei": 478,
+    "trofei": 518,
     "clan": "I Subarubaracca"
    },
    "Gladiatore": {
@@ -819,11 +824,6 @@
    "Damiano": {
     "lega": "Legend I",
     "trofei": 5000,
-    "clan": "I Subarubaracca"
-   },
-   "Broccolo FF": {
-    "lega": "Legend III",
-    "trofei": 190,
     "clan": "I Subarubaracca"
    },
    "Mast3rPlay": {
