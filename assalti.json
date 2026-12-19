@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-19T12:07:54Z",
+ "aggiornato": "2026-12-19T13:07:54Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,12 +12,12 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 398653,
+     "oro": 403428,
      "raid": 5,
      "completati": 4,
-     "attacchi": 87,
+     "attacchi": 88,
      "distretti": 36,
-     "player": 15,
+     "player": 16,
      "med_att": 0,
      "med_dif": 0
     },
@@ -183,6 +183,16 @@
      "att": 3,
      "lim": 6,
      "oro": 13418
+    },
+    {
+     "nome": "Don Arox",
+     "tag": "#2QQ90QU2C",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 1,
+     "lim": 5,
+     "oro": 4775
     }
    ],
    "assenti": [
@@ -227,12 +237,12 @@
      "tag": "#LUPU8GJ9L"
     },
     {
-     "nome": "DarkHawk",
-     "tag": "#2YUJGVCVV"
+     "nome": "Claude Monet",
+     "tag": "#2PY2YVYG9"
     },
     {
-     "nome": "Don Arox",
-     "tag": "#2QQ90QU2C"
+     "nome": "DarkHawk",
+     "tag": "#2YUJGVCVV"
     },
     {
      "nome": "ethan e noah",
