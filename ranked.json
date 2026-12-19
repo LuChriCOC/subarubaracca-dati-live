@@ -618,7 +618,7 @@
    },
    "mementomori": {
     "lega": "Legend III",
-    "trofei": 1003,
+    "trofei": 1013,
     "clan": "I Subarubaracca"
    },
    "Cinghiale_32": {
@@ -771,6 +771,11 @@
     "trofei": 319,
     "clan": "I Subarubaracca"
    },
+   "THE KRAKEN3": {
+    "lega": "Dragon 29",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
    "Spidey$": {
     "lega": "Unranked",
     "trofei": 0,
@@ -793,12 +798,7 @@
    },
    "michele10": {
     "lega": "Dragon 29",
-    "trofei": 311,
-    "clan": "LJMT"
-   },
-   "THE KRAKEN3": {
-    "lega": "Dragon 29",
-    "trofei": 0,
+    "trofei": 324,
     "clan": "LJMT"
    },
    "___Samu___": {
