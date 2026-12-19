@@ -653,17 +653,17 @@
    },
    "zelda": {
     "lega": "Legend III",
-    "trofei": 768,
+    "trofei": 783,
+    "clan": "I Subarubaracca"
+   },
+   "Hope": {
+    "lega": "Legend III",
+    "trofei": 532,
     "clan": "I Subarubaracca"
    },
    "poa": {
     "lega": "Legend III",
     "trofei": 531,
-    "clan": "I Subarubaracca"
-   },
-   "Hope": {
-    "lega": "Legend III",
-    "trofei": 514,
     "clan": "I Subarubaracca"
    },
    "PIER": {
@@ -793,7 +793,7 @@
    },
    "michele10": {
     "lega": "Dragon 29",
-    "trofei": 228,
+    "trofei": 311,
     "clan": "LJMT"
    },
    "THE KRAKEN3": {
