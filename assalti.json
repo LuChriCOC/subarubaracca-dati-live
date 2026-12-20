@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-20T09:07:54Z",
+ "aggiornato": "2026-12-20T10:07:59Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,12 +12,12 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 692444,
-     "raid": 8,
-     "completati": 6,
-     "attacchi": 154,
-     "distretti": 62,
-     "player": 27,
+     "oro": 716693,
+     "raid": 9,
+     "completati": 7,
+     "attacchi": 160,
+     "distretti": 64,
+     "player": 28,
      "med_att": 0,
      "med_dif": 0
     },
@@ -223,6 +223,16 @@
      "att": 6,
      "lim": 6,
      "oro": 24314
+    },
+    {
+     "nome": "Gladiatore",
+     "tag": "#QJLUJG0CJ",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 24249
     },
     {
      "nome": "Petos",
