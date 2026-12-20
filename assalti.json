@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-20T23:08:06Z",
+ "aggiornato": "2026-12-20T23:38:00Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,12 +12,12 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 942373,
+     "oro": 998116,
      "raid": 11,
      "completati": 9,
-     "attacchi": 211,
-     "distretti": 84,
-     "player": 37,
+     "attacchi": 226,
+     "distretti": 89,
+     "player": 39,
      "med_att": 0,
      "med_dif": 0
     },
@@ -295,6 +295,16 @@
      "oro": 24249
     },
     {
+     "nome": "GG",
+     "tag": "#QC282Y9U9",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 24083
+    },
+    {
      "nome": "Petos",
      "tag": "#9VVV0VP",
      "in": [
@@ -345,6 +355,16 @@
      "oro": 22395
     },
     {
+     "nome": "Mast3rPlay 2nd",
+     "tag": "#2L8YY9JY2",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 22252
+    },
+    {
      "nome": "MaChri",
      "tag": "#YLLQ9RJ9Y",
      "in": [
@@ -353,6 +373,16 @@
      "att": 6,
      "lim": 6,
      "oro": 22102
+    },
+    {
+     "nome": "Andreableee",
+     "tag": "#R8280LQU2",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 21324
     },
     {
      "nome": "bupalo",
@@ -385,16 +415,6 @@
      "oro": 12023
     },
     {
-     "nome": "GG",
-     "tag": "#QC282Y9U9",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 3,
-     "lim": 6,
-     "oro": 11916
-    },
-    {
      "nome": "AtTiTuDePrObLeM",
      "tag": "#CCUVGGV9",
      "in": [
@@ -409,10 +429,6 @@
     {
      "nome": "___Samu___",
      "tag": "#2PGQGV0YY"
-    },
-    {
-     "nome": "Andreableee",
-     "tag": "#R8280LQU2"
     },
     {
      "nome": "Andreableeee",

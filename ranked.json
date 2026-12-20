@@ -626,6 +626,11 @@
     "trofei": 1040,
     "clan": "I Subarubaracca"
    },
+   "AtTiTuDePrObLeM": {
+    "lega": "Legend III",
+    "trofei": 1005,
+    "clan": "I Subarubaracca"
+   },
    "Andrea": {
     "lega": "Legend III",
     "trofei": 945,
@@ -641,11 +646,6 @@
     "trofei": 845,
     "clan": "I Subarubaracca"
    },
-   "AtTiTuDePrObLeM": {
-    "lega": "Legend III",
-    "trofei": 790,
-    "clan": "I Subarubaracca"
-   },
    "Hope": {
     "lega": "Legend III",
     "trofei": 757,
@@ -653,7 +653,7 @@
    },
    "poa": {
     "lega": "Legend III",
-    "trofei": 574,
+    "trofei": 630,
     "clan": "I Subarubaracca"
    },
    "SAM": {
@@ -698,7 +698,7 @@
    },
    "GG": {
     "lega": "Electro 33",
-    "trofei": 417,
+    "trofei": 526,
     "clan": "I Subarubaracca"
    },
    "ethan e noah": {
@@ -769,6 +769,11 @@
    "Pierone11": {
     "lega": "Dragon 30",
     "trofei": 0,
+    "clan": "LJMT"
+   },
+   "Mast3rPlay 2nd": {
+    "lega": "Dragon 29",
+    "trofei": 596,
     "clan": "LJMT"
    },
    "michele10": {
@@ -910,11 +915,6 @@
     "lega": "Electro 31",
     "trofei": 0,
     "clan": "I Subarubaracca"
-   },
-   "Mast3rPlay 2nd": {
-    "lega": "Dragon 29",
-    "trofei": 596,
-    "clan": "LJMT"
    },
    "Giulia": {
     "lega": "Titan 25",
