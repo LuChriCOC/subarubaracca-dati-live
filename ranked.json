@@ -621,6 +621,11 @@
     "trofei": 1053,
     "clan": "I Subarubaracca"
    },
+   "Cinghiale_32": {
+    "lega": "Legend III",
+    "trofei": 1041,
+    "clan": "I Subarubaracca"
+   },
    "mementomori": {
     "lega": "Legend III",
     "trofei": 1040,
@@ -629,16 +634,6 @@
    "LoRyXD16": {
     "lega": "Legend III",
     "trofei": 1032,
-    "clan": "I Subarubaracca"
-   },
-   "Cinghiale_32": {
-    "lega": "Legend III",
-    "trofei": 1020,
-    "clan": "I Subarubaracca"
-   },
-   "MaChri": {
-    "lega": "Legend III",
-    "trofei": 1007,
     "clan": "I Subarubaracca"
    },
    "Andrea": {
@@ -656,6 +651,11 @@
     "trofei": 808,
     "clan": "I Subarubaracca"
    },
+   "PIER": {
+    "lega": "Legend III",
+    "trofei": 616,
+    "clan": "I Subarubaracca"
+   },
    "AtTiTuDePrObLeM": {
     "lega": "Legend III",
     "trofei": 599,
@@ -663,17 +663,12 @@
    },
    "Hope": {
     "lega": "Legend III",
-    "trofei": 570,
-    "clan": "I Subarubaracca"
-   },
-   "PIER": {
-    "lega": "Legend III",
-    "trofei": 545,
+    "trofei": 586,
     "clan": "I Subarubaracca"
    },
    "poa": {
     "lega": "Legend III",
-    "trofei": 531,
+    "trofei": 558,
     "clan": "I Subarubaracca"
    },
    "SAM": {
@@ -692,11 +687,6 @@
     "clan": "I Subarubaracca"
    },
    "Mal75": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "Luma": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -738,7 +728,7 @@
    },
    "GG": {
     "lega": "Electro 33",
-    "trofei": 360,
+    "trofei": 400,
     "clan": "I Subarubaracca"
    },
    "ethan e noah": {
@@ -841,6 +831,11 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "MaChri": {
+    "lega": "Legend III",
+    "trofei": 1007,
+    "clan": "I Subarubaracca"
+   },
    "Damiano": {
     "lega": "Legend I",
     "trofei": 5000,
@@ -848,7 +843,12 @@
    },
    "Mast3rPlay": {
     "lega": "Legend II",
-    "trofei": 1249,
+    "trofei": 1276,
+    "clan": "I Subarubaracca"
+   },
+   "Luma": {
+    "lega": "Legend III",
+    "trofei": 0,
     "clan": "I Subarubaracca"
    },
    "TEAM ★ ALPHA": {
@@ -863,7 +863,7 @@
    },
    "TEAM Γ GAMMA": {
     "lega": "Electro 31",
-    "trofei": 728,
+    "trofei": 746,
     "clan": "LJMT"
    },
    "Andrif94 II": {
