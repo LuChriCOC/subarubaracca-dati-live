@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-20T20:38:05Z",
+ "aggiornato": "2026-12-20T20:48:01Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,11 +12,11 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 853042,
+     "oro": 877713,
      "raid": 10,
      "completati": 8,
-     "attacchi": 190,
-     "distretti": 76,
+     "attacchi": 195,
+     "distretti": 79,
      "player": 34,
      "med_att": 0,
      "med_dif": 0
@@ -55,6 +55,16 @@
      "oro": 31904
     },
     {
+     "nome": "Mal75",
+     "tag": "#G8LJUR0JG",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 31831
+    },
+    {
      "nome": "mementomori",
      "tag": "#QQRQ9YGYQ",
      "in": [
@@ -83,6 +93,16 @@
      "att": 6,
      "lim": 6,
      "oro": 30365
+    },
+    {
+     "nome": "⚔️Trouble-2⚔️",
+     "tag": "#GQ08LJYC2",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 30298
     },
     {
      "nome": "Spidey$",
@@ -203,16 +223,6 @@
      "att": 6,
      "lim": 6,
      "oro": 26121
-    },
-    {
-     "nome": "⚔️Trouble-2⚔️",
-     "tag": "#GQ08LJYC2",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 5,
-     "lim": 6,
-     "oro": 26108
     },
     {
      "nome": "Don Arox",
@@ -343,16 +353,6 @@
      "att": 6,
      "lim": 6,
      "oro": 20290
-    },
-    {
-     "nome": "Mal75",
-     "tag": "#G8LJUR0JG",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 2,
-     "lim": 6,
-     "oro": 11350
     },
     {
      "nome": "Lam75",

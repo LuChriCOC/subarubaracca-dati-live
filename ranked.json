@@ -636,14 +636,14 @@
     "trofei": 945,
     "clan": "I Subarubaracca"
    },
+   "zelda": {
+    "lega": "Legend III",
+    "trofei": 852,
+    "clan": "I Subarubaracca"
+   },
    "Andrea ? ? ? ?": {
     "lega": "Legend III",
     "trofei": 845,
-    "clan": "I Subarubaracca"
-   },
-   "zelda": {
-    "lega": "Legend III",
-    "trofei": 843,
     "clan": "I Subarubaracca"
    },
    "PIER": {
@@ -656,6 +656,11 @@
     "trofei": 743,
     "clan": "I Subarubaracca"
    },
+   "Sandrone": {
+    "lega": "Legend III",
+    "trofei": 720,
+    "clan": "I Subarubaracca"
+   },
    "AtTiTuDePrObLeM": {
     "lega": "Legend III",
     "trofei": 611,
@@ -663,7 +668,7 @@
    },
    "poa": {
     "lega": "Legend III",
-    "trofei": 558,
+    "trofei": 574,
     "clan": "I Subarubaracca"
    },
    "SAM": {
@@ -674,11 +679,6 @@
    "Broccolo FF": {
     "lega": "Legend III",
     "trofei": 426,
-    "clan": "I Subarubaracca"
-   },
-   "Mal75": {
-    "lega": "Legend III",
-    "trofei": 0,
     "clan": "I Subarubaracca"
    },
    "bupalo": {
@@ -748,11 +748,6 @@
    },
    "☠️☠️IT☠️☠️FF": {
     "lega": "Electro 32",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "⚔️Trouble-2⚔️": {
-    "lega": "Electro 31",
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
@@ -866,14 +861,14 @@
     "trofei": 786,
     "clan": "LJMT"
    },
-   "Andrif94 II": {
-    "lega": "Electro 33",
+   "Mal75": {
+    "lega": "Legend III",
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "Sandrone": {
-    "lega": "Legend III",
-    "trofei": 680,
+   "Andrif94 II": {
+    "lega": "Electro 33",
+    "trofei": 0,
     "clan": "I Subarubaracca"
    },
    "SIMO03": {
@@ -905,6 +900,11 @@
     "lega": "Titan 27",
     "trofei": 322,
     "clan": "LJMT"
+   },
+   "⚔️Trouble-2⚔️": {
+    "lega": "Electro 31",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
    },
    "Mast3rPlay 2nd": {
     "lega": "Dragon 29",
