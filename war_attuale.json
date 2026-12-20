@@ -1,29 +1,8 @@
 {
- "LJMT": {
-  "clan": "LJMT",
-  "tag": "#2R2L22YU2",
-  "visto": "2026-12-20T19:48:03Z",
-  "stato": "notInWar",
-  "id": null,
-  "inizio": null,
-  "fine": null,
-  "dimensione": null,
-  "attacchi_per_player": null,
-  "avversario": "",
-  "stelle": 0,
-  "pc": 0.0,
-  "attacchi": 0,
-  "stelle_av": 0,
-  "pc_av": 0.0,
-  "attacchi_av": 0,
-  "stemma_av": "H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M",
-  "livello_av": 0,
-  "player": []
- },
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-20T19:48:03Z",
+  "visto": "2026-12-20T19:58:15Z",
   "stato": "inWar",
   "id": "20261218T225152.000Z",
   "inizio": "20261219T215152.000Z",
@@ -34,9 +13,9 @@
   "stelle": 75,
   "pc": 100.0,
   "attacchi": 41,
-  "stelle_av": 70,
-  "pc_av": 96.4,
-  "attacchi_av": 39,
+  "stelle_av": 72,
+  "pc_av": 97.8,
+  "attacchi_av": 42,
   "stemma_av": "x8c_ybMLhI_tQlQjA2udAk8u7Si5OkLwnKuIWFVQ24c",
   "livello_av": 33,
   "player": [
@@ -232,6 +211,13 @@
       "t": 139,
       "da": 17,
       "o": 76
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 143,
+      "da": 7,
+      "o": 81
      }
     ]
    },
@@ -510,6 +496,13 @@
       "t": 180,
       "da": 8,
       "o": 68
+     },
+     {
+      "s": 2,
+      "d": 99,
+      "t": 180,
+      "da": 20,
+      "o": 82
      }
     ]
    },
@@ -666,6 +659,13 @@
       "t": 176,
       "da": 7,
       "o": 80
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 116,
+      "da": 20,
+      "o": 83
      }
     ]
    },
@@ -893,7 +893,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-20T19:48:03Z",
+  "visto": "2026-12-20T19:58:15Z",
   "stato": "inWar",
   "id": "20261218T230432.000Z",
   "inizio": "20261219T220432.000Z",
@@ -904,9 +904,9 @@
   "stelle": 56,
   "pc": 97.0,
   "attacchi": 24,
-  "stelle_av": 52,
-  "pc_av": 90.8,
-  "attacchi_av": 24,
+  "stelle_av": 55,
+  "pc_av": 95.8,
+  "attacchi_av": 25,
   "stemma_av": "vjZmi2Re515UkuOumwugDyUwdTkjppgF24nX8-3lFhs",
   "livello_av": 26,
   "player": [
@@ -965,7 +965,15 @@
     "pos": 3,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 168,
+      "da": 7,
+      "o": 49
+     }
+    ]
    },
    {
     "nome": "Cinghiale_32",
@@ -1462,5 +1470,26 @@
     ]
    }
   ]
+ },
+ "LJMT": {
+  "clan": "LJMT",
+  "tag": "#2R2L22YU2",
+  "visto": "2026-12-20T19:58:15Z",
+  "stato": "notInWar",
+  "id": null,
+  "inizio": null,
+  "fine": null,
+  "dimensione": null,
+  "attacchi_per_player": null,
+  "avversario": "",
+  "stelle": 0,
+  "pc": 0.0,
+  "attacchi": 0,
+  "stelle_av": 0,
+  "pc_av": 0.0,
+  "attacchi_av": 0,
+  "stemma_av": "H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M",
+  "livello_av": 0,
+  "player": []
  }
 }
