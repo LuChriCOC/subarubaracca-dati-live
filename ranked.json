@@ -596,6 +596,11 @@
    }
   },
   "2026-12": {
+   "Damiano": {
+    "lega": "Legend I",
+    "trofei": 5000,
+    "clan": "I Subarubaracca"
+   },
    "Don Arox": {
     "lega": "Legend II",
     "trofei": 889,
@@ -641,6 +646,11 @@
     "trofei": 945,
     "clan": "I Subarubaracca"
    },
+   "Sandrone": {
+    "lega": "Legend III",
+    "trofei": 923,
+    "clan": "I Subarubaracca"
+   },
    "zelda": {
     "lega": "Legend III",
     "trofei": 852,
@@ -651,24 +661,19 @@
     "trofei": 845,
     "clan": "I Subarubaracca"
    },
-   "Sandrone": {
-    "lega": "Legend III",
-    "trofei": 838,
-    "clan": "I Subarubaracca"
-   },
    "Hope": {
     "lega": "Legend III",
     "trofei": 743,
     "clan": "I Subarubaracca"
    },
+   "PigsKing32": {
+    "lega": "Legend III",
+    "trofei": 659,
+    "clan": "I Subarubaracca"
+   },
    "AtTiTuDePrObLeM": {
     "lega": "Legend III",
     "trofei": 611,
-    "clan": "I Subarubaracca"
-   },
-   "PigsKing32": {
-    "lega": "Legend III",
-    "trofei": 587,
     "clan": "I Subarubaracca"
    },
    "poa": {
@@ -683,7 +688,7 @@
    },
    "Broccolo FF": {
     "lega": "Legend III",
-    "trofei": 426,
+    "trofei": 448,
     "clan": "I Subarubaracca"
    },
    "Luma": {
@@ -761,6 +766,11 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "Luma-2": {
+    "lega": "Witch 17",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
    "Spidey$": {
     "lega": "Unranked",
     "trofei": 0,
@@ -819,11 +829,6 @@
    "MaChri": {
     "lega": "Legend III",
     "trofei": 1019,
-    "clan": "I Subarubaracca"
-   },
-   "Damiano": {
-    "lega": "Legend I",
-    "trofei": 5000,
     "clan": "I Subarubaracca"
    },
    "PIER": {
@@ -888,7 +893,7 @@
    },
    "Beast": {
     "lega": "Electro 33",
-    "trofei": 710,
+    "trofei": 750,
     "clan": "LJMT"
    },
    "Damiano2": {
@@ -935,11 +940,6 @@
     "lega": "Titan 27",
     "trofei": 0,
     "clan": "LJMT"
-   },
-   "Luma-2": {
-    "lega": "Witch 17",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
    }
   }
  }
