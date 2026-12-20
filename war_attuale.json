@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-20T20:47:59Z",
+  "visto": "2026-12-20T20:57:57Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-20T20:47:59Z",
+  "visto": "2026-12-20T20:57:57Z",
   "stato": "inWar",
   "id": "20261218T225152.000Z",
   "inizio": "20261219T215152.000Z",
@@ -929,7 +929,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-20T20:47:59Z",
+  "visto": "2026-12-20T20:57:57Z",
   "stato": "inWar",
   "id": "20261218T230432.000Z",
   "inizio": "20261219T220432.000Z",
@@ -939,7 +939,7 @@
   "avversario": "BA Mini War",
   "stelle": 60,
   "pc": 100.0,
-  "attacchi": 29,
+  "attacchi": 32,
   "stelle_av": 55,
   "pc_av": 95.8,
   "attacchi_av": 25,
@@ -1343,7 +1343,24 @@
     "tag": "#2Y020CY2R",
     "pos": 14,
     "th": 18,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 156,
+      "pa": 14,
+      "th": 17,
+      "o": 55
+     },
+     {
+      "s": 1,
+      "d": 93,
+      "t": 168,
+      "pa": 15,
+      "th": 17,
+      "o": 57
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -1367,6 +1384,14 @@
       "pa": 1,
       "th": 19,
       "o": 54
+     },
+     {
+      "s": 2,
+      "d": 75,
+      "t": 163,
+      "pa": 2,
+      "th": 19,
+      "o": 56
      }
     ],
     "dif": [
