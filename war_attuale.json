@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-20T19:07:57Z",
+  "visto": "2026-12-20T19:38:00Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-20T19:07:57Z",
+  "visto": "2026-12-20T19:38:00Z",
   "stato": "inWar",
   "id": "20261218T225152.000Z",
   "inizio": "20261219T215152.000Z",
@@ -34,9 +34,9 @@
   "stelle": 75,
   "pc": 100.0,
   "attacchi": 41,
-  "stelle_av": 68,
-  "pc_av": 94.2,
-  "attacchi_av": 36,
+  "stelle_av": 70,
+  "pc_av": 96.1,
+  "attacchi_av": 38,
   "stemma_av": "x8c_ybMLhI_tQlQjA2udAk8u7Si5OkLwnKuIWFVQ24c",
   "livello_av": 33,
   "player": [
@@ -557,6 +557,13 @@
       "t": 180,
       "da": 13,
       "o": 65
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 163,
+      "da": 6,
+      "o": 79
      }
     ]
    },
@@ -798,6 +805,13 @@
       "t": 82,
       "da": 24,
       "o": 29
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 121,
+      "da": 10,
+      "o": 78
      }
     ]
    },
@@ -872,7 +886,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-20T19:07:57Z",
+  "visto": "2026-12-20T19:38:00Z",
   "stato": "inWar",
   "id": "20261218T230432.000Z",
   "inizio": "20261219T220432.000Z",
@@ -880,12 +894,12 @@
   "dimensione": 20,
   "attacchi_per_player": 2,
   "avversario": "BA Mini War",
-  "stelle": 49,
-  "pc": 87.0,
-  "attacchi": 20,
-  "stelle_av": 46,
-  "pc_av": 82.8,
-  "attacchi_av": 20,
+  "stelle": 53,
+  "pc": 92.0,
+  "attacchi": 23,
+  "stelle_av": 50,
+  "pc_av": 89.8,
+  "attacchi_av": 22,
   "stemma_av": "vjZmi2Re515UkuOumwugDyUwdTkjppgF24nX8-3lFhs",
   "livello_av": 26,
   "player": [
@@ -951,7 +965,16 @@
     "tag": "#GPCG8PRRG",
     "pos": 4,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 151,
+      "pa": 4,
+      "th": 19,
+      "o": 45
+     }
+    ],
     "dif": [
      {
       "s": 2,
@@ -1049,7 +1072,24 @@
     "tag": "#2C2UJQCC",
     "pos": 8,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 126,
+      "pa": 3,
+      "th": 19,
+      "o": 43
+     },
+     {
+      "s": 2,
+      "d": 99,
+      "t": 180,
+      "pa": 4,
+      "th": 19,
+      "o": 44
+     }
+    ],
     "dif": [
      {
       "s": 1,
@@ -1156,6 +1196,13 @@
       "t": 149,
       "da": 5,
       "o": 36
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 156,
+      "da": 19,
+      "o": 42
      }
     ]
    },
@@ -1198,7 +1245,15 @@
     "pos": 13,
     "th": 18,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 143,
+      "da": 19,
+      "o": 41
+     }
+    ]
    },
    {
     "nome": "Bruno",
