@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-20T11:07:58Z",
+  "visto": "2026-12-20T12:07:56Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-20T11:07:58Z",
+  "visto": "2026-12-20T12:07:56Z",
   "stato": "inWar",
   "id": "20261218T225152.000Z",
   "inizio": "20261219T215152.000Z",
@@ -31,9 +31,9 @@
   "dimensione": 25,
   "attacchi_per_player": 2,
   "avversario": "#Canada",
-  "stelle": 55,
-  "pc": 75.6,
-  "attacchi": 20,
+  "stelle": 66,
+  "pc": 91.4,
+  "attacchi": 24,
   "stelle_av": 57,
   "pc_av": 80.1,
   "attacchi_av": 27,
@@ -372,6 +372,14 @@
       "pa": 18,
       "th": 19,
       "o": 13
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 129,
+      "pa": 19,
+      "th": 19,
+      "o": 49
      }
     ],
     "dif": [
@@ -389,7 +397,16 @@
     "tag": "#9QJJJ0URU",
     "pos": 15,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 2,
+      "d": 95,
+      "t": 180,
+      "pa": 17,
+      "th": 19,
+      "o": 51
+     }
+    ],
     "dif": []
    },
    {
@@ -594,7 +611,24 @@
     "tag": "#V80C88G2",
     "pos": 24,
     "th": 17,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 121,
+      "pa": 24,
+      "th": 15,
+      "o": 48
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 117,
+      "pa": 25,
+      "th": 15,
+      "o": 50
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -626,7 +660,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-20T11:07:58Z",
+  "visto": "2026-12-20T12:07:56Z",
   "stato": "inWar",
   "id": "20261218T230432.000Z",
   "inizio": "20261219T220432.000Z",
@@ -634,9 +668,9 @@
   "dimensione": 20,
   "attacchi_per_player": 2,
   "avversario": "BA Mini War",
-  "stelle": 42,
-  "pc": 78.2,
-  "attacchi": 16,
+  "stelle": 44,
+  "pc": 81.1,
+  "attacchi": 18,
   "stelle_av": 20,
   "pc_av": 35.1,
   "attacchi_av": 8,
@@ -771,7 +805,24 @@
     "tag": "#Q2JCV890C",
     "pos": 9,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 2,
+      "d": 59,
+      "t": 122,
+      "pa": 9,
+      "th": 19,
+      "o": 25
+     },
+     {
+      "s": 1,
+      "d": 91,
+      "t": 171,
+      "pa": 10,
+      "th": 19,
+      "o": 26
+     }
+    ],
     "dif": [
      {
       "s": 3,

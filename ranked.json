@@ -598,7 +598,7 @@
   "2026-12": {
    "Don Arox": {
     "lega": "Legend II",
-    "trofei": 775,
+    "trofei": 785,
     "clan": "I Subarubaracca"
    },
    "Cinghiale32": {
@@ -656,19 +656,19 @@
     "trofei": 808,
     "clan": "I Subarubaracca"
    },
+   "AtTiTuDePrObLeM": {
+    "lega": "Legend III",
+    "trofei": 599,
+    "clan": "I Subarubaracca"
+   },
    "Hope": {
     "lega": "Legend III",
     "trofei": 570,
     "clan": "I Subarubaracca"
    },
-   "AtTiTuDePrObLeM": {
-    "lega": "Legend III",
-    "trofei": 559,
-    "clan": "I Subarubaracca"
-   },
    "PIER": {
     "lega": "Legend III",
-    "trofei": 531,
+    "trofei": 545,
     "clan": "I Subarubaracca"
    },
    "poa": {
@@ -678,7 +678,7 @@
    },
    "SAM": {
     "lega": "Legend III",
-    "trofei": 453,
+    "trofei": 515,
     "clan": "I Subarubaracca"
    },
    "Broccolo FF": {
@@ -689,6 +689,11 @@
    "PigsKing32": {
     "lega": "Legend III",
     "trofei": 258,
+    "clan": "I Subarubaracca"
+   },
+   "Mal75": {
+    "lega": "Legend III",
+    "trofei": 0,
     "clan": "I Subarubaracca"
    },
    "Luma": {
@@ -711,6 +716,11 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "Lam75": {
+    "lega": "Legend III",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
    "and66nav": {
     "lega": "Electro 33",
     "trofei": 658,
@@ -724,11 +734,6 @@
    "Gladiatore": {
     "lega": "Electro 33",
     "trofei": 552,
-    "clan": "I Subarubaracca"
-   },
-   "Beast": {
-    "lega": "Electro 33",
-    "trofei": 540,
     "clan": "I Subarubaracca"
    },
    "GG": {
@@ -773,7 +778,7 @@
    },
    "♦️CIP♥️": {
     "lega": "Dragon 30",
-    "trofei": 319,
+    "trofei": 359,
     "clan": "I Subarubaracca"
    },
    "THE KRAKEN3": {
@@ -861,16 +866,6 @@
     "trofei": 728,
     "clan": "LJMT"
    },
-   "Mal75": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "Lam75": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "Andrif94 II": {
     "lega": "Electro 33",
     "trofei": 0,
@@ -890,6 +885,11 @@
     "lega": "Unranked",
     "trofei": 0,
     "clan": "I Subarubaracca"
+   },
+   "Beast": {
+    "lega": "Electro 33",
+    "trofei": 540,
+    "clan": "LJMT"
    },
    "Damiano2": {
     "lega": "P.E.K.K.A 24",
