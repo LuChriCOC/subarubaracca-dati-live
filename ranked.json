@@ -641,14 +641,14 @@
     "trofei": 845,
     "clan": "I Subarubaracca"
    },
+   "AtTiTuDePrObLeM": {
+    "lega": "Legend III",
+    "trofei": 790,
+    "clan": "I Subarubaracca"
+   },
    "Hope": {
     "lega": "Legend III",
     "trofei": 757,
-    "clan": "I Subarubaracca"
-   },
-   "AtTiTuDePrObLeM": {
-    "lega": "Legend III",
-    "trofei": 651,
     "clan": "I Subarubaracca"
    },
    "poa": {
@@ -741,6 +741,11 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "Damiano2": {
+    "lega": "P.E.K.K.A 24",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
    "Luma-2": {
     "lega": "Witch 17",
     "trofei": 0,
@@ -828,7 +833,7 @@
    },
    "• Roby D •": {
     "lega": "Legend III",
-    "trofei": 1088,
+    "trofei": 1103,
     "clan": "I Subarubaracca"
    },
    "TEAM ★ ALPHA": {
@@ -843,7 +848,7 @@
    },
    "PigsKing32": {
     "lega": "Legend III",
-    "trofei": 834,
+    "trofei": 912,
     "clan": "I Subarubaracca"
    },
    "TEAM Γ GAMMA": {
@@ -895,11 +900,6 @@
     "lega": "Electro 33",
     "trofei": 809,
     "clan": "LJMT"
-   },
-   "Damiano2": {
-    "lega": "P.E.K.K.A 24",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
    },
    "Bruno": {
     "lega": "Titan 27",
