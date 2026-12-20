@@ -616,14 +616,14 @@
     "trofei": 1076,
     "clan": "I Subarubaracca"
    },
+   "Petos": {
+    "lega": "Legend III",
+    "trofei": 1067,
+    "clan": "I Subarubaracca"
+   },
    "mementomori": {
     "lega": "Legend III",
     "trofei": 1058,
-    "clan": "I Subarubaracca"
-   },
-   "Petos": {
-    "lega": "Legend III",
-    "trofei": 1053,
     "clan": "I Subarubaracca"
    },
    "Cinghiale_32": {
@@ -656,14 +656,14 @@
     "trofei": 748,
     "clan": "I Subarubaracca"
    },
+   "Hope": {
+    "lega": "Legend III",
+    "trofei": 636,
+    "clan": "I Subarubaracca"
+   },
    "AtTiTuDePrObLeM": {
     "lega": "Legend III",
     "trofei": 611,
-    "clan": "I Subarubaracca"
-   },
-   "Hope": {
-    "lega": "Legend III",
-    "trofei": 596,
     "clan": "I Subarubaracca"
    },
    "poa": {
@@ -888,7 +888,7 @@
    },
    "Beast": {
     "lega": "Electro 33",
-    "trofei": 561,
+    "trofei": 710,
     "clan": "LJMT"
    },
    "Damiano2": {
