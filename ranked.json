@@ -671,6 +671,11 @@
     "trofei": 481,
     "clan": "I Subarubaracca"
    },
+   "SAM": {
+    "lega": "Legend III",
+    "trofei": 412,
+    "clan": "I Subarubaracca"
+   },
    "AtTiTuDePrObLeM": {
     "lega": "Legend III",
     "trofei": 408,
@@ -681,14 +686,9 @@
     "trofei": 399,
     "clan": "I Subarubaracca"
    },
-   "SAM": {
-    "lega": "Legend III",
-    "trofei": 385,
-    "clan": "I Subarubaracca"
-   },
    "PigsKing32": {
     "lega": "Legend III",
-    "trofei": 240,
+    "trofei": 258,
     "clan": "I Subarubaracca"
    },
    "Luma": {
@@ -838,7 +838,7 @@
    },
    "Mast3rPlay": {
     "lega": "Legend II",
-    "trofei": 1241,
+    "trofei": 1249,
     "clan": "I Subarubaracca"
    },
    "TEAM ★ ALPHA": {
