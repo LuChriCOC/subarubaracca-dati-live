@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-20T21:47:57Z",
+ "aggiornato": "2026-12-20T21:57:59Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -413,6 +413,10 @@
     {
      "nome": "Claude Monet",
      "tag": "#2PY2YVYG9"
+    },
+    {
+     "nome": "Damiano2",
+     "tag": "#QUY8JUR29"
     },
     {
      "nome": "ethan e noah",
