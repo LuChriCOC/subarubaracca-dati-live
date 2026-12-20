@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-20T08:07:54Z",
+  "visto": "2026-12-20T09:07:53Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-20T08:07:54Z",
+  "visto": "2026-12-20T09:07:53Z",
   "stato": "inWar",
   "id": "20261218T225152.000Z",
   "inizio": "20261219T215152.000Z",
@@ -31,9 +31,9 @@
   "dimensione": 25,
   "attacchi_per_player": 2,
   "avversario": "#Canada",
-  "stelle": 40,
-  "pc": 55.2,
-  "attacchi": 14,
+  "stelle": 43,
+  "pc": 59.6,
+  "attacchi": 16,
   "stelle_av": 57,
   "pc_av": 80.1,
   "attacchi_av": 27,
@@ -240,7 +240,24 @@
     "tag": "#RPPUJJGU",
     "pos": 10,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 2,
+      "d": 92,
+      "t": 180,
+      "pa": 13,
+      "th": 19,
+      "o": 42
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 157,
+      "pa": 15,
+      "th": 19,
+      "o": 43
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -575,7 +592,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-20T08:07:54Z",
+  "visto": "2026-12-20T09:07:53Z",
   "stato": "inWar",
   "id": "20261218T230432.000Z",
   "inizio": "20261219T220432.000Z",
@@ -583,9 +600,9 @@
   "dimensione": 20,
   "attacchi_per_player": 2,
   "avversario": "BA Mini War",
-  "stelle": 17,
-  "pc": 33.8,
-  "attacchi": 7,
+  "stelle": 23,
+  "pc": 43.8,
+  "attacchi": 9,
   "stelle_av": 20,
   "pc_av": 35.1,
   "attacchi_av": 8,
@@ -605,6 +622,14 @@
       "pa": 2,
       "th": 19,
       "o": 15
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 143,
+      "pa": 1,
+      "th": 19,
+      "o": 16
      }
     ],
     "dif": []
@@ -727,7 +752,16 @@
     "tag": "#QJLUJG0CJ",
     "pos": 12,
     "th": 18,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 128,
+      "pa": 13,
+      "th": 17,
+      "o": 17
+     }
+    ],
     "dif": []
    },
    {
