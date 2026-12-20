@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-20T13:07:58Z",
+  "visto": "2026-12-20T14:07:55Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-20T13:07:58Z",
+  "visto": "2026-12-20T14:07:55Z",
   "stato": "inWar",
   "id": "20261218T225152.000Z",
   "inizio": "20261219T215152.000Z",
@@ -33,10 +33,10 @@
   "avversario": "#Canada",
   "stelle": 75,
   "pc": 100.0,
-  "attacchi": 32,
-  "stelle_av": 57,
-  "pc_av": 80.1,
-  "attacchi_av": 27,
+  "attacchi": 36,
+  "stelle_av": 58,
+  "pc_av": 80.4,
+  "attacchi_av": 29,
   "stemma_av": "x8c_ybMLhI_tQlQjA2udAk8u7Si5OkLwnKuIWFVQ24c",
   "livello_av": 33,
   "player": [
@@ -439,6 +439,14 @@
       "pa": 17,
       "th": 19,
       "o": 51
+     },
+     {
+      "s": 2,
+      "d": 94,
+      "t": 180,
+      "pa": 2,
+      "th": 19,
+      "o": 62
      }
     ],
     "dif": []
@@ -463,6 +471,13 @@
       "t": 180,
       "da": 23,
       "o": 32
+     },
+     {
+      "s": 2,
+      "d": 96,
+      "t": 180,
+      "da": 13,
+      "o": 65
      }
     ]
    },
@@ -504,7 +519,16 @@
     "tag": "#CCUVGGV9",
     "pos": 18,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 130,
+      "pa": 1,
+      "th": 19,
+      "o": 63
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -565,6 +589,13 @@
       "t": 147,
       "da": 22,
       "o": 17
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 142,
+      "da": 13,
+      "o": 64
      }
     ]
    },
@@ -712,7 +743,24 @@
     "tag": "#R8280LQU2",
     "pos": 25,
     "th": 9,
-    "att": [],
+    "att": [
+     {
+      "s": 0,
+      "d": 22,
+      "t": 28,
+      "pa": 24,
+      "th": 15,
+      "o": 60
+     },
+     {
+      "s": 1,
+      "d": 21,
+      "t": 24,
+      "pa": 25,
+      "th": 15,
+      "o": 61
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -728,7 +776,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-20T13:07:58Z",
+  "visto": "2026-12-20T14:07:55Z",
   "stato": "inWar",
   "id": "20261218T230432.000Z",
   "inizio": "20261219T220432.000Z",
@@ -739,9 +787,9 @@
   "stelle": 49,
   "pc": 87.0,
   "attacchi": 20,
-  "stelle_av": 20,
-  "pc_av": 35.1,
-  "attacchi_av": 8,
+  "stelle_av": 23,
+  "pc_av": 40.1,
+  "attacchi_av": 9,
   "stemma_av": "vjZmi2Re515UkuOumwugDyUwdTkjppgF24nX8-3lFhs",
   "livello_av": 26,
   "player": [
@@ -974,7 +1022,15 @@
       "o": 18
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 105,
+      "da": 15,
+      "o": 29
+     }
+    ]
    },
    {
     "nome": "milk",
