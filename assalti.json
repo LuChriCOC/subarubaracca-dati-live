@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-20T20:18:00Z",
+ "aggiornato": "2026-12-20T20:27:55Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,12 +12,12 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 787246,
-     "raid": 9,
-     "completati": 7,
-     "attacchi": 176,
-     "distretti": 70,
-     "player": 31,
+     "oro": 808396,
+     "raid": 10,
+     "completati": 8,
+     "attacchi": 182,
+     "distretti": 72,
+     "player": 32,
      "med_att": 0,
      "med_dif": 0
     },
@@ -275,6 +275,16 @@
      "oro": 23891
     },
     {
+     "nome": "zelda",
+     "tag": "#2JRC9Y9LP",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 23575
+    },
+    {
      "nome": "poa",
      "tag": "#9QJJJ0URU",
      "in": [
@@ -325,16 +335,6 @@
      "oro": 20290
     },
     {
-     "nome": "zelda",
-     "tag": "#2JRC9Y9LP",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 1,
-     "lim": 5,
-     "oro": 6260
-    },
-    {
      "nome": "AtTiTuDePrObLeM",
      "tag": "#CCUVGGV9",
      "in": [
@@ -343,6 +343,16 @@
      "att": 1,
      "lim": 5,
      "oro": 4430
+    },
+    {
+     "nome": "⚔️Trouble-2⚔️",
+     "tag": "#GQ08LJYC2",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 1,
+     "lim": 5,
+     "oro": 3835
     }
    ],
    "assenti": [

@@ -653,7 +653,7 @@
    },
    "Hope": {
     "lega": "Legend III",
-    "trofei": 636,
+    "trofei": 716,
     "clan": "I Subarubaracca"
    },
    "AtTiTuDePrObLeM": {
@@ -699,11 +699,6 @@
    "Lam75": {
     "lega": "Legend III",
     "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "Gladiatore": {
-    "lega": "Electro 33",
-    "trofei": 688,
     "clan": "I Subarubaracca"
    },
    "and66nav": {
@@ -753,6 +748,11 @@
    },
    "☠️☠️IT☠️☠️FF": {
     "lega": "Electro 32",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "⚔️Trouble-2⚔️": {
+    "lega": "Electro 31",
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
@@ -886,6 +886,11 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "Gladiatore": {
+    "lega": "Electro 33",
+    "trofei": 688,
+    "clan": "I Subarubaracca"
+   },
    "Beast": {
     "lega": "Electro 33",
     "trofei": 710,
@@ -900,11 +905,6 @@
     "lega": "Titan 27",
     "trofei": 322,
     "clan": "LJMT"
-   },
-   "⚔️Trouble-2⚔️": {
-    "lega": "Electro 31",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
    },
    "Mast3rPlay 2nd": {
     "lega": "Dragon 29",
