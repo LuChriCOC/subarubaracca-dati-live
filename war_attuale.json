@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-20T14:07:55Z",
+  "visto": "2026-12-20T15:07:51Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-20T14:07:55Z",
+  "visto": "2026-12-20T15:07:51Z",
   "stato": "inWar",
   "id": "20261218T225152.000Z",
   "inizio": "20261219T215152.000Z",
@@ -34,9 +34,9 @@
   "stelle": 75,
   "pc": 100.0,
   "attacchi": 36,
-  "stelle_av": 58,
-  "pc_av": 80.4,
-  "attacchi_av": 29,
+  "stelle_av": 65,
+  "pc_av": 90.2,
+  "attacchi_av": 33,
   "stemma_av": "x8c_ybMLhI_tQlQjA2udAk8u7Si5OkLwnKuIWFVQ24c",
   "livello_av": 33,
   "player": [
@@ -184,7 +184,15 @@
       "o": 53
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 61,
+      "t": 149,
+      "da": 3,
+      "o": 66
+     }
+    ]
    },
    {
     "nome": "• Roby D •",
@@ -325,7 +333,15 @@
       "o": 7
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 84,
+      "t": 151,
+      "da": 3,
+      "o": 67
+     }
+    ]
    },
    {
     "nome": "LoRyXD16",
@@ -390,6 +406,13 @@
       "t": 180,
       "da": 16,
       "o": 36
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 120,
+      "da": 8,
+      "o": 69
      }
     ]
    },
@@ -449,7 +472,15 @@
       "o": 62
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 92,
+      "t": 180,
+      "da": 8,
+      "o": 68
+     }
+    ]
    },
    {
     "nome": "Hope",
@@ -776,7 +807,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-20T14:07:55Z",
+  "visto": "2026-12-20T15:07:51Z",
   "stato": "inWar",
   "id": "20261218T230432.000Z",
   "inizio": "20261219T220432.000Z",
@@ -787,9 +818,9 @@
   "stelle": 49,
   "pc": 87.0,
   "attacchi": 20,
-  "stelle_av": 23,
-  "pc_av": 40.1,
-  "attacchi_av": 9,
+  "stelle_av": 30,
+  "pc_av": 52.9,
+  "attacchi_av": 12,
   "stemma_av": "vjZmi2Re515UkuOumwugDyUwdTkjppgF24nX8-3lFhs",
   "livello_av": 26,
   "player": [
@@ -840,7 +871,15 @@
     "pos": 4,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 71,
+      "t": 177,
+      "da": 4,
+      "o": 32
+     }
+    ]
    },
    {
     "nome": "PetoKappa",
@@ -865,7 +904,15 @@
       "o": 4
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 175,
+      "da": 2,
+      "o": 31
+     }
+    ]
    },
    {
     "nome": "⚔️Trouble⚔️",
@@ -873,7 +920,15 @@
     "pos": 6,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 83,
+      "t": 176,
+      "da": 3,
+      "o": 30
+     }
+    ]
    },
    {
     "nome": "GG",
