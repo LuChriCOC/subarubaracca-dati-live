@@ -621,6 +621,11 @@
     "trofei": 1088,
     "clan": "I Subarubaracca"
    },
+   "Sandrone": {
+    "lega": "Legend III",
+    "trofei": 1070,
+    "clan": "I Subarubaracca"
+   },
    "mementomori": {
     "lega": "Legend III",
     "trofei": 1068,
@@ -639,11 +644,6 @@
    "LoRyXD16": {
     "lega": "Legend III",
     "trofei": 1040,
-    "clan": "I Subarubaracca"
-   },
-   "Sandrone": {
-    "lega": "Legend III",
-    "trofei": 963,
     "clan": "I Subarubaracca"
    },
    "Andrea": {
@@ -893,7 +893,7 @@
    },
    "Beast": {
     "lega": "Electro 33",
-    "trofei": 778,
+    "trofei": 809,
     "clan": "LJMT"
    },
    "Damiano2": {

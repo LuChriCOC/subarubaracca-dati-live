@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-20T21:27:59Z",
+  "visto": "2026-12-20T21:37:59Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-20T21:27:59Z",
+  "visto": "2026-12-20T21:37:59Z",
   "stato": "inWar",
   "id": "20261218T225152.000Z",
   "inizio": "20261219T215152.000Z",
@@ -33,10 +33,10 @@
   "avversario": "#Canada",
   "stelle": 75,
   "pc": 100.0,
-  "attacchi": 46,
+  "attacchi": 49,
   "stelle_av": 72,
-  "pc_av": 99.0,
-  "attacchi_av": 45,
+  "pc_av": 99.8,
+  "attacchi_av": 47,
   "stemma_av": "x8c_ybMLhI_tQlQjA2udAk8u7Si5OkLwnKuIWFVQ24c",
   "livello_av": 33,
   "player": [
@@ -118,7 +118,24 @@
     "tag": "#8U2VYJ80",
     "pos": 3,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 130,
+      "pa": 3,
+      "th": 19,
+      "o": 93
+     },
+     {
+      "s": 2,
+      "d": 96,
+      "t": 180,
+      "pa": 4,
+      "th": 19,
+      "o": 95
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -232,6 +249,13 @@
       "t": 162,
       "da": 2,
       "o": 87
+     },
+     {
+      "s": 2,
+      "d": 97,
+      "t": 180,
+      "da": 1,
+      "o": 96
      }
     ]
    },
@@ -417,6 +441,13 @@
       "t": 180,
       "da": 2,
       "o": 88
+     },
+     {
+      "s": 2,
+      "d": 87,
+      "t": 134,
+      "da": 1,
+      "o": 94
      }
     ]
    },
@@ -673,6 +704,14 @@
       "pa": 1,
       "th": 19,
       "o": 63
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 87,
+      "pa": 2,
+      "th": 19,
+      "o": 92
      }
     ],
     "dif": [
@@ -977,7 +1016,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-20T21:27:59Z",
+  "visto": "2026-12-20T21:37:59Z",
   "stato": "inWar",
   "id": "20261218T230432.000Z",
   "inizio": "20261219T220432.000Z",
@@ -987,10 +1026,10 @@
   "avversario": "BA Mini War",
   "stelle": 60,
   "pc": 100.0,
-  "attacchi": 36,
-  "stelle_av": 58,
+  "attacchi": 37,
+  "stelle_av": 59,
   "pc_av": 99.0,
-  "attacchi_av": 29,
+  "attacchi_av": 30,
   "stemma_av": "vjZmi2Re515UkuOumwugDyUwdTkjppgF24nX8-3lFhs",
   "livello_av": 26,
   "player": [
@@ -1064,6 +1103,13 @@
       "t": 180,
       "da": 3,
       "o": 39
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 179,
+      "da": 7,
+      "o": 66
      }
     ]
    },
@@ -1599,6 +1645,14 @@
       "pa": 17,
       "th": 16,
       "o": 62
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 146,
+      "pa": 16,
+      "th": 17,
+      "o": 67
      }
     ],
     "dif": [
