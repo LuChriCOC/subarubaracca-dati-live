@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-20T19:38:00Z",
+  "visto": "2026-12-20T19:48:03Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-20T19:38:00Z",
+  "visto": "2026-12-20T19:48:03Z",
   "stato": "inWar",
   "id": "20261218T225152.000Z",
   "inizio": "20261219T215152.000Z",
@@ -35,8 +35,8 @@
   "pc": 100.0,
   "attacchi": 41,
   "stelle_av": 70,
-  "pc_av": 96.1,
-  "attacchi_av": 38,
+  "pc_av": 96.4,
+  "attacchi_av": 39,
   "stemma_av": "x8c_ybMLhI_tQlQjA2udAk8u7Si5OkLwnKuIWFVQ24c",
   "livello_av": 33,
   "player": [
@@ -659,6 +659,13 @@
       "t": 172,
       "da": 23,
       "o": 31
+     },
+     {
+      "s": 2,
+      "d": 94,
+      "t": 176,
+      "da": 7,
+      "o": 80
      }
     ]
    },
@@ -886,7 +893,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-20T19:38:00Z",
+  "visto": "2026-12-20T19:48:03Z",
   "stato": "inWar",
   "id": "20261218T230432.000Z",
   "inizio": "20261219T220432.000Z",
@@ -894,12 +901,12 @@
   "dimensione": 20,
   "attacchi_per_player": 2,
   "avversario": "BA Mini War",
-  "stelle": 53,
-  "pc": 92.0,
-  "attacchi": 23,
-  "stelle_av": 50,
-  "pc_av": 89.8,
-  "attacchi_av": 22,
+  "stelle": 56,
+  "pc": 97.0,
+  "attacchi": 24,
+  "stelle_av": 52,
+  "pc_av": 90.8,
+  "attacchi_av": 24,
   "stemma_av": "vjZmi2Re515UkuOumwugDyUwdTkjppgF24nX8-3lFhs",
   "livello_av": 26,
   "player": [
@@ -973,6 +980,14 @@
       "pa": 4,
       "th": 19,
       "o": 45
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 128,
+      "pa": 8,
+      "th": 19,
+      "o": 46
      }
     ],
     "dif": [
@@ -1097,6 +1112,13 @@
       "t": 180,
       "da": 8,
       "o": 6
+     },
+     {
+      "s": 2,
+      "d": 81,
+      "t": 180,
+      "da": 9,
+      "o": 48
      }
     ]
    },
@@ -1340,6 +1362,13 @@
       "t": 131,
       "da": 17,
       "o": 33
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 129,
+      "da": 13,
+      "o": 47
      }
     ]
    },
