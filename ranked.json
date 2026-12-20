@@ -621,11 +621,6 @@
     "trofei": 1088,
     "clan": "I Subarubaracca"
    },
-   "Sandrone": {
-    "lega": "Legend III",
-    "trofei": 1070,
-    "clan": "I Subarubaracca"
-   },
    "mementomori": {
     "lega": "Legend III",
     "trofei": 1068,
@@ -663,7 +658,7 @@
    },
    "Hope": {
     "lega": "Legend III",
-    "trofei": 743,
+    "trofei": 757,
     "clan": "I Subarubaracca"
    },
    "PigsKing32": {
@@ -869,6 +864,11 @@
    "Andrif94 II": {
     "lega": "Electro 33",
     "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "Sandrone": {
+    "lega": "Legend III",
+    "trofei": 1110,
     "clan": "I Subarubaracca"
    },
    "SIMO03": {

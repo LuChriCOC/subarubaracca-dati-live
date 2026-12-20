@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-20T21:37:59Z",
+  "visto": "2026-12-20T21:47:56Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-20T21:37:59Z",
+  "visto": "2026-12-20T21:47:56Z",
   "stato": "inWar",
   "id": "20261218T225152.000Z",
   "inizio": "20261219T215152.000Z",
@@ -33,7 +33,7 @@
   "avversario": "#Canada",
   "stelle": 75,
   "pc": 100.0,
-  "attacchi": 49,
+  "attacchi": 50,
   "stelle_av": 72,
   "pc_av": 99.8,
   "attacchi_av": 47,
@@ -272,6 +272,14 @@
       "pa": 7,
       "th": 19,
       "o": 8
+     },
+     {
+      "s": 2,
+      "d": 78,
+      "t": 154,
+      "pa": 3,
+      "th": 19,
+      "o": 97
      }
     ],
     "dif": [
@@ -1016,7 +1024,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-20T21:37:59Z",
+  "visto": "2026-12-20T21:47:56Z",
   "stato": "inWar",
   "id": "20261218T230432.000Z",
   "inizio": "20261219T220432.000Z",
@@ -1026,10 +1034,10 @@
   "avversario": "BA Mini War",
   "stelle": 60,
   "pc": 100.0,
-  "attacchi": 37,
-  "stelle_av": 59,
-  "pc_av": 99.0,
-  "attacchi_av": 30,
+  "attacchi": 38,
+  "stelle_av": 60,
+  "pc_av": 100.0,
+  "attacchi_av": 33,
   "stemma_av": "vjZmi2Re515UkuOumwugDyUwdTkjppgF24nX8-3lFhs",
   "livello_av": 26,
   "player": [
@@ -1070,6 +1078,13 @@
       "t": 152,
       "da": 9,
       "o": 65
+     },
+     {
+      "s": 1,
+      "d": 42,
+      "t": 84,
+      "da": 12,
+      "o": 70
      }
     ]
    },
@@ -1110,6 +1125,13 @@
       "t": 179,
       "da": 7,
       "o": 66
+     },
+     {
+      "s": 1,
+      "d": 45,
+      "t": 67,
+      "da": 12,
+      "o": 71
      }
     ]
    },
@@ -1319,6 +1341,13 @@
       "t": 174,
       "da": 13,
       "o": 63
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 169,
+      "da": 1,
+      "o": 69
      }
     ]
    },
@@ -1474,6 +1503,14 @@
       "pa": 14,
       "th": 17,
       "o": 60
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 149,
+      "pa": 15,
+      "th": 17,
+      "o": 68
      }
     ],
     "dif": [
