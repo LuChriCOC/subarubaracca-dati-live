@@ -611,11 +611,6 @@
     "trofei": 1162,
     "clan": "I Subarubaracca"
    },
-   "• Roby D •": {
-    "lega": "Legend III",
-    "trofei": 1088,
-    "clan": "I Subarubaracca"
-   },
    "mementomori": {
     "lega": "Legend III",
     "trofei": 1068,
@@ -831,6 +826,11 @@
     "trofei": 1287,
     "clan": "I Subarubaracca"
    },
+   "• Roby D •": {
+    "lega": "Legend III",
+    "trofei": 1088,
+    "clan": "I Subarubaracca"
+   },
    "TEAM ★ ALPHA": {
     "lega": "Legend III",
     "trofei": 958,
@@ -843,7 +843,7 @@
    },
    "PigsKing32": {
     "lega": "Legend III",
-    "trofei": 699,
+    "trofei": 779,
     "clan": "I Subarubaracca"
    },
    "TEAM Γ GAMMA": {
