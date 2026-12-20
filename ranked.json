@@ -653,7 +653,7 @@
    },
    "PIER": {
     "lega": "Legend III",
-    "trofei": 677,
+    "trofei": 748,
     "clan": "I Subarubaracca"
    },
    "AtTiTuDePrObLeM": {
@@ -678,7 +678,7 @@
    },
    "PigsKing32": {
     "lega": "Legend III",
-    "trofei": 441,
+    "trofei": 507,
     "clan": "I Subarubaracca"
    },
    "Broccolo FF": {
@@ -711,6 +711,11 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "Gladiatore": {
+    "lega": "Electro 33",
+    "trofei": 688,
+    "clan": "I Subarubaracca"
+   },
    "and66nav": {
     "lega": "Electro 33",
     "trofei": 658,
@@ -719,11 +724,6 @@
    "hummer": {
     "lega": "Electro 33",
     "trofei": 654,
-    "clan": "I Subarubaracca"
-   },
-   "Gladiatore": {
-    "lega": "Electro 33",
-    "trofei": 552,
     "clan": "I Subarubaracca"
    },
    "GG": {
@@ -843,7 +843,7 @@
    },
    "Mast3rPlay": {
     "lega": "Legend II",
-    "trofei": 1276,
+    "trofei": 1287,
     "clan": "I Subarubaracca"
    },
    "Luma": {
