@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-20T16:38:00Z",
+  "visto": "2026-12-20T17:08:05Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-20T16:38:00Z",
+  "visto": "2026-12-20T17:08:05Z",
   "stato": "inWar",
   "id": "20261218T225152.000Z",
   "inizio": "20261219T215152.000Z",
@@ -33,10 +33,10 @@
   "avversario": "#Canada",
   "stelle": 75,
   "pc": 100.0,
-  "attacchi": 38,
-  "stelle_av": 66,
-  "pc_av": 93.7,
-  "attacchi_av": 34,
+  "attacchi": 40,
+  "stelle_av": 68,
+  "pc_av": 94.2,
+  "attacchi_av": 36,
   "stemma_av": "x8c_ybMLhI_tQlQjA2udAk8u7Si5OkLwnKuIWFVQ24c",
   "livello_av": 33,
   "player": [
@@ -216,6 +216,13 @@
       "t": 180,
       "da": 5,
       "o": 37
+     },
+     {
+      "s": 2,
+      "d": 58,
+      "t": 139,
+      "da": 17,
+      "o": 76
      }
     ]
    },
@@ -249,6 +256,13 @@
       "t": 180,
       "da": 15,
       "o": 70
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 147,
+      "da": 17,
+      "o": 75
      }
     ]
    },
@@ -495,7 +509,24 @@
     "tag": "#VJRJUUVC",
     "pos": 16,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 122,
+      "pa": 1,
+      "th": 19,
+      "o": 73
+     },
+     {
+      "s": 2,
+      "d": 74,
+      "t": 125,
+      "pa": 2,
+      "th": 19,
+      "o": 74
+     }
+    ],
     "dif": [
      {
       "s": 2,
@@ -832,7 +863,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-20T16:38:00Z",
+  "visto": "2026-12-20T17:08:05Z",
   "stato": "inWar",
   "id": "20261218T230432.000Z",
   "inizio": "20261219T220432.000Z",
@@ -843,9 +874,9 @@
   "stelle": 49,
   "pc": 87.0,
   "attacchi": 20,
-  "stelle_av": 34,
-  "pc_av": 60.8,
-  "attacchi_av": 15,
+  "stelle_av": 36,
+  "pc_av": 63.7,
+  "attacchi_av": 16,
   "stemma_av": "vjZmi2Re515UkuOumwugDyUwdTkjppgF24nX8-3lFhs",
   "livello_av": 26,
   "player": [
@@ -1085,7 +1116,15 @@
       "o": 24
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 59,
+      "t": 149,
+      "da": 5,
+      "o": 36
+     }
+    ]
    },
    {
     "nome": "Gladiatore",
