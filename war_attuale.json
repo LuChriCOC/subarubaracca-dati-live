@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-20T20:57:57Z",
+  "visto": "2026-12-20T21:07:58Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-20T20:57:57Z",
+  "visto": "2026-12-20T21:07:58Z",
   "stato": "inWar",
   "id": "20261218T225152.000Z",
   "inizio": "20261219T215152.000Z",
@@ -33,10 +33,10 @@
   "avversario": "#Canada",
   "stelle": 75,
   "pc": 100.0,
-  "attacchi": 42,
+  "attacchi": 43,
   "stelle_av": 72,
-  "pc_av": 97.8,
-  "attacchi_av": 43,
+  "pc_av": 99.0,
+  "attacchi_av": 45,
   "stemma_av": "x8c_ybMLhI_tQlQjA2udAk8u7Si5OkLwnKuIWFVQ24c",
   "livello_av": 33,
   "player": [
@@ -208,6 +208,13 @@
       "t": 149,
       "da": 3,
       "o": 66
+     },
+     {
+      "s": 2,
+      "d": 78,
+      "t": 162,
+      "da": 2,
+      "o": 87
      }
     ]
    },
@@ -386,6 +393,13 @@
       "t": 151,
       "da": 3,
       "o": 67
+     },
+     {
+      "s": 2,
+      "d": 98,
+      "t": 180,
+      "da": 2,
+      "o": 88
      }
     ]
    },
@@ -659,7 +673,16 @@
     "tag": "#2PY2YVYG9",
     "pos": 19,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 2,
+      "d": 91,
+      "t": 180,
+      "pa": 1,
+      "th": 19,
+      "o": 86
+     }
+    ],
     "dif": [
      {
       "s": 1,
@@ -929,7 +952,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-20T20:57:57Z",
+  "visto": "2026-12-20T21:07:58Z",
   "stato": "inWar",
   "id": "20261218T230432.000Z",
   "inizio": "20261219T220432.000Z",
@@ -939,7 +962,7 @@
   "avversario": "BA Mini War",
   "stelle": 60,
   "pc": 100.0,
-  "attacchi": 32,
+  "attacchi": 33,
   "stelle_av": 55,
   "pc_av": 95.8,
   "attacchi_av": 25,
@@ -1099,7 +1122,16 @@
     "tag": "#GLVLQ0U8C",
     "pos": 6,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 2,
+      "d": 93,
+      "t": 149,
+      "pa": 3,
+      "th": 19,
+      "o": 58
+     }
+    ],
     "dif": [
      {
       "s": 2,
