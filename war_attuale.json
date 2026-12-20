@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-20T10:07:58Z",
+  "visto": "2026-12-20T11:07:58Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-20T10:07:58Z",
+  "visto": "2026-12-20T11:07:58Z",
   "stato": "inWar",
   "id": "20261218T225152.000Z",
   "inizio": "20261219T215152.000Z",
@@ -31,9 +31,9 @@
   "dimensione": 25,
   "attacchi_per_player": 2,
   "avversario": "#Canada",
-  "stelle": 49,
-  "pc": 67.6,
-  "attacchi": 18,
+  "stelle": 55,
+  "pc": 75.6,
+  "attacchi": 20,
   "stelle_av": 57,
   "pc_av": 80.1,
   "attacchi_av": 27,
@@ -561,7 +561,24 @@
     "tag": "#QJG9URP8G",
     "pos": 23,
     "th": 18,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 110,
+      "pa": 23,
+      "th": 18,
+      "o": 46
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 164,
+      "pa": 20,
+      "th": 19,
+      "o": 47
+     }
+    ],
     "dif": [
      {
       "s": 2,
@@ -609,7 +626,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-20T10:07:58Z",
+  "visto": "2026-12-20T11:07:58Z",
   "stato": "inWar",
   "id": "20261218T230432.000Z",
   "inizio": "20261219T220432.000Z",
@@ -617,9 +634,9 @@
   "dimensione": 20,
   "attacchi_per_player": 2,
   "avversario": "BA Mini War",
-  "stelle": 26,
-  "pc": 48.8,
-  "attacchi": 10,
+  "stelle": 42,
+  "pc": 78.2,
+  "attacchi": 16,
   "stelle_av": 20,
   "pc_av": 35.1,
   "attacchi_av": 8,
@@ -713,7 +730,24 @@
     "tag": "#QC282Y9U9",
     "pos": 7,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 2,
+      "d": 89,
+      "t": 110,
+      "pa": 7,
+      "th": 19,
+      "o": 19
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 131,
+      "pa": 11,
+      "th": 19,
+      "o": 20
+     }
+    ],
     "dif": []
    },
    {
@@ -753,7 +787,24 @@
     "tag": "#G8LJUR0JG",
     "pos": 10,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 2,
+      "d": 98,
+      "t": 180,
+      "pa": 10,
+      "th": 19,
+      "o": 21
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 113,
+      "pa": 15,
+      "th": 17,
+      "o": 23
+     }
+    ],
     "dif": []
    },
    {
@@ -761,7 +812,24 @@
     "tag": "#G22G800GJ",
     "pos": 11,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 142,
+      "pa": 14,
+      "th": 17,
+      "o": 22
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 134,
+      "pa": 6,
+      "th": 19,
+      "o": 24
+     }
+    ],
     "dif": []
    },
    {

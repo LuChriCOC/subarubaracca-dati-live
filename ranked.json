@@ -598,7 +598,7 @@
   "2026-12": {
    "Don Arox": {
     "lega": "Legend II",
-    "trofei": 735,
+    "trofei": 775,
     "clan": "I Subarubaracca"
    },
    "Cinghiale32": {
@@ -611,17 +611,17 @@
     "trofei": 1148,
     "clan": "I Subarubaracca"
    },
+   "• Roby D •": {
+    "lega": "Legend III",
+    "trofei": 1056,
+    "clan": "I Subarubaracca"
+   },
    "Petos": {
     "lega": "Legend III",
     "trofei": 1053,
     "clan": "I Subarubaracca"
    },
    "mementomori": {
-    "lega": "Legend III",
-    "trofei": 1040,
-    "clan": "I Subarubaracca"
-   },
-   "• Roby D •": {
     "lega": "Legend III",
     "trofei": 1040,
     "clan": "I Subarubaracca"
@@ -661,6 +661,11 @@
     "trofei": 570,
     "clan": "I Subarubaracca"
    },
+   "AtTiTuDePrObLeM": {
+    "lega": "Legend III",
+    "trofei": 559,
+    "clan": "I Subarubaracca"
+   },
    "PIER": {
     "lega": "Legend III",
     "trofei": 531,
@@ -673,12 +678,7 @@
    },
    "SAM": {
     "lega": "Legend III",
-    "trofei": 431,
-    "clan": "I Subarubaracca"
-   },
-   "AtTiTuDePrObLeM": {
-    "lega": "Legend III",
-    "trofei": 425,
+    "trofei": 453,
     "clan": "I Subarubaracca"
    },
    "Broccolo FF": {
@@ -721,14 +721,19 @@
     "trofei": 574,
     "clan": "I Subarubaracca"
    },
+   "Gladiatore": {
+    "lega": "Electro 33",
+    "trofei": 552,
+    "clan": "I Subarubaracca"
+   },
    "Beast": {
     "lega": "Electro 33",
     "trofei": 540,
     "clan": "I Subarubaracca"
    },
-   "Gladiatore": {
+   "GG": {
     "lega": "Electro 33",
-    "trofei": 441,
+    "trofei": 360,
     "clan": "I Subarubaracca"
    },
    "ethan e noah": {
@@ -873,7 +878,7 @@
    },
    "Sandrone": {
     "lega": "Legend III",
-    "trofei": 663,
+    "trofei": 680,
     "clan": "I Subarubaracca"
    },
    "SIMO03": {
@@ -884,11 +889,6 @@
    "TEAM Σ SIGMA": {
     "lega": "Unranked",
     "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "GG": {
-    "lega": "Electro 33",
-    "trofei": 259,
     "clan": "I Subarubaracca"
    },
    "Damiano2": {
@@ -918,7 +918,7 @@
    },
    "milk": {
     "lega": "Dragon 28",
-    "trofei": 254,
+    "trofei": 272,
     "clan": "LJMT"
    },
    "Matteo93ktm": {
