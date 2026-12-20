@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-20T16:07:59Z",
+  "visto": "2026-12-20T16:38:00Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-20T16:07:59Z",
+  "visto": "2026-12-20T16:38:00Z",
   "stato": "inWar",
   "id": "20261218T225152.000Z",
   "inizio": "20261219T215152.000Z",
@@ -33,7 +33,7 @@
   "avversario": "#Canada",
   "stelle": 75,
   "pc": 100.0,
-  "attacchi": 36,
+  "attacchi": 38,
   "stelle_av": 66,
   "pc_av": 93.7,
   "attacchi_av": 34,
@@ -620,7 +620,24 @@
     "tag": "#JP9GP2PG",
     "pos": 20,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 137,
+      "pa": 20,
+      "th": 19,
+      "o": 71
+     },
+     {
+      "s": 1,
+      "d": 13,
+      "t": 23,
+      "pa": 1,
+      "th": 19,
+      "o": 72
+     }
+    ],
     "dif": [
      {
       "s": 2,
@@ -815,7 +832,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-20T16:07:59Z",
+  "visto": "2026-12-20T16:38:00Z",
   "stato": "inWar",
   "id": "20261218T230432.000Z",
   "inizio": "20261219T220432.000Z",
@@ -826,9 +843,9 @@
   "stelle": 49,
   "pc": 87.0,
   "attacchi": 20,
-  "stelle_av": 30,
-  "pc_av": 52.9,
-  "attacchi_av": 12,
+  "stelle_av": 34,
+  "pc_av": 60.8,
+  "attacchi_av": 15,
   "stemma_av": "vjZmi2Re515UkuOumwugDyUwdTkjppgF24nX8-3lFhs",
   "livello_av": 26,
   "player": [
@@ -1035,7 +1052,15 @@
       "o": 23
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 113,
+      "da": 5,
+      "o": 35
+     }
+    ]
    },
    {
     "nome": "Lam75",
@@ -1173,6 +1198,13 @@
       "t": 139,
       "da": 20,
       "o": 13
+     },
+     {
+      "s": 2,
+      "d": 79,
+      "t": 131,
+      "da": 17,
+      "o": 33
      }
     ]
    },
@@ -1189,6 +1221,13 @@
       "t": 158,
       "da": 18,
       "o": 8
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 97,
+      "da": 17,
+      "o": 34
      }
     ]
    },
