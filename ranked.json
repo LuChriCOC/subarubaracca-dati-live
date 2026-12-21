@@ -611,6 +611,11 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "MaChri": {
+    "lega": "Legend III",
+    "trofei": 295,
+    "clan": "I Subarubaracca"
+   },
    "bupalo": {
     "lega": "Legend III",
     "trofei": 105,
@@ -638,7 +643,12 @@
    },
    "Don Arox": {
     "lega": "Legend III",
-    "trofei": 18,
+    "trofei": 33,
+    "clan": "I Subarubaracca"
+   },
+   "Luma": {
+    "lega": "Legend III",
+    "trofei": 25,
     "clan": "I Subarubaracca"
    },
    "LoRyXD16": {
@@ -801,11 +811,6 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "MaChri": {
-    "lega": "Legend III",
-    "trofei": 240,
-    "clan": "I Subarubaracca"
-   },
    "Damiano": {
     "lega": "Legend I",
     "trofei": 5000,
@@ -813,7 +818,7 @@
    },
    "PIER": {
     "lega": "Legend III",
-    "trofei": 22,
+    "trofei": 36,
     "clan": "I Subarubaracca"
    },
    "Broccolo FF": {
@@ -829,11 +834,6 @@
    "Mast3rPlay": {
     "lega": "Legend II",
     "trofei": 134,
-    "clan": "I Subarubaracca"
-   },
-   "Luma": {
-    "lega": "Legend III",
-    "trofei": 25,
     "clan": "I Subarubaracca"
    },
    "• Roby D •": {
