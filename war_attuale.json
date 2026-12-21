@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-21T23:28:00Z",
+  "visto": "2026-12-21T23:38:04Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-21T23:28:00Z",
+  "visto": "2026-12-21T23:38:04Z",
   "stato": "inWar",
   "id": "20261220T231358.000Z",
   "inizio": "20261221T221358.000Z",
@@ -31,12 +31,12 @@
   "dimensione": 30,
   "attacchi_per_player": 2,
   "avversario": "TurtlesGoneWild",
-  "stelle": 9,
-  "pc": 10.0,
-  "attacchi": 3,
-  "stelle_av": 21,
-  "pc_av": 23.3,
-  "attacchi_av": 7,
+  "stelle": 11,
+  "pc": 13.3,
+  "attacchi": 4,
+  "stelle_av": 27,
+  "pc_av": 30.0,
+  "attacchi_av": 9,
   "stemma_av": "l9X4k6M8FXu4wsRrKFli03nOk4IuAe-oLHPIXHbWlgI",
   "livello_av": 28,
   "player": [
@@ -127,7 +127,15 @@
     "pos": 6,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 95,
+      "da": 15,
+      "o": 11
+     }
+    ]
    },
    {
     "nome": "Don Arox",
@@ -150,6 +158,14 @@
       "pa": 7,
       "th": 19,
       "o": 10
+     },
+     {
+      "s": 2,
+      "d": 99,
+      "t": 176,
+      "pa": 8,
+      "th": 19,
+      "o": 12
      }
     ],
     "dif": []
@@ -160,7 +176,15 @@
     "pos": 9,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 90,
+      "da": 15,
+      "o": 13
+     }
+    ]
    },
    {
     "nome": "Broccolo FF",
@@ -368,7 +392,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-21T23:28:00Z",
+  "visto": "2026-12-21T23:38:04Z",
   "stato": "inWar",
   "id": "20261220T224304.000Z",
   "inizio": "20261221T214304.000Z",
@@ -379,9 +403,9 @@
   "stelle": 21,
   "pc": 35.0,
   "attacchi": 7,
-  "stelle_av": 12,
-  "pc_av": 23.6,
-  "attacchi_av": 5,
+  "stelle_av": 13,
+  "pc_av": 27.4,
+  "attacchi_av": 6,
   "stemma_av": "5S3ent8qPVK8Rc-qqzQjowuMcqMtM3drHSmIeohGhFw",
   "livello_av": 13,
   "player": [
@@ -627,7 +651,15 @@
     "pos": 18,
     "th": 17,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 1,
+      "d": 75,
+      "t": 128,
+      "da": 18,
+      "o": 13
+     }
+    ]
    },
    {
     "nome": "Mast3rPlay 2nd",
