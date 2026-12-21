@@ -621,6 +621,11 @@
     "trofei": 83,
     "clan": "I Subarubaracca"
    },
+   "Sandrone": {
+    "lega": "Legend III",
+    "trofei": 39,
+    "clan": "I Subarubaracca"
+   },
    "Petos": {
     "lega": "Legend III",
     "trofei": 31,
@@ -634,11 +639,6 @@
    "Don Arox": {
     "lega": "Legend III",
     "trofei": 18,
-    "clan": "I Subarubaracca"
-   },
-   "Sandrone": {
-    "lega": "Legend III",
-    "trofei": 13,
     "clan": "I Subarubaracca"
    },
    "LoRyXD16": {
@@ -718,7 +718,7 @@
    },
    "Claude Monet": {
     "lega": "Electro 32",
-    "trofei": 15,
+    "trofei": 33,
     "clan": "I Subarubaracca"
    },
    "il Greco": {
@@ -803,7 +803,7 @@
    },
    "MaChri": {
     "lega": "Legend III",
-    "trofei": 40,
+    "trofei": 80,
     "clan": "I Subarubaracca"
    },
    "Damiano": {
