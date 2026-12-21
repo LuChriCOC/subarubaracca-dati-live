@@ -603,7 +603,7 @@
    },
    "DarkHawk": {
     "lega": "Legend II",
-    "trofei": 48,
+    "trofei": 63,
     "clan": "I Subarubaracca"
    },
    "Cinghiale32": {
@@ -621,6 +621,11 @@
     "trofei": 83,
     "clan": "I Subarubaracca"
    },
+   "Hope": {
+    "lega": "Legend III",
+    "trofei": 41,
+    "clan": "I Subarubaracca"
+   },
    "Sandrone": {
     "lega": "Legend III",
     "trofei": 39,
@@ -629,11 +634,6 @@
    "Petos": {
     "lega": "Legend III",
     "trofei": 31,
-    "clan": "I Subarubaracca"
-   },
-   "Hope": {
-    "lega": "Legend III",
-    "trofei": 29,
     "clan": "I Subarubaracca"
    },
    "Don Arox": {
