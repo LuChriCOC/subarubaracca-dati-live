@@ -601,6 +601,11 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "PetoKappa": {
+    "lega": "Legend II",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
    "DarkHawk": {
     "lega": "Legend II",
     "trofei": 0,
@@ -838,11 +843,6 @@
    },
    "TEAM ★ ALPHA": {
     "lega": "Legend III",
-    "trofei": 0,
-    "clan": "LJMT"
-   },
-   "PetoKappa": {
-    "lega": "Legend II",
     "trofei": 0,
     "clan": "LJMT"
    },
