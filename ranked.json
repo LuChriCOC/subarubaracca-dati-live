@@ -616,6 +616,11 @@
     "trofei": 105,
     "clan": "I Subarubaracca"
    },
+   "Andrea": {
+    "lega": "Legend III",
+    "trofei": 83,
+    "clan": "I Subarubaracca"
+   },
    "Petos": {
     "lega": "Legend III",
     "trofei": 31,
@@ -646,12 +651,12 @@
     "trofei": 11,
     "clan": "I Subarubaracca"
    },
-   "Andrea ? ? ? ?": {
+   "zelda": {
     "lega": "Legend III",
-    "trofei": 0,
+    "trofei": 10,
     "clan": "I Subarubaracca"
    },
-   "Andrea": {
+   "Andrea ? ? ? ?": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -676,14 +681,14 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "zelda": {
+   "THE KRAKEN2": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "THE KRAKEN2": {
-    "lega": "Legend III",
-    "trofei": 0,
+   "Gladiatore": {
+    "lega": "Electro 33",
+    "trofei": 41,
     "clan": "I Subarubaracca"
    },
    "ethan e noah": {
@@ -718,7 +723,7 @@
    },
    "Claude Monet": {
     "lega": "Electro 32",
-    "trofei": 0,
+    "trofei": 15,
     "clan": "I Subarubaracca"
    },
    "il Greco": {
@@ -818,7 +823,7 @@
    },
    "Broccolo FF": {
     "lega": "Electro 33",
-    "trofei": 67,
+    "trofei": 107,
     "clan": "I Subarubaracca"
    },
    "Cinghiale_32": {
@@ -828,7 +833,7 @@
    },
    "Mast3rPlay": {
     "lega": "Legend II",
-    "trofei": 40,
+    "trofei": 134,
     "clan": "I Subarubaracca"
    },
    "• Roby D •": {
@@ -874,11 +879,6 @@
    "TEAM Σ SIGMA": {
     "lega": "Unranked",
     "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "Gladiatore": {
-    "lega": "Electro 33",
-    "trofei": 14,
     "clan": "I Subarubaracca"
    },
    "⚔️Trouble⚔️": {
