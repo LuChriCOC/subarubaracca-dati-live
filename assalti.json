@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-20T23:38:00Z",
+ "aggiornato": "2026-12-21T00:08:04Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,12 +12,12 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 998116,
-     "raid": 11,
-     "completati": 9,
-     "attacchi": 226,
-     "distretti": 89,
-     "player": 39,
+     "oro": 1022170,
+     "raid": 12,
+     "completati": 10,
+     "attacchi": 232,
+     "distretti": 91,
+     "player": 40,
      "med_att": 0,
      "med_dif": 0
     },
@@ -305,6 +305,16 @@
      "oro": 24083
     },
     {
+     "nome": "Andreableeee",
+     "tag": "#R9L9RC9V9",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 24054
+    },
+    {
      "nome": "Petos",
      "tag": "#9VVV0VP",
      "in": [
@@ -429,10 +439,6 @@
     {
      "nome": "___Samu___",
      "tag": "#2PGQGV0YY"
-    },
-    {
-     "nome": "Andreableeee",
-     "tag": "#R9L9RC9V9"
     },
     {
      "nome": "Banned_Paul",
