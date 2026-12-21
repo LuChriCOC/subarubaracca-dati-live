@@ -621,14 +621,14 @@
     "trofei": 83,
     "clan": "I Subarubaracca"
    },
+   "Hope": {
+    "lega": "Legend III",
+    "trofei": 57,
+    "clan": "I Subarubaracca"
+   },
    "Petos": {
     "lega": "Legend III",
     "trofei": 45,
-    "clan": "I Subarubaracca"
-   },
-   "Hope": {
-    "lega": "Legend III",
-    "trofei": 41,
     "clan": "I Subarubaracca"
    },
    "Sandrone": {
@@ -803,7 +803,7 @@
    },
    "MaChri": {
     "lega": "Legend III",
-    "trofei": 200,
+    "trofei": 240,
     "clan": "I Subarubaracca"
    },
    "Damiano": {
