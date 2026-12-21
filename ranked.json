@@ -596,14 +596,14 @@
    }
   },
   "2026-12": {
+   "DarkHawk": {
+    "lega": "Legend II",
+    "trofei": 115,
+    "clan": "I Subarubaracca"
+   },
    "PetoKappa": {
     "lega": "Legend II",
     "trofei": 72,
-    "clan": "I Subarubaracca"
-   },
-   "DarkHawk": {
-    "lega": "Legend II",
-    "trofei": 63,
     "clan": "I Subarubaracca"
    },
    "Cinghiale32": {
@@ -698,7 +698,7 @@
    },
    "and66nav": {
     "lega": "Electro 33",
-    "trofei": 9,
+    "trofei": 36,
     "clan": "I Subarubaracca"
    },
    "ethan e noah": {
