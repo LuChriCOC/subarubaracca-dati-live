@@ -741,11 +741,6 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "Damiano2": {
-    "lega": "P.E.K.K.A 24",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "Luma-2": {
     "lega": "Witch 17",
     "trofei": 0,
@@ -900,6 +895,11 @@
     "lega": "Legend III",
     "trofei": 0,
     "clan": "LJMT"
+   },
+   "Damiano2": {
+    "lega": "P.E.K.K.A 24",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
    },
    "Bruno": {
     "lega": "Titan 27",
