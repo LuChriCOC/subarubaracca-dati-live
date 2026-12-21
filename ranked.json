@@ -596,11 +596,6 @@
    }
   },
   "2026-12": {
-   "Don Arox": {
-    "lega": "Legend II",
-    "trofei": 902,
-    "clan": "I Subarubaracca"
-   },
    "Cinghiale32": {
     "lega": "Legend II",
     "trofei": 0,
@@ -672,6 +667,11 @@
     "clan": "I Subarubaracca"
    },
    "bupalo": {
+    "lega": "Legend III",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "Don Arox": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -828,7 +828,7 @@
    },
    "Mast3rPlay": {
     "lega": "Legend II",
-    "trofei": 1305,
+    "trofei": 0,
     "clan": "I Subarubaracca"
    },
    "• Roby D •": {
@@ -838,7 +838,7 @@
    },
    "TEAM ★ ALPHA": {
     "lega": "Legend III",
-    "trofei": 958,
+    "trofei": 980,
     "clan": "LJMT"
    },
    "PetoKappa": {
