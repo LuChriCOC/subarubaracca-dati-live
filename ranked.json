@@ -696,11 +696,6 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "Broccolo FF": {
-    "lega": "Electro 33",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "GG": {
     "lega": "Electro 33",
     "trofei": 0,
@@ -823,6 +818,11 @@
    },
    "PIER": {
     "lega": "Legend III",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "Broccolo FF": {
+    "lega": "Electro 33",
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
