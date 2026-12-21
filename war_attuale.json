@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-21T23:08:04Z",
+  "visto": "2026-12-21T23:18:03Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-21T23:08:04Z",
+  "visto": "2026-12-21T23:18:03Z",
   "stato": "inWar",
   "id": "20261220T231358.000Z",
   "inizio": "20261221T221358.000Z",
@@ -31,12 +31,12 @@
   "dimensione": 30,
   "attacchi_per_player": 2,
   "avversario": "TurtlesGoneWild",
-  "stelle": 0,
-  "pc": 0.0,
-  "attacchi": 0,
-  "stelle_av": 12,
-  "pc_av": 13.3,
-  "attacchi_av": 4,
+  "stelle": 3,
+  "pc": 3.3,
+  "attacchi": 1,
+  "stelle_av": 21,
+  "pc_av": 23.3,
+  "attacchi_av": 7,
   "stemma_av": "l9X4k6M8FXu4wsRrKFli03nOk4IuAe-oLHPIXHbWlgI",
   "livello_av": 28,
   "player": [
@@ -78,14 +78,31 @@
     "pos": 3,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 174,
+      "da": 20,
+      "o": 8
+     }
+    ]
    },
    {
     "nome": "Luma",
     "tag": "#Q9JPRL9GQ",
     "pos": 4,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 118,
+      "pa": 1,
+      "th": 19,
+      "o": 5
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -158,7 +175,15 @@
     "pos": 12,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 155,
+      "da": 6,
+      "o": 6
+     }
+    ]
    },
    {
     "nome": "SAM",
@@ -182,7 +207,15 @@
     "pos": 14,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 121,
+      "da": 6,
+      "o": 7
+     }
+    ]
    },
    {
     "nome": "zelda",
@@ -317,7 +350,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-21T23:08:04Z",
+  "visto": "2026-12-21T23:18:03Z",
   "stato": "inWar",
   "id": "20261220T224304.000Z",
   "inizio": "20261221T214304.000Z",
