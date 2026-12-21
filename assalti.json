@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21T06:38:01Z",
+ "aggiornato": "2026-12-21T07:08:01Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -8,7 +8,7 @@
   {
    "inizio": "20261218T070000.000Z",
    "fine": "20261221T070000.000Z",
-   "stato": "ongoing",
+   "stato": "ended",
    "clan": [
     {
      "nome": "I Subarubaracca",
@@ -18,8 +18,8 @@
      "attacchi": 252,
      "distretti": 99,
      "player": 42,
-     "med_att": 0,
-     "med_dif": 0
+     "med_att": 219,
+     "med_dif": 239
     },
     {
      "nome": "LJMT",
@@ -4703,7 +4703,7 @@
  "capitale": {
   "2Q9208QQV": {
    "nome": "I Subarubaracca",
-   "punti": 5055,
+   "punti": 5033,
    "lega": "Legend League",
    "storico": {
     "20261026": 5170,
