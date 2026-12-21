@@ -621,6 +621,11 @@
     "trofei": 83,
     "clan": "I Subarubaracca"
    },
+   "Petos": {
+    "lega": "Legend III",
+    "trofei": 45,
+    "clan": "I Subarubaracca"
+   },
    "Hope": {
     "lega": "Legend III",
     "trofei": 41,
@@ -629,11 +634,6 @@
    "Sandrone": {
     "lega": "Legend III",
     "trofei": 39,
-    "clan": "I Subarubaracca"
-   },
-   "Petos": {
-    "lega": "Legend III",
-    "trofei": 31,
     "clan": "I Subarubaracca"
    },
    "Don Arox": {
@@ -681,6 +681,11 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "and66nav": {
+    "lega": "Electro 33",
+    "trofei": 63,
+    "clan": "I Subarubaracca"
+   },
    "Gladiatore": {
     "lega": "Electro 33",
     "trofei": 41,
@@ -694,11 +699,6 @@
    "hummer": {
     "lega": "Electro 33",
     "trofei": 40,
-    "clan": "I Subarubaracca"
-   },
-   "and66nav": {
-    "lega": "Electro 33",
-    "trofei": 36,
     "clan": "I Subarubaracca"
    },
    "ethan e noah": {
@@ -803,7 +803,7 @@
    },
    "MaChri": {
     "lega": "Legend III",
-    "trofei": 160,
+    "trofei": 200,
     "clan": "I Subarubaracca"
    },
    "Damiano": {
@@ -843,7 +843,7 @@
    },
    "TEAM ★ ALPHA": {
     "lega": "Legend III",
-    "trofei": 21,
+    "trofei": 41,
     "clan": "LJMT"
    },
    "PigsKing32": {

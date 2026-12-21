@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-21T22:18:03Z",
+  "visto": "2026-12-21T22:28:00Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-21T22:18:03Z",
+  "visto": "2026-12-21T22:28:00Z",
   "stato": "inWar",
   "id": "20261220T231358.000Z",
   "inizio": "20261221T221358.000Z",
@@ -285,7 +285,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-21T22:18:03Z",
+  "visto": "2026-12-21T22:28:00Z",
   "stato": "inWar",
   "id": "20261220T224304.000Z",
   "inizio": "20261221T214304.000Z",
@@ -293,12 +293,12 @@
   "dimensione": 20,
   "attacchi_per_player": 2,
   "avversario": "GNADENLOS™ 3",
-  "stelle": 9,
-  "pc": 15.0,
-  "attacchi": 3,
-  "stelle_av": 5,
-  "pc_av": 9.7,
-  "attacchi_av": 2,
+  "stelle": 21,
+  "pc": 35.0,
+  "attacchi": 7,
+  "stelle_av": 8,
+  "pc_av": 14.7,
+  "attacchi_av": 3,
   "stemma_av": "5S3ent8qPVK8Rc-qqzQjowuMcqMtM3drHSmIeohGhFw",
   "livello_av": 13,
   "player": [
@@ -340,7 +340,24 @@
     "tag": "#YJU8VVRY2",
     "pos": 3,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 115,
+      "pa": 4,
+      "th": 19,
+      "o": 6
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 118,
+      "pa": 5,
+      "th": 19,
+      "o": 9
+     }
+    ],
     "dif": []
    },
    {
@@ -356,8 +373,33 @@
     "tag": "#GPCG8PRRG",
     "pos": 5,
     "th": 19,
-    "att": [],
-    "dif": []
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 136,
+      "pa": 3,
+      "th": 19,
+      "o": 7
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 118,
+      "pa": 6,
+      "th": 19,
+      "o": 10
+     }
+    ],
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 175,
+      "da": 3,
+      "o": 8
+     }
+    ]
    },
    {
     "nome": "Sandrone",
