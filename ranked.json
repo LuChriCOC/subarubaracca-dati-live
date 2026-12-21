@@ -596,6 +596,11 @@
    }
   },
   "2026-12": {
+   "DarkHawk": {
+    "lega": "Legend II",
+    "trofei": 20,
+    "clan": "I Subarubaracca"
+   },
    "Cinghiale32": {
     "lega": "Legend II",
     "trofei": 0,
@@ -606,14 +611,14 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "DarkHawk": {
-    "lega": "Legend II",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "Hope": {
     "lega": "Legend III",
     "trofei": 29,
+    "clan": "I Subarubaracca"
+   },
+   "bupalo": {
+    "lega": "Legend III",
+    "trofei": 25,
     "clan": "I Subarubaracca"
    },
    "Sandrone": {
@@ -657,11 +662,6 @@
     "clan": "I Subarubaracca"
    },
    "AtTiTuDePrObLeM": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "bupalo": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "I Subarubaracca"
