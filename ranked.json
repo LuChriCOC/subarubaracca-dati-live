@@ -611,6 +611,21 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "Hope": {
+    "lega": "Legend III",
+    "trofei": 29,
+    "clan": "I Subarubaracca"
+   },
+   "Sandrone": {
+    "lega": "Legend III",
+    "trofei": 13,
+    "clan": "I Subarubaracca"
+   },
+   "mementomori": {
+    "lega": "Legend III",
+    "trofei": 11,
+    "clan": "I Subarubaracca"
+   },
    "Petos": {
     "lega": "Legend III",
     "trofei": 0,
@@ -621,27 +636,12 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "Sandrone": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "Andrea ? ? ? ?": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "Hope": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "Andrea": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "mementomori": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -928,7 +928,7 @@
    },
    "Petonella": {
     "lega": "Titan 26",
-    "trofei": 0,
+    "trofei": 14,
     "clan": "LJMT"
    },
    "Temistocle25": {
