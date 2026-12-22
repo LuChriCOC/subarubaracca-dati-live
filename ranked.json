@@ -606,11 +606,6 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "MaChri": {
-    "lega": "Legend III",
-    "trofei": 633,
-    "clan": "I Subarubaracca"
-   },
    "Don Arox": {
     "lega": "Legend III",
     "trofei": 434,
@@ -789,6 +784,11 @@
    "Andrif94": {
     "lega": "Legend II",
     "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "MaChri": {
+    "lega": "Legend III",
+    "trofei": 633,
     "clan": "I Subarubaracca"
    },
    "Damiano": {
