@@ -611,6 +611,11 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "Andrea": {
+    "lega": "Legend III",
+    "trofei": 140,
+    "clan": "I Subarubaracca"
+   },
    "poa": {
     "lega": "Legend III",
     "trofei": 132,
@@ -621,9 +626,9 @@
     "trofei": 130,
     "clan": "I Subarubaracca"
    },
-   "Andrea": {
+   "Sandrone": {
     "lega": "Legend III",
-    "trofei": 113,
+    "trofei": 106,
     "clan": "I Subarubaracca"
    },
    "Hope": {
@@ -631,9 +636,9 @@
     "trofei": 97,
     "clan": "I Subarubaracca"
    },
-   "Sandrone": {
+   "LoRyXD16": {
     "lega": "Legend III",
-    "trofei": 78,
+    "trofei": 61,
     "clan": "I Subarubaracca"
    },
    "Don Arox": {
@@ -646,24 +651,19 @@
     "trofei": 45,
     "clan": "I Subarubaracca"
    },
+   "AtTiTuDePrObLeM": {
+    "lega": "Legend III",
+    "trofei": 44,
+    "clan": "I Subarubaracca"
+   },
    "mementomori": {
     "lega": "Legend III",
     "trofei": 37,
     "clan": "I Subarubaracca"
    },
-   "LoRyXD16": {
-    "lega": "Legend III",
-    "trofei": 36,
-    "clan": "I Subarubaracca"
-   },
-   "AtTiTuDePrObLeM": {
-    "lega": "Legend III",
-    "trofei": 25,
-    "clan": "I Subarubaracca"
-   },
    "zelda": {
     "lega": "Legend III",
-    "trofei": 10,
+    "trofei": 22,
     "clan": "I Subarubaracca"
    },
    "Andrea ? ? ? ?": {
@@ -701,17 +701,17 @@
     "trofei": 40,
     "clan": "I Subarubaracca"
    },
+   "SAM": {
+    "lega": "Electro 33",
+    "trofei": 17,
+    "clan": "I Subarubaracca"
+   },
    "ethan e noah": {
     "lega": "Electro 33",
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
    "GG": {
-    "lega": "Electro 33",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "SAM": {
     "lega": "Electro 33",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -738,7 +738,7 @@
    },
    "♦️CIP♥️": {
     "lega": "Dragon 30",
-    "trofei": 51,
+    "trofei": 82,
     "clan": "I Subarubaracca"
    },
    "THE KRAKEN3": {
@@ -888,7 +888,7 @@
    },
    "Beast": {
     "lega": "Legend III",
-    "trofei": 42,
+    "trofei": 58,
     "clan": "LJMT"
    },
    "Damiano2": {
