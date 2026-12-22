@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-22T14:08:08Z",
+  "visto": "2026-12-22T15:08:16Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-22T14:08:08Z",
+  "visto": "2026-12-22T15:08:16Z",
   "stato": "inWar",
   "id": "20261220T231358.000Z",
   "inizio": "20261221T221358.000Z",
@@ -36,7 +36,7 @@
   "attacchi": 21,
   "stelle_av": 90,
   "pc_av": 100.0,
-  "attacchi_av": 35,
+  "attacchi_av": 38,
   "stemma_av": "l9X4k6M8FXu4wsRrKFli03nOk4IuAe-oLHPIXHbWlgI",
   "livello_av": 28,
   "player": [
@@ -99,6 +99,13 @@
       "t": 174,
       "da": 20,
       "o": 8
+     },
+     {
+      "s": 2,
+      "d": 98,
+      "t": 180,
+      "da": 21,
+      "o": 59
      }
     ]
    },
@@ -668,6 +675,13 @@
       "t": 96,
       "da": 29,
       "o": 32
+     },
+     {
+      "s": 2,
+      "d": 95,
+      "t": 180,
+      "da": 28,
+      "o": 57
      }
     ]
    },
@@ -716,6 +730,13 @@
       "t": 57,
       "da": 25,
       "o": 54
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 44,
+      "da": 28,
+      "o": 58
      }
     ]
    },
@@ -740,7 +761,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-22T14:08:08Z",
+  "visto": "2026-12-22T15:08:16Z",
   "stato": "inWar",
   "id": "20261220T224304.000Z",
   "inizio": "20261221T214304.000Z",
@@ -751,9 +772,9 @@
   "stelle": 54,
   "pc": 90.0,
   "attacchi": 20,
-  "stelle_av": 52,
-  "pc_av": 91.4,
-  "attacchi_av": 25,
+  "stelle_av": 53,
+  "pc_av": 91.8,
+  "attacchi_av": 26,
   "stemma_av": "5S3ent8qPVK8Rc-qqzQjowuMcqMtM3drHSmIeohGhFw",
   "livello_av": 13,
   "player": [
@@ -827,6 +848,13 @@
       "t": 180,
       "da": 2,
       "o": 32
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 112,
+      "da": 3,
+      "o": 46
      }
     ]
    },
