@@ -1,8 +1,29 @@
 {
+ "LJMT": {
+  "clan": "LJMT",
+  "tag": "#2R2L22YU2",
+  "visto": "2026-12-22T14:08:08Z",
+  "stato": "notInWar",
+  "id": null,
+  "inizio": null,
+  "fine": null,
+  "dimensione": null,
+  "attacchi_per_player": null,
+  "avversario": "",
+  "stelle": 0,
+  "pc": 0.0,
+  "attacchi": 0,
+  "stelle_av": 0,
+  "pc_av": 0.0,
+  "attacchi_av": 0,
+  "stemma_av": "H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M",
+  "livello_av": 0,
+  "player": []
+ },
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-22T13:08:20Z",
+  "visto": "2026-12-22T14:08:08Z",
   "stato": "inWar",
   "id": "20261220T231358.000Z",
   "inizio": "20261221T221358.000Z",
@@ -10,9 +31,9 @@
   "dimensione": 30,
   "attacchi_per_player": 2,
   "avversario": "TurtlesGoneWild",
-  "stelle": 46,
-  "pc": 57.5,
-  "attacchi": 20,
+  "stelle": 49,
+  "pc": 60.9,
+  "attacchi": 21,
   "stelle_av": 90,
   "pc_av": 100.0,
   "attacchi_av": 35,
@@ -630,6 +651,14 @@
       "pa": 29,
       "th": 19,
       "o": 46
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 122,
+      "pa": 30,
+      "th": 16,
+      "o": 56
      }
     ],
     "dif": [
@@ -711,7 +740,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-22T13:08:20Z",
+  "visto": "2026-12-22T14:08:08Z",
   "stato": "inWar",
   "id": "20261220T224304.000Z",
   "inizio": "20261221T214304.000Z",
@@ -724,7 +753,7 @@
   "attacchi": 20,
   "stelle_av": 52,
   "pc_av": 91.4,
-  "attacchi_av": 24,
+  "attacchi_av": 25,
   "stemma_av": "5S3ent8qPVK8Rc-qqzQjowuMcqMtM3drHSmIeohGhFw",
   "livello_av": 13,
   "player": [
@@ -969,6 +998,13 @@
       "t": 98,
       "da": 8,
       "o": 38
+     },
+     {
+      "s": 1,
+      "d": 78,
+      "t": 104,
+      "da": 11,
+      "o": 45
      }
     ]
    },
@@ -1246,26 +1282,5 @@
     ]
    }
   ]
- },
- "LJMT": {
-  "clan": "LJMT",
-  "tag": "#2R2L22YU2",
-  "visto": "2026-12-22T13:08:20Z",
-  "stato": "notInWar",
-  "id": null,
-  "inizio": null,
-  "fine": null,
-  "dimensione": null,
-  "attacchi_per_player": null,
-  "avversario": "",
-  "stelle": 0,
-  "pc": 0.0,
-  "attacchi": 0,
-  "stelle_av": 0,
-  "pc_av": 0.0,
-  "attacchi_av": 0,
-  "stemma_av": "H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M",
-  "livello_av": 0,
-  "player": []
  }
 }

@@ -598,7 +598,7 @@
   "2026-12": {
    "DarkHawk": {
     "lega": "Legend II",
-    "trofei": 194,
+    "trofei": 220,
     "clan": "I Subarubaracca"
    },
    "Cinghiale32": {
@@ -613,7 +613,12 @@
    },
    "poa": {
     "lega": "Legend III",
-    "trofei": 176,
+    "trofei": 202,
+    "clan": "I Subarubaracca"
+   },
+   "Hope": {
+    "lega": "Legend III",
+    "trofei": 192,
     "clan": "I Subarubaracca"
    },
    "bupalo": {
@@ -626,24 +631,19 @@
     "trofei": 103,
     "clan": "I Subarubaracca"
    },
-   "Hope": {
-    "lega": "Legend III",
-    "trofei": 97,
-    "clan": "I Subarubaracca"
-   },
    "Don Arox": {
     "lega": "Legend III",
     "trofei": 85,
     "clan": "I Subarubaracca"
    },
+   "mementomori": {
+    "lega": "Legend III",
+    "trofei": 58,
+    "clan": "I Subarubaracca"
+   },
    "Petos": {
     "lega": "Legend III",
     "trofei": 54,
-    "clan": "I Subarubaracca"
-   },
-   "mementomori": {
-    "lega": "Legend III",
-    "trofei": 46,
     "clan": "I Subarubaracca"
    },
    "AtTiTuDePrObLeM": {
@@ -653,7 +653,7 @@
    },
    "zelda": {
     "lega": "Legend III",
-    "trofei": 22,
+    "trofei": 36,
     "clan": "I Subarubaracca"
    },
    "Andrea ? ? ? ?": {
@@ -663,7 +663,7 @@
    },
    "bupalo2": {
     "lega": "Legend III",
-    "trofei": 0,
+    "trofei": 13,
     "clan": "I Subarubaracca"
    },
    "THE KRAKEN2": {
@@ -828,12 +828,12 @@
    },
    "• Roby D •": {
     "lega": "Legend II",
-    "trofei": 103,
+    "trofei": 143,
     "clan": "I Subarubaracca"
    },
    "TEAM ★ ALPHA": {
     "lega": "Legend III",
-    "trofei": 79,
+    "trofei": 94,
     "clan": "LJMT"
    },
    "PetoKappa": {
