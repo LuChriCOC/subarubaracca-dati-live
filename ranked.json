@@ -613,7 +613,7 @@
    },
    "MaChri": {
     "lega": "Legend III",
-    "trofei": 295,
+    "trofei": 353,
     "clan": "I Subarubaracca"
    },
    "bupalo": {
@@ -633,7 +633,7 @@
    },
    "poa": {
     "lega": "Legend III",
-    "trofei": 54,
+    "trofei": 67,
     "clan": "I Subarubaracca"
    },
    "Petos": {
@@ -651,14 +651,14 @@
     "trofei": 33,
     "clan": "I Subarubaracca"
    },
+   "LoRyXD16": {
+    "lega": "Legend III",
+    "trofei": 28,
+    "clan": "I Subarubaracca"
+   },
    "Luma": {
     "lega": "Legend III",
     "trofei": 25,
-    "clan": "I Subarubaracca"
-   },
-   "LoRyXD16": {
-    "lega": "Legend III",
-    "trofei": 12,
     "clan": "I Subarubaracca"
    },
    "mementomori": {
