@@ -611,24 +611,24 @@
     "trofei": 281,
     "clan": "I Subarubaracca"
    },
-   "Andrea": {
-    "lega": "Legend III",
-    "trofei": 208,
-    "clan": "I Subarubaracca"
-   },
    "poa": {
     "lega": "Legend III",
-    "trofei": 202,
+    "trofei": 232,
+    "clan": "I Subarubaracca"
+   },
+   "Andrea": {
+    "lega": "Legend III",
+    "trofei": 220,
+    "clan": "I Subarubaracca"
+   },
+   "LoRyXD16": {
+    "lega": "Legend III",
+    "trofei": 143,
     "clan": "I Subarubaracca"
    },
    "bupalo": {
     "lega": "Legend III",
     "trofei": 141,
-    "clan": "I Subarubaracca"
-   },
-   "LoRyXD16": {
-    "lega": "Legend III",
-    "trofei": 103,
     "clan": "I Subarubaracca"
    },
    "Don Arox": {
@@ -808,7 +808,7 @@
    },
    "Broccolo FF": {
     "lega": "Electro 33",
-    "trofei": 167,
+    "trofei": 181,
     "clan": "I Subarubaracca"
    },
    "Cinghiale_32": {
