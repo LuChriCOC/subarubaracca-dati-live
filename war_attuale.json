@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-22T21:08:07Z",
+  "visto": "2026-12-22T21:18:22Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-22T21:08:07Z",
+  "visto": "2026-12-22T21:18:22Z",
   "stato": "inWar",
   "id": "20261220T231358.000Z",
   "inizio": "20261221T221358.000Z",
@@ -33,7 +33,7 @@
   "avversario": "TurtlesGoneWild",
   "stelle": 90,
   "pc": 100.0,
-  "attacchi": 50,
+  "attacchi": 52,
   "stelle_av": 90,
   "pc_av": 100.0,
   "attacchi_av": 56,
@@ -767,7 +767,24 @@
     "tag": "#9CYLG928",
     "pos": 20,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 2,
+      "d": 94,
+      "t": 150,
+      "pa": 14,
+      "th": 19,
+      "o": 107
+     },
+     {
+      "s": 2,
+      "d": 63,
+      "t": 89,
+      "pa": 18,
+      "th": 19,
+      "o": 108
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -1132,7 +1149,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-22T21:08:07Z",
+  "visto": "2026-12-22T21:18:22Z",
   "stato": "inWar",
   "id": "20261220T224304.000Z",
   "inizio": "20261221T214304.000Z",
@@ -1142,7 +1159,7 @@
   "avversario": "GNADENLOS™ 3",
   "stelle": 60,
   "pc": 100.0,
-  "attacchi": 37,
+  "attacchi": 38,
   "stelle_av": 60,
   "pc_av": 100.0,
   "attacchi_av": 40,
@@ -1776,6 +1793,14 @@
       "pa": 1,
       "th": 19,
       "o": 65
+     },
+     {
+      "s": 2,
+      "d": 74,
+      "t": 169,
+      "pa": 4,
+      "th": 19,
+      "o": 78
      }
     ],
     "dif": [
