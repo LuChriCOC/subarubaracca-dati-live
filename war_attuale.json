@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-22T10:08:04Z",
+  "visto": "2026-12-22T11:08:04Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-22T10:08:04Z",
+  "visto": "2026-12-22T11:08:04Z",
   "stato": "inWar",
   "id": "20261220T231358.000Z",
   "inizio": "20261221T221358.000Z",
@@ -702,7 +702,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-22T10:08:04Z",
+  "visto": "2026-12-22T11:08:04Z",
   "stato": "inWar",
   "id": "20261220T224304.000Z",
   "inizio": "20261221T214304.000Z",
@@ -713,9 +713,9 @@
   "stelle": 48,
   "pc": 80.0,
   "attacchi": 18,
-  "stelle_av": 28,
-  "pc_av": 52.8,
-  "attacchi_av": 14,
+  "stelle_av": 30,
+  "pc_av": 56.8,
+  "attacchi_av": 15,
   "stemma_av": "5S3ent8qPVK8Rc-qqzQjowuMcqMtM3drHSmIeohGhFw",
   "livello_av": 13,
   "player": [
@@ -1060,7 +1060,15 @@
     "pos": 17,
     "th": 17,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 80,
+      "t": 83,
+      "da": 19,
+      "o": 33
+     }
+    ]
    },
    {
     "nome": "Giulia",
