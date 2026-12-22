@@ -606,14 +606,19 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "MaChri": {
+    "lega": "Legend III",
+    "trofei": 633,
+    "clan": "I Subarubaracca"
+   },
    "Don Arox": {
     "lega": "Legend III",
-    "trofei": 405,
+    "trofei": 434,
     "clan": "I Subarubaracca"
    },
    "Hope": {
     "lega": "Legend III",
-    "trofei": 383,
+    "trofei": 412,
     "clan": "I Subarubaracca"
    },
    "LoRyXD16": {
@@ -684,11 +689,6 @@
    "hummer": {
     "lega": "Electro 33",
     "trofei": 67,
-    "clan": "I Subarubaracca"
-   },
-   "Gladiatore": {
-    "lega": "Electro 33",
-    "trofei": 52,
     "clan": "I Subarubaracca"
    },
    "SAM": {
@@ -791,11 +791,6 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "MaChri": {
-    "lega": "Legend III",
-    "trofei": 633,
-    "clan": "I Subarubaracca"
-   },
    "Damiano": {
     "lega": "Legend I",
     "trofei": 5000,
@@ -828,7 +823,7 @@
    },
    "• Roby D •": {
     "lega": "Legend II",
-    "trofei": 198,
+    "trofei": 237,
     "clan": "I Subarubaracca"
    },
    "TEAM ★ ALPHA": {
@@ -879,6 +874,11 @@
    "TEAM Σ SIGMA": {
     "lega": "Unranked",
     "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "Gladiatore": {
+    "lega": "Electro 33",
+    "trofei": 52,
     "clan": "I Subarubaracca"
    },
    "⚔️Trouble⚔️": {
