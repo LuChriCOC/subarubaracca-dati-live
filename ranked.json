@@ -613,7 +613,12 @@
    },
    "Don Arox": {
     "lega": "Legend III",
-    "trofei": 245,
+    "trofei": 325,
+    "clan": "I Subarubaracca"
+   },
+   "LoRyXD16": {
+    "lega": "Legend III",
+    "trofei": 288,
     "clan": "I Subarubaracca"
    },
    "poa": {
@@ -621,24 +626,19 @@
     "trofei": 232,
     "clan": "I Subarubaracca"
    },
-   "LoRyXD16": {
-    "lega": "Legend III",
-    "trofei": 223,
-    "clan": "I Subarubaracca"
-   },
    "Andrea": {
     "lega": "Legend III",
     "trofei": 220,
     "clan": "I Subarubaracca"
    },
+   "Petos": {
+    "lega": "Legend III",
+    "trofei": 156,
+    "clan": "I Subarubaracca"
+   },
    "bupalo": {
     "lega": "Legend III",
     "trofei": 141,
-    "clan": "I Subarubaracca"
-   },
-   "Petos": {
-    "lega": "Legend III",
-    "trofei": 96,
     "clan": "I Subarubaracca"
    },
    "zelda": {
@@ -653,7 +653,7 @@
    },
    "AtTiTuDePrObLeM": {
     "lega": "Legend III",
-    "trofei": 54,
+    "trofei": 67,
     "clan": "I Subarubaracca"
    },
    "Andrea ? ? ? ?": {
