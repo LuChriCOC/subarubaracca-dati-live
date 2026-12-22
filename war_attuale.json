@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-22T18:08:10Z",
+  "visto": "2026-12-22T18:38:11Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-22T18:08:10Z",
+  "visto": "2026-12-22T18:38:11Z",
   "stato": "inWar",
   "id": "20261220T231358.000Z",
   "inizio": "20261221T221358.000Z",
@@ -31,12 +31,12 @@
   "dimensione": 30,
   "attacchi_per_player": 2,
   "avversario": "TurtlesGoneWild",
-  "stelle": 85,
-  "pc": 96.2,
-  "attacchi": 39,
+  "stelle": 89,
+  "pc": 99.6,
+  "attacchi": 41,
   "stelle_av": 90,
   "pc_av": 100.0,
-  "attacchi_av": 53,
+  "attacchi_av": 55,
   "stemma_av": "l9X4k6M8FXu4wsRrKFli03nOk4IuAe-oLHPIXHbWlgI",
   "livello_av": 28,
   "player": [
@@ -91,6 +91,13 @@
       "t": 119,
       "da": 2,
       "o": 83
+     },
+     {
+      "s": 1,
+      "d": 77,
+      "t": 90,
+      "da": 17,
+      "o": 94
      }
     ]
    },
@@ -138,6 +145,13 @@
       "t": 87,
       "da": 2,
       "o": 85
+     },
+     {
+      "s": 2,
+      "d": 83,
+      "t": 88,
+      "da": 17,
+      "o": 95
      }
     ]
    },
@@ -290,6 +304,14 @@
       "pa": 12,
       "th": 19,
       "o": 51
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 70,
+      "pa": 25,
+      "th": 19,
+      "o": 96
      }
     ],
     "dif": [
@@ -833,6 +855,14 @@
       "pa": 27,
       "th": 18,
       "o": 92
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 155,
+      "pa": 28,
+      "th": 18,
+      "o": 93
      }
     ],
     "dif": [
@@ -1020,7 +1050,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-22T18:08:10Z",
+  "visto": "2026-12-22T18:38:11Z",
   "stato": "inWar",
   "id": "20261220T224304.000Z",
   "inizio": "20261221T214304.000Z",

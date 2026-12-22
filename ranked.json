@@ -611,9 +611,19 @@
     "trofei": 343,
     "clan": "I Subarubaracca"
    },
+   "Don Arox": {
+    "lega": "Legend III",
+    "trofei": 245,
+    "clan": "I Subarubaracca"
+   },
    "poa": {
     "lega": "Legend III",
     "trofei": 232,
+    "clan": "I Subarubaracca"
+   },
+   "LoRyXD16": {
+    "lega": "Legend III",
+    "trofei": 223,
     "clan": "I Subarubaracca"
    },
    "Andrea": {
@@ -621,19 +631,14 @@
     "trofei": 220,
     "clan": "I Subarubaracca"
    },
-   "LoRyXD16": {
-    "lega": "Legend III",
-    "trofei": 143,
-    "clan": "I Subarubaracca"
-   },
    "bupalo": {
     "lega": "Legend III",
     "trofei": 141,
     "clan": "I Subarubaracca"
    },
-   "Don Arox": {
+   "Petos": {
     "lega": "Legend III",
-    "trofei": 85,
+    "trofei": 96,
     "clan": "I Subarubaracca"
    },
    "zelda": {
@@ -644,11 +649,6 @@
    "mementomori": {
     "lega": "Legend III",
     "trofei": 71,
-    "clan": "I Subarubaracca"
-   },
-   "Petos": {
-    "lega": "Legend III",
-    "trofei": 66,
     "clan": "I Subarubaracca"
    },
    "AtTiTuDePrObLeM": {
@@ -663,7 +663,7 @@
    },
    "bupalo2": {
     "lega": "Legend III",
-    "trofei": 13,
+    "trofei": 25,
     "clan": "I Subarubaracca"
    },
    "THE KRAKEN2": {
@@ -671,14 +671,14 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "THE KRAKEN": {
-    "lega": "Electro 33",
-    "trofei": 87,
-    "clan": "I Subarubaracca"
-   },
    "and66nav": {
     "lega": "Electro 33",
-    "trofei": 75,
+    "trofei": 155,
+    "clan": "I Subarubaracca"
+   },
+   "THE KRAKEN": {
+    "lega": "Electro 33",
+    "trofei": 100,
     "clan": "I Subarubaracca"
    },
    "hummer": {
@@ -818,7 +818,7 @@
    },
    "Mast3rPlay": {
     "lega": "Legend II",
-    "trofei": 178,
+    "trofei": 186,
     "clan": "I Subarubaracca"
    },
    "Luma": {
