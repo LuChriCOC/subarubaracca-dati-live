@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-22T20:38:18Z",
+  "visto": "2026-12-22T20:48:06Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-22T20:38:18Z",
+  "visto": "2026-12-22T20:48:06Z",
   "stato": "inWar",
   "id": "20261220T231358.000Z",
   "inizio": "20261221T221358.000Z",
@@ -1132,7 +1132,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-22T20:38:18Z",
+  "visto": "2026-12-22T20:48:06Z",
   "stato": "inWar",
   "id": "20261220T224304.000Z",
   "inizio": "20261221T214304.000Z",
@@ -1142,7 +1142,7 @@
   "avversario": "GNADENLOS™ 3",
   "stelle": 60,
   "pc": 100.0,
-  "attacchi": 33,
+  "attacchi": 34,
   "stelle_av": 60,
   "pc_av": 100.0,
   "attacchi_av": 40,
@@ -1685,7 +1685,16 @@
     "tag": "#QJL9P9P",
     "pos": 14,
     "th": 18,
-    "att": [],
+    "att": [
+     {
+      "s": 2,
+      "d": 87,
+      "t": 175,
+      "pa": 14,
+      "th": 18,
+      "o": 74
+     }
+    ],
     "dif": [
      {
       "s": 3,
