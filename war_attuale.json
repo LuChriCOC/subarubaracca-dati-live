@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-22T06:08:03Z",
+  "visto": "2026-12-22T07:08:06Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-22T06:08:03Z",
+  "visto": "2026-12-22T07:08:06Z",
   "stato": "inWar",
   "id": "20261220T231358.000Z",
   "inizio": "20261221T221358.000Z",
@@ -31,9 +31,9 @@
   "dimensione": 30,
   "attacchi_per_player": 2,
   "avversario": "TurtlesGoneWild",
-  "stelle": 30,
-  "pc": 37.8,
-  "attacchi": 13,
+  "stelle": 32,
+  "pc": 41.1,
+  "attacchi": 14,
   "stelle_av": 84,
   "pc_av": 93.3,
   "attacchi_av": 29,
@@ -451,7 +451,16 @@
     "tag": "#LQY0C88VJ",
     "pos": 19,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 2,
+      "d": 98,
+      "t": 180,
+      "pa": 25,
+      "th": 19,
+      "o": 43
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -627,7 +636,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-22T06:08:03Z",
+  "visto": "2026-12-22T07:08:06Z",
   "stato": "inWar",
   "id": "20261220T224304.000Z",
   "inizio": "20261221T214304.000Z",
@@ -635,12 +644,12 @@
   "dimensione": 20,
   "attacchi_per_player": 2,
   "avversario": "GNADENLOS™ 3",
-  "stelle": 39,
-  "pc": 65.0,
-  "attacchi": 13,
-  "stelle_av": 24,
-  "pc_av": 43.6,
-  "attacchi_av": 11,
+  "stelle": 41,
+  "pc": 70.0,
+  "attacchi": 14,
+  "stelle_av": 27,
+  "pc_av": 48.6,
+  "attacchi_av": 12,
   "stemma_av": "5S3ent8qPVK8Rc-qqzQjowuMcqMtM3drHSmIeohGhFw",
   "livello_av": 13,
   "player": [
@@ -838,6 +847,14 @@
       "pa": 10,
       "th": 19,
       "o": 5
+     },
+     {
+      "s": 2,
+      "d": 99,
+      "t": 170,
+      "pa": 13,
+      "th": 19,
+      "o": 26
      }
     ],
     "dif": [
@@ -896,7 +913,15 @@
     "pos": 15,
     "th": 18,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 141,
+      "da": 14,
+      "o": 25
+     }
+    ]
    },
    {
     "nome": "⚔️Trouble-2⚔️",

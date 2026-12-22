@@ -616,14 +616,14 @@
     "trofei": 132,
     "clan": "I Subarubaracca"
    },
+   "bupalo": {
+    "lega": "Legend III",
+    "trofei": 130,
+    "clan": "I Subarubaracca"
+   },
    "Andrea": {
     "lega": "Legend III",
     "trofei": 113,
-    "clan": "I Subarubaracca"
-   },
-   "bupalo": {
-    "lega": "Legend III",
-    "trofei": 105,
     "clan": "I Subarubaracca"
    },
    "Hope": {
@@ -738,7 +738,7 @@
    },
    "♦️CIP♥️": {
     "lega": "Dragon 30",
-    "trofei": 0,
+    "trofei": 11,
     "clan": "I Subarubaracca"
    },
    "THE KRAKEN3": {
