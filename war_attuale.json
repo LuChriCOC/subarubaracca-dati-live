@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-22T17:38:22Z",
+  "visto": "2026-12-22T18:08:10Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-22T17:38:22Z",
+  "visto": "2026-12-22T18:08:10Z",
   "stato": "inWar",
   "id": "20261220T231358.000Z",
   "inizio": "20261221T221358.000Z",
@@ -31,9 +31,9 @@
   "dimensione": 30,
   "attacchi_per_player": 2,
   "avversario": "TurtlesGoneWild",
-  "stelle": 74,
-  "pc": 84.9,
-  "attacchi": 34,
+  "stelle": 85,
+  "pc": 96.2,
+  "attacchi": 39,
   "stelle_av": 90,
   "pc_av": 100.0,
   "attacchi_av": 53,
@@ -704,7 +704,24 @@
     "tag": "#CCUVGGV9",
     "pos": 21,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 136,
+      "pa": 17,
+      "th": 19,
+      "o": 90
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 147,
+      "pa": 22,
+      "th": 19,
+      "o": 91
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -808,7 +825,16 @@
     "tag": "#QJG9URP8G",
     "pos": 25,
     "th": 18,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 129,
+      "pa": 27,
+      "th": 18,
+      "o": 92
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -864,7 +890,24 @@
     "tag": "#GC9QQV9CV",
     "pos": 27,
     "th": 17,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 97,
+      "pa": 24,
+      "th": 19,
+      "o": 88
+     },
+     {
+      "s": 2,
+      "d": 89,
+      "t": 134,
+      "pa": 23,
+      "th": 19,
+      "o": 89
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -977,7 +1020,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-22T17:38:22Z",
+  "visto": "2026-12-22T18:08:10Z",
   "stato": "inWar",
   "id": "20261220T224304.000Z",
   "inizio": "20261221T214304.000Z",
@@ -985,9 +1028,9 @@
   "dimensione": 20,
   "attacchi_per_player": 2,
   "avversario": "GNADENLOS™ 3",
-  "stelle": 54,
-  "pc": 90.0,
-  "attacchi": 20,
+  "stelle": 60,
+  "pc": 100.0,
+  "attacchi": 22,
   "stelle_av": 58,
   "pc_av": 99.3,
   "attacchi_av": 33,
@@ -1185,7 +1228,24 @@
     "tag": "#RLGJR8QY",
     "pos": 6,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 102,
+      "pa": 17,
+      "th": 18,
+      "o": 54
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 128,
+      "pa": 18,
+      "th": 16,
+      "o": 55
+     }
+    ],
     "dif": [
      {
       "s": 2,

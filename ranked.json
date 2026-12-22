@@ -608,7 +608,7 @@
    },
    "Hope": {
     "lega": "Legend III",
-    "trofei": 281,
+    "trofei": 343,
     "clan": "I Subarubaracca"
    },
    "poa": {
@@ -641,14 +641,14 @@
     "trofei": 77,
     "clan": "I Subarubaracca"
    },
+   "mementomori": {
+    "lega": "Legend III",
+    "trofei": 71,
+    "clan": "I Subarubaracca"
+   },
    "Petos": {
     "lega": "Legend III",
     "trofei": 66,
-    "clan": "I Subarubaracca"
-   },
-   "mementomori": {
-    "lega": "Legend III",
-    "trofei": 58,
     "clan": "I Subarubaracca"
    },
    "AtTiTuDePrObLeM": {
@@ -708,7 +708,7 @@
    },
    "Claude Monet": {
     "lega": "Electro 32",
-    "trofei": 33,
+    "trofei": 48,
     "clan": "I Subarubaracca"
    },
    "il Greco": {
@@ -733,7 +733,7 @@
    },
    "THE KRAKEN3": {
     "lega": "Dragon 29",
-    "trofei": 64,
+    "trofei": 104,
     "clan": "I Subarubaracca"
    },
    "Luma-2": {
@@ -913,7 +913,7 @@
    },
    "Giulia": {
     "lega": "P.E.K.K.A 24",
-    "trofei": 110,
+    "trofei": 137,
     "clan": "LJMT"
    },
    "milk": {
