@@ -606,14 +606,14 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "Hope": {
+    "lega": "Legend III",
+    "trofei": 438,
+    "clan": "I Subarubaracca"
+   },
    "Don Arox": {
     "lega": "Legend III",
     "trofei": 434,
-    "clan": "I Subarubaracca"
-   },
-   "Hope": {
-    "lega": "Legend III",
-    "trofei": 412,
     "clan": "I Subarubaracca"
    },
    "LoRyXD16": {
@@ -676,14 +676,14 @@
     "trofei": 155,
     "clan": "I Subarubaracca"
    },
+   "hummer": {
+    "lega": "Electro 33",
+    "trofei": 118,
+    "clan": "I Subarubaracca"
+   },
    "THE KRAKEN": {
     "lega": "Electro 33",
     "trofei": 100,
-    "clan": "I Subarubaracca"
-   },
-   "hummer": {
-    "lega": "Electro 33",
-    "trofei": 67,
     "clan": "I Subarubaracca"
    },
    "SAM": {
@@ -823,7 +823,7 @@
    },
    "• Roby D •": {
     "lega": "Legend II",
-    "trofei": 237,
+    "trofei": 265,
     "clan": "I Subarubaracca"
    },
    "TEAM ★ ALPHA": {
