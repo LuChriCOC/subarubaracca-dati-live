@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-22T09:08:02Z",
+  "visto": "2026-12-22T10:08:04Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-22T09:08:02Z",
+  "visto": "2026-12-22T10:08:04Z",
   "stato": "inWar",
   "id": "20261220T231358.000Z",
   "inizio": "20261221T221358.000Z",
@@ -31,9 +31,9 @@
   "dimensione": 30,
   "attacchi_per_player": 2,
   "avversario": "TurtlesGoneWild",
-  "stelle": 40,
-  "pc": 50.9,
-  "attacchi": 18,
+  "stelle": 46,
+  "pc": 57.5,
+  "attacchi": 20,
   "stelle_av": 84,
   "pc_av": 93.3,
   "attacchi_av": 31,
@@ -189,7 +189,16 @@
     "tag": "#2QQ90QU2C",
     "pos": 7,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 127,
+      "pa": 12,
+      "th": 19,
+      "o": 51
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -327,7 +336,16 @@
     "tag": "#8GV2CCU2V",
     "pos": 12,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 173,
+      "pa": 11,
+      "th": 19,
+      "o": 50
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -684,7 +702,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-22T09:08:02Z",
+  "visto": "2026-12-22T10:08:04Z",
   "stato": "inWar",
   "id": "20261220T224304.000Z",
   "inizio": "20261221T214304.000Z",
@@ -695,9 +713,9 @@
   "stelle": 48,
   "pc": 80.0,
   "attacchi": 18,
-  "stelle_av": 27,
-  "pc_av": 48.6,
-  "attacchi_av": 12,
+  "stelle_av": 28,
+  "pc_av": 52.8,
+  "attacchi_av": 14,
   "stemma_av": "5S3ent8qPVK8Rc-qqzQjowuMcqMtM3drHSmIeohGhFw",
   "livello_av": 13,
   "player": [
@@ -739,6 +757,13 @@
       "t": 97,
       "da": 6,
       "o": 12
+     },
+     {
+      "s": 2,
+      "d": 75,
+      "t": 180,
+      "da": 2,
+      "o": 32
      }
     ]
    },
@@ -847,7 +872,15 @@
     "pos": 7,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 1,
+      "d": 83,
+      "t": 109,
+      "da": 4,
+      "o": 31
+     }
+    ]
    },
    {
     "nome": "PetoKappa",
