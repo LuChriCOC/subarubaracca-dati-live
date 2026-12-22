@@ -618,7 +618,7 @@
    },
    "LoRyXD16": {
     "lega": "Legend III",
-    "trofei": 316,
+    "trofei": 328,
     "clan": "I Subarubaracca"
    },
    "poa": {
@@ -731,11 +731,6 @@
     "trofei": 104,
     "clan": "I Subarubaracca"
    },
-   "Luma-2": {
-    "lega": "Witch 17",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "Spidey$": {
     "lega": "Unranked",
     "trofei": 0,
@@ -818,7 +813,7 @@
    },
    "Luma": {
     "lega": "Legend III",
-    "trofei": 36,
+    "trofei": 62,
     "clan": "I Subarubaracca"
    },
    "• Roby D •": {
@@ -828,7 +823,7 @@
    },
    "TEAM ★ ALPHA": {
     "lega": "Legend III",
-    "trofei": 94,
+    "trofei": 111,
     "clan": "LJMT"
    },
    "PetoKappa": {
@@ -935,6 +930,11 @@
     "lega": "Titan 27",
     "trofei": 0,
     "clan": "LJMT"
+   },
+   "Luma-2": {
+    "lega": "Witch 17",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
    }
   }
  }
