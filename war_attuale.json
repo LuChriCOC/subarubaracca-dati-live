@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-23T22:18:10Z",
+  "visto": "2026-12-23T22:28:08Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-23T22:18:10Z",
+  "visto": "2026-12-23T22:28:08Z",
   "stato": "inWar",
   "id": "20261222T231158.000Z",
   "inizio": "20261223T221158.000Z",
@@ -31,12 +31,12 @@
   "dimensione": 25,
   "attacchi_per_player": 2,
   "avversario": "spartan",
-  "stelle": 5,
-  "pc": 7.9,
-  "attacchi": 2,
-  "stelle_av": 3,
-  "pc_av": 4.0,
-  "attacchi_av": 1,
+  "stelle": 11,
+  "pc": 15.9,
+  "attacchi": 4,
+  "stelle_av": 9,
+  "pc_av": 12.0,
+  "attacchi_av": 4,
   "stemma_av": "lS4J1HS4l1pCLaBiKyWrP2pxjCuGAYyBN9m2Kbe20yk",
   "livello_av": 31,
   "player": [
@@ -93,6 +93,14 @@
       "pa": 2,
       "th": 19,
       "o": 1
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 98,
+      "pa": 3,
+      "th": 19,
+      "o": 5
      }
     ],
     "dif": []
@@ -118,6 +126,14 @@
       "pa": 1,
       "th": 19,
       "o": 3
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 142,
+      "pa": 4,
+      "th": 19,
+      "o": 6
      }
     ],
     "dif": []
@@ -160,7 +176,15 @@
     "pos": 13,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 131,
+      "da": 13,
+      "o": 8
+     }
+    ]
    },
    {
     "nome": "bupalo2",
@@ -176,7 +200,22 @@
     "pos": 15,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 93,
+      "t": 180,
+      "da": 15,
+      "o": 4
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 123,
+      "da": 18,
+      "o": 7
+     }
+    ]
    },
    {
     "nome": "GG",
@@ -271,7 +310,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-23T22:18:10Z",
+  "visto": "2026-12-23T22:28:08Z",
   "stato": "inWar",
   "id": "20261222T231208.000Z",
   "inizio": "20261223T221208.000Z",
@@ -279,12 +318,12 @@
   "dimensione": 25,
   "attacchi_per_player": 2,
   "avversario": "Act of War",
-  "stelle": 2,
-  "pc": 4.0,
-  "attacchi": 1,
-  "stelle_av": 0,
-  "pc_av": 0.0,
-  "attacchi_av": 0,
+  "stelle": 7,
+  "pc": 11.9,
+  "attacchi": 3,
+  "stelle_av": 2,
+  "pc_av": 3.3,
+  "attacchi_av": 1,
   "stemma_av": "24tQg8QOi7MjSZ-ky9zgNXWnCY6Jqo9eFOve9Es_DgQ",
   "livello_av": 31,
   "player": [
@@ -294,7 +333,15 @@
     "pos": 1,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 82,
+      "t": 127,
+      "da": 1,
+      "o": 2
+     }
+    ]
    },
    {
     "nome": "MaChri",
@@ -325,7 +372,16 @@
     "tag": "#GPCG8PRRG",
     "pos": 5,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 125,
+      "pa": 1,
+      "th": 19,
+      "o": 4
+     }
+    ],
     "dif": []
    },
    {
@@ -437,6 +493,14 @@
       "pa": 22,
       "th": 16,
       "o": 1
+     },
+     {
+      "s": 2,
+      "d": 99,
+      "t": 180,
+      "pa": 23,
+      "th": 15,
+      "o": 3
      }
     ],
     "dif": []
