@@ -611,9 +611,19 @@
     "trofei": 885,
     "clan": "I Subarubaracca"
    },
+   "poa": {
+    "lega": "Legend III",
+    "trofei": 755,
+    "clan": "I Subarubaracca"
+   },
    "MaChri": {
     "lega": "Legend III",
     "trofei": 745,
+    "clan": "I Subarubaracca"
+   },
+   "Don Arox": {
+    "lega": "Legend III",
+    "trofei": 606,
     "clan": "I Subarubaracca"
    },
    "mementomori": {
@@ -621,24 +631,14 @@
     "trofei": 532,
     "clan": "I Subarubaracca"
    },
-   "Don Arox": {
+   "Petos": {
     "lega": "Legend III",
-    "trofei": 474,
-    "clan": "I Subarubaracca"
-   },
-   "poa": {
-    "lega": "Legend III",
-    "trofei": 407,
+    "trofei": 417,
     "clan": "I Subarubaracca"
    },
    "LoRyXD16": {
     "lega": "Legend III",
     "trofei": 398,
-    "clan": "I Subarubaracca"
-   },
-   "Petos": {
-    "lega": "Legend III",
-    "trofei": 366,
     "clan": "I Subarubaracca"
    },
    "Andrea ? ? ? ?": {
@@ -698,7 +698,7 @@
    },
    "Gladiatore": {
     "lega": "Electro 33",
-    "trofei": 92,
+    "trofei": 110,
     "clan": "I Subarubaracca"
    },
    "SAM": {
@@ -818,7 +818,7 @@
    },
    "Mast3rPlay": {
     "lega": "Legend II",
-    "trofei": 199,
+    "trofei": 212,
     "clan": "I Subarubaracca"
    },
    "Luma": {
@@ -883,7 +883,7 @@
    },
    "Beast": {
     "lega": "Legend III",
-    "trofei": 188,
+    "trofei": 202,
     "clan": "LJMT"
    },
    "Damiano2": {
