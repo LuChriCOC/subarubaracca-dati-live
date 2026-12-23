@@ -601,11 +601,6 @@
     "trofei": 460,
     "clan": "I Subarubaracca"
    },
-   "PetoKappa": {
-    "lega": "Legend II",
-    "trofei": 304,
-    "clan": "I Subarubaracca"
-   },
    "Cinghiale32": {
     "lega": "Legend II",
     "trofei": 0,
@@ -678,7 +673,7 @@
    },
    "bupalo2": {
     "lega": "Legend III",
-    "trofei": 33,
+    "trofei": 53,
     "clan": "I Subarubaracca"
    },
    "THE KRAKEN2": {
@@ -833,12 +828,17 @@
    },
    "• Roby D •": {
     "lega": "Legend II",
-    "trofei": 386,
+    "trofei": 412,
     "clan": "I Subarubaracca"
    },
    "TEAM ★ ALPHA": {
     "lega": "Legend III",
     "trofei": 162,
+    "clan": "LJMT"
+   },
+   "PetoKappa": {
+    "lega": "Legend II",
+    "trofei": 329,
     "clan": "LJMT"
    },
    "PigsKing32": {
