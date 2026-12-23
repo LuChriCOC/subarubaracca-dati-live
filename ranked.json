@@ -598,7 +598,7 @@
   "2026-12": {
    "DarkHawk": {
     "lega": "Legend II",
-    "trofei": 460,
+    "trofei": 721,
     "clan": "I Subarubaracca"
    },
    "Cinghiale32": {
@@ -623,7 +623,7 @@
    },
    "Don Arox": {
     "lega": "Legend III",
-    "trofei": 646,
+    "trofei": 715,
     "clan": "I Subarubaracca"
    },
    "mementomori": {
@@ -651,14 +651,14 @@
     "trofei": 297,
     "clan": "I Subarubaracca"
    },
+   "zelda": {
+    "lega": "Legend III",
+    "trofei": 232,
+    "clan": "I Subarubaracca"
+   },
    "Sandrone": {
     "lega": "Legend III",
     "trofei": 214,
-    "clan": "I Subarubaracca"
-   },
-   "zelda": {
-    "lega": "Legend III",
-    "trofei": 192,
     "clan": "I Subarubaracca"
    },
    "bupalo": {
@@ -683,12 +683,12 @@
    },
    "hummer": {
     "lega": "Electro 33",
-    "trofei": 222,
+    "trofei": 252,
     "clan": "I Subarubaracca"
    },
    "and66nav": {
     "lega": "Electro 33",
-    "trofei": 163,
+    "trofei": 203,
     "clan": "I Subarubaracca"
    },
    "THE KRAKEN": {
@@ -696,14 +696,14 @@
     "trofei": 129,
     "clan": "I Subarubaracca"
    },
+   "SAM": {
+    "lega": "Electro 33",
+    "trofei": 118,
+    "clan": "I Subarubaracca"
+   },
    "Gladiatore": {
     "lega": "Electro 33",
     "trofei": 110,
-    "clan": "I Subarubaracca"
-   },
-   "SAM": {
-    "lega": "Electro 33",
-    "trofei": 49,
     "clan": "I Subarubaracca"
    },
    "ethan e noah": {
@@ -743,7 +743,7 @@
    },
    "THE KRAKEN3": {
     "lega": "Dragon 29",
-    "trofei": 125,
+    "trofei": 165,
     "clan": "I Subarubaracca"
    },
    "Spidey$": {
@@ -823,7 +823,7 @@
    },
    "Luma": {
     "lega": "Legend III",
-    "trofei": 79,
+    "trofei": 89,
     "clan": "I Subarubaracca"
    },
    "• Roby D •": {
