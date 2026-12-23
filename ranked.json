@@ -598,7 +598,7 @@
   "2026-12": {
    "DarkHawk": {
     "lega": "Legend II",
-    "trofei": 799,
+    "trofei": 1058,
     "clan": "I Subarubaracca"
    },
    "Cinghiale32": {
@@ -608,7 +608,7 @@
    },
    "Hope": {
     "lega": "Legend III",
-    "trofei": 885,
+    "trofei": 900,
     "clan": "I Subarubaracca"
    },
    "poa": {
@@ -626,14 +626,14 @@
     "trofei": 715,
     "clan": "I Subarubaracca"
    },
+   "Andrea ? ? ? ?": {
+    "lega": "Legend III",
+    "trofei": 714,
+    "clan": "I Subarubaracca"
+   },
    "mementomori": {
     "lega": "Legend III",
     "trofei": 558,
-    "clan": "I Subarubaracca"
-   },
-   "Andrea ? ? ? ?": {
-    "lega": "Legend III",
-    "trofei": 498,
     "clan": "I Subarubaracca"
    },
    "Petos": {
@@ -643,7 +643,7 @@
    },
    "LoRyXD16": {
     "lega": "Legend III",
-    "trofei": 398,
+    "trofei": 410,
     "clan": "I Subarubaracca"
    },
    "Andrea": {
@@ -653,7 +653,7 @@
    },
    "zelda": {
     "lega": "Legend III",
-    "trofei": 232,
+    "trofei": 284,
     "clan": "I Subarubaracca"
    },
    "Sandrone": {
@@ -681,6 +681,11 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "THE KRAKEN": {
+    "lega": "Electro 33",
+    "trofei": 409,
+    "clan": "I Subarubaracca"
+   },
    "hummer": {
     "lega": "Electro 33",
     "trofei": 252,
@@ -689,11 +694,6 @@
    "and66nav": {
     "lega": "Electro 33",
     "trofei": 243,
-    "clan": "I Subarubaracca"
-   },
-   "THE KRAKEN": {
-    "lega": "Electro 33",
-    "trofei": 129,
     "clan": "I Subarubaracca"
    },
    "SAM": {
