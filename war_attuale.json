@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-23T22:28:08Z",
+  "visto": "2026-12-23T22:38:09Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-23T22:28:08Z",
+  "visto": "2026-12-23T22:38:09Z",
   "stato": "inWar",
   "id": "20261222T231158.000Z",
   "inizio": "20261223T221158.000Z",
@@ -34,9 +34,9 @@
   "stelle": 11,
   "pc": 15.9,
   "attacchi": 4,
-  "stelle_av": 9,
-  "pc_av": 12.0,
-  "attacchi_av": 4,
+  "stelle_av": 12,
+  "pc_av": 16.0,
+  "attacchi_av": 5,
   "stemma_av": "lS4J1HS4l1pCLaBiKyWrP2pxjCuGAYyBN9m2Kbe20yk",
   "livello_av": 31,
   "player": [
@@ -136,7 +136,15 @@
       "o": 6
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 166,
+      "da": 8,
+      "o": 9
+     }
+    ]
    },
    {
     "nome": "Andrea",
@@ -310,7 +318,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-23T22:28:08Z",
+  "visto": "2026-12-23T22:38:09Z",
   "stato": "inWar",
   "id": "20261222T231208.000Z",
   "inizio": "20261223T221208.000Z",
@@ -321,9 +329,9 @@
   "stelle": 7,
   "pc": 11.9,
   "attacchi": 3,
-  "stelle_av": 2,
-  "pc_av": 3.3,
-  "attacchi_av": 1,
+  "stelle_av": 4,
+  "pc_av": 7.0,
+  "attacchi_av": 2,
   "stemma_av": "24tQg8QOi7MjSZ-ky9zgNXWnCY6Jqo9eFOve9Es_DgQ",
   "livello_av": 31,
   "player": [
@@ -382,7 +390,15 @@
       "o": 4
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 92,
+      "t": 127,
+      "da": 1,
+      "o": 5
+     }
+    ]
    },
    {
     "nome": "• Roby D •",
