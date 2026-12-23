@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-23T22:58:10Z",
+  "visto": "2026-12-23T23:08:11Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-23T22:58:10Z",
+  "visto": "2026-12-23T23:08:11Z",
   "stato": "inWar",
   "id": "20261222T231158.000Z",
   "inizio": "20261223T221158.000Z",
@@ -34,9 +34,9 @@
   "stelle": 11,
   "pc": 15.9,
   "attacchi": 4,
-  "stelle_av": 12,
-  "pc_av": 16.0,
-  "attacchi_av": 5,
+  "stelle_av": 15,
+  "pc_av": 20.0,
+  "attacchi_av": 6,
   "stemma_av": "lS4J1HS4l1pCLaBiKyWrP2pxjCuGAYyBN9m2Kbe20yk",
   "livello_av": 31,
   "player": [
@@ -303,7 +303,15 @@
     "pos": 24,
     "th": 17,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 132,
+      "da": 24,
+      "o": 10
+     }
+    ]
    },
    {
     "nome": "THE KRAKEN3",
@@ -318,7 +326,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-23T22:58:10Z",
+  "visto": "2026-12-23T23:08:11Z",
   "stato": "inWar",
   "id": "20261222T231208.000Z",
   "inizio": "20261223T221208.000Z",
@@ -326,12 +334,12 @@
   "dimensione": 25,
   "attacchi_per_player": 2,
   "avversario": "Act of War",
-  "stelle": 9,
-  "pc": 14.9,
-  "attacchi": 4,
-  "stelle_av": 10,
-  "pc_av": 15.0,
-  "attacchi_av": 4,
+  "stelle": 10,
+  "pc": 15.0,
+  "attacchi": 5,
+  "stelle_av": 13,
+  "pc_av": 19.0,
+  "attacchi_av": 5,
   "stemma_av": "24tQg8QOi7MjSZ-ky9zgNXWnCY6Jqo9eFOve9Es_DgQ",
   "livello_av": 31,
   "player": [
@@ -551,7 +559,15 @@
     "pos": 21,
     "th": 17,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 163,
+      "da": 22,
+      "o": 10
+     }
+    ]
    },
    {
     "nome": "Petonella",
@@ -566,6 +582,14 @@
       "pa": 21,
       "th": 16,
       "o": 7
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 133,
+      "pa": 22,
+      "th": 16,
+      "o": 9
      }
     ],
     "dif": [
