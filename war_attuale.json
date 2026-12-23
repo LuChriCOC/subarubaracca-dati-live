@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-23T22:08:08Z",
+  "visto": "2026-12-23T22:18:10Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,20 +23,20 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-23T22:08:08Z",
-  "stato": "preparation",
+  "visto": "2026-12-23T22:18:10Z",
+  "stato": "inWar",
   "id": "20261222T231158.000Z",
   "inizio": "20261223T221158.000Z",
   "fine": "20261224T221158.000Z",
   "dimensione": 25,
   "attacchi_per_player": 2,
   "avversario": "spartan",
-  "stelle": 0,
-  "pc": 0.0,
-  "attacchi": 0,
-  "stelle_av": 0,
-  "pc_av": 0.0,
-  "attacchi_av": 0,
+  "stelle": 5,
+  "pc": 7.9,
+  "attacchi": 2,
+  "stelle_av": 3,
+  "pc_av": 4.0,
+  "attacchi_av": 1,
   "stemma_av": "lS4J1HS4l1pCLaBiKyWrP2pxjCuGAYyBN9m2Kbe20yk",
   "livello_av": 31,
   "player": [
@@ -85,7 +85,16 @@
     "tag": "#2QQ90QU2C",
     "pos": 6,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 95,
+      "pa": 2,
+      "th": 19,
+      "o": 1
+     }
+    ],
     "dif": []
    },
    {
@@ -101,7 +110,16 @@
     "tag": "#2VJ0LG80",
     "pos": 8,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 2,
+      "d": 97,
+      "t": 180,
+      "pa": 1,
+      "th": 19,
+      "o": 3
+     }
+    ],
     "dif": []
    },
    {
@@ -182,7 +200,15 @@
     "pos": 18,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 132,
+      "da": 18,
+      "o": 2
+     }
+    ]
    },
    {
     "nome": "AtTiTuDePrObLeM",
@@ -245,17 +271,17 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-23T22:08:08Z",
-  "stato": "preparation",
+  "visto": "2026-12-23T22:18:10Z",
+  "stato": "inWar",
   "id": "20261222T231208.000Z",
   "inizio": "20261223T221208.000Z",
   "fine": "20261224T221208.000Z",
   "dimensione": 25,
   "attacchi_per_player": 2,
   "avversario": "Act of War",
-  "stelle": 0,
-  "pc": 0.0,
-  "attacchi": 0,
+  "stelle": 2,
+  "pc": 4.0,
+  "attacchi": 1,
   "stelle_av": 0,
   "pc_av": 0.0,
   "attacchi_av": 0,
@@ -403,7 +429,16 @@
     "tag": "#8CVG2UJC",
     "pos": 18,
     "th": 18,
-    "att": [],
+    "att": [
+     {
+      "s": 2,
+      "d": 99,
+      "t": 180,
+      "pa": 22,
+      "th": 16,
+      "o": 1
+     }
+    ],
     "dif": []
    },
    {
