@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-23T23:18:12Z",
+  "visto": "2026-12-23T23:28:13Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-23T23:18:12Z",
+  "visto": "2026-12-23T23:28:13Z",
   "stato": "inWar",
   "id": "20261222T231158.000Z",
   "inizio": "20261223T221158.000Z",
@@ -326,7 +326,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-23T23:18:12Z",
+  "visto": "2026-12-23T23:28:13Z",
   "stato": "inWar",
   "id": "20261222T231208.000Z",
   "inizio": "20261223T221208.000Z",
@@ -334,12 +334,12 @@
   "dimensione": 25,
   "attacchi_per_player": 2,
   "avversario": "Act of War",
-  "stelle": 10,
-  "pc": 15.0,
-  "attacchi": 5,
-  "stelle_av": 13,
-  "pc_av": 19.0,
-  "attacchi_av": 5,
+  "stelle": 16,
+  "pc": 23.0,
+  "attacchi": 7,
+  "stelle_av": 16,
+  "pc_av": 23.0,
+  "attacchi_av": 6,
   "stemma_av": "24tQg8QOi7MjSZ-ky9zgNXWnCY6Jqo9eFOve9Es_DgQ",
   "livello_av": 31,
   "player": [
@@ -437,7 +437,24 @@
     "tag": "#GRJ90UY2U",
     "pos": 9,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 110,
+      "pa": 3,
+      "th": 19,
+      "o": 11
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 121,
+      "pa": 4,
+      "th": 19,
+      "o": 13
+     }
+    ],
     "dif": []
    },
    {
@@ -502,7 +519,15 @@
     "pos": 16,
     "th": 18,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 116,
+      "da": 18,
+      "o": 12
+     }
+    ]
    },
    {
     "nome": "⚔️Trouble-2⚔️",
