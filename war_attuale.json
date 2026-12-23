@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-23T22:48:18Z",
+  "visto": "2026-12-23T22:58:10Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-23T22:48:18Z",
+  "visto": "2026-12-23T22:58:10Z",
   "stato": "inWar",
   "id": "20261222T231158.000Z",
   "inizio": "20261223T221158.000Z",
@@ -318,7 +318,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-23T22:48:18Z",
+  "visto": "2026-12-23T22:58:10Z",
   "stato": "inWar",
   "id": "20261222T231208.000Z",
   "inizio": "20261223T221208.000Z",
@@ -326,12 +326,12 @@
   "dimensione": 25,
   "attacchi_per_player": 2,
   "avversario": "Act of War",
-  "stelle": 7,
-  "pc": 11.9,
-  "attacchi": 3,
-  "stelle_av": 7,
-  "pc_av": 11.0,
-  "attacchi_av": 3,
+  "stelle": 9,
+  "pc": 14.9,
+  "attacchi": 4,
+  "stelle_av": 10,
+  "pc_av": 15.0,
+  "attacchi_av": 4,
   "stemma_av": "24tQg8QOi7MjSZ-ky9zgNXWnCY6Jqo9eFOve9Es_DgQ",
   "livello_av": 31,
   "player": [
@@ -558,8 +558,25 @@
     "tag": "#GUQYVLPVU",
     "pos": 22,
     "th": 15,
-    "att": [],
-    "dif": []
+    "att": [
+     {
+      "s": 2,
+      "d": 75,
+      "t": 133,
+      "pa": 21,
+      "th": 16,
+      "o": 7
+     }
+    ],
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 120,
+      "da": 22,
+      "o": 8
+     }
+    ]
    },
    {
     "nome": "Luma-2",
