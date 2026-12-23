@@ -601,6 +601,11 @@
     "trofei": 460,
     "clan": "I Subarubaracca"
    },
+   "PetoKappa": {
+    "lega": "Legend II",
+    "trofei": 304,
+    "clan": "I Subarubaracca"
+   },
    "Cinghiale32": {
     "lega": "Legend II",
     "trofei": 0,
@@ -803,7 +808,7 @@
    },
    "PIER": {
     "lega": "Legend III",
-    "trofei": 372,
+    "trofei": 389,
     "clan": "I Subarubaracca"
    },
    "Broccolo FF": {
@@ -834,11 +839,6 @@
    "TEAM ★ ALPHA": {
     "lega": "Legend III",
     "trofei": 162,
-    "clan": "LJMT"
-   },
-   "PetoKappa": {
-    "lega": "Legend II",
-    "trofei": 281,
     "clan": "LJMT"
    },
    "PigsKing32": {
