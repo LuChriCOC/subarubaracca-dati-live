@@ -613,7 +613,12 @@
    },
    "Hope": {
     "lega": "Legend III",
-    "trofei": 537,
+    "trofei": 551,
+    "clan": "I Subarubaracca"
+   },
+   "mementomori": {
+    "lega": "Legend III",
+    "trofei": 449,
     "clan": "I Subarubaracca"
    },
    "Don Arox": {
@@ -626,6 +631,11 @@
     "trofei": 344,
     "clan": "I Subarubaracca"
    },
+   "Andrea": {
+    "lega": "Legend III",
+    "trofei": 283,
+    "clan": "I Subarubaracca"
+   },
    "Petos": {
     "lega": "Legend III",
     "trofei": 278,
@@ -633,12 +643,7 @@
    },
    "poa": {
     "lega": "Legend III",
-    "trofei": 243,
-    "clan": "I Subarubaracca"
-   },
-   "Andrea": {
-    "lega": "Legend III",
-    "trofei": 220,
+    "trofei": 263,
     "clan": "I Subarubaracca"
    },
    "Sandrone": {
@@ -656,14 +661,9 @@
     "trofei": 141,
     "clan": "I Subarubaracca"
    },
-   "mementomori": {
-    "lega": "Legend III",
-    "trofei": 88,
-    "clan": "I Subarubaracca"
-   },
    "Andrea ? ? ? ?": {
     "lega": "Legend III",
-    "trofei": 68,
+    "trofei": 81,
     "clan": "I Subarubaracca"
    },
    "AtTiTuDePrObLeM": {
@@ -694,6 +694,11 @@
    "THE KRAKEN": {
     "lega": "Electro 33",
     "trofei": 100,
+    "clan": "I Subarubaracca"
+   },
+   "Gladiatore": {
+    "lega": "Electro 33",
+    "trofei": 92,
     "clan": "I Subarubaracca"
    },
    "SAM": {
@@ -798,7 +803,7 @@
    },
    "PIER": {
     "lega": "Legend III",
-    "trofei": 74,
+    "trofei": 92,
     "clan": "I Subarubaracca"
    },
    "Broccolo FF": {
@@ -869,11 +874,6 @@
    "TEAM Σ SIGMA": {
     "lega": "Unranked",
     "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "Gladiatore": {
-    "lega": "Electro 33",
-    "trofei": 52,
     "clan": "I Subarubaracca"
    },
    "⚔️Trouble⚔️": {
