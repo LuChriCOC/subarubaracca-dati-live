@@ -621,6 +621,11 @@
     "trofei": 344,
     "clan": "I Subarubaracca"
    },
+   "Petos": {
+    "lega": "Legend III",
+    "trofei": 263,
+    "clan": "I Subarubaracca"
+   },
    "poa": {
     "lega": "Legend III",
     "trofei": 243,
@@ -629,11 +634,6 @@
    "Andrea": {
     "lega": "Legend III",
     "trofei": 220,
-    "clan": "I Subarubaracca"
-   },
-   "Petos": {
-    "lega": "Legend III",
-    "trofei": 164,
     "clan": "I Subarubaracca"
    },
    "bupalo": {
@@ -688,7 +688,7 @@
    },
    "SAM": {
     "lega": "Electro 33",
-    "trofei": 17,
+    "trofei": 33,
     "clan": "I Subarubaracca"
    },
    "ethan e noah": {
@@ -828,7 +828,7 @@
    },
    "PetoKappa": {
     "lega": "Legend II",
-    "trofei": 267,
+    "trofei": 281,
     "clan": "LJMT"
    },
    "PigsKing32": {
@@ -923,7 +923,7 @@
    },
    "Petonella": {
     "lega": "Titan 26",
-    "trofei": 310,
+    "trofei": 443,
     "clan": "LJMT"
    },
    "Temistocle25": {
