@@ -646,14 +646,14 @@
     "trofei": 410,
     "clan": "I Subarubaracca"
    },
+   "zelda": {
+    "lega": "Legend III",
+    "trofei": 314,
+    "clan": "I Subarubaracca"
+   },
    "Andrea": {
     "lega": "Legend III",
     "trofei": 297,
-    "clan": "I Subarubaracca"
-   },
-   "zelda": {
-    "lega": "Legend III",
-    "trofei": 284,
     "clan": "I Subarubaracca"
    },
    "Sandrone": {
@@ -746,6 +746,11 @@
     "trofei": 352,
     "clan": "I Subarubaracca"
    },
+   "SIMO03": {
+    "lega": "Dragon 28",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
    "Spidey$": {
     "lega": "Unranked",
     "trofei": 0,
@@ -818,7 +823,7 @@
    },
    "Mast3rPlay": {
     "lega": "Legend II",
-    "trofei": 212,
+    "trofei": 237,
     "clan": "I Subarubaracca"
    },
    "Luma": {
@@ -866,11 +871,6 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "SIMO03": {
-    "lega": "Dragon 28",
-    "trofei": 0,
-    "clan": "LJMT"
-   },
    "TEAM Σ SIGMA": {
     "lega": "Unranked",
     "trofei": 0,
@@ -893,7 +893,7 @@
    },
    "Bruno": {
     "lega": "Titan 27",
-    "trofei": 108,
+    "trofei": 148,
     "clan": "LJMT"
    },
    "⚔️Trouble-2⚔️": {
