@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-23T23:28:13Z",
+  "visto": "2026-12-23T23:38:09Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-23T23:28:13Z",
+  "visto": "2026-12-23T23:38:09Z",
   "stato": "inWar",
   "id": "20261222T231158.000Z",
   "inizio": "20261223T221158.000Z",
@@ -31,9 +31,9 @@
   "dimensione": 25,
   "attacchi_per_player": 2,
   "avversario": "spartan",
-  "stelle": 11,
-  "pc": 15.9,
-  "attacchi": 4,
+  "stelle": 15,
+  "pc": 23.3,
+  "attacchi": 6,
   "stelle_av": 15,
   "pc_av": 20.0,
   "attacchi_av": 6,
@@ -175,7 +175,24 @@
     "tag": "#9QJJJ0URU",
     "pos": 12,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 99,
+      "pa": 5,
+      "th": 19,
+      "o": 11
+     },
+     {
+      "s": 1,
+      "d": 85,
+      "t": 112,
+      "pa": 6,
+      "th": 19,
+      "o": 12
+     }
+    ],
     "dif": []
    },
    {
@@ -326,7 +343,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-23T23:28:13Z",
+  "visto": "2026-12-23T23:38:09Z",
   "stato": "inWar",
   "id": "20261222T231208.000Z",
   "inizio": "20261223T221208.000Z",
@@ -337,9 +354,9 @@
   "stelle": 16,
   "pc": 23.0,
   "attacchi": 7,
-  "stelle_av": 16,
-  "pc_av": 23.0,
-  "attacchi_av": 6,
+  "stelle_av": 19,
+  "pc_av": 27.0,
+  "attacchi_av": 7,
   "stemma_av": "24tQg8QOi7MjSZ-ky9zgNXWnCY6Jqo9eFOve9Es_DgQ",
   "livello_av": 31,
   "player": [
@@ -511,7 +528,15 @@
     "pos": 15,
     "th": 18,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 152,
+      "da": 18,
+      "o": 14
+     }
+    ]
    },
    {
     "nome": "Bruno",
