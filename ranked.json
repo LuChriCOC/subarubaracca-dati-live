@@ -598,7 +598,7 @@
   "2026-12": {
    "DarkHawk": {
     "lega": "Legend II",
-    "trofei": 1068,
+    "trofei": 1095,
     "clan": "I Subarubaracca"
    },
    "Cinghiale32": {
@@ -608,7 +608,7 @@
    },
    "Hope": {
     "lega": "Legend III",
-    "trofei": 900,
+    "trofei": 912,
     "clan": "I Subarubaracca"
    },
    "Andrea ? ? ? ?": {
@@ -621,24 +621,19 @@
     "trofei": 806,
     "clan": "I Subarubaracca"
    },
-   "MaChri": {
-    "lega": "Legend III",
-    "trofei": 760,
-    "clan": "I Subarubaracca"
-   },
    "Don Arox": {
     "lega": "Legend III",
-    "trofei": 755,
+    "trofei": 770,
     "clan": "I Subarubaracca"
    },
    "mementomori": {
     "lega": "Legend III",
-    "trofei": 558,
+    "trofei": 573,
     "clan": "I Subarubaracca"
    },
    "Petos": {
     "lega": "Legend III",
-    "trofei": 439,
+    "trofei": 456,
     "clan": "I Subarubaracca"
    },
    "LoRyXD16": {
@@ -658,7 +653,7 @@
    },
    "Sandrone": {
     "lega": "Legend III",
-    "trofei": 224,
+    "trofei": 236,
     "clan": "I Subarubaracca"
    },
    "bupalo": {
@@ -683,7 +678,7 @@
    },
    "THE KRAKEN": {
     "lega": "Electro 33",
-    "trofei": 809,
+    "trofei": 822,
     "clan": "I Subarubaracca"
    },
    "hummer": {
@@ -801,6 +796,11 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "MaChri": {
+    "lega": "Legend III",
+    "trofei": 786,
+    "clan": "I Subarubaracca"
+   },
    "Damiano": {
     "lega": "Legend I",
     "trofei": 5000,
@@ -813,7 +813,7 @@
    },
    "Broccolo FF": {
     "lega": "Electro 33",
-    "trofei": 211,
+    "trofei": 219,
     "clan": "I Subarubaracca"
    },
    "Cinghiale_32": {
@@ -836,25 +836,15 @@
     "trofei": 420,
     "clan": "I Subarubaracca"
    },
-   "TEAM ★ ALPHA": {
-    "lega": "Legend III",
-    "trofei": 176,
-    "clan": "LJMT"
-   },
    "PetoKappa": {
     "lega": "Legend II",
-    "trofei": 401,
+    "trofei": 452,
     "clan": "LJMT"
    },
    "PigsKing32": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "I Subarubaracca"
-   },
-   "TEAM Γ GAMMA": {
-    "lega": "Electro 32",
-    "trofei": 165,
-    "clan": "LJMT"
    },
    "Mal75": {
     "lega": "Legend III",
@@ -883,7 +873,7 @@
    },
    "Beast": {
     "lega": "Legend III",
-    "trofei": 222,
+    "trofei": 231,
     "clan": "LJMT"
    },
    "Damiano2": {
@@ -913,13 +903,8 @@
    },
    "milk": {
     "lega": "Dragon 28",
-    "trofei": 203,
+    "trofei": 243,
     "clan": "LJMT"
-   },
-   "Matteo93ktm": {
-    "lega": "Unranked",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
    },
    "Petonella": {
     "lega": "Titan 26",

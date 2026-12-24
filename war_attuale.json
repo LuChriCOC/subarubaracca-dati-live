@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-24T00:08:08Z",
+  "visto": "2026-12-24T05:08:15Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-24T00:08:08Z",
+  "visto": "2026-12-24T05:08:15Z",
   "stato": "inWar",
   "id": "20261222T231158.000Z",
   "inizio": "20261223T221158.000Z",
@@ -34,9 +34,9 @@
   "stelle": 15,
   "pc": 23.3,
   "attacchi": 6,
-  "stelle_av": 15,
-  "pc_av": 20.0,
-  "attacchi_av": 6,
+  "stelle_av": 18,
+  "pc_av": 24.0,
+  "attacchi_av": 7,
   "stemma_av": "lS4J1HS4l1pCLaBiKyWrP2pxjCuGAYyBN9m2Kbe20yk",
   "livello_av": 31,
   "player": [
@@ -103,7 +103,15 @@
       "o": 5
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 178,
+      "da": 6,
+      "o": 13
+     }
+    ]
    },
    {
     "nome": "mementomori",
@@ -343,7 +351,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-24T00:08:08Z",
+  "visto": "2026-12-24T05:08:15Z",
   "stato": "inWar",
   "id": "20261222T231208.000Z",
   "inizio": "20261223T221208.000Z",
@@ -351,9 +359,9 @@
   "dimensione": 25,
   "attacchi_per_player": 2,
   "avversario": "Act of War",
-  "stelle": 16,
-  "pc": 23.0,
-  "attacchi": 7,
+  "stelle": 34,
+  "pc": 47.0,
+  "attacchi": 14,
   "stelle_av": 19,
   "pc_av": 27.0,
   "attacchi_av": 7,
@@ -381,7 +389,24 @@
     "tag": "#YLLQ9RJ9Y",
     "pos": 2,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 126,
+      "pa": 2,
+      "th": 19,
+      "o": 18
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 97,
+      "pa": 7,
+      "th": 19,
+      "o": 21
+     }
+    ],
     "dif": []
    },
    {
@@ -397,7 +422,24 @@
     "tag": "#Q9JPRL9GQ",
     "pos": 4,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 97,
+      "pa": 5,
+      "th": 19,
+      "o": 19
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 98,
+      "pa": 6,
+      "th": 19,
+      "o": 20
+     }
+    ],
     "dif": []
    },
    {
@@ -657,7 +699,24 @@
     "tag": "#G98Q0C9UU",
     "pos": 23,
     "th": 15,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 127,
+      "pa": 24,
+      "th": 15,
+      "o": 16
+     },
+     {
+      "s": 2,
+      "d": 94,
+      "t": 169,
+      "pa": 23,
+      "th": 15,
+      "o": 17
+     }
+    ],
     "dif": []
    },
    {
@@ -665,7 +724,16 @@
     "tag": "#GL0U2Y8CR",
     "pos": 24,
     "th": 12,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 78,
+      "pa": 25,
+      "th": 10,
+      "o": 15
+     }
+    ],
     "dif": []
    },
    {
