@@ -643,17 +643,17 @@
    },
    "Andrea": {
     "lega": "Legend III",
-    "trofei": 505,
+    "trofei": 563,
+    "clan": "I Subarubaracca"
+   },
+   "LoRyXD16": {
+    "lega": "Legend III",
+    "trofei": 502,
     "clan": "I Subarubaracca"
    },
    "Petos": {
     "lega": "Legend III",
     "trofei": 495,
-    "clan": "I Subarubaracca"
-   },
-   "LoRyXD16": {
-    "lega": "Legend III",
-    "trofei": 488,
     "clan": "I Subarubaracca"
    },
    "zelda": {
@@ -828,7 +828,7 @@
    },
    "PetoKappa": {
     "lega": "Legend II",
-    "trofei": 698,
+    "trofei": 707,
     "clan": "LJMT"
    },
    "PigsKing32": {
