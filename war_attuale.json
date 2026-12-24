@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-24T10:08:15Z",
+  "visto": "2026-12-24T11:08:13Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-24T10:08:15Z",
+  "visto": "2026-12-24T11:08:13Z",
   "stato": "inWar",
   "id": "20261222T231158.000Z",
   "inizio": "20261223T221158.000Z",
@@ -31,12 +31,12 @@
   "dimensione": 25,
   "attacchi_per_player": 2,
   "avversario": "spartan",
-  "stelle": 29,
-  "pc": 45.6,
-  "attacchi": 14,
-  "stelle_av": 43,
-  "pc_av": 59.0,
-  "attacchi_av": 16,
+  "stelle": 35,
+  "pc": 53.6,
+  "attacchi": 16,
+  "stelle_av": 53,
+  "pc_av": 71.3,
+  "attacchi_av": 20,
   "stemma_av": "lS4J1HS4l1pCLaBiKyWrP2pxjCuGAYyBN9m2Kbe20yk",
   "livello_av": 31,
   "player": [
@@ -104,7 +104,15 @@
       "o": 17
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 113,
+      "da": 4,
+      "o": 31
+     }
+    ]
    },
    {
     "nome": "THE KRAKEN",
@@ -119,6 +127,13 @@
       "t": 180,
       "da": 6,
       "o": 29
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 139,
+      "da": 13,
+      "o": 32
      }
     ]
    },
@@ -292,7 +307,16 @@
     "tag": "#2JRC9Y9LP",
     "pos": 13,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 124,
+      "pa": 12,
+      "th": 19,
+      "o": 36
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -357,7 +381,15 @@
       "o": 21
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 151,
+      "da": 16,
+      "o": 33
+     }
+    ]
    },
    {
     "nome": "Hope",
@@ -453,7 +485,16 @@
     "tag": "#QJG9URP8G",
     "pos": 23,
     "th": 18,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 123,
+      "pa": 24,
+      "th": 18,
+      "o": 34
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -486,14 +527,22 @@
     "pos": 25,
     "th": 17,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 91,
+      "da": 25,
+      "o": 35
+     }
+    ]
    }
   ]
  },
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-24T10:08:15Z",
+  "visto": "2026-12-24T11:08:13Z",
   "stato": "inWar",
   "id": "20261222T231208.000Z",
   "inizio": "20261223T221208.000Z",
@@ -501,9 +550,9 @@
   "dimensione": 25,
   "attacchi_per_player": 2,
   "avversario": "Act of War",
-  "stelle": 52,
-  "pc": 71.0,
-  "attacchi": 20,
+  "stelle": 55,
+  "pc": 75.0,
+  "attacchi": 21,
   "stelle_av": 37,
   "pc_av": 53.9,
   "attacchi_av": 14,
@@ -680,7 +729,16 @@
     "tag": "#GLVLQ0U8C",
     "pos": 8,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 158,
+      "pa": 15,
+      "th": 19,
+      "o": 35
+     }
+    ],
     "dif": []
    },
    {

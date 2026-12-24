@@ -603,7 +603,7 @@
    },
    "PetoKappa": {
     "lega": "Legend II",
-    "trofei": 625,
+    "trofei": 661,
     "clan": "I Subarubaracca"
    },
    "Cinghiale32": {
@@ -616,14 +616,19 @@
     "trofei": 980,
     "clan": "I Subarubaracca"
    },
+   "Don Arox": {
+    "lega": "Legend III",
+    "trofei": 930,
+    "clan": "I Subarubaracca"
+   },
    "Hope": {
     "lega": "Legend III",
     "trofei": 912,
     "clan": "I Subarubaracca"
    },
-   "Don Arox": {
+   "MaChri": {
     "lega": "Legend III",
-    "trofei": 850,
+    "trofei": 881,
     "clan": "I Subarubaracca"
    },
    "Andrea ? ? ? ?": {
@@ -634,11 +639,6 @@
    "poa": {
     "lega": "Legend III",
     "trofei": 806,
-    "clan": "I Subarubaracca"
-   },
-   "MaChri": {
-    "lega": "Legend III",
-    "trofei": 786,
     "clan": "I Subarubaracca"
    },
    "mementomori": {
@@ -653,7 +653,7 @@
    },
    "LoRyXD16": {
     "lega": "Legend III",
-    "trofei": 425,
+    "trofei": 472,
     "clan": "I Subarubaracca"
    },
    "Andrea": {
@@ -671,14 +671,14 @@
     "trofei": 242,
     "clan": "I Subarubaracca"
    },
-   "Sandrone": {
-    "lega": "Legend III",
-    "trofei": 236,
-    "clan": "I Subarubaracca"
-   },
    "bupalo": {
     "lega": "Legend III",
     "trofei": 234,
+    "clan": "I Subarubaracca"
+   },
+   "Luma": {
+    "lega": "Legend III",
+    "trofei": 223,
     "clan": "I Subarubaracca"
    },
    "AtTiTuDePrObLeM": {
@@ -831,11 +831,6 @@
     "trofei": 272,
     "clan": "I Subarubaracca"
    },
-   "Luma": {
-    "lega": "Legend III",
-    "trofei": 119,
-    "clan": "I Subarubaracca"
-   },
    "• Roby D •": {
     "lega": "Legend II",
     "trofei": 420,
@@ -861,6 +856,11 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "Sandrone": {
+    "lega": "Legend III",
+    "trofei": 236,
+    "clan": "I Subarubaracca"
+   },
    "TEAM Σ SIGMA": {
     "lega": "Unranked",
     "trofei": 0,
@@ -883,7 +883,7 @@
    },
    "Bruno": {
     "lega": "Titan 27",
-    "trofei": 219,
+    "trofei": 240,
     "clan": "LJMT"
    },
    "⚔️Trouble-2⚔️": {
