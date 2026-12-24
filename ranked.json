@@ -631,12 +631,12 @@
     "trofei": 881,
     "clan": "I Subarubaracca"
    },
-   "Andrea ? ? ? ?": {
+   "poa": {
     "lega": "Legend III",
-    "trofei": 824,
+    "trofei": 841,
     "clan": "I Subarubaracca"
    },
-   "poa": {
+   "Andrea ? ? ? ?": {
     "lega": "Legend III",
     "trofei": 824,
     "clan": "I Subarubaracca"
@@ -646,19 +646,19 @@
     "trofei": 602,
     "clan": "I Subarubaracca"
    },
+   "LoRyXD16": {
+    "lega": "Legend III",
+    "trofei": 488,
+    "clan": "I Subarubaracca"
+   },
    "Petos": {
     "lega": "Legend III",
     "trofei": 485,
     "clan": "I Subarubaracca"
    },
-   "LoRyXD16": {
-    "lega": "Legend III",
-    "trofei": 472,
-    "clan": "I Subarubaracca"
-   },
    "Andrea": {
     "lega": "Legend III",
-    "trofei": 452,
+    "trofei": 478,
     "clan": "I Subarubaracca"
    },
    "zelda": {
@@ -698,17 +698,12 @@
    },
    "and66nav": {
     "lega": "Electro 33",
-    "trofei": 310,
+    "trofei": 420,
     "clan": "I Subarubaracca"
    },
    "hummer": {
     "lega": "Electro 33",
     "trofei": 272,
-    "clan": "I Subarubaracca"
-   },
-   "Gladiatore": {
-    "lega": "Electro 33",
-    "trofei": 230,
     "clan": "I Subarubaracca"
    },
    "SAM": {
@@ -864,6 +859,11 @@
    "TEAM Σ SIGMA": {
     "lega": "Unranked",
     "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "Gladiatore": {
+    "lega": "Electro 33",
+    "trofei": 230,
     "clan": "I Subarubaracca"
    },
    "⚔️Trouble⚔️": {
