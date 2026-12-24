@@ -1,29 +1,8 @@
 {
- "LJMT": {
-  "clan": "LJMT",
-  "tag": "#2R2L22YU2",
-  "visto": "2026-12-24T06:08:19Z",
-  "stato": "notInWar",
-  "id": null,
-  "inizio": null,
-  "fine": null,
-  "dimensione": null,
-  "attacchi_per_player": null,
-  "avversario": "",
-  "stelle": 0,
-  "pc": 0.0,
-  "attacchi": 0,
-  "stelle_av": 0,
-  "pc_av": 0.0,
-  "attacchi_av": 0,
-  "stemma_av": "H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M",
-  "livello_av": 0,
-  "player": []
- },
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-24T06:08:19Z",
+  "visto": "2026-12-24T07:08:25Z",
   "stato": "inWar",
   "id": "20261222T231158.000Z",
   "inizio": "20261223T221158.000Z",
@@ -31,9 +10,9 @@
   "dimensione": 25,
   "attacchi_per_player": 2,
   "avversario": "spartan",
-  "stelle": 15,
-  "pc": 23.3,
-  "attacchi": 6,
+  "stelle": 21,
+  "pc": 34.1,
+  "attacchi": 10,
   "stelle_av": 18,
   "pc_av": 24.0,
   "attacchi_av": 7,
@@ -69,7 +48,24 @@
     "tag": "#9VVV0VP",
     "pos": 4,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 2,
+      "d": 98,
+      "t": 180,
+      "pa": 7,
+      "th": 19,
+      "o": 14
+     },
+     {
+      "s": 1,
+      "d": 83,
+      "t": 180,
+      "pa": 10,
+      "th": 19,
+      "o": 17
+     }
+    ],
     "dif": []
    },
    {
@@ -118,7 +114,24 @@
     "tag": "#QQRQ9YGYQ",
     "pos": 7,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 2,
+      "d": 90,
+      "t": 180,
+      "pa": 6,
+      "th": 19,
+      "o": 15
+     },
+     {
+      "s": 2,
+      "d": 85,
+      "t": 156,
+      "pa": 8,
+      "th": 19,
+      "o": 16
+     }
+    ],
     "dif": []
    },
    {
@@ -351,7 +364,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-24T06:08:19Z",
+  "visto": "2026-12-24T07:08:25Z",
   "stato": "inWar",
   "id": "20261222T231208.000Z",
   "inizio": "20261223T221208.000Z",
@@ -745,5 +758,26 @@
     "dif": []
    }
   ]
+ },
+ "LJMT": {
+  "clan": "LJMT",
+  "tag": "#2R2L22YU2",
+  "visto": "2026-12-24T07:08:25Z",
+  "stato": "notInWar",
+  "id": null,
+  "inizio": null,
+  "fine": null,
+  "dimensione": null,
+  "attacchi_per_player": null,
+  "avversario": "",
+  "stelle": 0,
+  "pc": 0.0,
+  "attacchi": 0,
+  "stelle_av": 0,
+  "pc_av": 0.0,
+  "attacchi_av": 0,
+  "stemma_av": "H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M",
+  "livello_av": 0,
+  "player": []
  }
 }

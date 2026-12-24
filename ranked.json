@@ -621,6 +621,11 @@
     "trofei": 806,
     "clan": "I Subarubaracca"
    },
+   "MaChri": {
+    "lega": "Legend III",
+    "trofei": 786,
+    "clan": "I Subarubaracca"
+   },
    "Don Arox": {
     "lega": "Legend III",
     "trofei": 770,
@@ -658,17 +663,17 @@
    },
    "bupalo": {
     "lega": "Legend III",
-    "trofei": 217,
+    "trofei": 234,
+    "clan": "I Subarubaracca"
+   },
+   "bupalo2": {
+    "lega": "Legend III",
+    "trofei": 82,
     "clan": "I Subarubaracca"
    },
    "AtTiTuDePrObLeM": {
     "lega": "Legend III",
     "trofei": 67,
-    "clan": "I Subarubaracca"
-   },
-   "bupalo2": {
-    "lega": "Legend III",
-    "trofei": 65,
     "clan": "I Subarubaracca"
    },
    "THE KRAKEN2": {
@@ -683,7 +688,7 @@
    },
    "hummer": {
     "lega": "Electro 33",
-    "trofei": 252,
+    "trofei": 261,
     "clan": "I Subarubaracca"
    },
    "and66nav": {
@@ -794,11 +799,6 @@
    "Andrif94": {
     "lega": "Legend II",
     "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "MaChri": {
-    "lega": "Legend III",
-    "trofei": 786,
     "clan": "I Subarubaracca"
    },
    "Damiano": {
