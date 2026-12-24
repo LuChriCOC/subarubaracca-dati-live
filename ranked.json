@@ -623,7 +623,7 @@
    },
    "Hope": {
     "lega": "Legend III",
-    "trofei": 912,
+    "trofei": 925,
     "clan": "I Subarubaracca"
    },
    "MaChri": {
@@ -643,7 +643,7 @@
    },
    "mementomori": {
     "lega": "Legend III",
-    "trofei": 573,
+    "trofei": 581,
     "clan": "I Subarubaracca"
    },
    "Petos": {
@@ -722,6 +722,11 @@
     "clan": "I Subarubaracca"
    },
    "GG": {
+    "lega": "Electro 33",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "⚔️Trouble⚔️": {
     "lega": "Electro 33",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -833,7 +838,7 @@
    },
    "• Roby D •": {
     "lega": "Legend II",
-    "trofei": 420,
+    "trofei": 446,
     "clan": "I Subarubaracca"
    },
    "PigsKing32": {
@@ -866,11 +871,6 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "⚔️Trouble⚔️": {
-    "lega": "Electro 33",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "Beast": {
     "lega": "Legend III",
     "trofei": 272,
@@ -898,7 +898,7 @@
    },
    "Giulia": {
     "lega": "P.E.K.K.A 24",
-    "trofei": 181,
+    "trofei": 197,
     "clan": "LJMT"
    },
    "milk": {
