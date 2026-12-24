@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-24T15:08:14Z",
+  "visto": "2026-12-24T16:08:16Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-24T15:08:14Z",
+  "visto": "2026-12-24T16:08:16Z",
   "stato": "inWar",
   "id": "20261222T231158.000Z",
   "inizio": "20261223T221158.000Z",
@@ -31,12 +31,12 @@
   "dimensione": 25,
   "attacchi_per_player": 2,
   "avversario": "spartan",
-  "stelle": 61,
-  "pc": 85.3,
-  "attacchi": 31,
+  "stelle": 64,
+  "pc": 89.3,
+  "attacchi": 32,
   "stelle_av": 75,
   "pc_av": 100.0,
-  "attacchi_av": 32,
+  "attacchi_av": 34,
   "stemma_av": "lS4J1HS4l1pCLaBiKyWrP2pxjCuGAYyBN9m2Kbe20yk",
   "livello_av": 31,
   "player": [
@@ -77,6 +77,13 @@
       "t": 129,
       "da": 10,
       "o": 62
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 125,
+      "da": 12,
+      "o": 65
      }
     ]
    },
@@ -93,6 +100,13 @@
       "t": 122,
       "da": 2,
       "o": 19
+     },
+     {
+      "s": 1,
+      "d": 11,
+      "t": 47,
+      "da": 11,
+      "o": 64
      }
     ]
    },
@@ -685,6 +699,14 @@
       "pa": 24,
       "th": 18,
       "o": 34
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 142,
+      "pa": 18,
+      "th": 19,
+      "o": 66
      }
     ],
     "dif": [
@@ -760,7 +782,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-24T15:08:14Z",
+  "visto": "2026-12-24T16:08:16Z",
   "stato": "inWar",
   "id": "20261222T231208.000Z",
   "inizio": "20261223T221208.000Z",
@@ -770,10 +792,10 @@
   "avversario": "Act of War",
   "stelle": 75,
   "pc": 100.0,
-  "attacchi": 30,
-  "stelle_av": 56,
-  "pc_av": 79.0,
-  "attacchi_av": 25,
+  "attacchi": 32,
+  "stelle_av": 61,
+  "pc_av": 85.6,
+  "attacchi_av": 27,
   "stemma_av": "24tQg8QOi7MjSZ-ky9zgNXWnCY6Jqo9eFOve9Es_DgQ",
   "livello_av": 31,
   "player": [
@@ -1061,7 +1083,15 @@
     "pos": 10,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 63,
+      "t": 67,
+      "da": 12,
+      "o": 56
+     }
+    ]
    },
    {
     "nome": "Beast",
@@ -1197,7 +1227,16 @@
     "tag": "#QJL9P9P",
     "pos": 15,
     "th": 18,
-    "att": [],
+    "att": [
+     {
+      "s": 0,
+      "d": 47,
+      "t": 157,
+      "pa": 14,
+      "th": 19,
+      "o": 58
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -1213,7 +1252,16 @@
     "tag": "#2Y020CY2R",
     "pos": 16,
     "th": 18,
-    "att": [],
+    "att": [
+     {
+      "s": 1,
+      "d": 54,
+      "t": 149,
+      "pa": 14,
+      "th": 19,
+      "o": 59
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -1239,7 +1287,15 @@
       "o": 36
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 104,
+      "da": 12,
+      "o": 57
+     }
+    ]
    },
    {
     "nome": "Temistocle25",
