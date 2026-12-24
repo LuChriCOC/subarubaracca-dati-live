@@ -721,11 +721,6 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "⚔️Trouble⚔️": {
-    "lega": "Electro 33",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "Claude Monet": {
     "lega": "Electro 32",
     "trofei": 100,
@@ -823,7 +818,7 @@
    },
    "Broccolo FF": {
     "lega": "Electro 33",
-    "trofei": 219,
+    "trofei": 246,
     "clan": "I Subarubaracca"
    },
    "Cinghiale_32": {
@@ -871,6 +866,11 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "⚔️Trouble⚔️": {
+    "lega": "Electro 33",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
    "Beast": {
     "lega": "Legend III",
     "trofei": 295,
@@ -883,7 +883,7 @@
    },
    "Bruno": {
     "lega": "Titan 27",
-    "trofei": 256,
+    "trofei": 283,
     "clan": "LJMT"
    },
    "⚔️Trouble-2⚔️": {
