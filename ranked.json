@@ -598,12 +598,12 @@
   "2026-12": {
    "DarkHawk": {
     "lega": "Legend II",
-    "trofei": 1095,
+    "trofei": 1113,
     "clan": "I Subarubaracca"
    },
    "PetoKappa": {
     "lega": "Legend II",
-    "trofei": 661,
+    "trofei": 671,
     "clan": "I Subarubaracca"
    },
    "Cinghiale32": {
@@ -638,7 +638,7 @@
    },
    "poa": {
     "lega": "Legend III",
-    "trofei": 815,
+    "trofei": 824,
     "clan": "I Subarubaracca"
    },
    "mementomori": {
@@ -656,19 +656,19 @@
     "trofei": 472,
     "clan": "I Subarubaracca"
    },
+   "zelda": {
+    "lega": "Legend III",
+    "trofei": 402,
+    "clan": "I Subarubaracca"
+   },
    "Andrea": {
     "lega": "Legend III",
     "trofei": 401,
     "clan": "I Subarubaracca"
    },
-   "zelda": {
-    "lega": "Legend III",
-    "trofei": 314,
-    "clan": "I Subarubaracca"
-   },
    "bupalo2": {
     "lega": "Legend III",
-    "trofei": 242,
+    "trofei": 250,
     "clan": "I Subarubaracca"
    },
    "bupalo": {
@@ -758,12 +758,12 @@
    },
    "THE KRAKEN3": {
     "lega": "Dragon 29",
-    "trofei": 366,
+    "trofei": 393,
     "clan": "I Subarubaracca"
    },
    "SIMO03": {
     "lega": "Dragon 28",
-    "trofei": 82,
+    "trofei": 97,
     "clan": "I Subarubaracca"
    },
    "Spidey$": {
