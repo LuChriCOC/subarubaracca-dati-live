@@ -621,11 +621,6 @@
     "trofei": 934,
     "clan": "I Subarubaracca"
    },
-   "MaChri": {
-    "lega": "Legend III",
-    "trofei": 881,
-    "clan": "I Subarubaracca"
-   },
    "poa": {
     "lega": "Legend III",
     "trofei": 841,
@@ -658,7 +653,7 @@
    },
    "zelda": {
     "lega": "Legend III",
-    "trofei": 413,
+    "trofei": 453,
     "clan": "I Subarubaracca"
    },
    "bupalo2": {
@@ -748,7 +743,7 @@
    },
    "SIMO03": {
     "lega": "Dragon 28",
-    "trofei": 97,
+    "trofei": 128,
     "clan": "I Subarubaracca"
    },
    "Spidey$": {
@@ -801,6 +796,11 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "MaChri": {
+    "lega": "Legend III",
+    "trofei": 881,
+    "clan": "I Subarubaracca"
+   },
    "Damiano": {
     "lega": "Legend I",
     "trofei": 5000,
@@ -828,7 +828,7 @@
    },
    "PetoKappa": {
     "lega": "Legend II",
-    "trofei": 707,
+    "trofei": 775,
     "clan": "LJMT"
    },
    "PigsKing32": {
