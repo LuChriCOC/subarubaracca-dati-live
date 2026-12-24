@@ -646,6 +646,11 @@
     "trofei": 602,
     "clan": "I Subarubaracca"
    },
+   "Andrea": {
+    "lega": "Legend III",
+    "trofei": 505,
+    "clan": "I Subarubaracca"
+   },
    "LoRyXD16": {
     "lega": "Legend III",
     "trofei": 488,
@@ -654,11 +659,6 @@
    "Petos": {
     "lega": "Legend III",
     "trofei": 485,
-    "clan": "I Subarubaracca"
-   },
-   "Andrea": {
-    "lega": "Legend III",
-    "trofei": 478,
     "clan": "I Subarubaracca"
    },
    "zelda": {
@@ -883,7 +883,7 @@
    },
    "Bruno": {
     "lega": "Titan 27",
-    "trofei": 355,
+    "trofei": 395,
     "clan": "LJMT"
    },
    "⚔️Trouble-2⚔️": {
@@ -898,12 +898,12 @@
    },
    "Giulia": {
     "lega": "P.E.K.K.A 24",
-    "trofei": 197,
+    "trofei": 237,
     "clan": "LJMT"
    },
    "milk": {
     "lega": "Dragon 28",
-    "trofei": 243,
+    "trofei": 268,
     "clan": "LJMT"
    },
    "Petonella": {
