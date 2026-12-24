@@ -601,9 +601,19 @@
     "trofei": 1095,
     "clan": "I Subarubaracca"
    },
+   "PetoKappa": {
+    "lega": "Legend II",
+    "trofei": 625,
+    "clan": "I Subarubaracca"
+   },
    "Cinghiale32": {
     "lega": "Legend II",
     "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "PIER": {
+    "lega": "Legend III",
+    "trofei": 980,
     "clan": "I Subarubaracca"
    },
    "Hope": {
@@ -646,14 +656,14 @@
     "trofei": 425,
     "clan": "I Subarubaracca"
    },
+   "Andrea": {
+    "lega": "Legend III",
+    "trofei": 401,
+    "clan": "I Subarubaracca"
+   },
    "zelda": {
     "lega": "Legend III",
     "trofei": 314,
-    "clan": "I Subarubaracca"
-   },
-   "Andrea": {
-    "lega": "Legend III",
-    "trofei": 311,
     "clan": "I Subarubaracca"
    },
    "bupalo2": {
@@ -696,14 +706,14 @@
     "trofei": 243,
     "clan": "I Subarubaracca"
    },
+   "Gladiatore": {
+    "lega": "Electro 33",
+    "trofei": 230,
+    "clan": "I Subarubaracca"
+   },
    "SAM": {
     "lega": "Electro 33",
     "trofei": 188,
-    "clan": "I Subarubaracca"
-   },
-   "Gladiatore": {
-    "lega": "Electro 33",
-    "trofei": 110,
     "clan": "I Subarubaracca"
    },
    "ethan e noah": {
@@ -806,11 +816,6 @@
     "trofei": 5000,
     "clan": "I Subarubaracca"
    },
-   "PIER": {
-    "lega": "Legend III",
-    "trofei": 950,
-    "clan": "I Subarubaracca"
-   },
    "Broccolo FF": {
     "lega": "Electro 33",
     "trofei": 219,
@@ -835,11 +840,6 @@
     "lega": "Legend II",
     "trofei": 420,
     "clan": "I Subarubaracca"
-   },
-   "PetoKappa": {
-    "lega": "Legend II",
-    "trofei": 528,
-    "clan": "LJMT"
    },
    "PigsKing32": {
     "lega": "Legend III",
