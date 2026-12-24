@@ -611,14 +611,14 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "Don Arox": {
+    "lega": "Legend III",
+    "trofei": 1062,
+    "clan": "I Subarubaracca"
+   },
    "PIER": {
     "lega": "Legend III",
     "trofei": 1057,
-    "clan": "I Subarubaracca"
-   },
-   "Don Arox": {
-    "lega": "Legend III",
-    "trofei": 982,
     "clan": "I Subarubaracca"
    },
    "Hope": {
@@ -873,7 +873,7 @@
    },
    "Beast": {
     "lega": "Legend III",
-    "trofei": 346,
+    "trofei": 370,
     "clan": "LJMT"
    },
    "Damiano2": {
