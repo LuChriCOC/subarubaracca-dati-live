@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-24T18:08:13Z",
+  "visto": "2026-12-24T18:38:11Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-24T18:08:13Z",
+  "visto": "2026-12-24T18:38:11Z",
   "stato": "inWar",
   "id": "20261222T231158.000Z",
   "inizio": "20261223T221158.000Z",
@@ -31,12 +31,12 @@
   "dimensione": 25,
   "attacchi_per_player": 2,
   "avversario": "spartan",
-  "stelle": 73,
-  "pc": 98.2,
-  "attacchi": 38,
+  "stelle": 74,
+  "pc": 99.2,
+  "attacchi": 39,
   "stelle_av": 75,
   "pc_av": 100.0,
-  "attacchi_av": 36,
+  "attacchi_av": 38,
   "stemma_av": "lS4J1HS4l1pCLaBiKyWrP2pxjCuGAYyBN9m2Kbe20yk",
   "livello_av": 31,
   "player": [
@@ -91,6 +91,20 @@
       "t": 133,
       "da": 21,
       "o": 74
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 158,
+      "da": 8,
+      "o": 75
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 117,
+      "da": 4,
+      "o": 77
      }
     ]
    },
@@ -99,7 +113,16 @@
     "tag": "#8U2VYJ80",
     "pos": 2,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 126,
+      "pa": 22,
+      "th": 19,
+      "o": 76
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -847,7 +870,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-24T18:08:13Z",
+  "visto": "2026-12-24T18:38:11Z",
   "stato": "inWar",
   "id": "20261222T231208.000Z",
   "inizio": "20261223T221208.000Z",
@@ -858,9 +881,9 @@
   "stelle": 75,
   "pc": 100.0,
   "attacchi": 41,
-  "stelle_av": 68,
-  "pc_av": 94.9,
-  "attacchi_av": 31,
+  "stelle_av": 69,
+  "pc_av": 95.2,
+  "attacchi_av": 33,
   "stemma_av": "24tQg8QOi7MjSZ-ky9zgNXWnCY6Jqo9eFOve9Es_DgQ",
   "livello_av": 31,
   "player": [
@@ -894,6 +917,13 @@
       "t": 127,
       "da": 1,
       "o": 2
+     },
+     {
+      "s": 2,
+      "d": 81,
+      "t": 180,
+      "da": 15,
+      "o": 74
      }
     ]
    },
@@ -1146,6 +1176,13 @@
       "t": 180,
       "da": 10,
       "o": 42
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 95,
+      "da": 15,
+      "o": 73
      }
     ]
    },

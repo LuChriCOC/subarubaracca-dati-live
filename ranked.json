@@ -611,6 +611,11 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "PIER": {
+    "lega": "Legend III",
+    "trofei": 1042,
+    "clan": "I Subarubaracca"
+   },
    "Don Arox": {
     "lega": "Legend III",
     "trofei": 942,
@@ -678,7 +683,7 @@
    },
    "AtTiTuDePrObLeM": {
     "lega": "Legend III",
-    "trofei": 77,
+    "trofei": 93,
     "clan": "I Subarubaracca"
    },
    "THE KRAKEN2": {
@@ -698,7 +703,7 @@
    },
    "hummer": {
     "lega": "Electro 33",
-    "trofei": 261,
+    "trofei": 272,
     "clan": "I Subarubaracca"
    },
    "Gladiatore": {
@@ -811,11 +816,6 @@
     "trofei": 5000,
     "clan": "I Subarubaracca"
    },
-   "PIER": {
-    "lega": "Legend III",
-    "trofei": 980,
-    "clan": "I Subarubaracca"
-   },
    "Broccolo FF": {
     "lega": "Electro 33",
     "trofei": 246,
@@ -883,7 +883,7 @@
    },
    "Bruno": {
     "lega": "Titan 27",
-    "trofei": 283,
+    "trofei": 355,
     "clan": "LJMT"
    },
    "⚔️Trouble-2⚔️": {
