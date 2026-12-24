@@ -1,8 +1,29 @@
 {
+ "LJMT": {
+  "clan": "LJMT",
+  "tag": "#2R2L22YU2",
+  "visto": "2026-12-24T08:08:11Z",
+  "stato": "notInWar",
+  "id": null,
+  "inizio": null,
+  "fine": null,
+  "dimensione": null,
+  "attacchi_per_player": null,
+  "avversario": "",
+  "stelle": 0,
+  "pc": 0.0,
+  "attacchi": 0,
+  "stelle_av": 0,
+  "pc_av": 0.0,
+  "attacchi_av": 0,
+  "stemma_av": "H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M",
+  "livello_av": 0,
+  "player": []
+ },
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-24T07:08:25Z",
+  "visto": "2026-12-24T08:08:11Z",
   "stato": "inWar",
   "id": "20261222T231158.000Z",
   "inizio": "20261223T221158.000Z",
@@ -10,12 +31,12 @@
   "dimensione": 25,
   "attacchi_per_player": 2,
   "avversario": "spartan",
-  "stelle": 21,
-  "pc": 34.1,
-  "attacchi": 10,
-  "stelle_av": 18,
-  "pc_av": 24.0,
-  "attacchi_av": 7,
+  "stelle": 22,
+  "pc": 34.2,
+  "attacchi": 11,
+  "stelle_av": 24,
+  "pc_av": 32.0,
+  "attacchi_av": 9,
   "stemma_av": "lS4J1HS4l1pCLaBiKyWrP2pxjCuGAYyBN9m2Kbe20yk",
   "livello_av": 31,
   "player": [
@@ -24,7 +45,16 @@
     "tag": "#2YUJGVCVV",
     "pos": 1,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 130,
+      "pa": 1,
+      "th": 19,
+      "o": 20
+     }
+    ],
     "dif": []
    },
    {
@@ -33,7 +63,15 @@
     "pos": 2,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 122,
+      "da": 2,
+      "o": 19
+     }
+    ]
    },
    {
     "nome": "THE KRAKEN2",
@@ -238,7 +276,15 @@
     "pos": 14,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 107,
+      "da": 14,
+      "o": 18
+     }
+    ]
    },
    {
     "nome": "bupalo",
@@ -364,7 +410,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-24T07:08:25Z",
+  "visto": "2026-12-24T08:08:11Z",
   "stato": "inWar",
   "id": "20261222T231208.000Z",
   "inizio": "20261223T221208.000Z",
@@ -372,9 +418,9 @@
   "dimensione": 25,
   "attacchi_per_player": 2,
   "avversario": "Act of War",
-  "stelle": 34,
-  "pc": 47.0,
-  "attacchi": 14,
+  "stelle": 40,
+  "pc": 55.0,
+  "attacchi": 16,
   "stelle_av": 19,
   "pc_av": 27.0,
   "attacchi_av": 7,
@@ -485,7 +531,24 @@
     "tag": "#V9CPPV8G",
     "pos": 6,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 154,
+      "pa": 8,
+      "th": 19,
+      "o": 22
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 142,
+      "pa": 9,
+      "th": 19,
+      "o": 23
+     }
+    ],
     "dif": []
    },
    {
@@ -758,26 +821,5 @@
     "dif": []
    }
   ]
- },
- "LJMT": {
-  "clan": "LJMT",
-  "tag": "#2R2L22YU2",
-  "visto": "2026-12-24T07:08:25Z",
-  "stato": "notInWar",
-  "id": null,
-  "inizio": null,
-  "fine": null,
-  "dimensione": null,
-  "attacchi_per_player": null,
-  "avversario": "",
-  "stelle": 0,
-  "pc": 0.0,
-  "attacchi": 0,
-  "stelle_av": 0,
-  "pc_av": 0.0,
-  "attacchi_av": 0,
-  "stemma_av": "H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M",
-  "livello_av": 0,
-  "player": []
  }
 }
