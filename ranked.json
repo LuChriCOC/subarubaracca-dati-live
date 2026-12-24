@@ -601,11 +601,6 @@
     "trofei": 1113,
     "clan": "I Subarubaracca"
    },
-   "PetoKappa": {
-    "lega": "Legend II",
-    "trofei": 698,
-    "clan": "I Subarubaracca"
-   },
    "Cinghiale32": {
     "lega": "Legend II",
     "trofei": 0,
@@ -830,6 +825,11 @@
     "lega": "Legend II",
     "trofei": 531,
     "clan": "I Subarubaracca"
+   },
+   "PetoKappa": {
+    "lega": "Legend II",
+    "trofei": 698,
+    "clan": "LJMT"
    },
    "PigsKing32": {
     "lega": "Legend III",
