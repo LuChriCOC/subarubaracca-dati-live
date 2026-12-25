@@ -726,11 +726,6 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "Claude Monet": {
-    "lega": "Electro 32",
-    "trofei": 129,
-    "clan": "I Subarubaracca"
-   },
    "il Greco": {
     "lega": "Electro 32",
     "trofei": 0,
@@ -818,7 +813,7 @@
    },
    "Broccolo FF": {
     "lega": "Electro 33",
-    "trofei": 282,
+    "trofei": 304,
     "clan": "I Subarubaracca"
    },
    "Cinghiale_32": {
@@ -844,6 +839,11 @@
    "PigsKing32": {
     "lega": "Legend III",
     "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "Claude Monet": {
+    "lega": "Electro 32",
+    "trofei": 169,
     "clan": "I Subarubaracca"
    },
    "Mal75": {

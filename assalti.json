@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-25T16:38:19Z",
+ "aggiornato": "2026-12-25T17:08:16Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -175,10 +175,6 @@
     {
      "nome": "Cinghiale32",
      "tag": "#8U2VYJ80"
-    },
-    {
-     "nome": "Claude Monet",
-     "tag": "#2PY2YVYG9"
     },
     {
      "nome": "DarkHawk",
