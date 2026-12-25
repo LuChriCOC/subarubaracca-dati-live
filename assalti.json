@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-25T16:08:17Z",
+ "aggiornato": "2026-12-25T16:38:19Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -167,6 +167,10 @@
     {
      "nome": "bupalo",
      "tag": "#L82QJY9Y9"
+    },
+    {
+     "nome": "bupalo2",
+     "tag": "#LUPU8GJ9L"
     },
     {
      "nome": "Cinghiale32",

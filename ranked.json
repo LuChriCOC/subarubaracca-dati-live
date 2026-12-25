@@ -628,7 +628,7 @@
    },
    "poa": {
     "lega": "Legend III",
-    "trofei": 861,
+    "trofei": 873,
     "clan": "I Subarubaracca"
    },
    "Andrea ? ? ? ?": {
@@ -659,6 +659,11 @@
    "LoRyXD16": {
     "lega": "Legend III",
     "trofei": 550,
+    "clan": "I Subarubaracca"
+   },
+   "bupalo2": {
+    "lega": "Legend III",
+    "trofei": 517,
     "clan": "I Subarubaracca"
    },
    "bupalo": {
@@ -839,11 +844,6 @@
    "PigsKing32": {
     "lega": "Legend III",
     "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "bupalo2": {
-    "lega": "Legend III",
-    "trofei": 485,
     "clan": "I Subarubaracca"
    },
    "Mal75": {
