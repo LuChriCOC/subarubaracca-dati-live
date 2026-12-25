@@ -634,7 +634,7 @@
    "Andrea ? ? ? ?": {
     "lega": "Legend III",
     "trofei": 847,
-    "clan": "I Subarubaracca"
+    "clan": "LJMT"
    },
    "Petos": {
     "lega": "Legend III",
@@ -663,7 +663,7 @@
    },
    "bupalo": {
     "lega": "Legend III",
-    "trofei": 299,
+    "trofei": 339,
     "clan": "I Subarubaracca"
    },
    "Sandrone": {
@@ -703,7 +703,12 @@
    },
    "hummer": {
     "lega": "Electro 33",
-    "trofei": 403,
+    "trofei": 443,
+    "clan": "I Subarubaracca"
+   },
+   "Gladiatore": {
+    "lega": "Electro 33",
+    "trofei": 393,
     "clan": "I Subarubaracca"
    },
    "SAM": {
@@ -748,7 +753,7 @@
    },
    "THE KRAKEN3": {
     "lega": "Dragon 29",
-    "trofei": 416,
+    "trofei": 696,
     "clan": "I Subarubaracca"
    },
    "SIMO03": {
@@ -859,11 +864,6 @@
    "TEAM Σ SIGMA": {
     "lega": "Unranked",
     "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "Gladiatore": {
-    "lega": "Electro 33",
-    "trofei": 393,
     "clan": "I Subarubaracca"
    },
    "⚔️Trouble⚔️": {

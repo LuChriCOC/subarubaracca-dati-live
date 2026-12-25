@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-25T10:08:16Z",
+ "aggiornato": "2026-12-25T11:08:15Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,17 +12,27 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 34967,
+     "oro": 73837,
      "raid": 0,
      "completati": 0,
-     "attacchi": 8,
-     "distretti": 4,
-     "player": 2,
+     "attacchi": 16,
+     "distretti": 8,
+     "player": 4,
      "med_att": 0,
      "med_dif": 0
     }
    ],
    "player": [
+    {
+     "nome": "Andrea ? ? ? ?",
+     "tag": "#2VJ0LG80",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 27771
+    },
     {
      "nome": "Sandrone",
      "tag": "#RLGJR8QY",
@@ -32,6 +42,16 @@
      "att": 6,
      "lim": 6,
      "oro": 25454
+    },
+    {
+     "nome": "THE KRAKEN3",
+     "tag": "#GC9QQV9CV",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 2,
+     "lim": 6,
+     "oro": 11099
     },
     {
      "nome": "Petos",
@@ -52,10 +72,6 @@
     {
      "nome": "Andrea",
      "tag": "#RPPUJJGU"
-    },
-    {
-     "nome": "Andrea ? ? ? ?",
-     "tag": "#2VJ0LG80"
     },
     {
      "nome": "Andreableee",
@@ -100,6 +116,10 @@
     {
      "nome": "GG",
      "tag": "#QC282Y9U9"
+    },
+    {
+     "nome": "Gladiatore",
+     "tag": "#QJLUJG0CJ"
     },
     {
      "nome": "Hope",
@@ -160,10 +180,6 @@
     {
      "nome": "THE KRAKEN2",
      "tag": "#QGQYR999P"
-    },
-    {
-     "nome": "THE KRAKEN3",
-     "tag": "#GC9QQV9CV"
     },
     {
      "nome": "zelda",
