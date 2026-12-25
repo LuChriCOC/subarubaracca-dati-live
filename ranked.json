@@ -618,7 +618,7 @@
    },
    "Hope": {
     "lega": "Legend III",
-    "trofei": 956,
+    "trofei": 966,
     "clan": "I Subarubaracca"
    },
    "MaChri": {
@@ -658,12 +658,12 @@
    },
    "LoRyXD16": {
     "lega": "Legend III",
-    "trofei": 527,
+    "trofei": 550,
     "clan": "I Subarubaracca"
    },
    "bupalo": {
     "lega": "Legend III",
-    "trofei": 347,
+    "trofei": 387,
     "clan": "I Subarubaracca"
    },
    "Sandrone": {
@@ -674,11 +674,6 @@
    "Luma": {
     "lega": "Legend III",
     "trofei": 277,
-    "clan": "I Subarubaracca"
-   },
-   "bupalo2": {
-    "lega": "Legend III",
-    "trofei": 270,
     "clan": "I Subarubaracca"
    },
    "AtTiTuDePrObLeM": {
@@ -838,12 +833,17 @@
    },
    "PetoKappa": {
     "lega": "Legend II",
-    "trofei": 804,
+    "trofei": 816,
     "clan": "LJMT"
    },
    "PigsKing32": {
     "lega": "Legend III",
     "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "bupalo2": {
+    "lega": "Legend III",
+    "trofei": 485,
     "clan": "I Subarubaracca"
    },
    "Mal75": {
