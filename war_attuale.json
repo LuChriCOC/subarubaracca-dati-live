@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-25T22:38:15Z",
+  "visto": "2026-12-25T22:48:20Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-25T22:38:15Z",
+  "visto": "2026-12-25T22:48:20Z",
   "stato": "inWar",
   "id": "20261224T223057.000Z",
   "inizio": "20261225T213057.000Z",
@@ -34,9 +34,9 @@
   "stelle": 8,
   "pc": 9.8,
   "attacchi": 3,
-  "stelle_av": 55,
-  "pc_av": 62.6,
-  "attacchi_av": 19,
+  "stelle_av": 58,
+  "pc_av": 65.9,
+  "attacchi_av": 20,
   "stemma_av": "oiAX_HLS2EFhzqca0tiahmTB97ixCbkDKVhaSxY3MRk",
   "livello_av": 16,
   "player": [
@@ -344,7 +344,15 @@
     "pos": 18,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 124,
+      "da": 23,
+      "o": 23
+     }
+    ]
    },
    {
     "nome": "Hope",
@@ -463,7 +471,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-25T22:38:15Z",
+  "visto": "2026-12-25T22:48:20Z",
   "stato": "inWar",
   "id": "20261224T225151.000Z",
   "inizio": "20261225T215151.000Z",
