@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-25T12:08:11Z",
+ "aggiornato": "2026-12-25T14:08:34Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,12 +12,23 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 127895,
-     "raid": 1,
-     "completati": 1,
-     "attacchi": 29,
-     "distretti": 12,
-     "player": 7,
+     "oro": 205628,
+     "raid": 2,
+     "completati": 2,
+     "attacchi": 47,
+     "distretti": 19,
+     "player": 10,
+     "med_att": 0,
+     "med_dif": 0
+    },
+    {
+     "nome": "LJMT",
+     "oro": 0,
+     "raid": 0,
+     "completati": null,
+     "attacchi": 0,
+     "distretti": 0,
+     "player": 0,
      "med_att": 0,
      "med_dif": 0
     }
@@ -44,6 +55,26 @@
      "oro": 27771
     },
     {
+     "nome": "and66nav",
+     "tag": "#QJG9URP8G",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 27193
+    },
+    {
+     "nome": "THE KRAKEN",
+     "tag": "#9JV82UV8",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 26501
+    },
+    {
      "nome": "SAM",
      "tag": "#80CPYL90Y",
      "in": [
@@ -62,6 +93,16 @@
      "att": 6,
      "lim": 6,
      "oro": 25454
+    },
+    {
+     "nome": "THE KRAKEN2",
+     "tag": "#QGQYR999P",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 24039
     },
     {
      "nome": "Petos",
@@ -96,16 +137,32 @@
    ],
    "assenti": [
     {
-     "nome": "and66nav",
-     "tag": "#QJG9URP8G"
+     "nome": "___Samu___",
+     "tag": "#2PGQGV0YY"
     },
     {
      "nome": "Andreableee",
      "tag": "#R8280LQU2"
     },
     {
+     "nome": "Andreableeee",
+     "tag": "#R9L9RC9V9"
+    },
+    {
      "nome": "AtTiTuDePrObLeM",
      "tag": "#CCUVGGV9"
+    },
+    {
+     "nome": "Banned_Paul",
+     "tag": "#GLVUJ99QG"
+    },
+    {
+     "nome": "Bhupsa88",
+     "tag": "#LQG998PLY"
+    },
+    {
+     "nome": "BH⚔️ClashLegend",
+     "tag": "#G00LQVU0C"
     },
     {
      "nome": "bupalo",
@@ -180,6 +237,10 @@
      "tag": "#UUGJP0RL"
     },
     {
+     "nome": "Pierone11",
+     "tag": "#LQ2VVG8J"
+    },
+    {
      "nome": "poa",
      "tag": "#9QJJJ0URU"
     },
@@ -190,14 +251,6 @@
     {
      "nome": "Spidey$",
      "tag": "#GY00QVQQY"
-    },
-    {
-     "nome": "THE KRAKEN",
-     "tag": "#9JV82UV8"
-    },
-    {
-     "nome": "THE KRAKEN2",
-     "tag": "#QGQYR999P"
     },
     {
      "nome": "zelda",
