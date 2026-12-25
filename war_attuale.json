@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-25T22:28:30Z",
+  "visto": "2026-12-25T22:38:15Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-25T22:28:30Z",
+  "visto": "2026-12-25T22:38:15Z",
   "stato": "inWar",
   "id": "20261224T223057.000Z",
   "inizio": "20261225T213057.000Z",
@@ -31,12 +31,12 @@
   "dimensione": 30,
   "attacchi_per_player": 2,
   "avversario": "The Old Guard",
-  "stelle": 6,
-  "pc": 6.7,
-  "attacchi": 2,
-  "stelle_av": 47,
-  "pc_av": 52.7,
-  "attacchi_av": 16,
+  "stelle": 8,
+  "pc": 9.8,
+  "attacchi": 3,
+  "stelle_av": 55,
+  "pc_av": 62.6,
+  "attacchi_av": 19,
   "stemma_av": "oiAX_HLS2EFhzqca0tiahmTB97ixCbkDKVhaSxY3MRk",
   "livello_av": 16,
   "player": [
@@ -222,7 +222,16 @@
     "tag": "#2VJ0LG80",
     "pos": 11,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 2,
+      "d": 93,
+      "t": 159,
+      "pa": 3,
+      "th": 19,
+      "o": 22
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -287,7 +296,15 @@
     "pos": 15,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 142,
+      "da": 18,
+      "o": 19
+     }
+    ]
    },
    {
     "nome": "poa",
@@ -295,7 +312,15 @@
     "pos": 16,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 98,
+      "t": 180,
+      "da": 18,
+      "o": 20
+     }
+    ]
    },
    {
     "nome": "bupalo2",
@@ -303,7 +328,15 @@
     "pos": 17,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 143,
+      "da": 23,
+      "o": 21
+     }
+    ]
    },
    {
     "nome": "bupalo",
@@ -430,7 +463,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-25T22:28:30Z",
+  "visto": "2026-12-25T22:38:15Z",
   "stato": "inWar",
   "id": "20261224T225151.000Z",
   "inizio": "20261225T215151.000Z",
@@ -438,9 +471,9 @@
   "dimensione": 20,
   "attacchi_per_player": 2,
   "avversario": "Alperenler",
-  "stelle": 15,
-  "pc": 25.0,
-  "attacchi": 5,
+  "stelle": 24,
+  "pc": 40.0,
+  "attacchi": 8,
   "stelle_av": 0,
   "pc_av": 0.0,
   "attacchi_av": 0,
@@ -614,7 +647,24 @@
     "tag": "#2L8YY9JY2",
     "pos": 17,
     "th": 17,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 98,
+      "pa": 17,
+      "th": 17,
+      "o": 7
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 143,
+      "pa": 16,
+      "th": 17,
+      "o": 8
+     }
+    ],
     "dif": []
    },
    {
@@ -630,6 +680,14 @@
       "pa": 20,
       "th": 15,
       "o": 5
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 128,
+      "pa": 19,
+      "th": 17,
+      "o": 6
      }
     ],
     "dif": []
