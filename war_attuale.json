@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-25T23:18:16Z",
+  "visto": "2026-12-25T23:28:16Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-25T23:18:16Z",
+  "visto": "2026-12-25T23:28:16Z",
   "stato": "inWar",
   "id": "20261224T223057.000Z",
   "inizio": "20261225T213057.000Z",
@@ -31,12 +31,12 @@
   "dimensione": 30,
   "attacchi_per_player": 2,
   "avversario": "The Old Guard",
-  "stelle": 14,
-  "pc": 16.4,
-  "attacchi": 5,
-  "stelle_av": 66,
-  "pc_av": 73.3,
-  "attacchi_av": 24,
+  "stelle": 24,
+  "pc": 29.4,
+  "attacchi": 9,
+  "stelle_av": 78,
+  "pc_av": 86.7,
+  "attacchi_av": 28,
   "stemma_av": "oiAX_HLS2EFhzqca0tiahmTB97ixCbkDKVhaSxY3MRk",
   "livello_av": 16,
   "player": [
@@ -175,7 +175,24 @@
     "tag": "#9JV82UV8",
     "pos": 7,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 142,
+      "pa": 7,
+      "th": 19,
+      "o": 31
+     },
+     {
+      "s": 1,
+      "d": 90,
+      "t": 129,
+      "pa": 8,
+      "th": 19,
+      "o": 33
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -230,7 +247,24 @@
     "tag": "#2QQ90QU2C",
     "pos": 10,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 115,
+      "pa": 6,
+      "th": 19,
+      "o": 30
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 103,
+      "pa": 9,
+      "th": 19,
+      "o": 32
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -455,7 +489,15 @@
     "pos": 23,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 153,
+      "da": 11,
+      "o": 34
+     }
+    ]
    },
    {
     "nome": "ethan e noah",
@@ -463,7 +505,15 @@
     "pos": 24,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 161,
+      "da": 9,
+      "o": 36
+     }
+    ]
    },
    {
     "nome": "SIMO03",
@@ -471,7 +521,15 @@
     "pos": 25,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 128,
+      "da": 11,
+      "o": 37
+     }
+    ]
    },
    {
     "nome": "and66nav",
@@ -503,7 +561,15 @@
     "pos": 29,
     "th": 10,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 95,
+      "da": 29,
+      "o": 35
+     }
+    ]
    },
    {
     "nome": "Andreableee",
@@ -518,7 +584,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-25T23:18:16Z",
+  "visto": "2026-12-25T23:28:16Z",
   "stato": "inWar",
   "id": "20261224T225151.000Z",
   "inizio": "20261225T215151.000Z",
@@ -529,9 +595,9 @@
   "stelle": 30,
   "pc": 50.0,
   "attacchi": 10,
-  "stelle_av": 0,
-  "pc_av": 0.0,
-  "attacchi_av": 0,
+  "stelle_av": 4,
+  "pc_av": 7.8,
+  "attacchi_av": 2,
   "stemma_av": "Hs6lmM9fEZMFR2frALBfdIQCO46oH7vzPYqufkq01zY",
   "livello_av": 23,
   "player": [
@@ -712,7 +778,15 @@
     "pos": 16,
     "th": 17,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 71,
+      "t": 118,
+      "da": 17,
+      "o": 11
+     }
+    ]
    },
    {
     "nome": "Mast3rPlay 2nd",
@@ -737,7 +811,15 @@
       "o": 8
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 85,
+      "t": 150,
+      "da": 17,
+      "o": 12
+     }
+    ]
    },
    {
     "nome": "Petonella",
