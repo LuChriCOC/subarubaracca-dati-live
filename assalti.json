@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-25T11:08:15Z",
+ "aggiornato": "2026-12-25T12:08:11Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,17 +12,27 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 73837,
-     "raid": 0,
-     "completati": 0,
-     "attacchi": 16,
-     "distretti": 8,
-     "player": 4,
+     "oro": 127895,
+     "raid": 1,
+     "completati": 1,
+     "attacchi": 29,
+     "distretti": 12,
+     "player": 7,
      "med_att": 0,
      "med_dif": 0
     }
    ],
    "player": [
+    {
+     "nome": "THE KRAKEN3",
+     "tag": "#GC9QQV9CV",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 28790
+    },
     {
      "nome": "Andrea ? ? ? ?",
      "tag": "#2VJ0LG80",
@@ -32,6 +42,16 @@
      "att": 6,
      "lim": 6,
      "oro": 27771
+    },
+    {
+     "nome": "SAM",
+     "tag": "#80CPYL90Y",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 25621
     },
     {
      "nome": "Sandrone",
@@ -44,16 +64,6 @@
      "oro": 25454
     },
     {
-     "nome": "THE KRAKEN3",
-     "tag": "#GC9QQV9CV",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 2,
-     "lim": 6,
-     "oro": 11099
-    },
-    {
      "nome": "Petos",
      "tag": "#9VVV0VP",
      "in": [
@@ -62,16 +72,32 @@
      "att": 2,
      "lim": 6,
      "oro": 9513
+    },
+    {
+     "nome": "Andrea",
+     "tag": "#RPPUJJGU",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 2,
+     "lim": 5,
+     "oro": 9395
+    },
+    {
+     "nome": "Gladiatore",
+     "tag": "#QJLUJG0CJ",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 1,
+     "lim": 6,
+     "oro": 1351
     }
    ],
    "assenti": [
     {
      "nome": "and66nav",
      "tag": "#QJG9URP8G"
-    },
-    {
-     "nome": "Andrea",
-     "tag": "#RPPUJJGU"
     },
     {
      "nome": "Andreableee",
@@ -118,10 +144,6 @@
      "tag": "#QC282Y9U9"
     },
     {
-     "nome": "Gladiatore",
-     "tag": "#QJLUJG0CJ"
-    },
-    {
      "nome": "Hope",
      "tag": "#VJRJUUVC"
     },
@@ -160,10 +182,6 @@
     {
      "nome": "poa",
      "tag": "#9QJJJ0URU"
-    },
-    {
-     "nome": "SAM",
-     "tag": "#80CPYL90Y"
     },
     {
      "nome": "SIMO03",

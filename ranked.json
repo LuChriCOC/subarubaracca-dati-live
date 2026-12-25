@@ -634,7 +634,12 @@
    "Andrea ? ? ? ?": {
     "lega": "Legend III",
     "trofei": 847,
-    "clan": "LJMT"
+    "clan": "I Subarubaracca"
+   },
+   "Andrea": {
+    "lega": "Legend III",
+    "trofei": 716,
+    "clan": "I Subarubaracca"
    },
    "Petos": {
     "lega": "Legend III",
@@ -644,11 +649,6 @@
    "mementomori": {
     "lega": "Legend III",
     "trofei": 636,
-    "clan": "I Subarubaracca"
-   },
-   "Andrea": {
-    "lega": "Legend III",
-    "trofei": 613,
     "clan": "I Subarubaracca"
    },
    "zelda": {
@@ -663,7 +663,7 @@
    },
    "bupalo": {
     "lega": "Legend III",
-    "trofei": 339,
+    "trofei": 347,
     "clan": "I Subarubaracca"
    },
    "Sandrone": {
@@ -701,19 +701,19 @@
     "trofei": 472,
     "clan": "I Subarubaracca"
    },
+   "Gladiatore": {
+    "lega": "Electro 33",
+    "trofei": 463,
+    "clan": "I Subarubaracca"
+   },
    "hummer": {
     "lega": "Electro 33",
     "trofei": 443,
     "clan": "I Subarubaracca"
    },
-   "Gladiatore": {
-    "lega": "Electro 33",
-    "trofei": 393,
-    "clan": "I Subarubaracca"
-   },
    "SAM": {
     "lega": "Electro 33",
-    "trofei": 268,
+    "trofei": 308,
     "clan": "I Subarubaracca"
    },
    "ethan e noah": {
@@ -782,7 +782,7 @@
     "clan": "LJMT"
    },
    "___Samu___": {
-    "lega": "P.E.K.K.A 23",
+    "lega": "P.E.K.K.A 22",
     "trofei": 0,
     "clan": "LJMT"
    },
