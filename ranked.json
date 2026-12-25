@@ -661,14 +661,14 @@
     "trofei": 250,
     "clan": "I Subarubaracca"
    },
+   "Luma": {
+    "lega": "Legend III",
+    "trofei": 237,
+    "clan": "I Subarubaracca"
+   },
    "bupalo": {
     "lega": "Legend III",
     "trofei": 234,
-    "clan": "I Subarubaracca"
-   },
-   "Luma": {
-    "lega": "Legend III",
-    "trofei": 223,
     "clan": "I Subarubaracca"
    },
    "AtTiTuDePrObLeM": {
@@ -823,7 +823,7 @@
    },
    "• Roby D •": {
     "lega": "Legend II",
-    "trofei": 531,
+    "trofei": 622,
     "clan": "I Subarubaracca"
    },
    "PetoKappa": {
@@ -908,7 +908,7 @@
    },
    "Petonella": {
     "lega": "Titan 26",
-    "trofei": 443,
+    "trofei": 473,
     "clan": "LJMT"
    },
    "Temistocle25": {
