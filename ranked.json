@@ -701,14 +701,14 @@
     "trofei": 543,
     "clan": "I Subarubaracca"
    },
+   "hummer": {
+    "lega": "Electro 33",
+    "trofei": 469,
+    "clan": "I Subarubaracca"
+   },
    "Gladiatore": {
     "lega": "Electro 33",
     "trofei": 463,
-    "clan": "I Subarubaracca"
-   },
-   "hummer": {
-    "lega": "Electro 33",
-    "trofei": 443,
     "clan": "I Subarubaracca"
    },
    "SAM": {
@@ -873,7 +873,7 @@
    },
    "Beast": {
     "lega": "Legend III",
-    "trofei": 408,
+    "trofei": 426,
     "clan": "LJMT"
    },
    "Damiano2": {
