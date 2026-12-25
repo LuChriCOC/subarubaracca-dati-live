@@ -1,10 +1,178 @@
 {
- "aggiornato": "2026-12-24T05:08:17Z",
+ "aggiornato": "2026-12-25T09:08:31Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
  },
  "weekend": [
+  {
+   "inizio": "20261225T070000.000Z",
+   "fine": "20261228T070000.000Z",
+   "stato": "ongoing",
+   "clan": [
+    {
+     "nome": "I Subarubaracca",
+     "oro": 25454,
+     "raid": 0,
+     "completati": 0,
+     "attacchi": 6,
+     "distretti": 3,
+     "player": 1,
+     "med_att": 0,
+     "med_dif": 0
+    }
+   ],
+   "player": [
+    {
+     "nome": "Sandrone",
+     "tag": "#RLGJR8QY",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 25454
+    }
+   ],
+   "assenti": [
+    {
+     "nome": "and66nav",
+     "tag": "#QJG9URP8G"
+    },
+    {
+     "nome": "Andrea",
+     "tag": "#RPPUJJGU"
+    },
+    {
+     "nome": "Andrea ? ? ? ?",
+     "tag": "#2VJ0LG80"
+    },
+    {
+     "nome": "Andreableee",
+     "tag": "#R8280LQU2"
+    },
+    {
+     "nome": "AtTiTuDePrObLeM",
+     "tag": "#CCUVGGV9"
+    },
+    {
+     "nome": "bupalo",
+     "tag": "#L82QJY9Y9"
+    },
+    {
+     "nome": "bupalo2",
+     "tag": "#LUPU8GJ9L"
+    },
+    {
+     "nome": "Cinghiale32",
+     "tag": "#8U2VYJ80"
+    },
+    {
+     "nome": "Claude Monet",
+     "tag": "#2PY2YVYG9"
+    },
+    {
+     "nome": "DarkHawk",
+     "tag": "#2YUJGVCVV"
+    },
+    {
+     "nome": "Davide",
+     "tag": "#9CYLG928"
+    },
+    {
+     "nome": "Don Arox",
+     "tag": "#2QQ90QU2C"
+    },
+    {
+     "nome": "ethan e noah",
+     "tag": "#JP9GP2PG"
+    },
+    {
+     "nome": "GG",
+     "tag": "#QC282Y9U9"
+    },
+    {
+     "nome": "Hope",
+     "tag": "#VJRJUUVC"
+    },
+    {
+     "nome": "hummer",
+     "tag": "#LQY0C88VJ"
+    },
+    {
+     "nome": "il Greco",
+     "tag": "#9YU8Q92GL"
+    },
+    {
+     "nome": "LoRyXD16",
+     "tag": "#8GV2CCU2V"
+    },
+    {
+     "nome": "Luma",
+     "tag": "#Q9JPRL9GQ"
+    },
+    {
+     "nome": "Luma-3",
+     "tag": "#GQP8U8UC9"
+    },
+    {
+     "nome": "MaChri",
+     "tag": "#YLLQ9RJ9Y"
+    },
+    {
+     "nome": "mementomori",
+     "tag": "#QQRQ9YGYQ"
+    },
+    {
+     "nome": "Petos",
+     "tag": "#9VVV0VP"
+    },
+    {
+     "nome": "PIER",
+     "tag": "#UUGJP0RL"
+    },
+    {
+     "nome": "poa",
+     "tag": "#9QJJJ0URU"
+    },
+    {
+     "nome": "SAM",
+     "tag": "#80CPYL90Y"
+    },
+    {
+     "nome": "SIMO03",
+     "tag": "#8UP8QG90U"
+    },
+    {
+     "nome": "Spidey$",
+     "tag": "#GY00QVQQY"
+    },
+    {
+     "nome": "THE KRAKEN",
+     "tag": "#9JV82UV8"
+    },
+    {
+     "nome": "THE KRAKEN2",
+     "tag": "#QGQYR999P"
+    },
+    {
+     "nome": "THE KRAKEN3",
+     "tag": "#GC9QQV9CV"
+    },
+    {
+     "nome": "zelda",
+     "tag": "#2JRC9Y9LP"
+    },
+    {
+     "nome": "☠️☠️IT☠️☠️FF",
+     "tag": "#YU8YURG2Y"
+    },
+    {
+     "nome": "♦️CIP♥️",
+     "tag": "#V80C88G2"
+    }
+   ]
+  },
   {
    "inizio": "20261218T070000.000Z",
    "fine": "20261221T070000.000Z",
@@ -4663,37 +4831,6 @@
      "player": 0,
      "med_att": 145,
      "med_dif": 164
-    }
-   ],
-   "player": [],
-   "assenti": []
-  },
-  {
-   "inizio": "20261002T070000.000Z",
-   "fine": "20261005T070000.000Z",
-   "stato": "ended",
-   "clan": [
-    {
-     "nome": "I Subarubaracca",
-     "oro": 1316752,
-     "raid": 15,
-     "completati": null,
-     "attacchi": 295,
-     "distretti": 122,
-     "player": 0,
-     "med_att": 225,
-     "med_dif": 205
-    },
-    {
-     "nome": "LJMT",
-     "oro": 0,
-     "raid": 2,
-     "completati": null,
-     "attacchi": 0,
-     "distretti": 0,
-     "player": 0,
-     "med_att": 0,
-     "med_dif": 0
     }
    ],
    "player": [],

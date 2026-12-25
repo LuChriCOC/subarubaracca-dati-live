@@ -621,6 +621,11 @@
     "trofei": 934,
     "clan": "I Subarubaracca"
    },
+   "MaChri": {
+    "lega": "Legend III",
+    "trofei": 881,
+    "clan": "I Subarubaracca"
+   },
    "Andrea ? ? ? ?": {
     "lega": "Legend III",
     "trofei": 847,
@@ -643,7 +648,7 @@
    },
    "zelda": {
     "lega": "Legend III",
-    "trofei": 539,
+    "trofei": 565,
     "clan": "I Subarubaracca"
    },
    "LoRyXD16": {
@@ -659,6 +664,11 @@
    "bupalo": {
     "lega": "Legend III",
     "trofei": 299,
+    "clan": "I Subarubaracca"
+   },
+   "Sandrone": {
+    "lega": "Legend III",
+    "trofei": 261,
     "clan": "I Subarubaracca"
    },
    "bupalo2": {
@@ -693,7 +703,7 @@
    },
    "hummer": {
     "lega": "Electro 33",
-    "trofei": 376,
+    "trofei": 403,
     "clan": "I Subarubaracca"
    },
    "SAM": {
@@ -796,11 +806,6 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "MaChri": {
-    "lega": "Legend III",
-    "trofei": 881,
-    "clan": "I Subarubaracca"
-   },
    "Damiano": {
     "lega": "Legend I",
     "trofei": 5000,
@@ -849,11 +854,6 @@
    "Andrif94 II": {
     "lega": "Electro 33",
     "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "Sandrone": {
-    "lega": "Legend III",
-    "trofei": 261,
     "clan": "I Subarubaracca"
    },
    "TEAM Σ SIGMA": {
