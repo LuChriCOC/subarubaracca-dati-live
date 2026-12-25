@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-25T18:38:11Z",
+ "aggiornato": "2026-12-25T19:08:13Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,11 +12,11 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 210463,
+     "oro": 229636,
      "raid": 3,
      "completati": 2,
-     "attacchi": 48,
-     "distretti": 19,
+     "attacchi": 53,
+     "distretti": 21,
      "player": 11,
      "med_att": 0,
      "med_dif": 0
@@ -105,6 +105,16 @@
      "oro": 24039
     },
     {
+     "nome": "ethan e noah",
+     "tag": "#JP9GP2PG",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 24008
+    },
+    {
      "nome": "Petos",
      "tag": "#9VVV0VP",
      "in": [
@@ -123,16 +133,6 @@
      "att": 2,
      "lim": 5,
      "oro": 9395
-    },
-    {
-     "nome": "ethan e noah",
-     "tag": "#JP9GP2PG",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 1,
-     "lim": 5,
-     "oro": 4835
     },
     {
      "nome": "Gladiatore",
