@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-25T22:48:20Z",
+  "visto": "2026-12-25T22:58:13Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-25T22:48:20Z",
+  "visto": "2026-12-25T22:58:13Z",
   "stato": "inWar",
   "id": "20261224T223057.000Z",
   "inizio": "20261225T213057.000Z",
@@ -34,9 +34,9 @@
   "stelle": 8,
   "pc": 9.8,
   "attacchi": 3,
-  "stelle_av": 58,
-  "pc_av": 65.9,
-  "attacchi_av": 20,
+  "stelle_av": 66,
+  "pc_av": 73.3,
+  "attacchi_av": 24,
   "stemma_av": "oiAX_HLS2EFhzqca0tiahmTB97ixCbkDKVhaSxY3MRk",
   "livello_av": 16,
   "player": [
@@ -198,6 +198,13 @@
       "t": 152,
       "da": 26,
       "o": 11
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 132,
+      "da": 17,
+      "o": 24
      }
     ]
    },
@@ -319,6 +326,13 @@
       "t": 180,
       "da": 18,
       "o": 20
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 138,
+      "da": 17,
+      "o": 25
      }
     ]
    },
@@ -360,7 +374,15 @@
     "pos": 19,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 112,
+      "da": 5,
+      "o": 26
+     }
+    ]
    },
    {
     "nome": "hummer",
@@ -384,7 +406,15 @@
     "pos": 21,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 106,
+      "da": 5,
+      "o": 27
+     }
+    ]
    },
    {
     "nome": "Davide",
@@ -471,7 +501,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-25T22:48:20Z",
+  "visto": "2026-12-25T22:58:13Z",
   "stato": "inWar",
   "id": "20261224T225151.000Z",
   "inizio": "20261225T215151.000Z",
@@ -479,9 +509,9 @@
   "dimensione": 20,
   "attacchi_per_player": 2,
   "avversario": "Alperenler",
-  "stelle": 24,
-  "pc": 40.0,
-  "attacchi": 8,
+  "stelle": 30,
+  "pc": 50.0,
+  "attacchi": 10,
   "stelle_av": 0,
   "pc_av": 0.0,
   "attacchi_av": 0,
@@ -567,7 +597,24 @@
     "tag": "#GRJ90UY2U",
     "pos": 6,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 130,
+      "pa": 3,
+      "th": 19,
+      "o": 9
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 147,
+      "pa": 6,
+      "th": 19,
+      "o": 10
+     }
+    ],
     "dif": []
    },
    {
