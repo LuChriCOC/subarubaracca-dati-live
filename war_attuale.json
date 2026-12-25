@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-25T23:28:16Z",
+  "visto": "2026-12-25T23:38:14Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-25T23:28:16Z",
+  "visto": "2026-12-25T23:38:14Z",
   "stato": "inWar",
   "id": "20261224T223057.000Z",
   "inizio": "20261225T213057.000Z",
@@ -31,12 +31,12 @@
   "dimensione": 30,
   "attacchi_per_player": 2,
   "avversario": "The Old Guard",
-  "stelle": 24,
-  "pc": 29.4,
-  "attacchi": 9,
-  "stelle_av": 78,
-  "pc_av": 86.7,
-  "attacchi_av": 28,
+  "stelle": 29,
+  "pc": 35.6,
+  "attacchi": 11,
+  "stelle_av": 84,
+  "pc_av": 93.3,
+  "attacchi_av": 31,
   "stemma_av": "oiAX_HLS2EFhzqca0tiahmTB97ixCbkDKVhaSxY3MRk",
   "livello_av": 16,
   "player": [
@@ -70,6 +70,13 @@
       "t": 147,
       "da": 2,
       "o": 3
+     },
+     {
+      "s": 1,
+      "d": 94,
+      "t": 149,
+      "da": 29,
+      "o": 41
      }
     ]
    },
@@ -537,7 +544,15 @@
     "pos": 26,
     "th": 18,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 120,
+      "da": 9,
+      "o": 39
+     }
+    ]
    },
    {
     "nome": "♦️CIP♥️",
@@ -545,14 +560,39 @@
     "pos": 27,
     "th": 17,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 95,
+      "da": 12,
+      "o": 38
+     }
+    ]
    },
    {
     "nome": "THE KRAKEN3",
     "tag": "#GC9QQV9CV",
     "pos": 28,
     "th": 17,
-    "att": [],
+    "att": [
+     {
+      "s": 2,
+      "d": 85,
+      "t": 109,
+      "pa": 27,
+      "th": 18,
+      "o": 40
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 97,
+      "pa": 28,
+      "th": 18,
+      "o": 42
+     }
+    ],
     "dif": []
    },
    {
@@ -584,7 +624,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-25T23:28:16Z",
+  "visto": "2026-12-25T23:38:14Z",
   "stato": "inWar",
   "id": "20261224T225151.000Z",
   "inizio": "20261225T215151.000Z",
