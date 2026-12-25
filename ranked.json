@@ -646,14 +646,19 @@
     "trofei": 502,
     "clan": "I Subarubaracca"
    },
+   "zelda": {
+    "lega": "Legend III",
+    "trofei": 499,
+    "clan": "I Subarubaracca"
+   },
    "Petos": {
     "lega": "Legend III",
     "trofei": 495,
     "clan": "I Subarubaracca"
    },
-   "zelda": {
+   "bupalo": {
     "lega": "Legend III",
-    "trofei": 485,
+    "trofei": 299,
     "clan": "I Subarubaracca"
    },
    "bupalo2": {
@@ -664,11 +669,6 @@
    "Luma": {
     "lega": "Legend III",
     "trofei": 237,
-    "clan": "I Subarubaracca"
-   },
-   "bupalo": {
-    "lega": "Legend III",
-    "trofei": 234,
     "clan": "I Subarubaracca"
    },
    "AtTiTuDePrObLeM": {
