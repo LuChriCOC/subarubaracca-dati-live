@@ -1,8 +1,29 @@
 {
+ "LJMT": {
+  "clan": "LJMT",
+  "tag": "#2R2L22YU2",
+  "visto": "2026-12-25T22:08:24Z",
+  "stato": "notInWar",
+  "id": null,
+  "inizio": null,
+  "fine": null,
+  "dimensione": null,
+  "attacchi_per_player": null,
+  "avversario": "",
+  "stelle": 0,
+  "pc": 0.0,
+  "attacchi": 0,
+  "stelle_av": 0,
+  "pc_av": 0.0,
+  "attacchi_av": 0,
+  "stemma_av": "H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M",
+  "livello_av": 0,
+  "player": []
+ },
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-25T21:58:33Z",
+  "visto": "2026-12-25T22:08:24Z",
   "stato": "inWar",
   "id": "20261224T223057.000Z",
   "inizio": "20261225T213057.000Z",
@@ -13,9 +34,9 @@
   "stelle": 6,
   "pc": 6.7,
   "attacchi": 2,
-  "stelle_av": 38,
-  "pc_av": 42.7,
-  "attacchi_av": 13,
+  "stelle_av": 41,
+  "pc_av": 46.0,
+  "attacchi_av": 14,
   "stemma_av": "oiAX_HLS2EFhzqca0tiahmTB97ixCbkDKVhaSxY3MRk",
   "livello_av": 16,
   "player": [
@@ -210,7 +231,15 @@
     "pos": 12,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 128,
+      "da": 20,
+      "o": 16
+     }
+    ]
    },
    {
     "nome": "zelda",
@@ -385,7 +414,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-25T21:58:33Z",
+  "visto": "2026-12-25T22:08:24Z",
   "stato": "inWar",
   "id": "20261224T225151.000Z",
   "inizio": "20261225T215151.000Z",
@@ -563,26 +592,5 @@
     "dif": []
    }
   ]
- },
- "LJMT": {
-  "clan": "LJMT",
-  "tag": "#2R2L22YU2",
-  "visto": "2026-12-25T21:58:33Z",
-  "stato": "notInWar",
-  "id": null,
-  "inizio": null,
-  "fine": null,
-  "dimensione": null,
-  "attacchi_per_player": null,
-  "avversario": "",
-  "stelle": 0,
-  "pc": 0.0,
-  "attacchi": 0,
-  "stelle_av": 0,
-  "pc_av": 0.0,
-  "attacchi_av": 0,
-  "stemma_av": "H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M",
-  "livello_av": 0,
-  "player": []
  }
 }
