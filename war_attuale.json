@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-25T21:08:13Z",
+  "visto": "2026-12-25T21:38:35Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,20 +23,20 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-25T21:08:13Z",
-  "stato": "preparation",
+  "visto": "2026-12-25T21:38:35Z",
+  "stato": "inWar",
   "id": "20261224T223057.000Z",
   "inizio": "20261225T213057.000Z",
   "fine": "20261226T213057.000Z",
   "dimensione": 30,
   "attacchi_per_player": 2,
   "avversario": "The Old Guard",
-  "stelle": 0,
-  "pc": 0.0,
-  "attacchi": 0,
-  "stelle_av": 0,
-  "pc_av": 0.0,
-  "attacchi_av": 0,
+  "stelle": 3,
+  "pc": 3.3,
+  "attacchi": 1,
+  "stelle_av": 32,
+  "pc_av": 36.0,
+  "attacchi_av": 11,
   "stemma_av": "oiAX_HLS2EFhzqca0tiahmTB97ixCbkDKVhaSxY3MRk",
   "livello_av": 16,
   "player": [
@@ -45,8 +45,25 @@
     "tag": "#2YUJGVCVV",
     "pos": 1,
     "th": 19,
-    "att": [],
-    "dif": []
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 120,
+      "pa": 1,
+      "th": 19,
+      "o": 9
+     }
+    ],
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 147,
+      "da": 2,
+      "o": 3
+     }
+    ]
    },
    {
     "nome": "MaChri",
@@ -54,7 +71,15 @@
     "pos": 2,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 116,
+      "da": 3,
+      "o": 1
+     }
+    ]
    },
    {
     "nome": "PIER",
@@ -62,7 +87,15 @@
     "pos": 3,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 125,
+      "da": 8,
+      "o": 4
+     }
+    ]
    },
    {
     "nome": "Luma",
@@ -70,7 +103,15 @@
     "pos": 4,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 141,
+      "da": 1,
+      "o": 8
+     }
+    ]
    },
    {
     "nome": "Cinghiale32",
@@ -78,7 +119,15 @@
     "pos": 5,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 120,
+      "da": 3,
+      "o": 7
+     }
+    ]
    },
    {
     "nome": "THE KRAKEN2",
@@ -86,7 +135,15 @@
     "pos": 6,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 161,
+      "da": 19,
+      "o": 6
+     }
+    ]
    },
    {
     "nome": "THE KRAKEN",
@@ -94,7 +151,15 @@
     "pos": 7,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 132,
+      "da": 8,
+      "o": 10
+     }
+    ]
    },
    {
     "nome": "Petos",
@@ -102,7 +167,15 @@
     "pos": 8,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 156,
+      "da": 2,
+      "o": 12
+     }
+    ]
    },
    {
     "nome": "mementomori",
@@ -110,7 +183,15 @@
     "pos": 9,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 80,
+      "t": 152,
+      "da": 26,
+      "o": 11
+     }
+    ]
    },
    {
     "nome": "Don Arox",
@@ -150,7 +231,15 @@
     "pos": 14,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 132,
+      "da": 12,
+      "o": 5
+     }
+    ]
    },
    {
     "nome": "SAM",
@@ -214,7 +303,15 @@
     "pos": 22,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 136,
+      "da": 26,
+      "o": 2
+     }
+    ]
    },
    {
     "nome": "Claude Monet",
@@ -285,7 +382,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-25T21:08:13Z",
+  "visto": "2026-12-25T21:38:35Z",
   "stato": "preparation",
   "id": "20261224T225151.000Z",
   "inizio": "20261225T215151.000Z",

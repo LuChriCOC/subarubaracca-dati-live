@@ -638,7 +638,7 @@
    },
    "Andrea": {
     "lega": "Legend III",
-    "trofei": 716,
+    "trofei": 739,
     "clan": "I Subarubaracca"
    },
    "Petos": {
@@ -701,14 +701,14 @@
     "trofei": 543,
     "clan": "I Subarubaracca"
    },
+   "Gladiatore": {
+    "lega": "Electro 33",
+    "trofei": 489,
+    "clan": "I Subarubaracca"
+   },
    "hummer": {
     "lega": "Electro 33",
     "trofei": 469,
-    "clan": "I Subarubaracca"
-   },
-   "Gladiatore": {
-    "lega": "Electro 33",
-    "trofei": 463,
     "clan": "I Subarubaracca"
    },
    "SAM": {
