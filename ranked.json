@@ -656,6 +656,11 @@
     "trofei": 693,
     "clan": "I Subarubaracca"
    },
+   "Luma": {
+    "lega": "Legend III",
+    "trofei": 521,
+    "clan": "I Subarubaracca"
+   },
    "AtTiTuDePrObLeM": {
     "lega": "Legend III",
     "trofei": 158,
@@ -726,6 +731,11 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "MaChri": {
+    "lega": "Legend III",
+    "trofei": 950,
+    "clan": "LJMT"
+   },
    "Beast": {
     "lega": "Legend III",
     "trofei": 754,
@@ -776,6 +786,11 @@
     "trofei": 0,
     "clan": "LJMT"
    },
+   "Luma-2": {
+    "lega": "Witch 17",
+    "trofei": 0,
+    "clan": "LJMT"
+   },
    "Andreableeee": {
     "lega": "Unranked",
     "trofei": 0,
@@ -801,11 +816,6 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "MaChri": {
-    "lega": "Legend III",
-    "trofei": 950,
-    "clan": "I Subarubaracca"
-   },
    "Damiano": {
     "lega": "Legend I",
     "trofei": 5000,
@@ -824,11 +834,6 @@
    "Mast3rPlay": {
     "lega": "Legend II",
     "trofei": 330,
-    "clan": "I Subarubaracca"
-   },
-   "Luma": {
-    "lega": "Legend III",
-    "trofei": 521,
     "clan": "I Subarubaracca"
    },
    "• Roby D •": {
@@ -910,11 +915,6 @@
     "lega": "Titan 27",
     "trofei": 0,
     "clan": "LJMT"
-   },
-   "Luma-2": {
-    "lega": "Witch 17",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
    }
   }
  }
