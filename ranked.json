@@ -651,6 +651,11 @@
     "trofei": 739,
     "clan": "I Subarubaracca"
    },
+   "bupalo2": {
+    "lega": "Legend III",
+    "trofei": 720,
+    "clan": "I Subarubaracca"
+   },
    "LoRyXD16": {
     "lega": "Legend III",
     "trofei": 707,
@@ -661,14 +666,9 @@
     "trofei": 674,
     "clan": "I Subarubaracca"
    },
-   "bupalo2": {
-    "lega": "Legend III",
-    "trofei": 640,
-    "clan": "I Subarubaracca"
-   },
    "bupalo": {
     "lega": "Legend III",
-    "trofei": 558,
+    "trofei": 630,
     "clan": "I Subarubaracca"
    },
    "Luma": {
@@ -679,16 +679,6 @@
    "AtTiTuDePrObLeM": {
     "lega": "Legend III",
     "trofei": 158,
-    "clan": "I Subarubaracca"
-   },
-   "THE KRAKEN2": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "THE KRAKEN": {
-    "lega": "Electro 33",
-    "trofei": 908,
     "clan": "I Subarubaracca"
    },
    "and66nav": {
@@ -741,11 +731,6 @@
     "trofei": 380,
     "clan": "I Subarubaracca"
    },
-   "THE KRAKEN3": {
-    "lega": "Dragon 29",
-    "trofei": 696,
-    "clan": "I Subarubaracca"
-   },
    "SIMO03": {
     "lega": "Dragon 28",
     "trofei": 159,
@@ -766,9 +751,24 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "THE KRAKEN2": {
+    "lega": "Legend III",
+    "trofei": 0,
+    "clan": "LJMT"
+   },
+   "THE KRAKEN": {
+    "lega": "Electro 33",
+    "trofei": 908,
+    "clan": "LJMT"
+   },
    "Pierone11": {
     "lega": "Dragon 30",
     "trofei": 0,
+    "clan": "LJMT"
+   },
+   "THE KRAKEN3": {
+    "lega": "Dragon 29",
+    "trofei": 715,
     "clan": "LJMT"
    },
    "___Samu___": {
