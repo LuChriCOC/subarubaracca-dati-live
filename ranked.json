@@ -676,11 +676,6 @@
     "trofei": 589,
     "clan": "I Subarubaracca"
    },
-   "Gladiatore": {
-    "lega": "Electro 33",
-    "trofei": 583,
-    "clan": "I Subarubaracca"
-   },
    "ethan e noah": {
     "lega": "Electro 33",
     "trofei": 0,
@@ -861,6 +856,11 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "Gladiatore": {
+    "lega": "Electro 33",
+    "trofei": 583,
+    "clan": "I Subarubaracca"
+   },
    "⚔️Trouble⚔️": {
     "lega": "Electro 33",
     "trofei": 0,
@@ -893,7 +893,7 @@
    },
    "Giulia": {
     "lega": "P.E.K.K.A 24",
-    "trofei": 318,
+    "trofei": 358,
     "clan": "LJMT"
    },
    "milk": {
