@@ -793,16 +793,11 @@
    },
    "Giulia": {
     "lega": "P.E.K.K.A 24",
-    "trofei": 358,
+    "trofei": 398,
     "clan": "LJMT"
    },
    "___Samu___": {
     "lega": "P.E.K.K.A 22",
-    "trofei": 0,
-    "clan": "LJMT"
-   },
-   "Luma-2": {
-    "lega": "Witch 17",
     "trofei": 0,
     "clan": "LJMT"
    },
@@ -915,6 +910,11 @@
     "lega": "Titan 27",
     "trofei": 0,
     "clan": "LJMT"
+   },
+   "Luma-2": {
+    "lega": "Witch 17",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
    }
   }
  }
