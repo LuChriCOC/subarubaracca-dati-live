@@ -716,11 +716,6 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "GG": {
-    "lega": "Electro 33",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "Claude Monet": {
     "lega": "Electro 32",
     "trofei": 301,
@@ -870,6 +865,11 @@
     "lega": "Legend III",
     "trofei": 640,
     "clan": "LJMT"
+   },
+   "GG": {
+    "lega": "Electro 33",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
    },
    "Damiano2": {
     "lega": "P.E.K.K.A 24",
