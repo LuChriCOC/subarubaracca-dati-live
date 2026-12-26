@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-26T11:08:17Z",
+ "aggiornato": "2026-12-26T12:08:32Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,12 +12,12 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 431374,
+     "oro": 440739,
      "raid": 5,
      "completati": 4,
-     "attacchi": 101,
+     "attacchi": 103,
      "distretti": 39,
-     "player": 19,
+     "player": 20,
      "med_att": 0,
      "med_dif": 0
     },
@@ -203,6 +203,16 @@
      "att": 3,
      "lim": 6,
      "oro": 12174
+    },
+    {
+     "nome": "Luma-2",
+     "tag": "#G98Q0C9UU",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 2,
+     "lim": 5,
+     "oro": 9365
     },
     {
      "nome": "DarkHawk",

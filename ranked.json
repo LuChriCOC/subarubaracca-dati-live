@@ -618,7 +618,7 @@
    },
    "Sandrone": {
     "lega": "Legend III",
-    "trofei": 902,
+    "trofei": 917,
     "clan": "I Subarubaracca"
    },
    "Andrea ? ? ? ?": {
@@ -646,19 +646,19 @@
     "trofei": 739,
     "clan": "I Subarubaracca"
    },
+   "LoRyXD16": {
+    "lega": "Legend III",
+    "trofei": 682,
+    "clan": "I Subarubaracca"
+   },
    "zelda": {
     "lega": "Legend III",
     "trofei": 659,
     "clan": "I Subarubaracca"
    },
-   "LoRyXD16": {
-    "lega": "Legend III",
-    "trofei": 642,
-    "clan": "I Subarubaracca"
-   },
    "bupalo2": {
     "lega": "Legend III",
-    "trofei": 560,
+    "trofei": 640,
     "clan": "I Subarubaracca"
    },
    "bupalo": {
@@ -744,6 +744,11 @@
    "SIMO03": {
     "lega": "Dragon 28",
     "trofei": 159,
+    "clan": "I Subarubaracca"
+   },
+   "Luma-2": {
+    "lega": "Witch 17",
+    "trofei": 0,
     "clan": "I Subarubaracca"
    },
    "Spidey$": {
@@ -910,11 +915,6 @@
     "lega": "Titan 27",
     "trofei": 0,
     "clan": "LJMT"
-   },
-   "Luma-2": {
-    "lega": "Witch 17",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
    }
   }
  }

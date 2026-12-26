@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-26T11:08:16Z",
+  "visto": "2026-12-26T12:08:30Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-26T11:08:16Z",
+  "visto": "2026-12-26T12:08:30Z",
   "stato": "inWar",
   "id": "20261224T223057.000Z",
   "inizio": "20261225T213057.000Z",
@@ -31,12 +31,12 @@
   "dimensione": 30,
   "attacchi_per_player": 2,
   "avversario": "The Old Guard",
-  "stelle": 73,
-  "pc": 84.2,
-  "attacchi": 33,
+  "stelle": 81,
+  "pc": 91.2,
+  "attacchi": 36,
   "stelle_av": 90,
   "pc_av": 100.0,
-  "attacchi_av": 38,
+  "attacchi_av": 39,
   "stemma_av": "oiAX_HLS2EFhzqca0tiahmTB97ixCbkDKVhaSxY3MRk",
   "livello_av": 16,
   "player": [
@@ -91,6 +91,13 @@
       "t": 180,
       "da": 28,
       "o": 69
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 137,
+      "da": 4,
+      "o": 75
      }
     ]
    },
@@ -433,6 +440,14 @@
       "pa": 22,
       "th": 19,
       "o": 68
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 98,
+      "pa": 23,
+      "th": 19,
+      "o": 74
      }
     ],
     "dif": [
@@ -766,7 +781,24 @@
     "tag": "#QJG9URP8G",
     "pos": 26,
     "th": 18,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 112,
+      "pa": 30,
+      "th": 17,
+      "o": 72
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 157,
+      "pa": 29,
+      "th": 18,
+      "o": 73
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -863,7 +895,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-26T11:08:16Z",
+  "visto": "2026-12-26T12:08:30Z",
   "stato": "inWar",
   "id": "20261224T225151.000Z",
   "inizio": "20261225T215151.000Z",
@@ -871,9 +903,9 @@
   "dimensione": 20,
   "attacchi_per_player": 2,
   "avversario": "Alperenler",
-  "stelle": 53,
-  "pc": 89.1,
-  "attacchi": 18,
+  "stelle": 60,
+  "pc": 100.0,
+  "attacchi": 22,
   "stelle_av": 40,
   "pc_av": 67.7,
   "attacchi_av": 17,
@@ -951,7 +983,24 @@
     "tag": "#V9CPPV8G",
     "pos": 3,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 122,
+      "pa": 13,
+      "th": 18,
+      "o": 37
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 157,
+      "pa": 1,
+      "th": 19,
+      "o": 38
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -1041,7 +1090,16 @@
     "tag": "#Q2JCV890C",
     "pos": 8,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 96,
+      "pa": 18,
+      "th": 15,
+      "o": 39
+     }
+    ],
     "dif": []
    },
    {
@@ -1057,6 +1115,14 @@
       "pa": 8,
       "th": 19,
       "o": 33
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 120,
+      "pa": 11,
+      "th": 18,
+      "o": 36
      }
     ],
     "dif": []
