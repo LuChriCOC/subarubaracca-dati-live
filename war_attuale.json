@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-26T19:08:37Z",
+  "visto": "2026-12-26T19:38:19Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-26T19:08:37Z",
+  "visto": "2026-12-26T19:38:19Z",
   "stato": "inWar",
   "id": "20261224T223057.000Z",
   "inizio": "20261225T213057.000Z",
@@ -33,10 +33,10 @@
   "avversario": "The Old Guard",
   "stelle": 88,
   "pc": 98.5,
-  "attacchi": 40,
+  "attacchi": 41,
   "stelle_av": 90,
   "pc_av": 100.0,
-  "attacchi_av": 47,
+  "attacchi_av": 48,
   "stemma_av": "oiAX_HLS2EFhzqca0tiahmTB97ixCbkDKVhaSxY3MRk",
   "livello_av": 16,
   "player": [
@@ -113,7 +113,16 @@
     "tag": "#YLLQ9RJ9Y",
     "pos": 2,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 141,
+      "pa": 1,
+      "th": 19,
+      "o": 89
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -895,6 +904,13 @@
       "t": 120,
       "da": 9,
       "o": 39
+     },
+     {
+      "s": 0,
+      "d": 8,
+      "t": 180,
+      "da": 27,
+      "o": 88
      }
     ]
    },
@@ -984,7 +1000,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-26T19:08:37Z",
+  "visto": "2026-12-26T19:38:19Z",
   "stato": "inWar",
   "id": "20261224T225151.000Z",
   "inizio": "20261225T215151.000Z",
@@ -994,10 +1010,10 @@
   "avversario": "Alperenler",
   "stelle": 60,
   "pc": 100.0,
-  "attacchi": 27,
-  "stelle_av": 57,
-  "pc_av": 98.0,
-  "attacchi_av": 29,
+  "attacchi": 28,
+  "stelle_av": 58,
+  "pc_av": 98.5,
+  "attacchi_av": 32,
   "stemma_av": "Hs6lmM9fEZMFR2frALBfdIQCO46oH7vzPYqufkq01zY",
   "livello_av": 23,
   "player": [
@@ -1160,6 +1176,13 @@
       "t": 169,
       "da": 15,
       "o": 50
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 131,
+      "da": 7,
+      "o": 59
      }
     ]
    },
@@ -1242,6 +1265,20 @@
       "t": 163,
       "da": 4,
       "o": 53
+     },
+     {
+      "s": 2,
+      "d": 97,
+      "t": 150,
+      "da": 9,
+      "o": 57
+     },
+     {
+      "s": 2,
+      "d": 93,
+      "t": 112,
+      "da": 5,
+      "o": 58
      }
     ]
    },
@@ -1570,7 +1607,16 @@
     "tag": "#G98Q0C9UU",
     "pos": 19,
     "th": 15,
-    "att": [],
+    "att": [
+     {
+      "s": 2,
+      "d": 63,
+      "t": 101,
+      "pa": 14,
+      "th": 17,
+      "o": 60
+     }
+    ],
     "dif": [
      {
       "s": 3,
