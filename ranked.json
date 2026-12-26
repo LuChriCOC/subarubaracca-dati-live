@@ -608,17 +608,17 @@
    },
    "Don Arox": {
     "lega": "Legend III",
-    "trofei": 1147,
+    "trofei": 1162,
+    "clan": "I Subarubaracca"
+   },
+   "Sandrone": {
+    "lega": "Legend III",
+    "trofei": 1127,
     "clan": "I Subarubaracca"
    },
    "Hope": {
     "lega": "Legend III",
     "trofei": 966,
-    "clan": "I Subarubaracca"
-   },
-   "Sandrone": {
-    "lega": "Legend III",
-    "trofei": 917,
     "clan": "I Subarubaracca"
    },
    "Andrea ? ? ? ?": {
@@ -633,7 +633,7 @@
    },
    "mementomori": {
     "lega": "Legend III",
-    "trofei": 864,
+    "trofei": 877,
     "clan": "I Subarubaracca"
    },
    "Petos": {
@@ -653,7 +653,7 @@
    },
    "zelda": {
     "lega": "Legend III",
-    "trofei": 659,
+    "trofei": 674,
     "clan": "I Subarubaracca"
    },
    "bupalo2": {
@@ -681,6 +681,11 @@
     "trofei": 887,
     "clan": "I Subarubaracca"
    },
+   "and66nav": {
+    "lega": "Electro 33",
+    "trofei": 626,
+    "clan": "I Subarubaracca"
+   },
    "hummer": {
     "lega": "Electro 33",
     "trofei": 589,
@@ -696,11 +701,6 @@
     "trofei": 555,
     "clan": "I Subarubaracca"
    },
-   "and66nav": {
-    "lega": "Electro 33",
-    "trofei": 554,
-    "clan": "I Subarubaracca"
-   },
    "ethan e noah": {
     "lega": "Electro 33",
     "trofei": 0,
@@ -713,7 +713,7 @@
    },
    "Claude Monet": {
     "lega": "Electro 32",
-    "trofei": 281,
+    "trofei": 301,
     "clan": "I Subarubaracca"
    },
    "il Greco": {
@@ -733,7 +733,7 @@
    },
    "♦️CIP♥️": {
     "lega": "Dragon 30",
-    "trofei": 368,
+    "trofei": 380,
     "clan": "I Subarubaracca"
    },
    "THE KRAKEN3": {
@@ -873,7 +873,7 @@
    },
    "Beast": {
     "lega": "Legend III",
-    "trofei": 497,
+    "trofei": 600,
     "clan": "LJMT"
    },
    "Damiano2": {
