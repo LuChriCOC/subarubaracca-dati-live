@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-26T18:08:27Z",
+  "visto": "2026-12-26T18:38:22Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-26T18:08:27Z",
+  "visto": "2026-12-26T18:38:22Z",
   "stato": "inWar",
   "id": "20261224T223057.000Z",
   "inizio": "20261225T213057.000Z",
@@ -36,7 +36,7 @@
   "attacchi": 40,
   "stelle_av": 90,
   "pc_av": 100.0,
-  "attacchi_av": 44,
+  "attacchi_av": 45,
   "stemma_av": "oiAX_HLS2EFhzqca0tiahmTB97ixCbkDKVhaSxY3MRk",
   "livello_av": 16,
   "player": [
@@ -379,6 +379,13 @@
       "t": 154,
       "da": 1,
       "o": 15
+     },
+     {
+      "s": 2,
+      "d": 91,
+      "t": 180,
+      "da": 27,
+      "o": 85
      }
     ]
    },
@@ -963,7 +970,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-26T18:08:27Z",
+  "visto": "2026-12-26T18:38:22Z",
   "stato": "inWar",
   "id": "20261224T225151.000Z",
   "inizio": "20261225T215151.000Z",
@@ -973,10 +980,10 @@
   "avversario": "Alperenler",
   "stelle": 60,
   "pc": 100.0,
-  "attacchi": 24,
-  "stelle_av": 47,
-  "pc_av": 79.7,
-  "attacchi_av": 23,
+  "attacchi": 25,
+  "stelle_av": 57,
+  "pc_av": 98.0,
+  "attacchi_av": 29,
   "stemma_av": "Hs6lmM9fEZMFR2frALBfdIQCO46oH7vzPYqufkq01zY",
   "livello_av": 23,
   "player": [
@@ -1125,7 +1132,22 @@
     "pos": 5,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 85,
+      "t": 144,
+      "da": 6,
+      "o": 48
+     },
+     {
+      "s": 2,
+      "d": 93,
+      "t": 169,
+      "da": 15,
+      "o": 50
+     }
+    ]
    },
    {
     "nome": "PetoKappa",
@@ -1150,7 +1172,15 @@
       "o": 10
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 74,
+      "t": 152,
+      "da": 9,
+      "o": 51
+     }
+    ]
    },
    {
     "nome": "PigsKing32",
@@ -1158,7 +1188,15 @@
     "pos": 7,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 174,
+      "da": 4,
+      "o": 52
+     }
+    ]
    },
    {
     "nome": "Beast",
@@ -1183,7 +1221,15 @@
       "o": 40
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 92,
+      "t": 163,
+      "da": 4,
+      "o": 53
+     }
+    ]
    },
    {
     "nome": "Mal75",
@@ -1215,6 +1261,13 @@
       "t": 180,
       "da": 14,
       "o": 46
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 137,
+      "da": 6,
+      "o": 49
      }
     ]
    },
@@ -1381,7 +1434,16 @@
     "tag": "#2Q9QCUU9U",
     "pos": 16,
     "th": 17,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 142,
+      "pa": 19,
+      "th": 17,
+      "o": 54
+     }
+    ],
     "dif": [
      {
       "s": 2,
