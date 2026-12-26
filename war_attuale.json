@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-26T09:08:15Z",
+  "visto": "2026-12-26T10:08:14Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-26T09:08:15Z",
+  "visto": "2026-12-26T10:08:14Z",
   "stato": "inWar",
   "id": "20261224T223057.000Z",
   "inizio": "20261225T213057.000Z",
@@ -31,9 +31,9 @@
   "dimensione": 30,
   "attacchi_per_player": 2,
   "avversario": "The Old Guard",
-  "stelle": 69,
-  "pc": 81.5,
-  "attacchi": 30,
+  "stelle": 73,
+  "pc": 84.2,
+  "attacchi": 32,
   "stelle_av": 90,
   "pc_av": 100.0,
   "attacchi_av": 36,
@@ -247,6 +247,14 @@
       "pa": 15,
       "th": 19,
       "o": 65
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 164,
+      "pa": 19,
+      "th": 19,
+      "o": 67
      }
     ],
     "dif": [
@@ -403,7 +411,16 @@
     "tag": "#2JRC9Y9LP",
     "pos": 13,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 2,
+      "d": 70,
+      "t": 180,
+      "pa": 22,
+      "th": 19,
+      "o": 68
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -823,7 +840,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-26T09:08:15Z",
+  "visto": "2026-12-26T10:08:14Z",
   "stato": "inWar",
   "id": "20261224T225151.000Z",
   "inizio": "20261225T215151.000Z",
@@ -834,9 +851,9 @@
   "stelle": 30,
   "pc": 50.0,
   "attacchi": 10,
-  "stelle_av": 14,
-  "pc_av": 23.6,
-  "attacchi_av": 6,
+  "stelle_av": 24,
+  "pc_av": 40.0,
+  "attacchi_av": 10,
   "stemma_av": "Hs6lmM9fEZMFR2frALBfdIQCO46oH7vzPYqufkq01zY",
   "livello_av": 23,
   "player": [
@@ -863,7 +880,15 @@
       "o": 4
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 124,
+      "da": 1,
+      "o": 20
+     }
+    ]
    },
    {
     "nome": "Cinghiale_32",
@@ -977,7 +1002,15 @@
     "pos": 11,
     "th": 18,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 113,
+      "da": 11,
+      "o": 18
+     }
+    ]
    },
    {
     "nome": "milk",
@@ -1001,7 +1034,15 @@
     "pos": 14,
     "th": 17,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 62,
+      "t": 79,
+      "da": 16,
+      "o": 19
+     }
+    ]
    },
    {
     "nome": "Damiano2",
@@ -1009,7 +1050,15 @@
     "pos": 15,
     "th": 17,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 68,
+      "t": 107,
+      "da": 16,
+      "o": 17
+     }
+    ]
    },
    {
     "nome": "Giulia",
