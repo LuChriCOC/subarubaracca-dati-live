@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-26T13:08:18Z",
+  "visto": "2026-12-26T14:08:21Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-26T13:08:18Z",
+  "visto": "2026-12-26T14:08:21Z",
   "stato": "inWar",
   "id": "20261224T223057.000Z",
   "inizio": "20261225T213057.000Z",
@@ -31,9 +31,9 @@
   "dimensione": 30,
   "attacchi_per_player": 2,
   "avversario": "The Old Guard",
-  "stelle": 81,
-  "pc": 91.2,
-  "attacchi": 36,
+  "stelle": 84,
+  "pc": 94.5,
+  "attacchi": 37,
   "stelle_av": 90,
   "pc_av": 100.0,
   "attacchi_av": 42,
@@ -663,6 +663,14 @@
       "pa": 19,
       "th": 19,
       "o": 45
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 113,
+      "pa": 25,
+      "th": 19,
+      "o": 79
      }
     ],
     "dif": [
@@ -916,7 +924,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-26T13:08:18Z",
+  "visto": "2026-12-26T14:08:21Z",
   "stato": "inWar",
   "id": "20261224T225151.000Z",
   "inizio": "20261225T215151.000Z",
@@ -926,10 +934,10 @@
   "avversario": "Alperenler",
   "stelle": 60,
   "pc": 100.0,
-  "attacchi": 23,
-  "stelle_av": 40,
-  "pc_av": 67.7,
-  "attacchi_av": 17,
+  "attacchi": 24,
+  "stelle_av": 41,
+  "pc_av": 69.6,
+  "attacchi_av": 18,
   "stemma_av": "Hs6lmM9fEZMFR2frALBfdIQCO46oH7vzPYqufkq01zY",
   "livello_av": 23,
   "player": [
@@ -1242,6 +1250,13 @@
       "t": 79,
       "da": 16,
       "o": 19
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 116,
+      "da": 12,
+      "o": 42
      }
     ]
    },
@@ -1410,6 +1425,14 @@
       "pa": 18,
       "th": 15,
       "o": 29
+     },
+     {
+      "s": 0,
+      "d": 44,
+      "t": 144,
+      "pa": 1,
+      "th": 19,
+      "o": 41
      }
     ],
     "dif": [

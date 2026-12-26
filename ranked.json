@@ -598,7 +598,7 @@
   "2026-12": {
    "DarkHawk": {
     "lega": "Legend II",
-    "trofei": 1161,
+    "trofei": 1195,
     "clan": "I Subarubaracca"
    },
    "Cinghiale32": {
@@ -648,7 +648,7 @@
    },
    "LoRyXD16": {
     "lega": "Legend III",
-    "trofei": 682,
+    "trofei": 707,
     "clan": "I Subarubaracca"
    },
    "zelda": {
@@ -678,12 +678,17 @@
    },
    "THE KRAKEN": {
     "lega": "Electro 33",
-    "trofei": 887,
+    "trofei": 908,
     "clan": "I Subarubaracca"
    },
    "and66nav": {
     "lega": "Electro 33",
     "trofei": 626,
+    "clan": "I Subarubaracca"
+   },
+   "SAM": {
+    "lega": "Electro 33",
+    "trofei": 625,
     "clan": "I Subarubaracca"
    },
    "hummer": {
@@ -694,11 +699,6 @@
    "Gladiatore": {
     "lega": "Electro 33",
     "trofei": 583,
-    "clan": "I Subarubaracca"
-   },
-   "SAM": {
-    "lega": "Electro 33",
-    "trofei": 555,
     "clan": "I Subarubaracca"
    },
    "ethan e noah": {
@@ -903,7 +903,7 @@
    },
    "milk": {
     "lega": "Dragon 28",
-    "trofei": 378,
+    "trofei": 397,
     "clan": "LJMT"
    },
    "Petonella": {
