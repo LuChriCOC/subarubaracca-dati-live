@@ -601,6 +601,11 @@
     "trofei": 1161,
     "clan": "I Subarubaracca"
    },
+   "PetoKappa": {
+    "lega": "Legend II",
+    "trofei": 856,
+    "clan": "I Subarubaracca"
+   },
    "Cinghiale32": {
     "lega": "Legend II",
     "trofei": 0,
@@ -636,6 +641,11 @@
     "trofei": 872,
     "clan": "I Subarubaracca"
    },
+   "mementomori": {
+    "lega": "Legend III",
+    "trofei": 777,
+    "clan": "I Subarubaracca"
+   },
    "Andrea": {
     "lega": "Legend III",
     "trofei": 739,
@@ -644,11 +654,6 @@
    "Petos": {
     "lega": "Legend III",
     "trofei": 736,
-    "clan": "I Subarubaracca"
-   },
-   "mementomori": {
-    "lega": "Legend III",
-    "trofei": 666,
     "clan": "I Subarubaracca"
    },
    "zelda": {
@@ -671,14 +676,14 @@
     "trofei": 387,
     "clan": "I Subarubaracca"
    },
+   "Sandrone": {
+    "lega": "Legend III",
+    "trofei": 311,
+    "clan": "I Subarubaracca"
+   },
    "Luma": {
     "lega": "Legend III",
     "trofei": 298,
-    "clan": "I Subarubaracca"
-   },
-   "Sandrone": {
-    "lega": "Legend III",
-    "trofei": 290,
     "clan": "I Subarubaracca"
    },
    "AtTiTuDePrObLeM": {
@@ -830,11 +835,6 @@
     "lega": "Legend II",
     "trofei": 682,
     "clan": "I Subarubaracca"
-   },
-   "PetoKappa": {
-    "lega": "Legend II",
-    "trofei": 856,
-    "clan": "LJMT"
    },
    "PigsKing32": {
     "lega": "Legend III",

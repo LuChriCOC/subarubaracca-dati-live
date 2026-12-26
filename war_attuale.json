@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-26T07:08:22Z",
+  "visto": "2026-12-26T08:08:15Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-26T07:08:22Z",
+  "visto": "2026-12-26T08:08:15Z",
   "stato": "inWar",
   "id": "20261224T223057.000Z",
   "inizio": "20261225T213057.000Z",
@@ -31,9 +31,9 @@
   "dimensione": 30,
   "attacchi_per_player": 2,
   "avversario": "The Old Guard",
-  "stelle": 47,
-  "pc": 54.9,
-  "attacchi": 20,
+  "stelle": 58,
+  "pc": 67.6,
+  "attacchi": 24,
   "stelle_av": 90,
   "pc_av": 100.0,
   "attacchi_av": 36,
@@ -238,7 +238,24 @@
     "tag": "#QQRQ9YGYQ",
     "pos": 9,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 130,
+      "pa": 18,
+      "th": 19,
+      "o": 59
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 156,
+      "pa": 21,
+      "th": 19,
+      "o": 60
+     }
+    ],
     "dif": [
      {
       "s": 2,
@@ -302,6 +319,14 @@
       "pa": 3,
       "th": 19,
       "o": 22
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 136,
+      "pa": 16,
+      "th": 19,
+      "o": 58
      }
     ],
     "dif": [
@@ -545,7 +570,16 @@
     "tag": "#LQY0C88VJ",
     "pos": 20,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 2,
+      "d": 81,
+      "t": 165,
+      "pa": 24,
+      "th": 19,
+      "o": 57
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -738,7 +772,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-26T07:08:22Z",
+  "visto": "2026-12-26T08:08:15Z",
   "stato": "inWar",
   "id": "20261224T225151.000Z",
   "inizio": "20261225T215151.000Z",
@@ -749,9 +783,9 @@
   "stelle": 30,
   "pc": 50.0,
   "attacchi": 10,
-  "stelle_av": 4,
-  "pc_av": 7.8,
-  "attacchi_av": 2,
+  "stelle_av": 14,
+  "pc_av": 23.6,
+  "attacchi_av": 6,
   "stemma_av": "Hs6lmM9fEZMFR2frALBfdIQCO46oH7vzPYqufkq01zY",
   "livello_av": 23,
   "player": [
@@ -972,6 +1006,13 @@
       "t": 150,
       "da": 17,
       "o": 12
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 141,
+      "da": 18,
+      "o": 16
      }
     ]
    },
@@ -998,7 +1039,15 @@
       "o": 6
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 152,
+      "da": 18,
+      "o": 15
+     }
+    ]
    },
    {
     "nome": "Luma-2",
@@ -1006,7 +1055,15 @@
     "pos": 19,
     "th": 15,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 135,
+      "da": 20,
+      "o": 14
+     }
+    ]
    },
    {
     "nome": "PurplePier",
@@ -1014,7 +1071,15 @@
     "pos": 20,
     "th": 14,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 105,
+      "da": 20,
+      "o": 13
+     }
+    ]
    }
   ]
  }

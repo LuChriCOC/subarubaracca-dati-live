@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-26T05:08:14Z",
+ "aggiornato": "2026-12-26T08:08:16Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,12 +12,12 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 324657,
+     "oro": 355569,
      "raid": 4,
      "completati": 3,
-     "attacchi": 76,
-     "distretti": 29,
-     "player": 15,
+     "attacchi": 83,
+     "distretti": 32,
+     "player": 17,
      "med_att": 0,
      "med_dif": 0
     },
@@ -53,6 +53,16 @@
      "att": 6,
      "lim": 6,
      "oro": 28790
+    },
+    {
+     "nome": "bupalo",
+     "tag": "#L82QJY9Y9",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 28569
     },
     {
      "nome": "Andrea ? ? ? ?",
@@ -175,6 +185,16 @@
      "oro": 4295
     },
     {
+     "nome": "bupalo2",
+     "tag": "#LUPU8GJ9L",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 1,
+     "lim": 6,
+     "oro": 2343
+    },
+    {
      "nome": "Gladiatore",
      "tag": "#QJLUJG0CJ",
      "in": [
@@ -213,14 +233,6 @@
     {
      "nome": "BH⚔️ClashLegend",
      "tag": "#G00LQVU0C"
-    },
-    {
-     "nome": "bupalo",
-     "tag": "#L82QJY9Y9"
-    },
-    {
-     "nome": "bupalo2",
-     "tag": "#LUPU8GJ9L"
     },
     {
      "nome": "Cinghiale32",
@@ -265,6 +277,10 @@
     {
      "nome": "mementomori",
      "tag": "#QQRQ9YGYQ"
+    },
+    {
+     "nome": "PetoKappa",
+     "tag": "#GRJ90UY2U"
     },
     {
      "nome": "Pierone11",
