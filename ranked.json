@@ -673,7 +673,7 @@
    },
    "Luma": {
     "lega": "Legend III",
-    "trofei": 306,
+    "trofei": 521,
     "clan": "I Subarubaracca"
    },
    "AtTiTuDePrObLeM": {
@@ -756,11 +756,6 @@
     "trofei": 159,
     "clan": "I Subarubaracca"
    },
-   "Luma-2": {
-    "lega": "Witch 17",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "Spidey$": {
     "lega": "Unranked",
     "trofei": 0,
@@ -818,7 +813,7 @@
    },
    "PIER": {
     "lega": "Legend III",
-    "trofei": 1108,
+    "trofei": 1134,
     "clan": "I Subarubaracca"
    },
    "Broccolo FF": {
@@ -915,6 +910,11 @@
     "lega": "Titan 27",
     "trofei": 0,
     "clan": "LJMT"
+   },
+   "Luma-2": {
+    "lega": "Witch 17",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
    }
   }
  }

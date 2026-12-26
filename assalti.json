@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-26T15:08:36Z",
+ "aggiornato": "2026-12-26T16:08:20Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,12 +12,12 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 465362,
+     "oro": 488302,
      "raid": 5,
      "completati": 4,
-     "attacchi": 110,
-     "distretti": 42,
-     "player": 21,
+     "attacchi": 116,
+     "distretti": 44,
+     "player": 22,
      "med_att": 0,
      "med_dif": 0
     },
@@ -175,6 +175,16 @@
      "oro": 24008
     },
     {
+     "nome": "Luma-2",
+     "tag": "#G98Q0C9UU",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 23713
+    },
+    {
      "nome": "Petos",
      "tag": "#9VVV0VP",
      "in": [
@@ -205,16 +215,6 @@
      "oro": 21497
     },
     {
-     "nome": "Luma-2",
-     "tag": "#G98Q0C9UU",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 3,
-     "lim": 6,
-     "oro": 12242
-    },
-    {
      "nome": "MaChri",
      "tag": "#YLLQ9RJ9Y",
      "in": [
@@ -223,6 +223,16 @@
      "att": 3,
      "lim": 6,
      "oro": 12174
+    },
+    {
+     "nome": "GG",
+     "tag": "#QC282Y9U9",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 3,
+     "lim": 6,
+     "oro": 11469
     },
     {
      "nome": "DarkHawk",
@@ -285,10 +295,6 @@
     {
      "nome": "Don Arox",
      "tag": "#2QQ90QU2C"
-    },
-    {
-     "nome": "GG",
-     "tag": "#QC282Y9U9"
     },
     {
      "nome": "Hope",
