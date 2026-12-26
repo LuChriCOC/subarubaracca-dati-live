@@ -1,29 +1,8 @@
 {
- "LJMT": {
-  "clan": "LJMT",
-  "tag": "#2R2L22YU2",
-  "visto": "2026-12-26T14:08:21Z",
-  "stato": "notInWar",
-  "id": null,
-  "inizio": null,
-  "fine": null,
-  "dimensione": null,
-  "attacchi_per_player": null,
-  "avversario": "",
-  "stelle": 0,
-  "pc": 0.0,
-  "attacchi": 0,
-  "stelle_av": 0,
-  "pc_av": 0.0,
-  "attacchi_av": 0,
-  "stemma_av": "H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M",
-  "livello_av": 0,
-  "player": []
- },
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-26T14:08:21Z",
+  "visto": "2026-12-26T15:08:34Z",
   "stato": "inWar",
   "id": "20261224T223057.000Z",
   "inizio": "20261225T213057.000Z",
@@ -31,9 +10,9 @@
   "dimensione": 30,
   "attacchi_per_player": 2,
   "avversario": "The Old Guard",
-  "stelle": 84,
-  "pc": 94.5,
-  "attacchi": 37,
+  "stelle": 87,
+  "pc": 97.9,
+  "attacchi": 38,
   "stelle_av": 90,
   "pc_av": 100.0,
   "attacchi_av": 42,
@@ -777,6 +756,14 @@
       "pa": 22,
       "th": 19,
       "o": 70
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 168,
+      "pa": 26,
+      "th": 19,
+      "o": 80
      }
     ],
     "dif": [
@@ -924,7 +911,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-26T14:08:21Z",
+  "visto": "2026-12-26T15:08:34Z",
   "stato": "inWar",
   "id": "20261224T225151.000Z",
   "inizio": "20261225T215151.000Z",
@@ -935,9 +922,9 @@
   "stelle": 60,
   "pc": 100.0,
   "attacchi": 24,
-  "stelle_av": 41,
-  "pc_av": 69.6,
-  "attacchi_av": 18,
+  "stelle_av": 43,
+  "pc_av": 73.0,
+  "attacchi_av": 20,
   "stemma_av": "Hs6lmM9fEZMFR2frALBfdIQCO46oH7vzPYqufkq01zY",
   "livello_av": 23,
   "player": [
@@ -1187,7 +1174,22 @@
       "o": 35
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 69,
+      "t": 101,
+      "da": 12,
+      "o": 43
+     },
+     {
+      "s": 2,
+      "d": 50,
+      "t": 110,
+      "da": 14,
+      "o": 44
+     }
+    ]
    },
    {
     "nome": "Gladiatore",
@@ -1446,5 +1448,26 @@
     ]
    }
   ]
+ },
+ "LJMT": {
+  "clan": "LJMT",
+  "tag": "#2R2L22YU2",
+  "visto": "2026-12-26T15:08:34Z",
+  "stato": "notInWar",
+  "id": null,
+  "inizio": null,
+  "fine": null,
+  "dimensione": null,
+  "attacchi_per_player": null,
+  "avversario": "",
+  "stelle": 0,
+  "pc": 0.0,
+  "attacchi": 0,
+  "stelle_av": 0,
+  "pc_av": 0.0,
+  "attacchi_av": 0,
+  "stemma_av": "H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M",
+  "livello_av": 0,
+  "player": []
  }
 }
