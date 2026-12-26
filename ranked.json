@@ -613,7 +613,7 @@
    },
    "PIER": {
     "lega": "Legend III",
-    "trofei": 1078,
+    "trofei": 1108,
     "clan": "I Subarubaracca"
    },
    "Hope": {
@@ -628,12 +628,12 @@
    },
    "poa": {
     "lega": "Legend III",
-    "trofei": 881,
+    "trofei": 895,
     "clan": "I Subarubaracca"
    },
    "Andrea ? ? ? ?": {
     "lega": "Legend III",
-    "trofei": 856,
+    "trofei": 872,
     "clan": "I Subarubaracca"
    },
    "Andrea": {
@@ -663,7 +663,7 @@
    },
    "bupalo2": {
     "lega": "Legend III",
-    "trofei": 542,
+    "trofei": 551,
     "clan": "I Subarubaracca"
    },
    "bupalo": {
@@ -698,7 +698,12 @@
    },
    "and66nav": {
     "lega": "Electro 33",
-    "trofei": 543,
+    "trofei": 554,
+    "clan": "I Subarubaracca"
+   },
+   "SAM": {
+    "lega": "Electro 33",
+    "trofei": 528,
     "clan": "I Subarubaracca"
    },
    "Gladiatore": {
@@ -708,12 +713,7 @@
    },
    "hummer": {
     "lega": "Electro 33",
-    "trofei": 469,
-    "clan": "I Subarubaracca"
-   },
-   "SAM": {
-    "lega": "Electro 33",
-    "trofei": 419,
+    "trofei": 487,
     "clan": "I Subarubaracca"
    },
    "ethan e noah": {
@@ -868,7 +868,7 @@
    },
    "Beast": {
     "lega": "Legend III",
-    "trofei": 434,
+    "trofei": 497,
     "clan": "LJMT"
    },
    "Damiano2": {
