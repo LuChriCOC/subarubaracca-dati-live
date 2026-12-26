@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-26T22:38:17Z",
+ "aggiornato": "2026-12-26T23:08:28Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -345,12 +345,20 @@
      "tag": "#9YU8Q92GL"
     },
     {
+     "nome": "Lam75",
+     "tag": "#G22G800GJ"
+    },
+    {
      "nome": "LoRyXD16",
      "tag": "#8GV2CCU2V"
     },
     {
      "nome": "Luma-3",
      "tag": "#GQP8U8UC9"
+    },
+    {
+     "nome": "Mal75",
+     "tag": "#G8LJUR0JG"
     },
     {
      "nome": "milk",

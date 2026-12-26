@@ -656,6 +656,16 @@
     "trofei": 158,
     "clan": "I Subarubaracca"
    },
+   "Mal75": {
+    "lega": "Legend III",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "Lam75": {
+    "lega": "Legend III",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
    "SAM": {
     "lega": "Electro 33",
     "trofei": 625,
@@ -703,7 +713,7 @@
    },
    "SIMO03": {
     "lega": "Dragon 28",
-    "trofei": 159,
+    "trofei": 199,
     "clan": "I Subarubaracca"
    },
    "Spidey$": {
@@ -857,16 +867,6 @@
     "clan": "LJMT"
    },
    "PigsKing32": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "Mal75": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "Lam75": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "I Subarubaracca"
