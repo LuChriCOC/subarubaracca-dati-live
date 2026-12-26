@@ -626,11 +626,6 @@
     "trofei": 980,
     "clan": "I Subarubaracca"
    },
-   "MaChri": {
-    "lega": "Legend III",
-    "trofei": 950,
-    "clan": "I Subarubaracca"
-   },
    "Andrea ? ? ? ?": {
     "lega": "Legend III",
     "trofei": 914,
@@ -648,7 +643,7 @@
    },
    "Andrea": {
     "lega": "Legend III",
-    "trofei": 765,
+    "trofei": 777,
     "clan": "I Subarubaracca"
    },
    "Petos": {
@@ -746,11 +741,6 @@
     "trofei": 638,
     "clan": "LJMT"
    },
-   "Luma": {
-    "lega": "Legend III",
-    "trofei": 521,
-    "clan": "LJMT"
-   },
    "THE KRAKEN2": {
     "lega": "Legend III",
     "trofei": 0,
@@ -811,6 +801,11 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "MaChri": {
+    "lega": "Legend III",
+    "trofei": 950,
+    "clan": "I Subarubaracca"
+   },
    "Damiano": {
     "lega": "Legend I",
     "trofei": 5000,
@@ -829,6 +824,11 @@
    "Mast3rPlay": {
     "lega": "Legend II",
     "trofei": 330,
+    "clan": "I Subarubaracca"
+   },
+   "Luma": {
+    "lega": "Legend III",
+    "trofei": 521,
     "clan": "I Subarubaracca"
    },
    "• Roby D •": {

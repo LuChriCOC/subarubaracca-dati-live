@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-26T21:38:27Z",
+  "visto": "2026-12-26T21:48:16Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-26T21:38:27Z",
+  "visto": "2026-12-26T21:48:16Z",
   "stato": "warEnded",
   "id": "20261224T223057.000Z",
   "inizio": "20261225T213057.000Z",
@@ -1116,7 +1116,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-26T21:38:27Z",
+  "visto": "2026-12-26T21:48:16Z",
   "stato": "inWar",
   "id": "20261224T225151.000Z",
   "inizio": "20261225T215151.000Z",
@@ -1126,7 +1126,7 @@
   "avversario": "Alperenler",
   "stelle": 60,
   "pc": 100.0,
-  "attacchi": 35,
+  "attacchi": 38,
   "stelle_av": 60,
   "pc_av": 100.0,
   "attacchi_av": 37,
@@ -1291,7 +1291,24 @@
     "tag": "#GLVLQ0U8C",
     "pos": 5,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 1,
+      "d": 26,
+      "t": 51,
+      "pa": 1,
+      "th": 19,
+      "o": 73
+     },
+     {
+      "s": 2,
+      "d": 60,
+      "t": 180,
+      "pa": 2,
+      "th": 19,
+      "o": 74
+     }
+    ],
     "dif": [
      {
       "s": 2,
@@ -1641,7 +1658,16 @@
     "tag": "#GQ08LJYC2",
     "pos": 14,
     "th": 17,
-    "att": [],
+    "att": [
+     {
+      "s": 1,
+      "d": 44,
+      "t": 99,
+      "pa": 1,
+      "th": 19,
+      "o": 75
+     }
+    ],
     "dif": [
      {
       "s": 2,
