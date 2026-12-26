@@ -653,17 +653,12 @@
    },
    "Andrea": {
     "lega": "Legend III",
-    "trofei": 739,
+    "trofei": 751,
     "clan": "I Subarubaracca"
    },
    "zelda": {
     "lega": "Legend III",
     "trofei": 693,
-    "clan": "I Subarubaracca"
-   },
-   "Luma": {
-    "lega": "Legend III",
-    "trofei": 521,
     "clan": "I Subarubaracca"
    },
    "AtTiTuDePrObLeM": {
@@ -693,7 +688,7 @@
    },
    "Claude Monet": {
     "lega": "Electro 32",
-    "trofei": 301,
+    "trofei": 323,
     "clan": "I Subarubaracca"
    },
    "il Greco": {
@@ -749,6 +744,11 @@
    "bupalo": {
     "lega": "Legend III",
     "trofei": 638,
+    "clan": "LJMT"
+   },
+   "Luma": {
+    "lega": "Legend III",
+    "trofei": 521,
     "clan": "LJMT"
    },
    "THE KRAKEN2": {
