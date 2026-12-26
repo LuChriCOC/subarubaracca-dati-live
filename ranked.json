@@ -641,11 +641,6 @@
     "trofei": 893,
     "clan": "I Subarubaracca"
    },
-   "Andrea": {
-    "lega": "Legend III",
-    "trofei": 777,
-    "clan": "I Subarubaracca"
-   },
    "Petos": {
     "lega": "Legend III",
     "trofei": 764,
@@ -736,6 +731,11 @@
     "trofei": 950,
     "clan": "LJMT"
    },
+   "Andrea": {
+    "lega": "Legend III",
+    "trofei": 777,
+    "clan": "LJMT"
+   },
    "Beast": {
     "lega": "Legend III",
     "trofei": 754,
@@ -779,6 +779,21 @@
    "THE KRAKEN3": {
     "lega": "Dragon 29",
     "trofei": 715,
+    "clan": "LJMT"
+   },
+   "milk": {
+    "lega": "Dragon 28",
+    "trofei": 397,
+    "clan": "LJMT"
+   },
+   "Bruno": {
+    "lega": "Titan 27",
+    "trofei": 499,
+    "clan": "LJMT"
+   },
+   "Giulia": {
+    "lega": "P.E.K.K.A 24",
+    "trofei": 358,
     "clan": "LJMT"
    },
    "___Samu___": {
@@ -881,11 +896,6 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "Bruno": {
-    "lega": "Titan 27",
-    "trofei": 499,
-    "clan": "LJMT"
-   },
    "⚔️Trouble-2⚔️": {
     "lega": "Electro 31",
     "trofei": 0,
@@ -894,16 +904,6 @@
    "Mast3rPlay 2nd": {
     "lega": "Dragon 30",
     "trofei": 0,
-    "clan": "LJMT"
-   },
-   "Giulia": {
-    "lega": "P.E.K.K.A 24",
-    "trofei": 358,
-    "clan": "LJMT"
-   },
-   "milk": {
-    "lega": "Dragon 28",
-    "trofei": 397,
     "clan": "LJMT"
    },
    "Petonella": {
