@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-26T08:08:16Z",
+ "aggiornato": "2026-12-26T09:08:16Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,12 +12,12 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 355569,
-     "raid": 4,
-     "completati": 3,
-     "attacchi": 83,
-     "distretti": 32,
-     "player": 17,
+     "oro": 399492,
+     "raid": 5,
+     "completati": 4,
+     "attacchi": 93,
+     "distretti": 36,
+     "player": 18,
      "med_att": 0,
      "med_dif": 0
     },
@@ -85,6 +85,16 @@
      "oro": 27193
     },
     {
+     "nome": "Andrea",
+     "tag": "#RPPUJJGU",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 26824
+    },
+    {
      "nome": "THE KRAKEN",
      "tag": "#9JV82UV8",
      "in": [
@@ -123,6 +133,16 @@
      "att": 6,
      "lim": 6,
      "oro": 24786
+    },
+    {
+     "nome": "bupalo2",
+     "tag": "#LUPU8GJ9L",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 24477
     },
     {
      "nome": "THE KRAKEN2",
@@ -165,14 +185,14 @@
      "oro": 21497
     },
     {
-     "nome": "Andrea",
-     "tag": "#RPPUJJGU",
+     "nome": "MaChri",
+     "tag": "#YLLQ9RJ9Y",
      "in": [
       "I Subarubaracca"
      ],
-     "att": 2,
+     "att": 1,
      "lim": 5,
-     "oro": 9395
+     "oro": 4360
     },
     {
      "nome": "DarkHawk",
@@ -183,16 +203,6 @@
      "att": 1,
      "lim": 5,
      "oro": 4295
-    },
-    {
-     "nome": "bupalo2",
-     "tag": "#LUPU8GJ9L",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 1,
-     "lim": 6,
-     "oro": 2343
     },
     {
      "nome": "Gladiatore",
@@ -239,6 +249,10 @@
      "tag": "#8U2VYJ80"
     },
     {
+     "nome": "Claude Monet",
+     "tag": "#2PY2YVYG9"
+    },
+    {
      "nome": "Don Arox",
      "tag": "#2QQ90QU2C"
     },
@@ -271,16 +285,8 @@
      "tag": "#GQP8U8UC9"
     },
     {
-     "nome": "MaChri",
-     "tag": "#YLLQ9RJ9Y"
-    },
-    {
      "nome": "mementomori",
      "tag": "#QQRQ9YGYQ"
-    },
-    {
-     "nome": "PetoKappa",
-     "tag": "#GRJ90UY2U"
     },
     {
      "nome": "Pierone11",

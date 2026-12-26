@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-26T08:08:15Z",
+  "visto": "2026-12-26T09:08:15Z",
   "stato": "notInWar",
   "id": null,
   "inizio": null,
@@ -23,7 +23,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-26T08:08:15Z",
+  "visto": "2026-12-26T09:08:15Z",
   "stato": "inWar",
   "id": "20261224T223057.000Z",
   "inizio": "20261225T213057.000Z",
@@ -31,9 +31,9 @@
   "dimensione": 30,
   "attacchi_per_player": 2,
   "avversario": "The Old Guard",
-  "stelle": 58,
-  "pc": 67.6,
-  "attacchi": 24,
+  "stelle": 69,
+  "pc": 81.5,
+  "attacchi": 30,
   "stelle_av": 90,
   "pc_av": 100.0,
   "attacchi_av": 36,
@@ -108,7 +108,24 @@
     "tag": "#UUGJP0RL",
     "pos": 3,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 124,
+      "pa": 13,
+      "th": 19,
+      "o": 63
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 128,
+      "pa": 20,
+      "th": 19,
+      "o": 64
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -222,7 +239,16 @@
     "tag": "#9VVV0VP",
     "pos": 8,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 177,
+      "pa": 15,
+      "th": 19,
+      "o": 65
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -344,7 +370,24 @@
     "tag": "#RPPUJJGU",
     "pos": 12,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 132,
+      "pa": 14,
+      "th": 19,
+      "o": 61
+     },
+     {
+      "s": 1,
+      "d": 95,
+      "t": 180,
+      "pa": 15,
+      "th": 19,
+      "o": 62
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -578,6 +621,14 @@
       "pa": 24,
       "th": 19,
       "o": 57
+     },
+     {
+      "s": 1,
+      "d": 91,
+      "t": 180,
+      "pa": 23,
+      "th": 19,
+      "o": 66
      }
     ],
     "dif": [
@@ -772,7 +823,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-26T08:08:15Z",
+  "visto": "2026-12-26T09:08:15Z",
   "stato": "inWar",
   "id": "20261224T225151.000Z",
   "inizio": "20261225T215151.000Z",

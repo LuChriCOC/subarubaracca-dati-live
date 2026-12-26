@@ -601,11 +601,6 @@
     "trofei": 1161,
     "clan": "I Subarubaracca"
    },
-   "PetoKappa": {
-    "lega": "Legend II",
-    "trofei": 856,
-    "clan": "I Subarubaracca"
-   },
    "Cinghiale32": {
     "lega": "Legend II",
     "trofei": 0,
@@ -614,11 +609,6 @@
    "Don Arox": {
     "lega": "Legend III",
     "trofei": 1147,
-    "clan": "I Subarubaracca"
-   },
-   "PIER": {
-    "lega": "Legend III",
-    "trofei": 1108,
     "clan": "I Subarubaracca"
    },
    "Hope": {
@@ -643,7 +633,7 @@
    },
    "mementomori": {
     "lega": "Legend III",
-    "trofei": 777,
+    "trofei": 820,
     "clan": "I Subarubaracca"
    },
    "Andrea": {
@@ -668,12 +658,12 @@
    },
    "bupalo2": {
     "lega": "Legend III",
-    "trofei": 551,
+    "trofei": 560,
     "clan": "I Subarubaracca"
    },
    "bupalo": {
     "lega": "Legend III",
-    "trofei": 387,
+    "trofei": 480,
     "clan": "I Subarubaracca"
    },
    "Sandrone": {
@@ -683,7 +673,7 @@
    },
    "Luma": {
     "lega": "Legend III",
-    "trofei": 298,
+    "trofei": 306,
     "clan": "I Subarubaracca"
    },
    "AtTiTuDePrObLeM": {
@@ -698,7 +688,12 @@
    },
    "THE KRAKEN": {
     "lega": "Electro 33",
-    "trofei": 866,
+    "trofei": 887,
+    "clan": "I Subarubaracca"
+   },
+   "Gladiatore": {
+    "lega": "Electro 33",
+    "trofei": 583,
     "clan": "I Subarubaracca"
    },
    "and66nav": {
@@ -706,19 +701,14 @@
     "trofei": 554,
     "clan": "I Subarubaracca"
    },
+   "hummer": {
+    "lega": "Electro 33",
+    "trofei": 531,
+    "clan": "I Subarubaracca"
+   },
    "SAM": {
     "lega": "Electro 33",
     "trofei": 528,
-    "clan": "I Subarubaracca"
-   },
-   "Gladiatore": {
-    "lega": "Electro 33",
-    "trofei": 489,
-    "clan": "I Subarubaracca"
-   },
-   "hummer": {
-    "lega": "Electro 33",
-    "trofei": 487,
     "clan": "I Subarubaracca"
    },
    "ethan e noah": {
@@ -729,6 +719,11 @@
    "GG": {
     "lega": "Electro 33",
     "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "Claude Monet": {
+    "lega": "Electro 32",
+    "trofei": 281,
     "clan": "I Subarubaracca"
    },
    "il Greco": {
@@ -816,6 +811,11 @@
     "trofei": 5000,
     "clan": "I Subarubaracca"
    },
+   "PIER": {
+    "lega": "Legend III",
+    "trofei": 1108,
+    "clan": "I Subarubaracca"
+   },
    "Broccolo FF": {
     "lega": "Electro 33",
     "trofei": 304,
@@ -836,14 +836,14 @@
     "trofei": 682,
     "clan": "I Subarubaracca"
    },
+   "PetoKappa": {
+    "lega": "Legend II",
+    "trofei": 1063,
+    "clan": "LJMT"
+   },
    "PigsKing32": {
     "lega": "Legend III",
     "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "Claude Monet": {
-    "lega": "Electro 32",
-    "trofei": 281,
     "clan": "I Subarubaracca"
    },
    "Mal75": {
