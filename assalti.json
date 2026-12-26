@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-26T21:18:18Z",
+ "aggiornato": "2026-12-26T21:28:21Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -307,6 +307,10 @@
     {
      "nome": "BH⚔️ClashLegend",
      "tag": "#G00LQVU0C"
+    },
+    {
+     "nome": "Broccolo FF",
+     "tag": "#LRC22VRP"
     },
     {
      "nome": "Cinghiale32",
