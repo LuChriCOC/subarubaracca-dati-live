@@ -611,11 +611,6 @@
     "trofei": 1175,
     "clan": "I Subarubaracca"
    },
-   "Sandrone": {
-    "lega": "Legend III",
-    "trofei": 1127,
-    "clan": "I Subarubaracca"
-   },
    "LoRyXD16": {
     "lega": "Legend III",
     "trofei": 1064,
@@ -725,6 +720,11 @@
     "lega": "Unranked",
     "trofei": 0,
     "clan": "I Subarubaracca"
+   },
+   "Sandrone": {
+    "lega": "Legend III",
+    "trofei": 1127,
+    "clan": "LJMT"
    },
    "MaChri": {
     "lega": "Legend III",
