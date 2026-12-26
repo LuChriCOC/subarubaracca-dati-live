@@ -2,28 +2,149 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-26T23:08:26Z",
-  "stato": "notInWar",
-  "id": null,
-  "inizio": null,
-  "fine": null,
-  "dimensione": null,
-  "attacchi_per_player": null,
-  "avversario": "",
+  "visto": "2026-12-26T23:38:21Z",
+  "stato": "preparation",
+  "id": "20261226T231215.000Z",
+  "inizio": "20261227T221215.000Z",
+  "fine": "20261228T221215.000Z",
+  "dimensione": 15,
+  "attacchi_per_player": 2,
+  "avversario": "Bay Warea",
   "stelle": 0,
   "pc": 0.0,
   "attacchi": 0,
   "stelle_av": 0,
   "pc_av": 0.0,
   "attacchi_av": 0,
-  "stemma_av": "H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M",
-  "livello_av": 0,
-  "player": []
+  "stemma_av": "54wBwOak7yuQNPWHdbBMWBMm3MYBnZm4YGWuHn2t86c",
+  "livello_av": 37,
+  "player": [
+   {
+    "nome": "MaChri",
+    "tag": "#YLLQ9RJ9Y",
+    "pos": 1,
+    "th": 19,
+    "att": [],
+    "dif": []
+   },
+   {
+    "nome": "THE KRAKEN2",
+    "tag": "#QGQYR999P",
+    "pos": 2,
+    "th": 19,
+    "att": [],
+    "dif": []
+   },
+   {
+    "nome": "THE KRAKEN",
+    "tag": "#9JV82UV8",
+    "pos": 3,
+    "th": 19,
+    "att": [],
+    "dif": []
+   },
+   {
+    "nome": "Andrea",
+    "tag": "#RPPUJJGU",
+    "pos": 4,
+    "th": 19,
+    "att": [],
+    "dif": []
+   },
+   {
+    "nome": "Sandrone",
+    "tag": "#RLGJR8QY",
+    "pos": 5,
+    "th": 19,
+    "att": [],
+    "dif": []
+   },
+   {
+    "nome": "bupalo2",
+    "tag": "#LUPU8GJ9L",
+    "pos": 6,
+    "th": 19,
+    "att": [],
+    "dif": []
+   },
+   {
+    "nome": "bupalo",
+    "tag": "#L82QJY9Y9",
+    "pos": 7,
+    "th": 19,
+    "att": [],
+    "dif": []
+   },
+   {
+    "nome": "Beast",
+    "tag": "#Q2JCV890C",
+    "pos": 8,
+    "th": 19,
+    "att": [],
+    "dif": []
+   },
+   {
+    "nome": "Gladiatore",
+    "tag": "#QJLUJG0CJ",
+    "pos": 9,
+    "th": 18,
+    "att": [],
+    "dif": []
+   },
+   {
+    "nome": "and66nav",
+    "tag": "#QJG9URP8G",
+    "pos": 10,
+    "th": 18,
+    "att": [],
+    "dif": []
+   },
+   {
+    "nome": "milk",
+    "tag": "#QJL9P9P",
+    "pos": 11,
+    "th": 18,
+    "att": [],
+    "dif": []
+   },
+   {
+    "nome": "Bruno",
+    "tag": "#2Y020CY2R",
+    "pos": 12,
+    "th": 18,
+    "att": [],
+    "dif": []
+   },
+   {
+    "nome": "THE KRAKEN3",
+    "tag": "#GC9QQV9CV",
+    "pos": 13,
+    "th": 17,
+    "att": [],
+    "dif": []
+   },
+   {
+    "nome": "Giulia",
+    "tag": "#2Q9QCUU9U",
+    "pos": 14,
+    "th": 17,
+    "att": [],
+    "dif": []
+   },
+   {
+    "nome": "Banned_Paul",
+    "tag": "#GLVUJ99QG",
+    "pos": 15,
+    "th": 15,
+    "att": [],
+    "dif": []
+   }
+  ]
  },
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-26T23:08:26Z",
+  "visto": "2026-12-26T23:38:21Z",
   "stato": "preparation",
   "id": "20261226T222556.000Z",
   "inizio": "20261227T212556.000Z",
@@ -205,7 +326,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-26T23:08:26Z",
+  "visto": "2026-12-26T23:38:21Z",
   "stato": "preparation",
   "id": "20261226T224505.000Z",
   "inizio": "20261227T214505.000Z",

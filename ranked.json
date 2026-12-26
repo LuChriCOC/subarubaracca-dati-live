@@ -601,6 +601,11 @@
     "trofei": 1195,
     "clan": "I Subarubaracca"
    },
+   "PetoKappa": {
+    "lega": "Legend II",
+    "trofei": 1076,
+    "clan": "I Subarubaracca"
+   },
    "Cinghiale32": {
     "lega": "Legend II",
     "trofei": 0,
@@ -643,7 +648,7 @@
    },
    "zelda": {
     "lega": "Legend III",
-    "trofei": 693,
+    "trofei": 733,
     "clan": "I Subarubaracca"
    },
    "Luma": {
@@ -669,6 +674,11 @@
    "SAM": {
     "lega": "Electro 33",
     "trofei": 625,
+    "clan": "I Subarubaracca"
+   },
+   "Gladiatore": {
+    "lega": "Electro 33",
+    "trofei": 614,
     "clan": "I Subarubaracca"
    },
    "hummer": {
@@ -776,11 +786,6 @@
     "trofei": 634,
     "clan": "LJMT"
    },
-   "Gladiatore": {
-    "lega": "Electro 33",
-    "trofei": 583,
-    "clan": "LJMT"
-   },
    "Pierone11": {
     "lega": "Dragon 30",
     "trofei": 0,
@@ -860,11 +865,6 @@
     "lega": "Legend II",
     "trofei": 682,
     "clan": "I Subarubaracca"
-   },
-   "PetoKappa": {
-    "lega": "Legend II",
-    "trofei": 1076,
-    "clan": "LJMT"
    },
    "PigsKing32": {
     "lega": "Legend III",
