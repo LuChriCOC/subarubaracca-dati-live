@@ -716,11 +716,6 @@
     "trofei": 380,
     "clan": "I Subarubaracca"
    },
-   "Mast3rPlay 2nd": {
-    "lega": "Dragon 30",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "SIMO03": {
     "lega": "Dragon 28",
     "trofei": 159,
@@ -890,6 +885,11 @@
     "lega": "Electro 31",
     "trofei": 0,
     "clan": "I Subarubaracca"
+   },
+   "Mast3rPlay 2nd": {
+    "lega": "Dragon 30",
+    "trofei": 0,
+    "clan": "LJMT"
    },
    "Giulia": {
     "lega": "P.E.K.K.A 24",
