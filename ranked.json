@@ -616,6 +616,11 @@
     "trofei": 1127,
     "clan": "I Subarubaracca"
    },
+   "LoRyXD16": {
+    "lega": "Legend III",
+    "trofei": 1064,
+    "clan": "I Subarubaracca"
+   },
    "Hope": {
     "lega": "Legend III",
     "trofei": 966,
@@ -641,14 +646,9 @@
     "trofei": 893,
     "clan": "I Subarubaracca"
    },
-   "LoRyXD16": {
-    "lega": "Legend III",
-    "trofei": 819,
-    "clan": "I Subarubaracca"
-   },
    "Petos": {
     "lega": "Legend III",
-    "trofei": 750,
+    "trofei": 764,
     "clan": "I Subarubaracca"
    },
    "Andrea": {
@@ -656,19 +656,9 @@
     "trofei": 739,
     "clan": "I Subarubaracca"
    },
-   "bupalo2": {
-    "lega": "Legend III",
-    "trofei": 720,
-    "clan": "I Subarubaracca"
-   },
    "zelda": {
     "lega": "Legend III",
     "trofei": 693,
-    "clan": "I Subarubaracca"
-   },
-   "bupalo": {
-    "lega": "Legend III",
-    "trofei": 638,
     "clan": "I Subarubaracca"
    },
    "Luma": {
@@ -746,9 +736,19 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "bupalo2": {
+    "lega": "Legend III",
+    "trofei": 720,
+    "clan": "LJMT"
+   },
    "Beast": {
     "lega": "Legend III",
     "trofei": 640,
+    "clan": "LJMT"
+   },
+   "bupalo": {
+    "lega": "Legend III",
+    "trofei": 638,
     "clan": "LJMT"
    },
    "THE KRAKEN2": {
