@@ -646,14 +646,14 @@
     "trofei": 893,
     "clan": "I Subarubaracca"
    },
+   "Andrea": {
+    "lega": "Legend III",
+    "trofei": 765,
+    "clan": "I Subarubaracca"
+   },
    "Petos": {
     "lega": "Legend III",
     "trofei": 764,
-    "clan": "I Subarubaracca"
-   },
-   "Andrea": {
-    "lega": "Legend III",
-    "trofei": 751,
     "clan": "I Subarubaracca"
    },
    "zelda": {
@@ -761,6 +761,11 @@
     "trofei": 634,
     "clan": "LJMT"
    },
+   "Gladiatore": {
+    "lega": "Electro 33",
+    "trofei": 583,
+    "clan": "LJMT"
+   },
    "Pierone11": {
     "lega": "Dragon 30",
     "trofei": 0,
@@ -833,7 +838,7 @@
    },
    "PetoKappa": {
     "lega": "Legend II",
-    "trofei": 1063,
+    "trofei": 1076,
     "clan": "LJMT"
    },
    "PigsKing32": {
@@ -854,11 +859,6 @@
    "Andrif94 II": {
     "lega": "Electro 33",
     "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "Gladiatore": {
-    "lega": "Electro 33",
-    "trofei": 583,
     "clan": "I Subarubaracca"
    },
    "⚔️Trouble⚔️": {
