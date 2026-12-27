@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-27T21:38:17Z",
+ "aggiornato": "2026-12-27T21:48:20Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,11 +12,11 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 968232,
+     "oro": 990494,
      "raid": 10,
      "completati": 9,
-     "attacchi": 230,
-     "distretti": 86,
+     "attacchi": 234,
+     "distretti": 88,
      "player": 39,
      "med_att": 0,
      "med_dif": 0
@@ -63,6 +63,16 @@
      "att": 6,
      "lim": 6,
      "oro": 30278
+    },
+    {
+     "nome": "zelda",
+     "tag": "#2JRC9Y9LP",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 30160
     },
     {
      "nome": "THE KRAKEN3",
@@ -173,6 +183,16 @@
      "att": 6,
      "lim": 6,
      "oro": 26824
+    },
+    {
+     "nome": "⚔️Trouble-2⚔️",
+     "tag": "#GQ08LJYC2",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 26768
     },
     {
      "nome": "THE KRAKEN",
@@ -335,16 +355,6 @@
      "oro": 23233
     },
     {
-     "nome": "zelda",
-     "tag": "#2JRC9Y9LP",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 5,
-     "lim": 6,
-     "oro": 22373
-    },
-    {
      "nome": "Petos",
      "tag": "#9VVV0VP",
      "in": [
@@ -413,16 +423,6 @@
      "att": 6,
      "lim": 6,
      "oro": 18269
-    },
-    {
-     "nome": "⚔️Trouble-2⚔️",
-     "tag": "#GQ08LJYC2",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 3,
-     "lim": 6,
-     "oro": 12293
     }
    ],
    "assenti": [

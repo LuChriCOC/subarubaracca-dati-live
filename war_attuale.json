@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-27T21:38:16Z",
+  "visto": "2026-12-27T21:48:19Z",
   "stato": "preparation",
   "id": "20261226T231215.000Z",
   "inizio": "20261227T221215.000Z",
@@ -144,7 +144,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-27T21:38:16Z",
+  "visto": "2026-12-27T21:48:19Z",
   "stato": "inWar",
   "id": "20261226T222556.000Z",
   "inizio": "20261227T212556.000Z",
@@ -155,9 +155,9 @@
   "stelle": 12,
   "pc": 20.0,
   "attacchi": 4,
-  "stelle_av": 3,
-  "pc_av": 5.0,
-  "attacchi_av": 1,
+  "stelle_av": 6,
+  "pc_av": 10.0,
+  "attacchi_av": 2,
   "stemma_av": "2rq67kcE3hTCXKSkJkAQY3kW41cJ9rj7xu_QwvcFo0M",
   "livello_av": 36,
   "player": [
@@ -167,7 +167,15 @@
     "pos": 1,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 134,
+      "da": 15,
+      "o": 6
+     }
+    ]
    },
    {
     "nome": "Cinghiale32",
@@ -368,8 +376,8 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-27T21:38:16Z",
-  "stato": "preparation",
+  "visto": "2026-12-27T21:48:19Z",
+  "stato": "inWar",
   "id": "20261226T224505.000Z",
   "inizio": "20261227T214505.000Z",
   "fine": "20261228T214505.000Z",
