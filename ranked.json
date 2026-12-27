@@ -601,11 +601,6 @@
     "trofei": 1217,
     "clan": "I Subarubaracca"
    },
-   "• Roby D •": {
-    "lega": "Legend II",
-    "trofei": 872,
-    "clan": "I Subarubaracca"
-   },
    "Cinghiale32": {
     "lega": "Legend II",
     "trofei": 0,
@@ -643,7 +638,7 @@
    },
    "Petos": {
     "lega": "Legend III",
-    "trofei": 845,
+    "trofei": 890,
     "clan": "I Subarubaracca"
    },
    "zelda": {
@@ -673,7 +668,7 @@
    },
    "SAM": {
     "lega": "Electro 33",
-    "trofei": 625,
+    "trofei": 649,
     "clan": "I Subarubaracca"
    },
    "hummer": {
@@ -743,7 +738,7 @@
    },
    "Sandrone": {
     "lega": "Legend III",
-    "trofei": 1127,
+    "trofei": 1140,
     "clan": "LJMT"
    },
    "MaChri": {
@@ -861,9 +856,14 @@
     "trofei": 330,
     "clan": "I Subarubaracca"
    },
+   "• Roby D •": {
+    "lega": "Legend II",
+    "trofei": 872,
+    "clan": "I Subarubaracca"
+   },
    "PetoKappa": {
     "lega": "Legend II",
-    "trofei": 1076,
+    "trofei": 1104,
     "clan": "LJMT"
    },
    "PigsKing32": {
