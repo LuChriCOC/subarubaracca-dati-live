@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-27T23:38:21Z",
+  "visto": "2026-12-27T23:47:41Z",
   "stato": "inWar",
   "id": "20261226T231215.000Z",
   "inizio": "20261227T221215.000Z",
@@ -13,9 +13,9 @@
   "stelle": 5,
   "pc": 11.5,
   "attacchi": 2,
-  "stelle_av": 13,
-  "pc_av": 28.3,
-  "attacchi_av": 5,
+  "stelle_av": 19,
+  "pc_av": 41.7,
+  "attacchi_av": 8,
   "stemma_av": "54wBwOak7yuQNPWHdbBMWBMm3MYBnZm4YGWuHn2t86c",
   "livello_av": 37,
   "player": [
@@ -57,7 +57,22 @@
     "pos": 3,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 84,
+      "t": 131,
+      "da": 2,
+      "o": 8
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 144,
+      "da": 5,
+      "o": 10
+     }
+    ]
    },
    {
     "nome": "Andrea",
@@ -130,7 +145,15 @@
       "o": 4
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 164,
+      "da": 2,
+      "o": 9
+     }
+    ]
    },
    {
     "nome": "Gladiatore",
@@ -201,7 +224,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-27T23:38:21Z",
+  "visto": "2026-12-27T23:47:41Z",
   "stato": "inWar",
   "id": "20261226T222556.000Z",
   "inizio": "20261227T212556.000Z",
@@ -531,7 +554,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-27T23:38:21Z",
+  "visto": "2026-12-27T23:47:41Z",
   "stato": "inWar",
   "id": "20261226T224505.000Z",
   "inizio": "20261227T214505.000Z",
