@@ -693,12 +693,17 @@
    },
    "Luma": {
     "lega": "Legend III",
-    "trofei": 676,
+    "trofei": 716,
     "clan": "I Subarubaracca"
    },
    "AtTiTuDePrObLeM": {
     "lega": "Legend III",
-    "trofei": 597,
+    "trofei": 637,
+    "clan": "I Subarubaracca"
+   },
+   "PigsKing32": {
+    "lega": "Legend III",
+    "trofei": 0,
     "clan": "I Subarubaracca"
    },
    "THE KRAKEN2": {
@@ -844,11 +849,6 @@
    "Mast3rPlay": {
     "lega": "Legend II",
     "trofei": 1111,
-    "clan": "I Subarubaracca"
-   },
-   "PigsKing32": {
-    "lega": "Legend III",
-    "trofei": 0,
     "clan": "I Subarubaracca"
    },
    "Mal75": {
