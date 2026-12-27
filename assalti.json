@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-27T20:08:18Z",
+ "aggiornato": "2026-12-27T20:38:27Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,12 +12,12 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 790337,
-     "raid": 8,
-     "completati": 7,
-     "attacchi": 191,
-     "distretti": 70,
-     "player": 34,
+     "oro": 880459,
+     "raid": 9,
+     "completati": 8,
+     "attacchi": 210,
+     "distretti": 77,
+     "player": 36,
      "med_att": 0,
      "med_dif": 0
     },
@@ -73,6 +73,16 @@
      "att": 6,
      "lim": 6,
      "oro": 28569
+    },
+    {
+     "nome": "Lam75",
+     "tag": "#G22G800GJ",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 27839
     },
     {
      "nome": "Andrea ? ? ? ?",
@@ -163,6 +173,16 @@
      "att": 6,
      "lim": 6,
      "oro": 25454
+    },
+    {
+     "nome": "Mal75",
+     "tag": "#G8LJUR0JG",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 25414
     },
     {
      "nome": "Andreableee",
@@ -325,6 +345,26 @@
      "oro": 21497
     },
     {
+     "nome": "zelda",
+     "tag": "#2JRC9Y9LP",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 4,
+     "lim": 6,
+     "oro": 20393
+    },
+    {
+     "nome": "hummer",
+     "tag": "#LQY0C88VJ",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 4,
+     "lim": 6,
+     "oro": 19196
+    },
+    {
      "nome": "il Greco",
      "tag": "#9YU8Q92GL",
      "in": [
@@ -353,26 +393,6 @@
      "att": 4,
      "lim": 6,
      "oro": 12592
-    },
-    {
-     "nome": "Mal75",
-     "tag": "#G8LJUR0JG",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 1,
-     "lim": 5,
-     "oro": 2720
-    },
-    {
-     "nome": "Lam75",
-     "tag": "#G22G800GJ",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 0,
-     "lim": 5,
-     "oro": 0
     }
    ],
    "assenti": [
@@ -413,10 +433,6 @@
      "tag": "#VJRJUUVC"
     },
     {
-     "nome": "hummer",
-     "tag": "#LQY0C88VJ"
-    },
-    {
      "nome": "LoRyXD16",
      "tag": "#8GV2CCU2V"
     },
@@ -431,10 +447,6 @@
     {
      "nome": "SIMO03",
      "tag": "#8UP8QG90U"
-    },
-    {
-     "nome": "zelda",
-     "tag": "#2JRC9Y9LP"
     },
     {
      "nome": "• Roby D •",
