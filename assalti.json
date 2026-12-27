@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-27T21:08:24Z",
+ "aggiornato": "2026-12-27T21:28:24Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,12 +12,12 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 905953,
-     "raid": 9,
-     "completati": 8,
-     "attacchi": 216,
-     "distretti": 80,
-     "player": 38,
+     "oro": 955163,
+     "raid": 10,
+     "completati": 9,
+     "attacchi": 227,
+     "distretti": 85,
+     "player": 39,
      "med_att": 0,
      "med_dif": 0
     },
@@ -55,6 +55,16 @@
      "oro": 30645
     },
     {
+     "nome": "Damiano",
+     "tag": "#YJU8VVRY2",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 30278
+    },
+    {
      "nome": "THE KRAKEN3",
      "tag": "#GC9QQV9CV",
      "in": [
@@ -73,6 +83,16 @@
      "att": 6,
      "lim": 6,
      "oro": 28569
+    },
+    {
+     "nome": "⚔️Trouble⚔️",
+     "tag": "#GLVLQ0U8C",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 27898
     },
     {
      "nome": "Lam75",
@@ -395,24 +415,14 @@
      "oro": 18269
     },
     {
-     "nome": "⚔️Trouble⚔️",
-     "tag": "#GLVLQ0U8C",
+     "nome": "⚔️Trouble-2⚔️",
+     "tag": "#GQ08LJYC2",
      "in": [
       "I Subarubaracca"
      ],
      "att": 1,
-     "lim": 5,
-     "oro": 5250
-    },
-    {
-     "nome": "Damiano",
-     "tag": "#YJU8VVRY2",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 1,
-     "lim": 5,
-     "oro": 4920
+     "lim": 6,
+     "oro": 1204
     }
    ],
    "assenti": [

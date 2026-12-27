@@ -623,12 +623,12 @@
    },
    "Don Arox": {
     "lega": "Legend III",
-    "trofei": 1197,
+    "trofei": 1211,
     "clan": "I Subarubaracca"
    },
    "PIER": {
     "lega": "Legend III",
-    "trofei": 1157,
+    "trofei": 1172,
     "clan": "I Subarubaracca"
    },
    "LoRyXD16": {
@@ -736,11 +736,6 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "⚔️Trouble⚔️": {
-    "lega": "Electro 33",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "Claude Monet": {
     "lega": "Electro 32",
     "trofei": 897,
@@ -757,6 +752,11 @@
     "clan": "I Subarubaracca"
    },
    "Davide": {
+    "lega": "Electro 31",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "⚔️Trouble-2⚔️": {
     "lega": "Electro 31",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -871,6 +871,11 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "⚔️Trouble⚔️": {
+    "lega": "Electro 33",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
    "GG": {
     "lega": "Electro 33",
     "trofei": 0,
@@ -885,11 +890,6 @@
     "lega": "Titan 27",
     "trofei": 541,
     "clan": "LJMT"
-   },
-   "⚔️Trouble-2⚔️": {
-    "lega": "Electro 31",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
    },
    "Giulia": {
     "lega": "P.E.K.K.A 24",
