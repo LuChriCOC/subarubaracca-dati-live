@@ -603,7 +603,12 @@
    },
    "DarkHawk": {
     "lega": "Legend II",
-    "trofei": 1217,
+    "trofei": 1233,
+    "clan": "I Subarubaracca"
+   },
+   "PetoKappa": {
+    "lega": "Legend II",
+    "trofei": 1144,
     "clan": "I Subarubaracca"
    },
    "• Roby D •": {
@@ -648,7 +653,7 @@
    },
    "mementomori": {
     "lega": "Legend III",
-    "trofei": 907,
+    "trofei": 919,
     "clan": "I Subarubaracca"
    },
    "poa": {
@@ -796,6 +801,11 @@
     "trofei": 0,
     "clan": "LJMT"
    },
+   "Mast3rPlay 2nd": {
+    "lega": "Dragon 30",
+    "trofei": 0,
+    "clan": "LJMT"
+   },
    "THE KRAKEN3": {
     "lega": "Dragon 29",
     "trofei": 726,
@@ -833,7 +843,7 @@
    },
    "PIER": {
     "lega": "Legend III",
-    "trofei": 1134,
+    "trofei": 1147,
     "clan": "I Subarubaracca"
    },
    "Cinghiale_32": {
@@ -843,13 +853,8 @@
    },
    "Mast3rPlay": {
     "lega": "Legend II",
-    "trofei": 633,
+    "trofei": 714,
     "clan": "I Subarubaracca"
-   },
-   "PetoKappa": {
-    "lega": "Legend II",
-    "trofei": 1144,
-    "clan": "LJMT"
    },
    "PigsKing32": {
     "lega": "Legend III",
@@ -885,11 +890,6 @@
     "lega": "Electro 31",
     "trofei": 0,
     "clan": "I Subarubaracca"
-   },
-   "Mast3rPlay 2nd": {
-    "lega": "Dragon 30",
-    "trofei": 0,
-    "clan": "LJMT"
    },
    "Giulia": {
     "lega": "P.E.K.K.A 24",

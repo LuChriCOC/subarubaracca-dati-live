@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-27T15:08:25Z",
+ "aggiornato": "2026-12-27T16:08:22Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,19 +12,19 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 693052,
-     "raid": 7,
-     "completati": 6,
-     "attacchi": 166,
-     "distretti": 62,
-     "player": 29,
+     "oro": 741449,
+     "raid": 8,
+     "completati": 7,
+     "attacchi": 178,
+     "distretti": 66,
+     "player": 31,
      "med_att": 0,
      "med_dif": 0
     },
     {
      "nome": "LJMT",
      "oro": 0,
-     "raid": 1,
+     "raid": 2,
      "completati": null,
      "attacchi": 0,
      "distretti": 0,
@@ -155,6 +155,16 @@
      "oro": 25454
     },
     {
+     "nome": "Andreableee",
+     "tag": "#R8280LQU2",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 25164
+    },
+    {
      "nome": "GG",
      "tag": "#QC282Y9U9",
      "in": [
@@ -245,6 +255,16 @@
      "oro": 23713
     },
     {
+     "nome": "Andreableeee",
+     "tag": "#R9L9RC9V9",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 23233
+    },
+    {
      "nome": "Petos",
      "tag": "#9VVV0VP",
      "in": [
@@ -329,14 +349,6 @@
     {
      "nome": "___Samu___",
      "tag": "#2PGQGV0YY"
-    },
-    {
-     "nome": "Andreableee",
-     "tag": "#R8280LQU2"
-    },
-    {
-     "nome": "Andreableeee",
-     "tag": "#R9L9RC9V9"
     },
     {
      "nome": "AtTiTuDePrObLeM",
