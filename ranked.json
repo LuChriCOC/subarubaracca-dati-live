@@ -693,7 +693,7 @@
    },
    "Luma": {
     "lega": "Legend III",
-    "trofei": 636,
+    "trofei": 676,
     "clan": "I Subarubaracca"
    },
    "AtTiTuDePrObLeM": {
@@ -752,11 +752,6 @@
     "clan": "I Subarubaracca"
    },
    "Davide": {
-    "lega": "Electro 31",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "⚔️Trouble-2⚔️": {
     "lega": "Electro 31",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -890,6 +885,11 @@
     "lega": "Titan 27",
     "trofei": 541,
     "clan": "LJMT"
+   },
+   "⚔️Trouble-2⚔️": {
+    "lega": "Electro 31",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
    },
    "Giulia": {
     "lega": "P.E.K.K.A 24",

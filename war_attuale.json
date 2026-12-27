@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-27T21:48:19Z",
+  "visto": "2026-12-27T21:58:22Z",
   "stato": "preparation",
   "id": "20261226T231215.000Z",
   "inizio": "20261227T221215.000Z",
@@ -144,7 +144,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-27T21:48:19Z",
+  "visto": "2026-12-27T21:58:22Z",
   "stato": "inWar",
   "id": "20261226T222556.000Z",
   "inizio": "20261227T212556.000Z",
@@ -155,9 +155,9 @@
   "stelle": 12,
   "pc": 20.0,
   "attacchi": 4,
-  "stelle_av": 6,
-  "pc_av": 10.0,
-  "attacchi_av": 2,
+  "stelle_av": 9,
+  "pc_av": 15.0,
+  "attacchi_av": 3,
   "stemma_av": "2rq67kcE3hTCXKSkJkAQY3kW41cJ9rj7xu_QwvcFo0M",
   "livello_av": 36,
   "player": [
@@ -353,7 +353,15 @@
     "pos": 19,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 123,
+      "da": 20,
+      "o": 7
+     }
+    ]
    },
    {
     "nome": "♦️CIP♥️",
@@ -376,7 +384,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-27T21:48:19Z",
+  "visto": "2026-12-27T21:58:22Z",
   "stato": "inWar",
   "id": "20261226T224505.000Z",
   "inizio": "20261227T214505.000Z",
@@ -384,9 +392,9 @@
   "dimensione": 15,
   "attacchi_per_player": 2,
   "avversario": "Dansk Orden 20+",
-  "stelle": 0,
-  "pc": 0.0,
-  "attacchi": 0,
+  "stelle": 3,
+  "pc": 6.7,
+  "attacchi": 1,
   "stelle_av": 0,
   "pc_av": 0.0,
   "attacchi_av": 0,
@@ -462,7 +470,16 @@
     "tag": "#G8LJUR0JG",
     "pos": 9,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 133,
+      "pa": 9,
+      "th": 19,
+      "o": 1
+     }
+    ],
     "dif": []
    },
    {
