@@ -681,19 +681,24 @@
     "trofei": 830,
     "clan": "I Subarubaracca"
    },
+   "Beast": {
+    "lega": "Legend III",
+    "trofei": 819,
+    "clan": "I Subarubaracca"
+   },
    "zelda": {
     "lega": "Legend III",
     "trofei": 758,
     "clan": "I Subarubaracca"
    },
+   "Luma": {
+    "lega": "Legend III",
+    "trofei": 575,
+    "clan": "I Subarubaracca"
+   },
    "AtTiTuDePrObLeM": {
     "lega": "Legend III",
     "trofei": 569,
-    "clan": "I Subarubaracca"
-   },
-   "Luma": {
-    "lega": "Legend III",
-    "trofei": 535,
     "clan": "I Subarubaracca"
    },
    "Mal75": {
@@ -743,7 +748,7 @@
    },
    "Claude Monet": {
     "lega": "Electro 32",
-    "trofei": 497,
+    "trofei": 897,
     "clan": "I Subarubaracca"
    },
    "il Greco": {
@@ -865,11 +870,6 @@
     "lega": "Electro 33",
     "trofei": 0,
     "clan": "I Subarubaracca"
-   },
-   "Beast": {
-    "lega": "Legend III",
-    "trofei": 765,
-    "clan": "LJMT"
    },
    "GG": {
     "lega": "Electro 33",
