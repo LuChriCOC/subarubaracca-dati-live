@@ -681,6 +681,11 @@
     "trofei": 830,
     "clan": "I Subarubaracca"
    },
+   "Beast": {
+    "lega": "Legend III",
+    "trofei": 765,
+    "clan": "I Subarubaracca"
+   },
    "zelda": {
     "lega": "Legend III",
     "trofei": 746,
@@ -781,19 +786,9 @@
     "trofei": 1044,
     "clan": "LJMT"
    },
-   "Beast": {
-    "lega": "Legend III",
-    "trofei": 765,
-    "clan": "LJMT"
-   },
    "THE KRAKEN2": {
     "lega": "Legend III",
     "trofei": 0,
-    "clan": "LJMT"
-   },
-   "THE KRAKEN": {
-    "lega": "Electro 33",
-    "trofei": 948,
     "clan": "LJMT"
    },
    "and66nav": {
@@ -849,6 +844,11 @@
    "Cinghiale_32": {
     "lega": "Legend III",
     "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "THE KRAKEN": {
+    "lega": "Electro 33",
+    "trofei": 948,
     "clan": "I Subarubaracca"
    },
    "Mast3rPlay": {
