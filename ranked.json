@@ -596,6 +596,11 @@
    }
   },
   "2026-12": {
+   "Damiano": {
+    "lega": "Legend I",
+    "trofei": 5000,
+    "clan": "I Subarubaracca"
+   },
    "DarkHawk": {
     "lega": "Legend II",
     "trofei": 1217,
@@ -641,19 +646,19 @@
     "trofei": 925,
     "clan": "I Subarubaracca"
    },
+   "mementomori": {
+    "lega": "Legend III",
+    "trofei": 907,
+    "clan": "I Subarubaracca"
+   },
    "poa": {
     "lega": "Legend III",
     "trofei": 905,
     "clan": "I Subarubaracca"
    },
-   "mementomori": {
-    "lega": "Legend III",
-    "trofei": 893,
-    "clan": "I Subarubaracca"
-   },
    "Petos": {
     "lega": "Legend III",
-    "trofei": 890,
+    "trofei": 904,
     "clan": "I Subarubaracca"
    },
    "Andrea": {
@@ -826,11 +831,6 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "Damiano": {
-    "lega": "Legend I",
-    "trofei": 5000,
-    "clan": "I Subarubaracca"
-   },
    "PIER": {
     "lega": "Legend III",
     "trofei": 1134,
@@ -843,12 +843,12 @@
    },
    "Mast3rPlay": {
     "lega": "Legend II",
-    "trofei": 579,
+    "trofei": 633,
     "clan": "I Subarubaracca"
    },
    "PetoKappa": {
     "lega": "Legend II",
-    "trofei": 1130,
+    "trofei": 1144,
     "clan": "LJMT"
    },
    "PigsKing32": {

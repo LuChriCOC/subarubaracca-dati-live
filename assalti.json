@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-27T14:08:24Z",
+ "aggiornato": "2026-12-27T15:08:25Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -365,6 +365,10 @@
     {
      "nome": "Claude Monet",
      "tag": "#2PY2YVYG9"
+    },
+    {
+     "nome": "Damiano",
+     "tag": "#YJU8VVRY2"
     },
     {
      "nome": "Hope",
