@@ -651,6 +651,11 @@
     "trofei": 1024,
     "clan": "I Subarubaracca"
    },
+   "Luma": {
+    "lega": "Legend III",
+    "trofei": 986,
+    "clan": "I Subarubaracca"
+   },
    "Andrea ? ? ? ?": {
     "lega": "Legend III",
     "trofei": 937,
@@ -686,11 +691,6 @@
     "trofei": 893,
     "clan": "I Subarubaracca"
    },
-   "Luma": {
-    "lega": "Legend III",
-    "trofei": 866,
-    "clan": "I Subarubaracca"
-   },
    "Andrea": {
     "lega": "Legend III",
     "trofei": 830,
@@ -698,7 +698,7 @@
    },
    "AtTiTuDePrObLeM": {
     "lega": "Legend III",
-    "trofei": 677,
+    "trofei": 797,
     "clan": "I Subarubaracca"
    },
    "PigsKing32": {
