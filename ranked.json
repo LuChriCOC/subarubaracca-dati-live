@@ -626,6 +626,11 @@
     "trofei": 1197,
     "clan": "I Subarubaracca"
    },
+   "PIER": {
+    "lega": "Legend III",
+    "trofei": 1147,
+    "clan": "I Subarubaracca"
+   },
    "Sandrone": {
     "lega": "Legend III",
     "trofei": 1140,
@@ -639,6 +644,11 @@
    "Hope": {
     "lega": "Legend III",
     "trofei": 995,
+    "clan": "I Subarubaracca"
+   },
+   "MaChri": {
+    "lega": "Legend III",
+    "trofei": 975,
     "clan": "I Subarubaracca"
    },
    "bupalo": {
@@ -683,7 +693,7 @@
    },
    "AtTiTuDePrObLeM": {
     "lega": "Legend III",
-    "trofei": 469,
+    "trofei": 489,
     "clan": "I Subarubaracca"
    },
    "Mal75": {
@@ -771,11 +781,6 @@
     "trofei": 1044,
     "clan": "LJMT"
    },
-   "MaChri": {
-    "lega": "Legend III",
-    "trofei": 975,
-    "clan": "LJMT"
-   },
    "Beast": {
     "lega": "Legend III",
     "trofei": 765,
@@ -839,11 +844,6 @@
    "Andrif94": {
     "lega": "Legend II",
     "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "PIER": {
-    "lega": "Legend III",
-    "trofei": 1147,
     "clan": "I Subarubaracca"
    },
    "Cinghiale_32": {
