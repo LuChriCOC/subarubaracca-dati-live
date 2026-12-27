@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-27T22:18:24Z",
+ "aggiornato": "2026-12-27T22:28:20Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,11 +12,11 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 1046330,
+     "oro": 1067125,
      "raid": 11,
      "completati": 10,
-     "attacchi": 247,
-     "distretti": 93,
+     "attacchi": 252,
+     "distretti": 96,
      "player": 42,
      "med_att": 0,
      "med_dif": 0
@@ -135,6 +135,16 @@
      "oro": 27383
     },
     {
+     "nome": "Cinghiale_32",
+     "tag": "#GPCG8PRRG",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 27299
+    },
+    {
      "nome": "and66nav",
      "tag": "#QJG9URP8G",
      "in": [
@@ -193,6 +203,16 @@
      "att": 6,
      "lim": 6,
      "oro": 26768
+    },
+    {
+     "nome": "PigsKing32",
+     "tag": "#2C2UJQCC",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 26686
     },
     {
      "nome": "THE KRAKEN",
@@ -425,16 +445,6 @@
      "oro": 19041
     },
     {
-     "nome": "Cinghiale_32",
-     "tag": "#GPCG8PRRG",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 4,
-     "lim": 6,
-     "oro": 18763
-    },
-    {
      "nome": "Gladiatore",
      "tag": "#QJLUJG0CJ",
      "in": [
@@ -443,16 +453,6 @@
      "att": 6,
      "lim": 6,
      "oro": 18269
-    },
-    {
-     "nome": "PigsKing32",
-     "tag": "#2C2UJQCC",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 3,
-     "lim": 6,
-     "oro": 14427
     }
    ],
    "assenti": [

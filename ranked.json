@@ -638,7 +638,7 @@
    },
    "MaChri": {
     "lega": "Legend III",
-    "trofei": 1073,
+    "trofei": 1103,
     "clan": "I Subarubaracca"
    },
    "Hope": {
@@ -674,6 +674,11 @@
    "zelda": {
     "lega": "Legend III",
     "trofei": 896,
+    "clan": "I Subarubaracca"
+   },
+   "Beast": {
+    "lega": "Legend III",
+    "trofei": 881,
     "clan": "I Subarubaracca"
    },
    "Andrea": {
@@ -761,6 +766,11 @@
     "trofei": 420,
     "clan": "I Subarubaracca"
    },
+   "Mast3rPlay 2nd": {
+    "lega": "Dragon 30",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
    "SIMO03": {
     "lega": "Dragon 28",
     "trofei": 221,
@@ -784,11 +794,6 @@
    "bupalo2": {
     "lega": "Legend III",
     "trofei": 1044,
-    "clan": "LJMT"
-   },
-   "Beast": {
-    "lega": "Legend III",
-    "trofei": 881,
     "clan": "LJMT"
    },
    "and66nav": {
@@ -885,11 +890,6 @@
     "lega": "Electro 31",
     "trofei": 0,
     "clan": "I Subarubaracca"
-   },
-   "Mast3rPlay 2nd": {
-    "lega": "Dragon 30",
-    "trofei": 0,
-    "clan": "LJMT"
    },
    "Giulia": {
     "lega": "P.E.K.K.A 24",
