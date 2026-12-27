@@ -646,19 +646,24 @@
     "trofei": 1103,
     "clan": "I Subarubaracca"
    },
+   "Luma": {
+    "lega": "Legend III",
+    "trofei": 1026,
+    "clan": "I Subarubaracca"
+   },
    "Hope": {
     "lega": "Legend III",
     "trofei": 1024,
     "clan": "I Subarubaracca"
    },
-   "Luma": {
+   "AtTiTuDePrObLeM": {
     "lega": "Legend III",
-    "trofei": 986,
+    "trofei": 949,
     "clan": "I Subarubaracca"
    },
    "Andrea ? ? ? ?": {
     "lega": "Legend III",
-    "trofei": 937,
+    "trofei": 948,
     "clan": "I Subarubaracca"
    },
    "bupalo": {
@@ -696,9 +701,9 @@
     "trofei": 830,
     "clan": "I Subarubaracca"
    },
-   "AtTiTuDePrObLeM": {
+   "Mal75": {
     "lega": "Legend III",
-    "trofei": 797,
+    "trofei": 0,
     "clan": "I Subarubaracca"
    },
    "PigsKing32": {
@@ -712,6 +717,11 @@
     "clan": "I Subarubaracca"
    },
    "THE KRAKEN2": {
+    "lega": "Legend III",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "Lam75": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -768,7 +778,7 @@
    },
    "♦️CIP♥️": {
     "lega": "Dragon 30",
-    "trofei": 492,
+    "trofei": 572,
     "clan": "I Subarubaracca"
    },
    "Mast3rPlay 2nd": {
@@ -849,16 +859,6 @@
    "Mast3rPlay": {
     "lega": "Legend II",
     "trofei": 1111,
-    "clan": "I Subarubaracca"
-   },
-   "Mal75": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "Lam75": {
-    "lega": "Legend III",
-    "trofei": 0,
     "clan": "I Subarubaracca"
    },
    "Andrif94 II": {

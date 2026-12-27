@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-27T22:48:19Z",
+  "visto": "2026-12-27T22:58:20Z",
   "stato": "inWar",
   "id": "20261226T231215.000Z",
   "inizio": "20261227T221215.000Z",
@@ -201,7 +201,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-27T22:48:19Z",
+  "visto": "2026-12-27T22:58:20Z",
   "stato": "inWar",
   "id": "20261226T222556.000Z",
   "inizio": "20261227T212556.000Z",
@@ -212,9 +212,9 @@
   "stelle": 18,
   "pc": 30.0,
   "attacchi": 6,
-  "stelle_av": 17,
-  "pc_av": 29.7,
-  "attacchi_av": 6,
+  "stelle_av": 20,
+  "pc_av": 34.7,
+  "attacchi_av": 7,
   "stemma_av": "2rq67kcE3hTCXKSkJkAQY3kW41cJ9rj7xu_QwvcFo0M",
   "livello_av": 36,
   "player": [
@@ -240,7 +240,15 @@
     "pos": 2,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 136,
+      "da": 1,
+      "o": 13
+     }
+    ]
    },
    {
     "nome": "Luma",
@@ -482,7 +490,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-27T22:48:19Z",
+  "visto": "2026-12-27T22:58:20Z",
   "stato": "inWar",
   "id": "20261226T224505.000Z",
   "inizio": "20261227T214505.000Z",
@@ -490,9 +498,9 @@
   "dimensione": 15,
   "attacchi_per_player": 2,
   "avversario": "Dansk Orden 20+",
-  "stelle": 25,
-  "pc": 59.0,
-  "attacchi": 9,
+  "stelle": 28,
+  "pc": 65.7,
+  "attacchi": 10,
   "stelle_av": 1,
   "pc_av": 2.7,
   "attacchi_av": 1,
@@ -618,6 +626,14 @@
       "pa": 8,
       "th": 19,
       "o": 10
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 155,
+      "pa": 5,
+      "th": 19,
+      "o": 11
      }
     ],
     "dif": [
