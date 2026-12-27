@@ -2,8 +2,8 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-27T22:08:22Z",
-  "stato": "preparation",
+  "visto": "2026-12-27T22:18:24Z",
+  "stato": "inWar",
   "id": "20261226T231215.000Z",
   "inizio": "20261227T221215.000Z",
   "fine": "20261228T221215.000Z",
@@ -13,9 +13,9 @@
   "stelle": 0,
   "pc": 0.0,
   "attacchi": 0,
-  "stelle_av": 0,
-  "pc_av": 0.0,
-  "attacchi_av": 0,
+  "stelle_av": 3,
+  "pc_av": 6.7,
+  "attacchi_av": 1,
   "stemma_av": "54wBwOak7yuQNPWHdbBMWBMm3MYBnZm4YGWuHn2t86c",
   "livello_av": 37,
   "player": [
@@ -25,7 +25,15 @@
     "pos": 1,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 107,
+      "da": 1,
+      "o": 1
+     }
+    ]
    },
    {
     "nome": "THE KRAKEN2",
@@ -144,7 +152,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-27T22:08:22Z",
+  "visto": "2026-12-27T22:18:24Z",
   "stato": "inWar",
   "id": "20261226T222556.000Z",
   "inizio": "20261227T212556.000Z",
@@ -152,9 +160,9 @@
   "dimensione": 20,
   "attacchi_per_player": 2,
   "avversario": "Canada",
-  "stelle": 12,
-  "pc": 20.0,
-  "attacchi": 4,
+  "stelle": 15,
+  "pc": 25.0,
+  "attacchi": 5,
   "stelle_av": 11,
   "pc_av": 19.7,
   "attacchi_av": 4,
@@ -214,7 +222,16 @@
     "tag": "#2QQ90QU2C",
     "pos": 6,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 117,
+      "pa": 3,
+      "th": 19,
+      "o": 9
+     }
+    ],
     "dif": []
    },
    {
@@ -392,7 +409,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-27T22:08:22Z",
+  "visto": "2026-12-27T22:18:24Z",
   "stato": "inWar",
   "id": "20261226T224505.000Z",
   "inizio": "20261227T214505.000Z",
@@ -400,9 +417,9 @@
   "dimensione": 15,
   "attacchi_per_player": 2,
   "avversario": "Dansk Orden 20+",
-  "stelle": 6,
-  "pc": 13.3,
-  "attacchi": 2,
+  "stelle": 10,
+  "pc": 25.7,
+  "attacchi": 4,
   "stelle_av": 0,
   "pc_av": 0.0,
   "attacchi_av": 0,
@@ -422,7 +439,24 @@
     "tag": "#YJU8VVRY2",
     "pos": 2,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 2,
+      "d": 96,
+      "t": 180,
+      "pa": 2,
+      "th": 19,
+      "o": 3
+     },
+     {
+      "s": 2,
+      "d": 89,
+      "t": 144,
+      "pa": 1,
+      "th": 19,
+      "o": 4
+     }
+    ],
     "dif": []
    },
    {

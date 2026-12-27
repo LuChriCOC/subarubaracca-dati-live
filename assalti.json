@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-27T22:08:23Z",
+ "aggiornato": "2026-12-27T22:18:24Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,12 +12,12 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 1010124,
-     "raid": 10,
-     "completati": 9,
-     "attacchi": 239,
-     "distretti": 89,
-     "player": 40,
+     "oro": 1046330,
+     "raid": 11,
+     "completati": 10,
+     "attacchi": 247,
+     "distretti": 93,
+     "player": 42,
      "med_att": 0,
      "med_dif": 0
     },
@@ -355,6 +355,16 @@
      "oro": 23233
     },
     {
+     "nome": "SIMO03",
+     "tag": "#8UP8QG90U",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 22646
+    },
+    {
      "nome": "Petos",
      "tag": "#9VVV0VP",
      "in": [
@@ -405,16 +415,6 @@
      "oro": 20197
     },
     {
-     "nome": "SIMO03",
-     "tag": "#8UP8QG90U",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 5,
-     "lim": 6,
-     "oro": 19630
-    },
-    {
      "nome": "il Greco",
      "tag": "#9YU8Q92GL",
      "in": [
@@ -425,6 +425,16 @@
      "oro": 19041
     },
     {
+     "nome": "Cinghiale_32",
+     "tag": "#GPCG8PRRG",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 4,
+     "lim": 6,
+     "oro": 18763
+    },
+    {
      "nome": "Gladiatore",
      "tag": "#QJLUJG0CJ",
      "in": [
@@ -433,6 +443,16 @@
      "att": 6,
      "lim": 6,
      "oro": 18269
+    },
+    {
+     "nome": "PigsKing32",
+     "tag": "#2C2UJQCC",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 3,
+     "lim": 6,
+     "oro": 14427
     }
    ],
    "assenti": [
@@ -479,10 +499,6 @@
     {
      "nome": "Pierone11",
      "tag": "#LQ2VVG8J"
-    },
-    {
-     "nome": "PigsKing32",
-     "tag": "#2C2UJQCC"
     },
     {
      "nome": "• Roby D •",

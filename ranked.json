@@ -596,11 +596,6 @@
    }
   },
   "2026-12": {
-   "Damiano": {
-    "lega": "Legend I",
-    "trofei": 5000,
-    "clan": "I Subarubaracca"
-   },
    "DarkHawk": {
     "lega": "Legend II",
     "trofei": 1259,
@@ -681,11 +676,6 @@
     "trofei": 896,
     "clan": "I Subarubaracca"
    },
-   "Beast": {
-    "lega": "Legend III",
-    "trofei": 837,
-    "clan": "I Subarubaracca"
-   },
    "Andrea": {
     "lega": "Legend III",
     "trofei": 830,
@@ -693,15 +683,20 @@
    },
    "Luma": {
     "lega": "Legend III",
-    "trofei": 716,
+    "trofei": 756,
     "clan": "I Subarubaracca"
    },
    "AtTiTuDePrObLeM": {
     "lega": "Legend III",
-    "trofei": 637,
+    "trofei": 677,
     "clan": "I Subarubaracca"
    },
    "PigsKing32": {
+    "lega": "Legend III",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "Cinghiale_32": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -791,17 +786,17 @@
     "trofei": 1044,
     "clan": "LJMT"
    },
+   "Beast": {
+    "lega": "Legend III",
+    "trofei": 881,
+    "clan": "LJMT"
+   },
    "and66nav": {
     "lega": "Electro 33",
     "trofei": 674,
     "clan": "LJMT"
    },
    "Pierone11": {
-    "lega": "Dragon 30",
-    "trofei": 0,
-    "clan": "LJMT"
-   },
-   "Mast3rPlay 2nd": {
     "lega": "Dragon 30",
     "trofei": 0,
     "clan": "LJMT"
@@ -841,9 +836,9 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "Cinghiale_32": {
-    "lega": "Legend III",
-    "trofei": 0,
+   "Damiano": {
+    "lega": "Legend I",
+    "trofei": 5000,
     "clan": "I Subarubaracca"
    },
    "Mast3rPlay": {
@@ -890,6 +885,11 @@
     "lega": "Electro 31",
     "trofei": 0,
     "clan": "I Subarubaracca"
+   },
+   "Mast3rPlay 2nd": {
+    "lega": "Dragon 30",
+    "trofei": 0,
+    "clan": "LJMT"
    },
    "Giulia": {
     "lega": "P.E.K.K.A 24",
