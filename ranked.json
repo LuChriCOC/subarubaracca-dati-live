@@ -631,6 +631,11 @@
     "trofei": 995,
     "clan": "I Subarubaracca"
    },
+   "bupalo": {
+    "lega": "Legend III",
+    "trofei": 926,
+    "clan": "I Subarubaracca"
+   },
    "Andrea ? ? ? ?": {
     "lega": "Legend III",
     "trofei": 925,
@@ -663,12 +668,12 @@
    },
    "Luma": {
     "lega": "Legend III",
-    "trofei": 521,
+    "trofei": 535,
     "clan": "I Subarubaracca"
    },
    "AtTiTuDePrObLeM": {
     "lega": "Legend III",
-    "trofei": 392,
+    "trofei": 469,
     "clan": "I Subarubaracca"
    },
    "Mal75": {
@@ -753,7 +758,7 @@
    },
    "bupalo2": {
     "lega": "Legend III",
-    "trofei": 1032,
+    "trofei": 1044,
     "clan": "LJMT"
    },
    "MaChri": {
@@ -761,14 +766,9 @@
     "trofei": 975,
     "clan": "LJMT"
    },
-   "bupalo": {
-    "lega": "Legend III",
-    "trofei": 926,
-    "clan": "LJMT"
-   },
    "Beast": {
     "lega": "Legend III",
-    "trofei": 754,
+    "trofei": 765,
     "clan": "LJMT"
    },
    "THE KRAKEN2": {
