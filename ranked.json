@@ -598,12 +598,7 @@
   "2026-12": {
    "DarkHawk": {
     "lega": "Legend II",
-    "trofei": 1195,
-    "clan": "I Subarubaracca"
-   },
-   "PetoKappa": {
-    "lega": "Legend II",
-    "trofei": 1076,
+    "trofei": 1217,
     "clan": "I Subarubaracca"
    },
    "Cinghiale32": {
@@ -633,7 +628,7 @@
    },
    "poa": {
     "lega": "Legend III",
-    "trofei": 895,
+    "trofei": 905,
     "clan": "I Subarubaracca"
    },
    "mementomori": {
@@ -658,7 +653,7 @@
    },
    "AtTiTuDePrObLeM": {
     "lega": "Legend III",
-    "trofei": 198,
+    "trofei": 219,
     "clan": "I Subarubaracca"
    },
    "Mal75": {
@@ -676,19 +671,19 @@
     "trofei": 625,
     "clan": "I Subarubaracca"
    },
+   "hummer": {
+    "lega": "Electro 33",
+    "trofei": 616,
+    "clan": "I Subarubaracca"
+   },
    "Gladiatore": {
     "lega": "Electro 33",
     "trofei": 614,
     "clan": "I Subarubaracca"
    },
-   "hummer": {
-    "lega": "Electro 33",
-    "trofei": 589,
-    "clan": "I Subarubaracca"
-   },
    "Broccolo FF": {
     "lega": "Electro 33",
-    "trofei": 304,
+    "trofei": 323,
     "clan": "I Subarubaracca"
    },
    "ethan e noah": {
@@ -724,11 +719,6 @@
    "SIMO03": {
     "lega": "Dragon 28",
     "trofei": 199,
-    "clan": "I Subarubaracca"
-   },
-   "Petonella": {
-    "lega": "Titan 26",
-    "trofei": 473,
     "clan": "I Subarubaracca"
    },
    "Spidey$": {
@@ -768,12 +758,12 @@
    },
    "bupalo2": {
     "lega": "Legend III",
-    "trofei": 720,
+    "trofei": 734,
     "clan": "LJMT"
    },
    "bupalo": {
     "lega": "Legend III",
-    "trofei": 638,
+    "trofei": 650,
     "clan": "LJMT"
    },
    "THE KRAKEN2": {
@@ -868,8 +858,13 @@
    },
    "• Roby D •": {
     "lega": "Legend II",
-    "trofei": 682,
+    "trofei": 694,
     "clan": "I Subarubaracca"
+   },
+   "PetoKappa": {
+    "lega": "Legend II",
+    "trofei": 1076,
+    "clan": "LJMT"
    },
    "PigsKing32": {
     "lega": "Legend III",
@@ -904,6 +899,11 @@
    "Mast3rPlay 2nd": {
     "lega": "Dragon 30",
     "trofei": 0,
+    "clan": "LJMT"
+   },
+   "Petonella": {
+    "lega": "Titan 26",
+    "trofei": 473,
     "clan": "LJMT"
    },
    "Temistocle25": {
