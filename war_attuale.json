@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-27T23:08:22Z",
+  "visto": "2026-12-27T23:18:25Z",
   "stato": "inWar",
   "id": "20261226T231215.000Z",
   "inizio": "20261227T221215.000Z",
@@ -201,7 +201,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-27T23:08:22Z",
+  "visto": "2026-12-27T23:18:25Z",
   "stato": "inWar",
   "id": "20261226T222556.000Z",
   "inizio": "20261227T212556.000Z",
@@ -209,12 +209,12 @@
   "dimensione": 20,
   "attacchi_per_player": 2,
   "avversario": "Canada",
-  "stelle": 21,
-  "pc": 35.0,
-  "attacchi": 7,
-  "stelle_av": 20,
-  "pc_av": 34.7,
-  "attacchi_av": 7,
+  "stelle": 23,
+  "pc": 40.0,
+  "attacchi": 8,
+  "stelle_av": 26,
+  "pc_av": 44.7,
+  "attacchi_av": 9,
   "stemma_av": "2rq67kcE3hTCXKSkJkAQY3kW41cJ9rj7xu_QwvcFo0M",
   "livello_av": 36,
   "player": [
@@ -256,7 +256,15 @@
     "pos": 3,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 141,
+      "da": 10,
+      "o": 15
+     }
+    ]
    },
    {
     "nome": "mementomori",
@@ -271,9 +279,25 @@
       "pa": 10,
       "th": 19,
       "o": 14
+     },
+     {
+      "s": 2,
+      "d": 99,
+      "t": 170,
+      "pa": 5,
+      "th": 19,
+      "o": 16
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 103,
+      "da": 10,
+      "o": 17
+     }
+    ]
    },
    {
     "nome": "Petos",
@@ -499,7 +523,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-27T23:08:22Z",
+  "visto": "2026-12-27T23:18:25Z",
   "stato": "inWar",
   "id": "20261226T224505.000Z",
   "inizio": "20261227T214505.000Z",
@@ -507,9 +531,9 @@
   "dimensione": 15,
   "attacchi_per_player": 2,
   "avversario": "Dansk Orden 20+",
-  "stelle": 28,
-  "pc": 65.7,
-  "attacchi": 10,
+  "stelle": 34,
+  "pc": 79.0,
+  "attacchi": 13,
   "stelle_av": 1,
   "pc_av": 2.7,
   "attacchi_av": 1,
@@ -578,7 +602,24 @@
     "tag": "#GRJ90UY2U",
     "pos": 6,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 2,
+      "d": 84,
+      "t": 180,
+      "pa": 1,
+      "th": 19,
+      "o": 12
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 120,
+      "pa": 3,
+      "th": 19,
+      "o": 13
+     }
+    ],
     "dif": []
    },
    {
@@ -718,7 +759,16 @@
     "tag": "#GUQYVLPVU",
     "pos": 14,
     "th": 15,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 54,
+      "pa": 15,
+      "th": 10,
+      "o": 14
+     }
+    ],
     "dif": []
    },
    {
