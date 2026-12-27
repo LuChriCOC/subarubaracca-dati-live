@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-27T22:28:20Z",
+ "aggiornato": "2026-12-27T22:38:31Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -17,7 +17,7 @@
      "completati": 10,
      "attacchi": 252,
      "distretti": 96,
-     "player": 42,
+     "player": 43,
      "med_att": 0,
      "med_dif": 0
     },
@@ -453,6 +453,16 @@
      "att": 6,
      "lim": 6,
      "oro": 18269
+    },
+    {
+     "nome": "♦️CIP♥️",
+     "tag": "#V80C88G2",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 0,
+     "lim": 5,
+     "oro": 0
     }
    ],
    "assenti": [
@@ -507,10 +517,6 @@
     {
      "nome": "☠️☠️IT☠️☠️FF",
      "tag": "#YU8YURG2Y"
-    },
-    {
-     "nome": "♦️CIP♥️",
-     "tag": "#V80C88G2"
     }
    ]
   },
