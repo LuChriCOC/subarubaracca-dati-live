@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-27T23:47:41Z",
+  "visto": "2026-12-27T23:57:42Z",
   "stato": "inWar",
   "id": "20261226T231215.000Z",
   "inizio": "20261227T221215.000Z",
@@ -13,9 +13,9 @@
   "stelle": 5,
   "pc": 11.5,
   "attacchi": 2,
-  "stelle_av": 19,
-  "pc_av": 41.7,
-  "attacchi_av": 8,
+  "stelle_av": 22,
+  "pc_av": 48.3,
+  "attacchi_av": 9,
   "stemma_av": "54wBwOak7yuQNPWHdbBMWBMm3MYBnZm4YGWuHn2t86c",
   "livello_av": 37,
   "player": [
@@ -80,7 +80,15 @@
     "pos": 4,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 131,
+      "da": 5,
+      "o": 11
+     }
+    ]
    },
    {
     "nome": "Sandrone",
@@ -224,7 +232,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-27T23:47:41Z",
+  "visto": "2026-12-27T23:57:42Z",
   "stato": "inWar",
   "id": "20261226T222556.000Z",
   "inizio": "20261227T212556.000Z",
@@ -554,7 +562,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-27T23:47:41Z",
+  "visto": "2026-12-27T23:57:42Z",
   "stato": "inWar",
   "id": "20261226T224505.000Z",
   "inizio": "20261227T214505.000Z",
