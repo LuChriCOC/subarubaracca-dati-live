@@ -606,11 +606,6 @@
     "trofei": 1259,
     "clan": "I Subarubaracca"
    },
-   "PetoKappa": {
-    "lega": "Legend II",
-    "trofei": 1144,
-    "clan": "I Subarubaracca"
-   },
    "• Roby D •": {
     "lega": "Legend II",
     "trofei": 903,
@@ -648,7 +643,7 @@
    },
    "Luma": {
     "lega": "Legend III",
-    "trofei": 1026,
+    "trofei": 1084,
     "clan": "I Subarubaracca"
    },
    "Hope": {
@@ -860,6 +855,11 @@
     "lega": "Legend II",
     "trofei": 1111,
     "clan": "I Subarubaracca"
+   },
+   "PetoKappa": {
+    "lega": "Legend II",
+    "trofei": 1144,
+    "clan": "LJMT"
    },
    "Andrif94 II": {
     "lega": "Electro 33",
