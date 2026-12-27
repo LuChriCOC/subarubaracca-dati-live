@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-27T20:38:27Z",
+ "aggiornato": "2026-12-27T21:08:24Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,12 +12,12 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 880459,
+     "oro": 905953,
      "raid": 9,
      "completati": 8,
-     "attacchi": 210,
-     "distretti": 77,
-     "player": 36,
+     "attacchi": 216,
+     "distretti": 80,
+     "player": 38,
      "med_att": 0,
      "med_dif": 0
     },
@@ -123,6 +123,16 @@
      "att": 6,
      "lim": 6,
      "oro": 26930
+    },
+    {
+     "nome": "hummer",
+     "tag": "#LQY0C88VJ",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 26915
     },
     {
      "nome": "MaChri",
@@ -355,14 +365,14 @@
      "oro": 20393
     },
     {
-     "nome": "hummer",
-     "tag": "#LQY0C88VJ",
+     "nome": "Don Arox",
+     "tag": "#2QQ90QU2C",
      "in": [
       "I Subarubaracca"
      ],
-     "att": 4,
+     "att": 6,
      "lim": 6,
-     "oro": 19196
+     "oro": 20197
     },
     {
      "nome": "il Greco",
@@ -385,14 +395,24 @@
      "oro": 18269
     },
     {
-     "nome": "Don Arox",
-     "tag": "#2QQ90QU2C",
+     "nome": "⚔️Trouble⚔️",
+     "tag": "#GLVLQ0U8C",
      "in": [
       "I Subarubaracca"
      ],
-     "att": 4,
-     "lim": 6,
-     "oro": 12592
+     "att": 1,
+     "lim": 5,
+     "oro": 5250
+    },
+    {
+     "nome": "Damiano",
+     "tag": "#YJU8VVRY2",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 1,
+     "lim": 5,
+     "oro": 4920
     }
    ],
    "assenti": [
@@ -423,10 +443,6 @@
     {
      "nome": "Claude Monet",
      "tag": "#2PY2YVYG9"
-    },
-    {
-     "nome": "Damiano",
-     "tag": "#YJU8VVRY2"
     },
     {
      "nome": "Hope",

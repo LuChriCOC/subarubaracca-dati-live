@@ -603,7 +603,7 @@
    },
    "DarkHawk": {
     "lega": "Legend II",
-    "trofei": 1233,
+    "trofei": 1259,
     "clan": "I Subarubaracca"
    },
    "PetoKappa": {
@@ -641,14 +641,14 @@
     "trofei": 1140,
     "clan": "I Subarubaracca"
    },
+   "MaChri": {
+    "lega": "Legend III",
+    "trofei": 1073,
+    "clan": "I Subarubaracca"
+   },
    "Hope": {
     "lega": "Legend III",
     "trofei": 1024,
-    "clan": "I Subarubaracca"
-   },
-   "MaChri": {
-    "lega": "Legend III",
-    "trofei": 993,
     "clan": "I Subarubaracca"
    },
    "Andrea ? ? ? ?": {
@@ -688,25 +688,20 @@
    },
    "zelda": {
     "lega": "Legend III",
-    "trofei": 798,
-    "clan": "I Subarubaracca"
-   },
-   "AtTiTuDePrObLeM": {
-    "lega": "Legend III",
-    "trofei": 583,
+    "trofei": 826,
     "clan": "I Subarubaracca"
    },
    "Luma": {
     "lega": "Legend III",
-    "trofei": 575,
+    "trofei": 636,
+    "clan": "I Subarubaracca"
+   },
+   "AtTiTuDePrObLeM": {
+    "lega": "Legend III",
+    "trofei": 597,
     "clan": "I Subarubaracca"
    },
    "THE KRAKEN2": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "Lam75": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -741,6 +736,11 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "⚔️Trouble⚔️": {
+    "lega": "Electro 33",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
    "Claude Monet": {
     "lega": "Electro 32",
     "trofei": 897,
@@ -763,7 +763,7 @@
    },
    "♦️CIP♥️": {
     "lega": "Dragon 30",
-    "trofei": 380,
+    "trofei": 420,
     "clan": "I Subarubaracca"
    },
    "SIMO03": {
@@ -861,12 +861,12 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "Andrif94 II": {
-    "lega": "Electro 33",
+   "Lam75": {
+    "lega": "Legend III",
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "⚔️Trouble⚔️": {
+   "Andrif94 II": {
     "lega": "Electro 33",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -898,7 +898,7 @@
    },
    "milk": {
     "lega": "Dragon 28",
-    "trofei": 477,
+    "trofei": 501,
     "clan": "LJMT"
    },
    "Petonella": {
