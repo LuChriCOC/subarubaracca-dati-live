@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-26T23:38:23Z",
+ "aggiornato": "2026-12-27T00:08:16Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,12 +12,12 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 622414,
+     "oro": 649970,
      "raid": 7,
      "completati": 6,
-     "attacchi": 147,
-     "distretti": 56,
-     "player": 26,
+     "attacchi": 154,
+     "distretti": 58,
+     "player": 27,
      "med_att": 0,
      "med_dif": 0
     },
@@ -205,6 +205,26 @@
      "oro": 24008
     },
     {
+     "nome": "Petonella",
+     "tag": "#GUQYVLPVU",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 23966
+    },
+    {
+     "nome": "PetoKappa",
+     "tag": "#GRJ90UY2U",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 23930
+    },
+    {
      "nome": "Luma-2",
      "tag": "#G98Q0C9UU",
      "in": [
@@ -253,16 +273,6 @@
      "att": 6,
      "lim": 6,
      "oro": 21497
-    },
-    {
-     "nome": "PetoKappa",
-     "tag": "#GRJ90UY2U",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 5,
-     "lim": 6,
-     "oro": 20340
     },
     {
      "nome": "Gladiatore",

@@ -658,7 +658,7 @@
    },
    "AtTiTuDePrObLeM": {
     "lega": "Legend III",
-    "trofei": 158,
+    "trofei": 198,
     "clan": "I Subarubaracca"
    },
    "Mal75": {
@@ -724,6 +724,11 @@
    "SIMO03": {
     "lega": "Dragon 28",
     "trofei": 199,
+    "clan": "I Subarubaracca"
+   },
+   "Petonella": {
+    "lega": "Titan 26",
+    "trofei": 473,
     "clan": "I Subarubaracca"
    },
    "Spidey$": {
@@ -899,11 +904,6 @@
    "Mast3rPlay 2nd": {
     "lega": "Dragon 30",
     "trofei": 0,
-    "clan": "LJMT"
-   },
-   "Petonella": {
-    "lega": "Titan 26",
-    "trofei": 473,
     "clan": "LJMT"
    },
    "Temistocle25": {
