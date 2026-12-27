@@ -613,7 +613,7 @@
    },
    "LoRyXD16": {
     "lega": "Legend III",
-    "trofei": 1064,
+    "trofei": 1089,
     "clan": "I Subarubaracca"
    },
    "Hope": {
@@ -641,6 +641,11 @@
     "trofei": 890,
     "clan": "I Subarubaracca"
    },
+   "Andrea": {
+    "lega": "Legend III",
+    "trofei": 817,
+    "clan": "I Subarubaracca"
+   },
    "zelda": {
     "lega": "Legend III",
     "trofei": 733,
@@ -666,6 +671,11 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "Gladiatore": {
+    "lega": "Electro 33",
+    "trofei": 694,
+    "clan": "I Subarubaracca"
+   },
    "SAM": {
     "lega": "Electro 33",
     "trofei": 649,
@@ -674,11 +684,6 @@
    "hummer": {
     "lega": "Electro 33",
     "trofei": 616,
-    "clan": "I Subarubaracca"
-   },
-   "Gladiatore": {
-    "lega": "Electro 33",
-    "trofei": 614,
     "clan": "I Subarubaracca"
    },
    "Broccolo FF": {
@@ -746,9 +751,9 @@
     "trofei": 975,
     "clan": "LJMT"
    },
-   "Andrea": {
+   "bupalo2": {
     "lega": "Legend III",
-    "trofei": 777,
+    "trofei": 801,
     "clan": "LJMT"
    },
    "Beast": {
@@ -756,14 +761,9 @@
     "trofei": 754,
     "clan": "LJMT"
    },
-   "bupalo2": {
-    "lega": "Legend III",
-    "trofei": 734,
-    "clan": "LJMT"
-   },
    "bupalo": {
     "lega": "Legend III",
-    "trofei": 660,
+    "trofei": 725,
     "clan": "LJMT"
    },
    "THE KRAKEN2": {
@@ -789,21 +789,6 @@
    "THE KRAKEN3": {
     "lega": "Dragon 29",
     "trofei": 726,
-    "clan": "LJMT"
-   },
-   "milk": {
-    "lega": "Dragon 28",
-    "trofei": 397,
-    "clan": "LJMT"
-   },
-   "Bruno": {
-    "lega": "Titan 27",
-    "trofei": 528,
-    "clan": "LJMT"
-   },
-   "Giulia": {
-    "lega": "P.E.K.K.A 24",
-    "trofei": 398,
     "clan": "LJMT"
    },
    "___Samu___": {
@@ -891,6 +876,11 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "Bruno": {
+    "lega": "Titan 27",
+    "trofei": 528,
+    "clan": "LJMT"
+   },
    "⚔️Trouble-2⚔️": {
     "lega": "Electro 31",
     "trofei": 0,
@@ -899,6 +889,16 @@
    "Mast3rPlay 2nd": {
     "lega": "Dragon 30",
     "trofei": 0,
+    "clan": "LJMT"
+   },
+   "Giulia": {
+    "lega": "P.E.K.K.A 24",
+    "trofei": 438,
+    "clan": "LJMT"
+   },
+   "milk": {
+    "lega": "Dragon 28",
+    "trofei": 397,
     "clan": "LJMT"
    },
    "Petonella": {
