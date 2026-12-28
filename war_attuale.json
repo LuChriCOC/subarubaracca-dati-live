@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-28T19:07:48Z",
+  "visto": "2026-12-28T19:37:49Z",
   "stato": "inWar",
   "id": "20261226T231215.000Z",
   "inizio": "20261227T221215.000Z",
@@ -12,10 +12,10 @@
   "avversario": "Bay Warea",
   "stelle": 44,
   "pc": 98.7,
-  "attacchi": 20,
-  "stelle_av": 42,
-  "pc_av": 93.3,
-  "attacchi_av": 16,
+  "attacchi": 22,
+  "stelle_av": 45,
+  "pc_av": 100.0,
+  "attacchi_av": 17,
   "stemma_av": "54wBwOak7yuQNPWHdbBMWBMm3MYBnZm4YGWuHn2t86c",
   "livello_av": 37,
   "player": [
@@ -417,14 +417,39 @@
       "o": 30
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 150,
+      "da": 6,
+      "o": 37
+     }
+    ]
    },
    {
     "nome": "Banned_Paul",
     "tag": "#GLVUJ99QG",
     "pos": 15,
     "th": 15,
-    "att": [],
+    "att": [
+     {
+      "s": 2,
+      "d": 68,
+      "t": 87,
+      "pa": 7,
+      "th": 19,
+      "o": 38
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 139,
+      "pa": 13,
+      "th": 14,
+      "o": 39
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -440,7 +465,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-28T19:07:48Z",
+  "visto": "2026-12-28T19:37:49Z",
   "stato": "inWar",
   "id": "20261226T222556.000Z",
   "inizio": "20261227T212556.000Z",
@@ -1112,7 +1137,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-28T19:07:48Z",
+  "visto": "2026-12-28T19:37:49Z",
   "stato": "inWar",
   "id": "20261226T224505.000Z",
   "inizio": "20261227T214505.000Z",
