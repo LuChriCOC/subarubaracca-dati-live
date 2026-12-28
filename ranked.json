@@ -920,17 +920,17 @@
   "2027-01": {
    "• Roby D •": {
     "lega": "Legend II",
-    "trofei": 54,
+    "trofei": 78,
+    "clan": "I Subarubaracca"
+   },
+   "PIER": {
+    "lega": "Legend II",
+    "trofei": 70,
     "clan": "I Subarubaracca"
    },
    "Don Arox": {
     "lega": "Legend II",
     "trofei": 24,
-    "clan": "I Subarubaracca"
-   },
-   "PIER": {
-    "lega": "Legend II",
-    "trofei": 15,
     "clan": "I Subarubaracca"
    },
    "Cinghiale32": {
@@ -961,11 +961,6 @@
    "MaChri": {
     "lega": "Legend III",
     "trofei": 25,
-    "clan": "I Subarubaracca"
-   },
-   "Andrea": {
-    "lega": "Legend III",
-    "trofei": 21,
     "clan": "I Subarubaracca"
    },
    "Sandrone": {
@@ -1053,11 +1048,6 @@
     "trofei": 13,
     "clan": "I Subarubaracca"
    },
-   "Gladiatore": {
-    "lega": "Electro 33",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "Claude Monet": {
     "lega": "Electro 33",
     "trofei": 0,
@@ -1113,17 +1103,27 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "Andrea": {
+    "lega": "Legend III",
+    "trofei": 61,
+    "clan": "LJMT"
+   },
+   "Gladiatore": {
+    "lega": "Electro 33",
+    "trofei": 0,
+    "clan": "LJMT"
+   },
    "and66nav": {
     "lega": "Electro 33",
     "trofei": 0,
     "clan": "LJMT"
    },
-   "Pierone11": {
+   "THE KRAKEN3": {
     "lega": "Dragon 30",
-    "trofei": 0,
+    "trofei": 16,
     "clan": "LJMT"
    },
-   "THE KRAKEN3": {
+   "Pierone11": {
     "lega": "Dragon 30",
     "trofei": 0,
     "clan": "LJMT"
@@ -1200,7 +1200,7 @@
    },
    "GG": {
     "lega": "Electro 33",
-    "trofei": 0,
+    "trofei": 9,
     "clan": "I Subarubaracca"
    },
    "Damiano2": {
