@@ -968,7 +968,7 @@
     "trofei": 27,
     "clan": "I Subarubaracca"
    },
-   "MaChri": {
+   "AtTiTuDePrObLeM": {
     "lega": "Legend III",
     "trofei": 25,
     "clan": "I Subarubaracca"
@@ -1009,16 +1009,6 @@
     "clan": "I Subarubaracca"
    },
    "THE KRAKEN": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "Luma": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "AtTiTuDePrObLeM": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -1163,6 +1153,11 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "MaChri": {
+    "lega": "Legend III",
+    "trofei": 25,
+    "clan": "I Subarubaracca"
+   },
    "Damiano": {
     "lega": "Legend I",
     "trofei": 5000,
@@ -1175,6 +1170,11 @@
    },
    "Mast3rPlay": {
     "lega": "Legend II",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "Luma": {
+    "lega": "Legend III",
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
