@@ -988,11 +988,6 @@
     "trofei": 19,
     "clan": "I Subarubaracca"
    },
-   "Sandrone": {
-    "lega": "Legend III",
-    "trofei": 15,
-    "clan": "I Subarubaracca"
-   },
    "Andrea ? ? ? ?": {
     "lega": "Legend III",
     "trofei": 0,
@@ -1075,7 +1070,7 @@
    },
    "SIMO03": {
     "lega": "Dragon 28",
-    "trofei": 0,
+    "trofei": 30,
     "clan": "I Subarubaracca"
    },
    "Spidey$": {
@@ -1096,6 +1091,11 @@
    "Andrea": {
     "lega": "Legend III",
     "trofei": 61,
+    "clan": "LJMT"
+   },
+   "Sandrone": {
+    "lega": "Legend III",
+    "trofei": 15,
     "clan": "LJMT"
    },
    "Luma": {
@@ -1165,7 +1165,7 @@
    },
    "Broccolo FF": {
     "lega": "Legend III",
-    "trofei": 0,
+    "trofei": 40,
     "clan": "I Subarubaracca"
    },
    "Cinghiale_32": {
