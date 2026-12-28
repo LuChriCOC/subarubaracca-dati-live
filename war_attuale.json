@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-28T20:47:45Z",
+  "visto": "2026-12-28T20:57:49Z",
   "stato": "inWar",
   "id": "20261226T231215.000Z",
   "inizio": "20261227T221215.000Z",
@@ -482,7 +482,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-28T20:47:45Z",
+  "visto": "2026-12-28T20:57:49Z",
   "stato": "inWar",
   "id": "20261226T222556.000Z",
   "inizio": "20261227T212556.000Z",
@@ -492,7 +492,7 @@
   "avversario": "Canada",
   "stelle": 60,
   "pc": 100.0,
-  "attacchi": 36,
+  "attacchi": 37,
   "stelle_av": 55,
   "pc_av": 96.2,
   "attacchi_av": 34,
@@ -976,6 +976,14 @@
       "pa": 20,
       "th": 19,
       "o": 49
+     },
+     {
+      "s": 2,
+      "d": 70,
+      "t": 147,
+      "pa": 1,
+      "th": 19,
+      "o": 71
      }
     ],
     "dif": [
@@ -1229,7 +1237,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-28T20:47:45Z",
+  "visto": "2026-12-28T20:57:49Z",
   "stato": "inWar",
   "id": "20261226T224505.000Z",
   "inizio": "20261227T214505.000Z",
@@ -1239,10 +1247,10 @@
   "avversario": "Dansk Orden 20+",
   "stelle": 45,
   "pc": 100.0,
-  "attacchi": 25,
-  "stelle_av": 41,
-  "pc_av": 95.1,
-  "attacchi_av": 28,
+  "attacchi": 28,
+  "stelle_av": 42,
+  "pc_av": 95.5,
+  "attacchi_av": 29,
   "stemma_av": "sAZ-7ZWFv-Xj-ABkiEZX_lvhamLqBn61LlxbQ3QWMd4",
   "livello_av": 28,
   "player": [
@@ -1316,6 +1324,13 @@
       "t": 180,
       "da": 3,
       "o": 45
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 159,
+      "da": 1,
+      "o": 57
      }
     ]
    },
@@ -1412,6 +1427,14 @@
       "pa": 1,
       "th": 19,
       "o": 53
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 152,
+      "pa": 3,
+      "th": 19,
+      "o": 54
      }
     ],
     "dif": [
@@ -1636,7 +1659,24 @@
     "tag": "#GQ08LJYC2",
     "pos": 11,
     "th": 17,
-    "att": [],
+    "att": [
+     {
+      "s": 2,
+      "d": 75,
+      "t": 174,
+      "pa": 1,
+      "th": 19,
+      "o": 55
+     },
+     {
+      "s": 2,
+      "d": 54,
+      "t": 76,
+      "pa": 2,
+      "th": 19,
+      "o": 56
+     }
+    ],
     "dif": [
      {
       "s": 0,
