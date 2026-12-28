@@ -1008,11 +1008,6 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "Broccolo FF": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "THE KRAKEN": {
     "lega": "Legend III",
     "trofei": 0,
@@ -1166,6 +1161,11 @@
    "Damiano": {
     "lega": "Legend I",
     "trofei": 5000,
+    "clan": "I Subarubaracca"
+   },
+   "Broccolo FF": {
+    "lega": "Legend III",
+    "trofei": 0,
     "clan": "I Subarubaracca"
    },
    "Cinghiale_32": {
