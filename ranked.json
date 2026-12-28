@@ -918,14 +918,14 @@
    }
   },
   "2027-01": {
+   "PIER": {
+    "lega": "Legend II",
+    "trofei": 101,
+    "clan": "I Subarubaracca"
+   },
    "• Roby D •": {
     "lega": "Legend II",
     "trofei": 97,
-    "clan": "I Subarubaracca"
-   },
-   "PIER": {
-    "lega": "Legend II",
-    "trofei": 86,
     "clan": "I Subarubaracca"
    },
    "Don Arox": {
@@ -1065,7 +1065,7 @@
    },
    "SIMO03": {
     "lega": "Dragon 28",
-    "trofei": 30,
+    "trofei": 48,
     "clan": "I Subarubaracca"
    },
    "Spidey$": {
@@ -1160,7 +1160,7 @@
    },
    "Broccolo FF": {
     "lega": "Legend III",
-    "trofei": 80,
+    "trofei": 160,
     "clan": "I Subarubaracca"
    },
    "Cinghiale_32": {
