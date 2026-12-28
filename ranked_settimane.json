@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-28",
+ "aggiornato": "2027-01-04",
  "settimane": {
   "2026-11-02": {
    "PIER": {
@@ -3920,7 +3920,9 @@
     "lega": "Electro 33",
     "trofei": 674,
     "clan": "LJMT",
-    "visto": "2026-12-28T04:51:21Z"
+    "visto": "2026-12-28T04:51:21Z",
+    "att": 18,
+    "dif": 16
    },
    "Pierone11": {
     "tag": "#LQ2VVG8J",
@@ -3934,7 +3936,9 @@
     "lega": "Dragon 29",
     "trofei": 726,
     "clan": "LJMT",
-    "visto": "2026-12-28T04:51:21Z"
+    "visto": "2026-12-28T04:51:21Z",
+    "att": 14,
+    "dif": 11
    },
    "___Samu___": {
     "tag": "#2PGQGV0YY",
@@ -3983,14 +3987,18 @@
     "lega": "Legend II",
     "trofei": 1122,
     "clan": "I Subarubaracca",
-    "visto": "2026-12-28T04:51:21Z"
+    "visto": "2026-12-28T04:51:21Z",
+    "att": 30,
+    "dif": 29
    },
    "• Roby D •": {
     "tag": "#V9CPPV8G",
     "lega": "Legend II",
     "trofei": 1022,
     "clan": "I Subarubaracca",
-    "visto": "2026-12-28T04:51:21Z"
+    "visto": "2026-12-28T04:51:21Z",
+    "att": 27,
+    "dif": 29
    },
    "Andrif94 II": {
     "tag": "#G2VULPRUV",
@@ -4018,7 +4026,9 @@
     "lega": "Titan 27",
     "trofei": 541,
     "clan": "LJMT",
-    "visto": "2026-12-28T04:51:21Z"
+    "visto": "2026-12-28T04:51:21Z",
+    "att": 12,
+    "dif": 8
    },
    "⚔️Trouble-2⚔️": {
     "tag": "#GQ08LJYC2",
@@ -4032,21 +4042,27 @@
     "lega": "P.E.K.K.A 24",
     "trofei": 455,
     "clan": "LJMT",
-    "visto": "2026-12-28T04:51:21Z"
+    "visto": "2026-12-28T04:51:21Z",
+    "att": 7,
+    "dif": 9
    },
    "milk": {
     "tag": "#QJL9P9P",
     "lega": "Dragon 28",
     "trofei": 501,
     "clan": "LJMT",
-    "visto": "2026-12-28T04:51:21Z"
+    "visto": "2026-12-28T04:51:21Z",
+    "att": 10,
+    "dif": 9
    },
    "Petonella": {
     "tag": "#GUQYVLPVU",
     "lega": "Titan 26",
     "trofei": 473,
     "clan": "LJMT",
-    "visto": "2026-12-28T04:51:21Z"
+    "visto": "2026-12-28T04:51:21Z",
+    "att": 12,
+    "dif": 6
    },
    "Temistocle25": {
     "tag": "#8CVG2UJC",
@@ -4074,14 +4090,18 @@
     "lega": "Legend II",
     "trofei": 1259,
     "clan": "I Subarubaracca",
-    "visto": "2026-12-28T04:51:21Z"
+    "visto": "2026-12-28T04:51:21Z",
+    "att": 30,
+    "dif": 30
    },
    "PetoKappa": {
     "tag": "#GRJ90UY2U",
     "lega": "Legend II",
     "trofei": 1157,
     "clan": "I Subarubaracca",
-    "visto": "2026-12-28T04:51:21Z"
+    "visto": "2026-12-28T04:51:21Z",
+    "att": 30,
+    "dif": 29
    },
    "Cinghiale32": {
     "tag": "#8U2VYJ80",
@@ -4095,119 +4115,153 @@
     "lega": "Legend III",
     "trofei": 1226,
     "clan": "I Subarubaracca",
-    "visto": "2026-12-28T04:51:21Z"
+    "visto": "2026-12-28T04:51:21Z",
+    "att": 24,
+    "dif": 22
    },
    "PIER": {
     "tag": "#UUGJP0RL",
     "lega": "Legend III",
     "trofei": 1199,
     "clan": "I Subarubaracca",
-    "visto": "2026-12-28T04:51:21Z"
+    "visto": "2026-12-28T04:51:21Z",
+    "att": 24,
+    "dif": 23
    },
    "LoRyXD16": {
     "tag": "#8GV2CCU2V",
     "lega": "Legend III",
     "trofei": 1178,
     "clan": "I Subarubaracca",
-    "visto": "2026-12-28T04:51:21Z"
+    "visto": "2026-12-28T04:51:21Z",
+    "att": 24,
+    "dif": 22
    },
    "Sandrone": {
     "tag": "#RLGJR8QY",
     "lega": "Legend III",
     "trofei": 1140,
     "clan": "I Subarubaracca",
-    "visto": "2026-12-28T04:51:21Z"
+    "visto": "2026-12-28T04:51:21Z",
+    "att": 24,
+    "dif": 24
    },
    "MaChri": {
     "tag": "#YLLQ9RJ9Y",
     "lega": "Legend III",
     "trofei": 1103,
     "clan": "I Subarubaracca",
-    "visto": "2026-12-28T04:51:21Z"
+    "visto": "2026-12-28T04:51:21Z",
+    "att": 24,
+    "dif": 23
    },
    "Luma": {
     "tag": "#Q9JPRL9GQ",
     "lega": "Legend III",
     "trofei": 1093,
     "clan": "I Subarubaracca",
-    "visto": "2026-12-28T04:51:21Z"
+    "visto": "2026-12-28T04:51:21Z",
+    "att": 24,
+    "dif": 22
    },
    "AtTiTuDePrObLeM": {
     "tag": "#CCUVGGV9",
     "lega": "Legend III",
     "trofei": 1073,
     "clan": "I Subarubaracca",
-    "visto": "2026-12-28T04:51:21Z"
+    "visto": "2026-12-28T04:51:21Z",
+    "att": 24,
+    "dif": 21
    },
    "bupalo2": {
     "tag": "#LUPU8GJ9L",
     "lega": "Legend III",
     "trofei": 1044,
     "clan": "I Subarubaracca",
-    "visto": "2026-12-28T04:51:21Z"
+    "visto": "2026-12-28T04:51:21Z",
+    "att": 24,
+    "dif": 23
    },
    "Hope": {
     "tag": "#VJRJUUVC",
     "lega": "Legend III",
     "trofei": 1040,
     "clan": "I Subarubaracca",
-    "visto": "2026-12-28T04:51:21Z"
+    "visto": "2026-12-28T04:51:21Z",
+    "att": 24,
+    "dif": 23
    },
    "Andrea ? ? ? ?": {
     "tag": "#2VJ0LG80",
     "lega": "Legend III",
     "trofei": 948,
     "clan": "I Subarubaracca",
-    "visto": "2026-12-28T04:51:21Z"
+    "visto": "2026-12-28T04:51:21Z",
+    "att": 24,
+    "dif": 22
    },
    "poa": {
     "tag": "#9QJJJ0URU",
     "lega": "Legend III",
     "trofei": 931,
     "clan": "I Subarubaracca",
-    "visto": "2026-12-28T04:51:21Z"
+    "visto": "2026-12-28T04:51:21Z",
+    "att": 24,
+    "dif": 21
    },
    "bupalo": {
     "tag": "#L82QJY9Y9",
     "lega": "Legend III",
     "trofei": 926,
     "clan": "I Subarubaracca",
-    "visto": "2026-12-28T04:51:21Z"
+    "visto": "2026-12-28T04:51:21Z",
+    "att": 24,
+    "dif": 22
    },
    "Petos": {
     "tag": "#9VVV0VP",
     "lega": "Legend III",
     "trofei": 919,
     "clan": "I Subarubaracca",
-    "visto": "2026-12-28T04:51:21Z"
+    "visto": "2026-12-28T04:51:21Z",
+    "att": 24,
+    "dif": 22
    },
    "mementomori": {
     "tag": "#QQRQ9YGYQ",
     "lega": "Legend III",
     "trofei": 919,
     "clan": "I Subarubaracca",
-    "visto": "2026-12-28T04:51:21Z"
+    "visto": "2026-12-28T04:51:21Z",
+    "att": 24,
+    "dif": 22
    },
    "zelda": {
     "tag": "#2JRC9Y9LP",
     "lega": "Legend III",
     "trofei": 896,
     "clan": "I Subarubaracca",
-    "visto": "2026-12-28T04:51:21Z"
+    "visto": "2026-12-28T04:51:21Z",
+    "att": 24,
+    "dif": 23
    },
    "Beast": {
     "tag": "#Q2JCV890C",
     "lega": "Legend III",
     "trofei": 893,
     "clan": "I Subarubaracca",
-    "visto": "2026-12-28T04:51:21Z"
+    "visto": "2026-12-28T04:51:21Z",
+    "att": 24,
+    "dif": 23
    },
    "Andrea": {
     "tag": "#RPPUJJGU",
     "lega": "Legend III",
     "trofei": 844,
     "clan": "I Subarubaracca",
-    "visto": "2026-12-28T04:51:21Z"
+    "visto": "2026-12-28T04:51:21Z",
+    "att": 24,
+    "dif": 22
    },
    "Mal75": {
     "tag": "#G8LJUR0JG",
@@ -4249,35 +4303,45 @@
     "lega": "Electro 33",
     "trofei": 962,
     "clan": "I Subarubaracca",
-    "visto": "2026-12-28T04:51:21Z"
+    "visto": "2026-12-28T04:51:21Z",
+    "att": 18,
+    "dif": 16
    },
    "Broccolo FF": {
     "tag": "#LRC22VRP",
     "lega": "Electro 33",
     "trofei": 932,
     "clan": "I Subarubaracca",
-    "visto": "2026-12-28T04:51:21Z"
+    "visto": "2026-12-28T04:51:21Z",
+    "att": 18,
+    "dif": 17
    },
    "SAM": {
     "tag": "#80CPYL90Y",
     "lega": "Electro 33",
     "trofei": 741,
     "clan": "I Subarubaracca",
-    "visto": "2026-12-28T04:51:21Z"
+    "visto": "2026-12-28T04:51:21Z",
+    "att": 18,
+    "dif": 16
    },
    "Gladiatore": {
     "tag": "#QJLUJG0CJ",
     "lega": "Electro 33",
     "trofei": 694,
     "clan": "I Subarubaracca",
-    "visto": "2026-12-28T04:51:21Z"
+    "visto": "2026-12-28T04:51:21Z",
+    "att": 18,
+    "dif": 16
    },
    "hummer": {
     "tag": "#LQY0C88VJ",
     "lega": "Electro 33",
     "trofei": 663,
     "clan": "I Subarubaracca",
-    "visto": "2026-12-28T04:51:21Z"
+    "visto": "2026-12-28T04:51:21Z",
+    "att": 18,
+    "dif": 17
    },
    "ethan e noah": {
     "tag": "#JP9GP2PG",
@@ -4298,7 +4362,9 @@
     "lega": "Electro 32",
     "trofei": 897,
     "clan": "I Subarubaracca",
-    "visto": "2026-12-28T04:51:21Z"
+    "visto": "2026-12-28T04:51:21Z",
+    "att": 18,
+    "dif": 16
    },
    "il Greco": {
     "tag": "#9YU8Q92GL",
@@ -4326,7 +4392,9 @@
     "lega": "Dragon 30",
     "trofei": 572,
     "clan": "I Subarubaracca",
-    "visto": "2026-12-28T04:51:21Z"
+    "visto": "2026-12-28T04:51:21Z",
+    "att": 14,
+    "dif": 11
    },
    "Mast3rPlay 2nd": {
     "tag": "#2L8YY9JY2",
@@ -4340,7 +4408,9 @@
     "lega": "Dragon 28",
     "trofei": 221,
     "clan": "I Subarubaracca",
-    "visto": "2026-12-28T04:51:21Z"
+    "visto": "2026-12-28T04:51:21Z",
+    "att": 0,
+    "dif": 9
    },
    "Spidey$": {
     "tag": "#GY00QVQQY",
@@ -4362,6 +4432,456 @@
     "trofei": 0,
     "clan": "I Subarubaracca",
     "visto": "2026-12-28T04:51:21Z"
+   }
+  },
+  "2027-01-04": {
+   "and66nav": {
+    "tag": "#QJG9URP8G",
+    "lega": "Electro 33",
+    "trofei": 674,
+    "clan": "LJMT",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "Pierone11": {
+    "tag": "#LQ2VVG8J",
+    "lega": "Dragon 30",
+    "trofei": 0,
+    "clan": "LJMT",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "THE KRAKEN3": {
+    "tag": "#GC9QQV9CV",
+    "lega": "Dragon 29",
+    "trofei": 726,
+    "clan": "LJMT",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "___Samu___": {
+    "tag": "#2PGQGV0YY",
+    "lega": "P.E.K.K.A 22",
+    "trofei": 0,
+    "clan": "LJMT",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "Andreableeee": {
+    "tag": "#R9L9RC9V9",
+    "lega": "Unranked",
+    "trofei": 0,
+    "clan": "LJMT",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "Bhupsa88": {
+    "tag": "#LQG998PLY",
+    "lega": "Unranked",
+    "trofei": 0,
+    "clan": "LJMT",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "Banned_Paul": {
+    "tag": "#GLVUJ99QG",
+    "lega": "Unranked",
+    "trofei": 0,
+    "clan": "LJMT",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "BH⚔️ClashLegend": {
+    "tag": "#G00LQVU0C",
+    "lega": "Unranked",
+    "trofei": 0,
+    "clan": "LJMT",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "Andrif94": {
+    "tag": "#YPG8VVPL",
+    "lega": "Legend II",
+    "trofei": 0,
+    "clan": "I Subarubaracca",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "Mast3rPlay": {
+    "tag": "#22088Y2Y8",
+    "lega": "Legend II",
+    "trofei": 1122,
+    "clan": "I Subarubaracca",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "• Roby D •": {
+    "tag": "#V9CPPV8G",
+    "lega": "Legend II",
+    "trofei": 1042,
+    "clan": "I Subarubaracca",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "Andrif94 II": {
+    "tag": "#G2VULPRUV",
+    "lega": "Electro 33",
+    "trofei": 0,
+    "clan": "I Subarubaracca",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "⚔️Trouble⚔️": {
+    "tag": "#GLVLQ0U8C",
+    "lega": "Electro 33",
+    "trofei": 0,
+    "clan": "I Subarubaracca",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "Damiano2": {
+    "tag": "#QUY8JUR29",
+    "lega": "P.E.K.K.A 24",
+    "trofei": 0,
+    "clan": "I Subarubaracca",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "Bruno": {
+    "tag": "#2Y020CY2R",
+    "lega": "Titan 27",
+    "trofei": 541,
+    "clan": "LJMT",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "⚔️Trouble-2⚔️": {
+    "tag": "#GQ08LJYC2",
+    "lega": "Electro 31",
+    "trofei": 0,
+    "clan": "I Subarubaracca",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "Giulia": {
+    "tag": "#2Q9QCUU9U",
+    "lega": "P.E.K.K.A 24",
+    "trofei": 455,
+    "clan": "LJMT",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "milk": {
+    "tag": "#QJL9P9P",
+    "lega": "Dragon 28",
+    "trofei": 501,
+    "clan": "LJMT",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "Petonella": {
+    "tag": "#GUQYVLPVU",
+    "lega": "Titan 26",
+    "trofei": 473,
+    "clan": "LJMT",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "Temistocle25": {
+    "tag": "#8CVG2UJC",
+    "lega": "Titan 27",
+    "trofei": 0,
+    "clan": "LJMT",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "Luma-2": {
+    "tag": "#G98Q0C9UU",
+    "lega": "Witch 17",
+    "trofei": 0,
+    "clan": "I Subarubaracca",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "Damiano": {
+    "tag": "#YJU8VVRY2",
+    "lega": "Legend I",
+    "trofei": 5000,
+    "clan": "I Subarubaracca",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "Cinghiale32": {
+    "tag": "#8U2VYJ80",
+    "lega": "Legend II",
+    "trofei": 0,
+    "clan": "I Subarubaracca",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "PetoKappa": {
+    "tag": "#GRJ90UY2U",
+    "lega": "Legend II",
+    "trofei": 0,
+    "clan": "I Subarubaracca",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "DarkHawk": {
+    "tag": "#2YUJGVCVV",
+    "lega": "Legend II",
+    "trofei": 0,
+    "clan": "I Subarubaracca",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "Don Arox": {
+    "tag": "#2QQ90QU2C",
+    "lega": "Legend III",
+    "trofei": 1226,
+    "clan": "I Subarubaracca",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "PIER": {
+    "tag": "#UUGJP0RL",
+    "lega": "Legend III",
+    "trofei": 1199,
+    "clan": "I Subarubaracca",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "LoRyXD16": {
+    "tag": "#8GV2CCU2V",
+    "lega": "Legend III",
+    "trofei": 1178,
+    "clan": "I Subarubaracca",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "Sandrone": {
+    "tag": "#RLGJR8QY",
+    "lega": "Legend III",
+    "trofei": 1140,
+    "clan": "I Subarubaracca",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "MaChri": {
+    "tag": "#YLLQ9RJ9Y",
+    "lega": "Legend III",
+    "trofei": 1103,
+    "clan": "I Subarubaracca",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "Luma": {
+    "tag": "#Q9JPRL9GQ",
+    "lega": "Legend III",
+    "trofei": 1093,
+    "clan": "I Subarubaracca",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "AtTiTuDePrObLeM": {
+    "tag": "#CCUVGGV9",
+    "lega": "Legend III",
+    "trofei": 1073,
+    "clan": "I Subarubaracca",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "bupalo2": {
+    "tag": "#LUPU8GJ9L",
+    "lega": "Legend III",
+    "trofei": 1044,
+    "clan": "I Subarubaracca",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "Hope": {
+    "tag": "#VJRJUUVC",
+    "lega": "Legend III",
+    "trofei": 1040,
+    "clan": "I Subarubaracca",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "Andrea ? ? ? ?": {
+    "tag": "#2VJ0LG80",
+    "lega": "Legend III",
+    "trofei": 948,
+    "clan": "I Subarubaracca",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "poa": {
+    "tag": "#9QJJJ0URU",
+    "lega": "Legend III",
+    "trofei": 931,
+    "clan": "I Subarubaracca",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "bupalo": {
+    "tag": "#L82QJY9Y9",
+    "lega": "Legend III",
+    "trofei": 926,
+    "clan": "I Subarubaracca",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "Petos": {
+    "tag": "#9VVV0VP",
+    "lega": "Legend III",
+    "trofei": 919,
+    "clan": "I Subarubaracca",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "mementomori": {
+    "tag": "#QQRQ9YGYQ",
+    "lega": "Legend III",
+    "trofei": 919,
+    "clan": "I Subarubaracca",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "zelda": {
+    "tag": "#2JRC9Y9LP",
+    "lega": "Legend III",
+    "trofei": 896,
+    "clan": "I Subarubaracca",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "Beast": {
+    "tag": "#Q2JCV890C",
+    "lega": "Legend III",
+    "trofei": 893,
+    "clan": "I Subarubaracca",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "Andrea": {
+    "tag": "#RPPUJJGU",
+    "lega": "Legend III",
+    "trofei": 844,
+    "clan": "I Subarubaracca",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "Mal75": {
+    "tag": "#G8LJUR0JG",
+    "lega": "Legend III",
+    "trofei": 0,
+    "clan": "I Subarubaracca",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "PigsKing32": {
+    "tag": "#2C2UJQCC",
+    "lega": "Legend III",
+    "trofei": 0,
+    "clan": "I Subarubaracca",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "Cinghiale_32": {
+    "tag": "#GPCG8PRRG",
+    "lega": "Legend III",
+    "trofei": 0,
+    "clan": "I Subarubaracca",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "THE KRAKEN2": {
+    "tag": "#QGQYR999P",
+    "lega": "Legend III",
+    "trofei": 0,
+    "clan": "I Subarubaracca",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "Lam75": {
+    "tag": "#G22G800GJ",
+    "lega": "Legend III",
+    "trofei": 0,
+    "clan": "I Subarubaracca",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "THE KRAKEN": {
+    "tag": "#9JV82UV8",
+    "lega": "Electro 33",
+    "trofei": 962,
+    "clan": "I Subarubaracca",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "Broccolo FF": {
+    "tag": "#LRC22VRP",
+    "lega": "Electro 33",
+    "trofei": 932,
+    "clan": "I Subarubaracca",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "SAM": {
+    "tag": "#80CPYL90Y",
+    "lega": "Electro 33",
+    "trofei": 741,
+    "clan": "I Subarubaracca",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "Gladiatore": {
+    "tag": "#QJLUJG0CJ",
+    "lega": "Electro 33",
+    "trofei": 694,
+    "clan": "I Subarubaracca",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "hummer": {
+    "tag": "#LQY0C88VJ",
+    "lega": "Electro 33",
+    "trofei": 663,
+    "clan": "I Subarubaracca",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "ethan e noah": {
+    "tag": "#JP9GP2PG",
+    "lega": "Electro 33",
+    "trofei": 0,
+    "clan": "I Subarubaracca",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "GG": {
+    "tag": "#QC282Y9U9",
+    "lega": "Electro 33",
+    "trofei": 0,
+    "clan": "I Subarubaracca",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "Claude Monet": {
+    "tag": "#2PY2YVYG9",
+    "lega": "Electro 32",
+    "trofei": 897,
+    "clan": "I Subarubaracca",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "il Greco": {
+    "tag": "#9YU8Q92GL",
+    "lega": "Electro 32",
+    "trofei": 0,
+    "clan": "I Subarubaracca",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "☠️☠️IT☠️☠️FF": {
+    "tag": "#YU8YURG2Y",
+    "lega": "Electro 32",
+    "trofei": 0,
+    "clan": "I Subarubaracca",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "Davide": {
+    "tag": "#9CYLG928",
+    "lega": "Electro 31",
+    "trofei": 0,
+    "clan": "I Subarubaracca",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "♦️CIP♥️": {
+    "tag": "#V80C88G2",
+    "lega": "Dragon 30",
+    "trofei": 572,
+    "clan": "I Subarubaracca",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "Mast3rPlay 2nd": {
+    "tag": "#2L8YY9JY2",
+    "lega": "Dragon 30",
+    "trofei": 0,
+    "clan": "I Subarubaracca",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "SIMO03": {
+    "tag": "#8UP8QG90U",
+    "lega": "Dragon 28",
+    "trofei": 221,
+    "clan": "I Subarubaracca",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "Spidey$": {
+    "tag": "#GY00QVQQY",
+    "lega": "Unranked",
+    "trofei": 0,
+    "clan": "I Subarubaracca",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "Luma-3": {
+    "tag": "#GQP8U8UC9",
+    "lega": "Unranked",
+    "trofei": 0,
+    "clan": "I Subarubaracca",
+    "visto": "2026-12-28T05:07:46Z"
+   },
+   "Andreableee": {
+    "tag": "#R8280LQU2",
+    "lega": "Unranked",
+    "trofei": 0,
+    "clan": "I Subarubaracca",
+    "visto": "2026-12-28T05:07:46Z"
    }
   }
  }

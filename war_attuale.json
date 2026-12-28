@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-28T04:51:21Z",
+  "visto": "2026-12-28T05:07:44Z",
   "stato": "inWar",
   "id": "20261226T231215.000Z",
   "inizio": "20261227T221215.000Z",
@@ -281,7 +281,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-28T04:51:21Z",
+  "visto": "2026-12-28T05:07:44Z",
   "stato": "inWar",
   "id": "20261226T222556.000Z",
   "inizio": "20261227T212556.000Z",
@@ -694,7 +694,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-28T00:07:40Z",
+  "visto": "2026-12-28T05:07:44Z",
   "stato": "inWar",
   "id": "20261226T224505.000Z",
   "inizio": "20261227T214505.000Z",
@@ -702,9 +702,9 @@
   "dimensione": 15,
   "attacchi_per_player": 2,
   "avversario": "Dansk Orden 20+",
-  "stelle": 37,
-  "pc": 85.7,
-  "attacchi": 14,
+  "stelle": 43,
+  "pc": 99.0,
+  "attacchi": 16,
   "stelle_av": 1,
   "pc_av": 2.7,
   "attacchi_av": 1,
@@ -757,7 +757,24 @@
     "tag": "#V9CPPV8G",
     "pos": 4,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 121,
+      "pa": 4,
+      "th": 19,
+      "o": 16
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 148,
+      "pa": 6,
+      "th": 19,
+      "o": 17
+     }
+    ],
     "dif": []
    },
    {
