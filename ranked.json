@@ -920,7 +920,7 @@
   "2027-01": {
    "PIER": {
     "lega": "Legend II",
-    "trofei": 101,
+    "trofei": 141,
     "clan": "I Subarubaracca"
    },
    "• Roby D •": {
@@ -953,6 +953,11 @@
     "trofei": 204,
     "clan": "I Subarubaracca"
    },
+   "zelda": {
+    "lega": "Legend III",
+    "trofei": 73,
+    "clan": "I Subarubaracca"
+   },
    "MaChri": {
     "lega": "Legend III",
     "trofei": 49,
@@ -966,11 +971,6 @@
    "THE KRAKEN2": {
     "lega": "Legend III",
     "trofei": 41,
-    "clan": "I Subarubaracca"
-   },
-   "zelda": {
-    "lega": "Legend III",
-    "trofei": 33,
     "clan": "I Subarubaracca"
    },
    "mementomori": {
@@ -1160,7 +1160,7 @@
    },
    "Broccolo FF": {
     "lega": "Legend III",
-    "trofei": 160,
+    "trofei": 200,
     "clan": "I Subarubaracca"
    },
    "Cinghiale_32": {
