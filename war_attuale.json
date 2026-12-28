@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-28T04:21:21Z",
+  "visto": "2026-12-28T04:51:21Z",
   "stato": "inWar",
   "id": "20261226T231215.000Z",
   "inizio": "20261227T221215.000Z",
@@ -13,9 +13,9 @@
   "stelle": 15,
   "pc": 33.3,
   "attacchi": 6,
-  "stelle_av": 22,
-  "pc_av": 48.3,
-  "attacchi_av": 9,
+  "stelle_av": 27,
+  "pc_av": 60.0,
+  "attacchi_av": 11,
   "stemma_av": "54wBwOak7yuQNPWHdbBMWBMm3MYBnZm4YGWuHn2t86c",
   "livello_av": 37,
   "player": [
@@ -103,6 +103,13 @@
       "t": 56,
       "da": 14,
       "o": 7
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 120,
+      "da": 4,
+      "o": 16
      }
     ]
    },
@@ -129,7 +136,15 @@
       "o": 13
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 110,
+      "da": 4,
+      "o": 17
+     }
+    ]
    },
    {
     "nome": "bupalo",
@@ -266,7 +281,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-28T04:21:21Z",
+  "visto": "2026-12-28T04:51:21Z",
   "stato": "inWar",
   "id": "20261226T222556.000Z",
   "inizio": "20261227T212556.000Z",
@@ -274,12 +289,12 @@
   "dimensione": 20,
   "attacchi_per_player": 2,
   "avversario": "Canada",
-  "stelle": 31,
-  "pc": 54.8,
-  "attacchi": 11,
-  "stelle_av": 38,
-  "pc_av": 67.3,
-  "attacchi_av": 14,
+  "stelle": 34,
+  "pc": 59.0,
+  "attacchi": 13,
+  "stelle_av": 40,
+  "pc_av": 72.0,
+  "attacchi_av": 15,
   "stemma_av": "2rq67kcE3hTCXKSkJkAQY3kW41cJ9rj7xu_QwvcFo0M",
   "livello_av": 36,
   "player": [
@@ -288,7 +303,24 @@
     "tag": "#2YUJGVCVV",
     "pos": 1,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 133,
+      "pa": 5,
+      "th": 19,
+      "o": 27
+     },
+     {
+      "s": 2,
+      "d": 82,
+      "t": 121,
+      "pa": 7,
+      "th": 19,
+      "o": 28
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -543,7 +575,15 @@
       "o": 4
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 95,
+      "t": 124,
+      "da": 13,
+      "o": 26
+     }
+    ]
    },
    {
     "nome": "hummer",
