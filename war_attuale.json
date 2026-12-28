@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-28T16:07:42Z",
+  "visto": "2026-12-28T16:37:53Z",
   "stato": "inWar",
   "id": "20261226T231215.000Z",
   "inizio": "20261227T221215.000Z",
@@ -398,7 +398,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-28T16:07:42Z",
+  "visto": "2026-12-28T16:37:53Z",
   "stato": "inWar",
   "id": "20261226T222556.000Z",
   "inizio": "20261227T212556.000Z",
@@ -406,12 +406,12 @@
   "dimensione": 20,
   "attacchi_per_player": 2,
   "avversario": "Canada",
-  "stelle": 56,
-  "pc": 98.0,
-  "attacchi": 24,
-  "stelle_av": 51,
-  "pc_av": 93.7,
-  "attacchi_av": 27,
+  "stelle": 58,
+  "pc": 98.4,
+  "attacchi": 26,
+  "stelle_av": 52,
+  "pc_av": 94.0,
+  "attacchi_av": 28,
   "stemma_av": "2rq67kcE3hTCXKSkJkAQY3kW41cJ9rj7xu_QwvcFo0M",
   "livello_av": 36,
   "player": [
@@ -690,7 +690,24 @@
     "tag": "#8GV2CCU2V",
     "pos": 10,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 134,
+      "pa": 15,
+      "th": 19,
+      "o": 53
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 112,
+      "pa": 17,
+      "th": 19,
+      "o": 54
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -938,6 +955,13 @@
       "t": 92,
       "da": 5,
       "o": 46
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 138,
+      "da": 15,
+      "o": 52
      }
     ]
    },
@@ -994,7 +1018,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-28T16:07:42Z",
+  "visto": "2026-12-28T16:37:53Z",
   "stato": "inWar",
   "id": "20261226T224505.000Z",
   "inizio": "20261227T214505.000Z",
@@ -1005,9 +1029,9 @@
   "stelle": 45,
   "pc": 100.0,
   "attacchi": 24,
-  "stelle_av": 34,
-  "pc_av": 75.2,
-  "attacchi_av": 20,
+  "stelle_av": 39,
+  "pc_av": 88.1,
+  "attacchi_av": 22,
   "stemma_av": "sAZ-7ZWFv-Xj-ABkiEZX_lvhamLqBn61LlxbQ3QWMd4",
   "livello_av": 28,
   "player": [
@@ -1067,7 +1091,15 @@
       "o": 4
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 94,
+      "t": 180,
+      "da": 3,
+      "o": 45
+     }
+    ]
    },
    {
     "nome": "Cinghiale_32",
@@ -1125,7 +1157,15 @@
       "o": 17
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 109,
+      "da": 3,
+      "o": 46
+     }
+    ]
    },
    {
     "nome": "⚔️Trouble⚔️",
