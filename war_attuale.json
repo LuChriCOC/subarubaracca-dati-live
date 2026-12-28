@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-28T10:07:46Z",
+  "visto": "2026-12-28T11:07:44Z",
   "stato": "inWar",
   "id": "20261226T231215.000Z",
   "inizio": "20261227T221215.000Z",
@@ -10,9 +10,9 @@
   "dimensione": 15,
   "attacchi_per_player": 2,
   "avversario": "Bay Warea",
-  "stelle": 15,
-  "pc": 33.3,
-  "attacchi": 6,
+  "stelle": 18,
+  "pc": 40.0,
+  "attacchi": 7,
   "stelle_av": 42,
   "pc_av": 93.3,
   "attacchi_av": 16,
@@ -233,7 +233,16 @@
     "tag": "#QJG9URP8G",
     "pos": 10,
     "th": 18,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 75,
+      "pa": 12,
+      "th": 18,
+      "o": 23
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -321,7 +330,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-28T10:07:46Z",
+  "visto": "2026-12-28T11:07:44Z",
   "stato": "inWar",
   "id": "20261226T222556.000Z",
   "inizio": "20261227T212556.000Z",
@@ -329,12 +338,12 @@
   "dimensione": 20,
   "attacchi_per_player": 2,
   "avversario": "Canada",
-  "stelle": 34,
-  "pc": 59.0,
-  "attacchi": 13,
+  "stelle": 40,
+  "pc": 69.4,
+  "attacchi": 16,
   "stelle_av": 49,
   "pc_av": 90.0,
-  "attacchi_av": 19,
+  "attacchi_av": 20,
   "stemma_av": "2rq67kcE3hTCXKSkJkAQY3kW41cJ9rj7xu_QwvcFo0M",
   "livello_av": 36,
   "player": [
@@ -441,7 +450,24 @@
     "tag": "#9VVV0VP",
     "pos": 5,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 2,
+      "d": 91,
+      "t": 180,
+      "pa": 7,
+      "th": 19,
+      "o": 33
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 102,
+      "pa": 9,
+      "th": 19,
+      "o": 34
+     }
+    ],
     "dif": [
      {
       "s": 2,
@@ -449,6 +475,13 @@
       "t": 109,
       "da": 6,
       "o": 18
+     },
+     {
+      "s": 1,
+      "d": 68,
+      "t": 91,
+      "da": 13,
+      "o": 35
      }
     ]
    },
@@ -539,7 +572,16 @@
     "tag": "#2JRC9Y9LP",
     "pos": 9,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 140,
+      "pa": 12,
+      "th": 19,
+      "o": 36
+     }
+    ],
     "dif": [
      {
       "s": 2,
@@ -766,7 +808,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-28T10:07:46Z",
+  "visto": "2026-12-28T11:07:44Z",
   "stato": "inWar",
   "id": "20261226T224505.000Z",
   "inizio": "20261227T214505.000Z",
@@ -777,9 +819,9 @@
   "stelle": 45,
   "pc": 100.0,
   "attacchi": 22,
-  "stelle_av": 9,
-  "pc_av": 21.1,
-  "attacchi_av": 5,
+  "stelle_av": 15,
+  "pc_av": 37.5,
+  "attacchi_av": 9,
   "stemma_av": "sAZ-7ZWFv-Xj-ABkiEZX_lvhamLqBn61LlxbQ3QWMd4",
   "livello_av": 28,
   "player": [
@@ -1028,6 +1070,13 @@
       "t": 62,
       "da": 15,
       "o": 20
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 115,
+      "da": 10,
+      "o": 29
      }
     ]
    },
@@ -1054,7 +1103,15 @@
       "o": 8
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 82,
+      "t": 180,
+      "da": 14,
+      "o": 31
+     }
+    ]
    },
    {
     "nome": "Mast3rPlay 2nd",
@@ -1079,7 +1136,22 @@
       "o": 6
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 0,
+      "d": 10,
+      "t": 42,
+      "da": 15,
+      "o": 28
+     },
+     {
+      "s": 1,
+      "d": 83,
+      "t": 180,
+      "da": 14,
+      "o": 30
+     }
+    ]
    },
    {
     "nome": "Petonella",
