@@ -953,6 +953,11 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "Sandrone": {
+    "lega": "Legend III",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
    "Andrea ? ? ? ?": {
     "lega": "Legend III",
     "trofei": 0,
@@ -1103,11 +1108,6 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "Sandrone": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "LJMT"
-   },
    "and66nav": {
     "lega": "Electro 33",
     "trofei": 0,
@@ -1120,6 +1120,11 @@
    },
    "THE KRAKEN3": {
     "lega": "Dragon 30",
+    "trofei": 0,
+    "clan": "LJMT"
+   },
+   "Bruno": {
+    "lega": "Dragon 28",
     "trofei": 0,
     "clan": "LJMT"
    },
@@ -1202,11 +1207,6 @@
     "lega": "P.E.K.K.A 24",
     "trofei": 0,
     "clan": "I Subarubaracca"
-   },
-   "Bruno": {
-    "lega": "Dragon 28",
-    "trofei": 0,
-    "clan": "LJMT"
    },
    "⚔️Trouble-2⚔️": {
     "lega": "Electro 31",
