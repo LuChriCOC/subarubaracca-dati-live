@@ -925,17 +925,12 @@
    },
    "• Roby D •": {
     "lega": "Legend II",
-    "trofei": 97,
+    "trofei": 169,
     "clan": "I Subarubaracca"
    },
    "Don Arox": {
     "lega": "Legend II",
     "trofei": 24,
-    "clan": "I Subarubaracca"
-   },
-   "PetoKappa": {
-    "lega": "Legend II",
-    "trofei": 14,
     "clan": "I Subarubaracca"
    },
    "DarkHawk": {
@@ -948,9 +943,24 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "poa": {
+    "lega": "Legend III",
+    "trofei": 240,
+    "clan": "I Subarubaracca"
+   },
    "Hope": {
     "lega": "Legend III",
-    "trofei": 204,
+    "trofei": 216,
+    "clan": "I Subarubaracca"
+   },
+   "LoRyXD16": {
+    "lega": "Legend III",
+    "trofei": 120,
+    "clan": "I Subarubaracca"
+   },
+   "THE KRAKEN2": {
+    "lega": "Legend III",
+    "trofei": 106,
     "clan": "I Subarubaracca"
    },
    "zelda": {
@@ -958,24 +968,9 @@
     "trofei": 103,
     "clan": "I Subarubaracca"
    },
-   "poa": {
-    "lega": "Legend III",
-    "trofei": 95,
-    "clan": "I Subarubaracca"
-   },
    "MaChri": {
     "lega": "Legend III",
     "trofei": 49,
-    "clan": "I Subarubaracca"
-   },
-   "LoRyXD16": {
-    "lega": "Legend III",
-    "trofei": 48,
-    "clan": "I Subarubaracca"
-   },
-   "THE KRAKEN2": {
-    "lega": "Legend III",
-    "trofei": 41,
     "clan": "I Subarubaracca"
    },
    "mementomori": {
@@ -1110,7 +1105,7 @@
    },
    "THE KRAKEN3": {
     "lega": "Dragon 30",
-    "trofei": 16,
+    "trofei": 56,
     "clan": "LJMT"
    },
    "Pierone11": {
@@ -1170,7 +1165,7 @@
    },
    "Broccolo FF": {
     "lega": "Legend III",
-    "trofei": 280,
+    "trofei": 297,
     "clan": "I Subarubaracca"
    },
    "Cinghiale_32": {
@@ -1181,6 +1176,11 @@
    "Mast3rPlay": {
     "lega": "Legend II",
     "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "PetoKappa": {
+    "lega": "Legend II",
+    "trofei": 14,
     "clan": "I Subarubaracca"
    },
    "PigsKing32": {
@@ -1225,7 +1225,7 @@
    },
    "Petonella": {
     "lega": "Titan 27",
-    "trofei": 103,
+    "trofei": 417,
     "clan": "LJMT"
    },
    "Temistocle25": {
