@@ -918,6 +918,16 @@
    }
   },
   "2027-01": {
+   "• Roby D •": {
+    "lega": "Legend II",
+    "trofei": 54,
+    "clan": "I Subarubaracca"
+   },
+   "Don Arox": {
+    "lega": "Legend II",
+    "trofei": 24,
+    "clan": "I Subarubaracca"
+   },
    "PIER": {
     "lega": "Legend II",
     "trofei": 0,
@@ -933,14 +943,19 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "Don Arox": {
+   "DarkHawk": {
     "lega": "Legend II",
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "DarkHawk": {
-    "lega": "Legend II",
-    "trofei": 0,
+   "Hope": {
+    "lega": "Legend III",
+    "trofei": 160,
+    "clan": "I Subarubaracca"
+   },
+   "zelda": {
+    "lega": "Legend III",
+    "trofei": 33,
     "clan": "I Subarubaracca"
    },
    "MaChri": {
@@ -948,9 +963,14 @@
     "trofei": 25,
     "clan": "I Subarubaracca"
    },
-   "zelda": {
+   "Andrea": {
     "lega": "Legend III",
-    "trofei": 25,
+    "trofei": 21,
+    "clan": "I Subarubaracca"
+   },
+   "Sandrone": {
+    "lega": "Legend III",
+    "trofei": 15,
     "clan": "I Subarubaracca"
    },
    "Petos": {
@@ -963,27 +983,12 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "Sandrone": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "Andrea ? ? ? ?": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
    "Mal75": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "Hope": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "Andrea": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -1169,11 +1174,6 @@
     "clan": "I Subarubaracca"
    },
    "Mast3rPlay": {
-    "lega": "Legend II",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "• Roby D •": {
     "lega": "Legend II",
     "trofei": 0,
     "clan": "I Subarubaracca"
