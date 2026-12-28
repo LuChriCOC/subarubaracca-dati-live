@@ -943,6 +943,16 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "MaChri": {
+    "lega": "Legend III",
+    "trofei": 25,
+    "clan": "I Subarubaracca"
+   },
+   "zelda": {
+    "lega": "Legend III",
+    "trofei": 25,
+    "clan": "I Subarubaracca"
+   },
    "Petos": {
     "lega": "Legend III",
     "trofei": 0,
@@ -993,11 +1003,6 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "MaChri": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "THE KRAKEN": {
     "lega": "Legend III",
     "trofei": 0,
@@ -1019,11 +1024,6 @@
     "clan": "I Subarubaracca"
    },
    "bupalo2": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "zelda": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -1210,7 +1210,7 @@
    },
    "⚔️Trouble-2⚔️": {
     "lega": "Electro 31",
-    "trofei": 0,
+    "trofei": 40,
     "clan": "I Subarubaracca"
    },
    "Giulia": {
