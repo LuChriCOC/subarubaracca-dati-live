@@ -925,7 +925,7 @@
    },
    "PIER": {
     "lega": "Legend II",
-    "trofei": 70,
+    "trofei": 86,
     "clan": "I Subarubaracca"
    },
    "Don Arox": {
@@ -938,12 +938,12 @@
     "trofei": 14,
     "clan": "I Subarubaracca"
    },
-   "Cinghiale32": {
+   "DarkHawk": {
     "lega": "Legend II",
-    "trofei": 0,
+    "trofei": 12,
     "clan": "I Subarubaracca"
    },
-   "DarkHawk": {
+   "Cinghiale32": {
     "lega": "Legend II",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -951,6 +951,11 @@
    "Hope": {
     "lega": "Legend III",
     "trofei": 204,
+    "clan": "I Subarubaracca"
+   },
+   "MaChri": {
+    "lega": "Legend III",
+    "trofei": 49,
     "clan": "I Subarubaracca"
    },
    "LoRyXD16": {
@@ -1156,11 +1161,6 @@
    "Andrif94": {
     "lega": "Legend II",
     "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "MaChri": {
-    "lega": "Legend III",
-    "trofei": 49,
     "clan": "I Subarubaracca"
    },
    "Damiano": {
