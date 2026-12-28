@@ -918,11 +918,6 @@
    }
   },
   "2027-01": {
-   "Damiano": {
-    "lega": "Legend I",
-    "trofei": 5000,
-    "clan": "I Subarubaracca"
-   },
    "PIER": {
     "lega": "Legend II",
     "trofei": 0,
@@ -1019,11 +1014,6 @@
     "clan": "I Subarubaracca"
    },
    "bupalo": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "Beast": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -1163,6 +1153,11 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "Damiano": {
+    "lega": "Legend I",
+    "trofei": 5000,
+    "clan": "I Subarubaracca"
+   },
    "Cinghiale_32": {
     "lega": "Legend III",
     "trofei": 0,
@@ -1190,6 +1185,11 @@
    },
    "⚔️Trouble⚔️": {
     "lega": "Electro 33",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "Beast": {
+    "lega": "Legend III",
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
