@@ -958,6 +958,11 @@
     "trofei": 103,
     "clan": "I Subarubaracca"
    },
+   "poa": {
+    "lega": "Legend III",
+    "trofei": 63,
+    "clan": "I Subarubaracca"
+   },
    "MaChri": {
     "lega": "Legend III",
     "trofei": 49,
@@ -994,11 +999,6 @@
     "clan": "I Subarubaracca"
    },
    "Mal75": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "poa": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -1118,9 +1118,19 @@
     "trofei": 0,
     "clan": "LJMT"
    },
+   "milk": {
+    "lega": "Dragon 29",
+    "trofei": 0,
+    "clan": "LJMT"
+   },
    "Bruno": {
     "lega": "Dragon 28",
     "trofei": 0,
+    "clan": "LJMT"
+   },
+   "Giulia": {
+    "lega": "Titan 25",
+    "trofei": 22,
     "clan": "LJMT"
    },
    "___Samu___": {
@@ -1212,16 +1222,6 @@
     "lega": "Electro 31",
     "trofei": 40,
     "clan": "I Subarubaracca"
-   },
-   "Giulia": {
-    "lega": "Titan 25",
-    "trofei": 22,
-    "clan": "LJMT"
-   },
-   "milk": {
-    "lega": "Dragon 29",
-    "trofei": 0,
-    "clan": "LJMT"
    },
    "Petonella": {
     "lega": "Titan 27",
