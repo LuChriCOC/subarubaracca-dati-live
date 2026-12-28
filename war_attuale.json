@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-28T20:37:46Z",
+  "visto": "2026-12-28T20:47:45Z",
   "stato": "inWar",
   "id": "20261226T231215.000Z",
   "inizio": "20261227T221215.000Z",
@@ -482,7 +482,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-28T20:37:46Z",
+  "visto": "2026-12-28T20:47:45Z",
   "stato": "inWar",
   "id": "20261226T222556.000Z",
   "inizio": "20261227T212556.000Z",
@@ -492,10 +492,10 @@
   "avversario": "Canada",
   "stelle": 60,
   "pc": 100.0,
-  "attacchi": 35,
+  "attacchi": 36,
   "stelle_av": 55,
   "pc_av": 96.2,
-  "attacchi_av": 33,
+  "attacchi_av": 34,
   "stemma_av": "2rq67kcE3hTCXKSkJkAQY3kW41cJ9rj7xu_QwvcFo0M",
   "livello_av": 36,
   "player": [
@@ -880,6 +880,13 @@
       "t": 111,
       "da": 4,
       "o": 42
+     },
+     {
+      "s": 2,
+      "d": 70,
+      "t": 103,
+      "da": 2,
+      "o": 70
      }
     ]
    },
@@ -1008,6 +1015,14 @@
       "pa": 1,
       "th": 19,
       "o": 68
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 118,
+      "pa": 2,
+      "th": 19,
+      "o": 69
      }
     ],
     "dif": [
@@ -1214,7 +1229,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-28T20:37:46Z",
+  "visto": "2026-12-28T20:47:45Z",
   "stato": "inWar",
   "id": "20261226T224505.000Z",
   "inizio": "20261227T214505.000Z",
@@ -1224,7 +1239,7 @@
   "avversario": "Dansk Orden 20+",
   "stelle": 45,
   "pc": 100.0,
-  "attacchi": 24,
+  "attacchi": 25,
   "stelle_av": 41,
   "pc_av": 95.1,
   "attacchi_av": 28,
@@ -1389,7 +1404,16 @@
     "tag": "#GLVLQ0U8C",
     "pos": 5,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 1,
+      "d": 71,
+      "t": 171,
+      "pa": 1,
+      "th": 19,
+      "o": 53
+     }
+    ],
     "dif": [
      {
       "s": 2,
