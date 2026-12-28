@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-28T00:07:40Z",
+  "visto": "2026-12-28T03:46:19Z",
   "stato": "inWar",
   "id": "20261226T231215.000Z",
   "inizio": "20261227T221215.000Z",
@@ -10,9 +10,9 @@
   "dimensione": 15,
   "attacchi_per_player": 2,
   "avversario": "Bay Warea",
-  "stelle": 5,
-  "pc": 11.5,
-  "attacchi": 2,
+  "stelle": 15,
+  "pc": 33.3,
+  "attacchi": 6,
   "stelle_av": 22,
   "pc_av": 48.3,
   "attacchi_av": 9,
@@ -111,7 +111,24 @@
     "tag": "#LUPU8GJ9L",
     "pos": 6,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 145,
+      "pa": 1,
+      "th": 19,
+      "o": 12
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 174,
+      "pa": 2,
+      "th": 19,
+      "o": 13
+     }
+    ],
     "dif": []
    },
    {
@@ -119,7 +136,24 @@
     "tag": "#L82QJY9Y9",
     "pos": 7,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 103,
+      "pa": 3,
+      "th": 19,
+      "o": 14
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 118,
+      "pa": 4,
+      "th": 19,
+      "o": 15
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -232,7 +266,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-28T00:07:40Z",
+  "visto": "2026-12-28T03:46:19Z",
   "stato": "inWar",
   "id": "20261226T222556.000Z",
   "inizio": "20261227T212556.000Z",
@@ -240,12 +274,12 @@
   "dimensione": 20,
   "attacchi_per_player": 2,
   "avversario": "Canada",
-  "stelle": 23,
-  "pc": 40.0,
-  "attacchi": 8,
-  "stelle_av": 28,
-  "pc_av": 48.5,
-  "attacchi_av": 10,
+  "stelle": 31,
+  "pc": 54.8,
+  "attacchi": 11,
+  "stelle_av": 38,
+  "pc_av": 67.3,
+  "attacchi_av": 14,
   "stemma_av": "2rq67kcE3hTCXKSkJkAQY3kW41cJ9rj7xu_QwvcFo0M",
   "livello_av": 36,
   "player": [
@@ -369,7 +403,15 @@
       "o": 10
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 131,
+      "da": 1,
+      "o": 19
+     }
+    ]
    },
    {
     "nome": "Andrea ? ? ? ?",
@@ -410,7 +452,15 @@
     "pos": 8,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 170,
+      "da": 7,
+      "o": 23
+     }
+    ]
    },
    {
     "nome": "zelda",
@@ -433,7 +483,24 @@
     "tag": "#9QJJJ0URU",
     "pos": 11,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 102,
+      "pa": 8,
+      "th": 19,
+      "o": 21
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 119,
+      "pa": 11,
+      "th": 19,
+      "o": 22
+     }
+    ],
     "dif": []
    },
    {
@@ -441,7 +508,16 @@
     "tag": "#80CPYL90Y",
     "pos": 12,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 2,
+      "d": 97,
+      "t": 180,
+      "pa": 17,
+      "th": 19,
+      "o": 20
+     }
+    ],
     "dif": []
    },
    {
@@ -483,7 +559,15 @@
     "pos": 15,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 82,
+      "t": 165,
+      "da": 11,
+      "o": 25
+     }
+    ]
    },
    {
     "nome": "Davide",
@@ -491,7 +575,15 @@
     "pos": 16,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 93,
+      "t": 159,
+      "da": 11,
+      "o": 24
+     }
+    ]
    },
    {
     "nome": "Claude Monet",
