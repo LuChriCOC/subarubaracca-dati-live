@@ -958,6 +958,11 @@
     "trofei": 33,
     "clan": "I Subarubaracca"
    },
+   "mementomori": {
+    "lega": "Legend III",
+    "trofei": 27,
+    "clan": "I Subarubaracca"
+   },
    "MaChri": {
     "lega": "Legend III",
     "trofei": 25,
@@ -968,14 +973,14 @@
     "trofei": 22,
     "clan": "I Subarubaracca"
    },
+   "Petos": {
+    "lega": "Legend III",
+    "trofei": 19,
+    "clan": "I Subarubaracca"
+   },
    "Sandrone": {
     "lega": "Legend III",
     "trofei": 15,
-    "clan": "I Subarubaracca"
-   },
-   "Petos": {
-    "lega": "Legend III",
-    "trofei": 0,
     "clan": "I Subarubaracca"
    },
    "LoRyXD16": {
@@ -989,11 +994,6 @@
     "clan": "I Subarubaracca"
    },
    "Mal75": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "mementomori": {
     "lega": "Legend III",
     "trofei": 0,
     "clan": "I Subarubaracca"

@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-28T19:47:47Z",
+  "visto": "2026-12-28T19:57:44Z",
   "stato": "inWar",
   "id": "20261226T231215.000Z",
   "inizio": "20261227T221215.000Z",
@@ -465,7 +465,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-28T19:47:47Z",
+  "visto": "2026-12-28T19:57:44Z",
   "stato": "inWar",
   "id": "20261226T222556.000Z",
   "inizio": "20261227T212556.000Z",
@@ -475,7 +475,7 @@
   "avversario": "Canada",
   "stelle": 59,
   "pc": 99.4,
-  "attacchi": 28,
+  "attacchi": 29,
   "stelle_av": 55,
   "pc_av": 96.2,
   "attacchi_av": 33,
@@ -1121,7 +1121,16 @@
     "tag": "#V80C88G2",
     "pos": 20,
     "th": 17,
-    "att": [],
+    "att": [
+     {
+      "s": 2,
+      "d": 76,
+      "t": 140,
+      "pa": 20,
+      "th": 19,
+      "o": 62
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -1137,7 +1146,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-28T19:47:47Z",
+  "visto": "2026-12-28T19:57:44Z",
   "stato": "inWar",
   "id": "20261226T224505.000Z",
   "inizio": "20261227T214505.000Z",
@@ -1149,8 +1158,8 @@
   "pc": 100.0,
   "attacchi": 24,
   "stelle_av": 41,
-  "pc_av": 91.7,
-  "attacchi_av": 23,
+  "pc_av": 93.3,
+  "attacchi_av": 25,
   "stemma_av": "sAZ-7ZWFv-Xj-ABkiEZX_lvhamLqBn61LlxbQ3QWMd4",
   "livello_av": 28,
   "player": [
@@ -1257,6 +1266,13 @@
       "t": 117,
       "da": 12,
       "o": 43
+     },
+     {
+      "s": 1,
+      "d": 92,
+      "t": 110,
+      "da": 2,
+      "o": 48
      }
     ]
    },
@@ -1313,6 +1329,13 @@
       "t": 180,
       "da": 6,
       "o": 42
+     },
+     {
+      "s": 2,
+      "d": 88,
+      "t": 180,
+      "da": 4,
+      "o": 49
      }
     ]
    },
