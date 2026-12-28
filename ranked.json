@@ -930,7 +930,7 @@
    },
    "PIER": {
     "lega": "Legend II",
-    "trofei": 0,
+    "trofei": 15,
     "clan": "I Subarubaracca"
    },
    "Cinghiale32": {
@@ -950,7 +950,7 @@
    },
    "Hope": {
     "lega": "Legend III",
-    "trofei": 160,
+    "trofei": 173,
     "clan": "I Subarubaracca"
    },
    "zelda": {
@@ -1045,7 +1045,12 @@
    },
    "ethan e noah": {
     "lega": "Electro 33",
-    "trofei": 0,
+    "trofei": 19,
+    "clan": "I Subarubaracca"
+   },
+   "SAM": {
+    "lega": "Electro 33",
+    "trofei": 13,
     "clan": "I Subarubaracca"
    },
    "Gladiatore": {
@@ -1059,11 +1064,6 @@
     "clan": "I Subarubaracca"
    },
    "hummer": {
-    "lega": "Electro 33",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "SAM": {
     "lega": "Electro 33",
     "trofei": 0,
     "clan": "I Subarubaracca"
