@@ -933,12 +933,12 @@
     "trofei": 24,
     "clan": "I Subarubaracca"
    },
-   "Cinghiale32": {
+   "PetoKappa": {
     "lega": "Legend II",
-    "trofei": 0,
+    "trofei": 14,
     "clan": "I Subarubaracca"
    },
-   "PetoKappa": {
+   "Cinghiale32": {
     "lega": "Legend II",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -951,6 +951,11 @@
    "Hope": {
     "lega": "Legend III",
     "trofei": 173,
+    "clan": "I Subarubaracca"
+   },
+   "LoRyXD16": {
+    "lega": "Legend III",
+    "trofei": 48,
     "clan": "I Subarubaracca"
    },
    "zelda": {
@@ -981,11 +986,6 @@
    "Sandrone": {
     "lega": "Legend III",
     "trofei": 15,
-    "clan": "I Subarubaracca"
-   },
-   "LoRyXD16": {
-    "lega": "Legend III",
-    "trofei": 0,
     "clan": "I Subarubaracca"
    },
    "Andrea ? ? ? ?": {
