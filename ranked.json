@@ -945,17 +945,17 @@
    },
    "Hope": {
     "lega": "Legend III",
-    "trofei": 753,
-    "clan": "I Subarubaracca"
-   },
-   "poa": {
-    "lega": "Legend III",
-    "trofei": 413,
+    "trofei": 793,
     "clan": "I Subarubaracca"
    },
    "mementomori": {
     "lega": "Legend III",
-    "trofei": 339,
+    "trofei": 632,
+    "clan": "I Subarubaracca"
+   },
+   "poa": {
+    "lega": "Legend III",
+    "trofei": 453,
     "clan": "I Subarubaracca"
    },
    "LoRyXD16": {
@@ -965,7 +965,7 @@
    },
    "THE KRAKEN2": {
     "lega": "Legend III",
-    "trofei": 148,
+    "trofei": 168,
     "clan": "I Subarubaracca"
    },
    "zelda": {
@@ -983,14 +983,14 @@
     "trofei": 67,
     "clan": "I Subarubaracca"
    },
+   "AtTiTuDePrObLeM": {
+    "lega": "Legend III",
+    "trofei": 65,
+    "clan": "I Subarubaracca"
+   },
    "Petos": {
     "lega": "Legend III",
     "trofei": 48,
-    "clan": "I Subarubaracca"
-   },
-   "AtTiTuDePrObLeM": {
-    "lega": "Legend III",
-    "trofei": 39,
     "clan": "I Subarubaracca"
    },
    "Lam75": {
@@ -1025,7 +1025,7 @@
    },
    "SAM": {
     "lega": "Electro 33",
-    "trofei": 71,
+    "trofei": 86,
     "clan": "I Subarubaracca"
    },
    "ethan e noah": {
@@ -1180,7 +1180,7 @@
    },
    "PetoKappa": {
     "lega": "Legend II",
-    "trofei": 23,
+    "trofei": 36,
     "clan": "I Subarubaracca"
    },
    "PigsKing32": {
