@@ -940,7 +940,7 @@
    },
    "PetoKappa": {
     "lega": "Legend II",
-    "trofei": 36,
+    "trofei": 76,
     "clan": "I Subarubaracca"
    },
    "Cinghiale32": {
@@ -963,14 +963,14 @@
     "trofei": 453,
     "clan": "I Subarubaracca"
    },
+   "MaChri": {
+    "lega": "Legend III",
+    "trofei": 402,
+    "clan": "I Subarubaracca"
+   },
    "LoRyXD16": {
     "lega": "Legend III",
     "trofei": 187,
-    "clan": "I Subarubaracca"
-   },
-   "MaChri": {
-    "lega": "Legend III",
-    "trofei": 168,
     "clan": "I Subarubaracca"
    },
    "THE KRAKEN2": {
@@ -1085,7 +1085,7 @@
    },
    "Andrea": {
     "lega": "Legend III",
-    "trofei": 438,
+    "trofei": 522,
     "clan": "LJMT"
    },
    "Sandrone": {
@@ -1105,7 +1105,7 @@
    },
    "Gladiatore": {
     "lega": "Electro 33",
-    "trofei": 45,
+    "trofei": 99,
     "clan": "LJMT"
    },
    "THE KRAKEN3": {
@@ -1205,7 +1205,7 @@
    },
    "Beast": {
     "lega": "Legend III",
-    "trofei": 106,
+    "trofei": 117,
     "clan": "I Subarubaracca"
    },
    "GG": {
