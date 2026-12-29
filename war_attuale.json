@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-29T22:07:46Z",
+  "visto": "2026-12-29T22:17:47Z",
   "stato": "inWar",
   "id": "20261228T224928.000Z",
   "inizio": "20261229T214928.000Z",
@@ -104,20 +104,20 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-29T22:07:46Z",
-  "stato": "preparation",
+  "visto": "2026-12-29T22:17:47Z",
+  "stato": "inWar",
   "id": "20261228T231149.000Z",
   "inizio": "20261229T221149.000Z",
   "fine": "20261230T221149.000Z",
   "dimensione": 30,
   "attacchi_per_player": 2,
   "avversario": "Canadian Brew",
-  "stelle": 0,
-  "pc": 0.0,
-  "attacchi": 0,
-  "stelle_av": 0,
-  "pc_av": 0.0,
-  "attacchi_av": 0,
+  "stelle": 9,
+  "pc": 10.0,
+  "attacchi": 3,
+  "stelle_av": 9,
+  "pc_av": 10.0,
+  "attacchi_av": 3,
   "stemma_av": "T0mF9dOWXRAse9vQ8VXLTH8ISmhCnl60GPcCA8iPhc4",
   "livello_av": 35,
   "player": [
@@ -127,14 +127,31 @@
     "pos": 1,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 102,
+      "da": 10,
+      "o": 6
+     }
+    ]
    },
    {
     "nome": "PIER",
     "tag": "#UUGJP0RL",
     "pos": 2,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 121,
+      "pa": 3,
+      "th": 19,
+      "o": 5
+     }
+    ],
     "dif": []
    },
    {
@@ -158,7 +175,16 @@
     "tag": "#9JV82UV8",
     "pos": 5,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 134,
+      "pa": 2,
+      "th": 19,
+      "o": 3
+     }
+    ],
     "dif": []
    },
    {
@@ -206,7 +232,16 @@
     "tag": "#2VJ0LG80",
     "pos": 11,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 139,
+      "pa": 1,
+      "th": 19,
+      "o": 2
+     }
+    ],
     "dif": []
    },
    {
@@ -351,7 +386,15 @@
     "pos": 29,
     "th": 10,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 51,
+      "da": 30,
+      "o": 4
+     }
+    ]
    },
    {
     "nome": "Andreableee",
@@ -359,14 +402,22 @@
     "pos": 30,
     "th": 9,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 34,
+      "da": 30,
+      "o": 1
+     }
+    ]
    }
   ]
  },
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-29T22:07:46Z",
+  "visto": "2026-12-29T22:17:47Z",
   "stato": "inWar",
   "id": "20261228T230208.000Z",
   "inizio": "20261229T220208.000Z",
@@ -374,9 +425,9 @@
   "dimensione": 10,
   "attacchi_per_player": 2,
   "avversario": "le blason doré",
-  "stelle": 3,
-  "pc": 10.0,
-  "attacchi": 1,
+  "stelle": 6,
+  "pc": 20.0,
+  "attacchi": 2,
   "stelle_av": 2,
   "pc_av": 6.5,
   "attacchi_av": 1,
@@ -396,6 +447,14 @@
       "pa": 1,
       "th": 19,
       "o": 2
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 152,
+      "pa": 2,
+      "th": 19,
+      "o": 3
      }
     ],
     "dif": []
