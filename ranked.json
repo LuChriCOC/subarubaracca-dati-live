@@ -950,7 +950,7 @@
    },
    "Hope": {
     "lega": "Legend III",
-    "trofei": 296,
+    "trofei": 311,
     "clan": "I Subarubaracca"
    },
    "LoRyXD16": {
@@ -970,7 +970,7 @@
    },
    "mementomori": {
     "lega": "Legend III",
-    "trofei": 49,
+    "trofei": 58,
     "clan": "I Subarubaracca"
    },
    "MaChri": {
@@ -1018,6 +1018,11 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "SAM": {
+    "lega": "Electro 33",
+    "trofei": 31,
+    "clan": "I Subarubaracca"
+   },
    "hummer": {
     "lega": "Electro 33",
     "trofei": 26,
@@ -1026,11 +1031,6 @@
    "ethan e noah": {
     "lega": "Electro 33",
     "trofei": 19,
-    "clan": "I Subarubaracca"
-   },
-   "SAM": {
-    "lega": "Electro 33",
-    "trofei": 13,
     "clan": "I Subarubaracca"
    },
    "il Greco": {
@@ -1085,7 +1085,7 @@
    },
    "Sandrone": {
     "lega": "Legend III",
-    "trofei": 33,
+    "trofei": 60,
     "clan": "LJMT"
    },
    "Luma": {
