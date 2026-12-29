@@ -920,7 +920,7 @@
   "2027-01": {
    "• Roby D •": {
     "lega": "Legend II",
-    "trofei": 258,
+    "trofei": 273,
     "clan": "I Subarubaracca"
    },
    "PIER": {
@@ -935,7 +935,7 @@
    },
    "Don Arox": {
     "lega": "Legend II",
-    "trofei": 137,
+    "trofei": 190,
     "clan": "I Subarubaracca"
    },
    "Cinghiale32": {
@@ -945,12 +945,17 @@
    },
    "Hope": {
     "lega": "Legend III",
-    "trofei": 677,
+    "trofei": 742,
     "clan": "I Subarubaracca"
    },
    "poa": {
     "lega": "Legend III",
-    "trofei": 314,
+    "trofei": 337,
+    "clan": "I Subarubaracca"
+   },
+   "mementomori": {
+    "lega": "Legend III",
+    "trofei": 192,
     "clan": "I Subarubaracca"
    },
    "LoRyXD16": {
@@ -966,11 +971,6 @@
    "zelda": {
     "lega": "Legend III",
     "trofei": 116,
-    "clan": "I Subarubaracca"
-   },
-   "mementomori": {
-    "lega": "Legend III",
-    "trofei": 85,
     "clan": "I Subarubaracca"
    },
    "MaChri": {
@@ -1020,7 +1020,7 @@
    },
    "hummer": {
     "lega": "Electro 33",
-    "trofei": 110,
+    "trofei": 129,
     "clan": "I Subarubaracca"
    },
    "ethan e noah": {
@@ -1085,7 +1085,7 @@
    },
    "Sandrone": {
     "lega": "Legend III",
-    "trofei": 60,
+    "trofei": 87,
     "clan": "LJMT"
    },
    "Luma": {
@@ -1095,7 +1095,7 @@
    },
    "and66nav": {
     "lega": "Electro 33",
-    "trofei": 63,
+    "trofei": 152,
     "clan": "LJMT"
    },
    "Gladiatore": {
@@ -1115,7 +1115,7 @@
    },
    "milk": {
     "lega": "Dragon 29",
-    "trofei": 17,
+    "trofei": 44,
     "clan": "LJMT"
    },
    "Bruno": {
