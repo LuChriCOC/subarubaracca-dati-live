@@ -960,7 +960,7 @@
    },
    "THE KRAKEN2": {
     "lega": "Legend III",
-    "trofei": 120,
+    "trofei": 135,
     "clan": "I Subarubaracca"
    },
    "zelda": {
@@ -1023,14 +1023,14 @@
     "trofei": 31,
     "clan": "I Subarubaracca"
    },
+   "ethan e noah": {
+    "lega": "Electro 33",
+    "trofei": 30,
+    "clan": "I Subarubaracca"
+   },
    "hummer": {
     "lega": "Electro 33",
     "trofei": 26,
-    "clan": "I Subarubaracca"
-   },
-   "ethan e noah": {
-    "lega": "Electro 33",
-    "trofei": 19,
     "clan": "I Subarubaracca"
    },
    "il Greco": {
@@ -1120,7 +1120,7 @@
    },
    "Bruno": {
     "lega": "Dragon 28",
-    "trofei": 0,
+    "trofei": 20,
     "clan": "LJMT"
    },
    "Giulia": {
