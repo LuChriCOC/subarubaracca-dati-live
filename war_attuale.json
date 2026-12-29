@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-29T21:57:44Z",
+  "visto": "2026-12-29T22:07:46Z",
   "stato": "inWar",
   "id": "20261228T224928.000Z",
   "inizio": "20261229T214928.000Z",
@@ -104,7 +104,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-29T21:57:44Z",
+  "visto": "2026-12-29T22:07:46Z",
   "stato": "preparation",
   "id": "20261228T231149.000Z",
   "inizio": "20261229T221149.000Z",
@@ -366,20 +366,20 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-29T21:57:44Z",
-  "stato": "preparation",
+  "visto": "2026-12-29T22:07:46Z",
+  "stato": "inWar",
   "id": "20261228T230208.000Z",
   "inizio": "20261229T220208.000Z",
   "fine": "20261230T220208.000Z",
   "dimensione": 10,
   "attacchi_per_player": 2,
   "avversario": "le blason doré",
-  "stelle": 0,
-  "pc": 0.0,
-  "attacchi": 0,
-  "stelle_av": 0,
-  "pc_av": 0.0,
-  "attacchi_av": 0,
+  "stelle": 3,
+  "pc": 10.0,
+  "attacchi": 1,
+  "stelle_av": 2,
+  "pc_av": 6.5,
+  "attacchi_av": 1,
   "stemma_av": "gzdfEd310QhwLgL6BzIqExkpsm6WVKQkiyPd7WOiVMs",
   "livello_av": 29,
   "player": [
@@ -388,7 +388,16 @@
     "tag": "#YJU8VVRY2",
     "pos": 1,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 140,
+      "pa": 1,
+      "th": 19,
+      "o": 2
+     }
+    ],
     "dif": []
    },
    {
@@ -461,7 +470,15 @@
     "pos": 10,
     "th": 15,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 65,
+      "t": 105,
+      "da": 9,
+      "o": 1
+     }
+    ]
    }
   ]
  }
