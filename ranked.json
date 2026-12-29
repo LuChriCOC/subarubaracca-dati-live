@@ -978,6 +978,11 @@
     "trofei": 231,
     "clan": "I Subarubaracca"
    },
+   "zelda": {
+    "lega": "Legend III",
+    "trofei": 173,
+    "clan": "I Subarubaracca"
+   },
    "THE KRAKEN2": {
     "lega": "Legend III",
     "trofei": 168,
@@ -986,11 +991,6 @@
    "Petos": {
     "lega": "Legend III",
     "trofei": 164,
-    "clan": "I Subarubaracca"
-   },
-   "zelda": {
-    "lega": "Legend III",
-    "trofei": 133,
     "clan": "I Subarubaracca"
    },
    "Sandrone": {
@@ -1175,7 +1175,7 @@
    },
    "Cinghiale_32": {
     "lega": "Legend III",
-    "trofei": 165,
+    "trofei": 180,
     "clan": "I Subarubaracca"
    },
    "Mast3rPlay": {
