@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-29T22:27:49Z",
+  "visto": "2026-12-29T22:37:48Z",
   "stato": "inWar",
   "id": "20261228T224928.000Z",
   "inizio": "20261229T214928.000Z",
@@ -10,9 +10,9 @@
   "dimensione": 10,
   "attacchi_per_player": 2,
   "avversario": "*THE_END*",
-  "stelle": 0,
-  "pc": 0.0,
-  "attacchi": 0,
+  "stelle": 3,
+  "pc": 10.0,
+  "attacchi": 1,
   "stelle_av": 0,
   "pc_av": 0.0,
   "attacchi_av": 0,
@@ -80,7 +80,16 @@
     "tag": "#GC9QQV9CV",
     "pos": 8,
     "th": 17,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 108,
+      "pa": 8,
+      "th": 18,
+      "o": 1
+     }
+    ],
     "dif": []
    },
    {
@@ -104,7 +113,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-29T22:27:49Z",
+  "visto": "2026-12-29T22:37:48Z",
   "stato": "inWar",
   "id": "20261228T231149.000Z",
   "inizio": "20261229T221149.000Z",
@@ -115,9 +124,9 @@
   "stelle": 31,
   "pc": 36.6,
   "attacchi": 11,
-  "stelle_av": 12,
-  "pc_av": 13.3,
-  "attacchi_av": 4,
+  "stelle_av": 21,
+  "pc_av": 23.3,
+  "attacchi_av": 7,
   "stemma_av": "T0mF9dOWXRAse9vQ8VXLTH8ISmhCnl60GPcCA8iPhc4",
   "livello_av": 35,
   "player": [
@@ -176,7 +185,15 @@
     "pos": 3,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 161,
+      "da": 17,
+      "o": 17
+     }
+    ]
    },
    {
     "nome": "THE KRAKEN2",
@@ -201,7 +218,15 @@
       "o": 15
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 99,
+      "da": 1,
+      "o": 18
+     }
+    ]
    },
    {
     "nome": "THE KRAKEN",
@@ -332,7 +357,15 @@
     "pos": 14,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 103,
+      "da": 13,
+      "o": 16
+     }
+    ]
    },
    {
     "nome": "PetoKappa",
@@ -492,7 +525,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-29T22:27:49Z",
+  "visto": "2026-12-29T22:37:48Z",
   "stato": "inWar",
   "id": "20261228T230208.000Z",
   "inizio": "20261229T220208.000Z",
