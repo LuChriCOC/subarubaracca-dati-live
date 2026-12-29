@@ -930,7 +930,7 @@
    },
    "DarkHawk": {
     "lega": "Legend II",
-    "trofei": 163,
+    "trofei": 191,
     "clan": "I Subarubaracca"
    },
    "Don Arox": {
@@ -943,19 +943,19 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "Hope": {
+    "lega": "Legend III",
+    "trofei": 382,
+    "clan": "I Subarubaracca"
+   },
    "poa": {
     "lega": "Legend III",
     "trofei": 314,
     "clan": "I Subarubaracca"
    },
-   "Hope": {
-    "lega": "Legend III",
-    "trofei": 311,
-    "clan": "I Subarubaracca"
-   },
    "LoRyXD16": {
     "lega": "Legend III",
-    "trofei": 135,
+    "trofei": 147,
     "clan": "I Subarubaracca"
    },
    "THE KRAKEN2": {
@@ -983,14 +983,14 @@
     "trofei": 48,
     "clan": "I Subarubaracca"
    },
+   "Andrea ? ? ? ?": {
+    "lega": "Legend III",
+    "trofei": 27,
+    "clan": "I Subarubaracca"
+   },
    "AtTiTuDePrObLeM": {
     "lega": "Legend III",
     "trofei": 25,
-    "clan": "I Subarubaracca"
-   },
-   "Andrea ? ? ? ?": {
-    "lega": "Legend III",
-    "trofei": 0,
     "clan": "I Subarubaracca"
    },
    "Mal75": {
@@ -1080,7 +1080,7 @@
    },
    "Andrea": {
     "lega": "Legend III",
-    "trofei": 61,
+    "trofei": 225,
     "clan": "LJMT"
    },
    "Sandrone": {
@@ -1095,12 +1095,12 @@
    },
    "Gladiatore": {
     "lega": "Electro 33",
-    "trofei": 15,
+    "trofei": 45,
     "clan": "LJMT"
    },
    "and66nav": {
     "lega": "Electro 33",
-    "trofei": 0,
+    "trofei": 22,
     "clan": "LJMT"
    },
    "THE KRAKEN3": {
