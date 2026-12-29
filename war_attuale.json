@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-29T22:37:48Z",
+  "visto": "2026-12-29T22:47:49Z",
   "stato": "inWar",
   "id": "20261228T224928.000Z",
   "inizio": "20261229T214928.000Z",
@@ -10,9 +10,9 @@
   "dimensione": 10,
   "attacchi_per_player": 2,
   "avversario": "*THE_END*",
-  "stelle": 3,
-  "pc": 10.0,
-  "attacchi": 1,
+  "stelle": 6,
+  "pc": 20.0,
+  "attacchi": 2,
   "stelle_av": 0,
   "pc_av": 0.0,
   "attacchi_av": 0,
@@ -88,6 +88,14 @@
       "pa": 8,
       "th": 18,
       "o": 1
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 97,
+      "pa": 6,
+      "th": 18,
+      "o": 2
      }
     ],
     "dif": []
@@ -113,7 +121,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-29T22:37:48Z",
+  "visto": "2026-12-29T22:47:49Z",
   "stato": "inWar",
   "id": "20261228T231149.000Z",
   "inizio": "20261229T221149.000Z",
@@ -124,9 +132,9 @@
   "stelle": 31,
   "pc": 36.6,
   "attacchi": 11,
-  "stelle_av": 21,
-  "pc_av": 23.3,
-  "attacchi_av": 7,
+  "stelle_av": 26,
+  "pc_av": 29.8,
+  "attacchi_av": 9,
   "stemma_av": "T0mF9dOWXRAse9vQ8VXLTH8ISmhCnl60GPcCA8iPhc4",
   "livello_av": 35,
   "player": [
@@ -251,7 +259,15 @@
       "o": 9
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 122,
+      "da": 1,
+      "o": 19
+     }
+    ]
    },
    {
     "nome": "Cinghiale32",
@@ -341,7 +357,15 @@
     "pos": 12,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 94,
+      "t": 124,
+      "da": 13,
+      "o": 20
+     }
+    ]
    },
    {
     "nome": "poa",
@@ -525,7 +549,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-29T22:37:48Z",
+  "visto": "2026-12-29T22:47:49Z",
   "stato": "inWar",
   "id": "20261228T230208.000Z",
   "inizio": "20261229T220208.000Z",
