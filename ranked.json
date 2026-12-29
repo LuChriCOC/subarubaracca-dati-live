@@ -925,7 +925,7 @@
    },
    "• Roby D •": {
     "lega": "Legend II",
-    "trofei": 199,
+    "trofei": 218,
     "clan": "I Subarubaracca"
    },
    "Don Arox": {
@@ -1018,19 +1018,19 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "SAM": {
+   "hummer": {
     "lega": "Electro 33",
-    "trofei": 31,
+    "trofei": 83,
     "clan": "I Subarubaracca"
    },
    "ethan e noah": {
     "lega": "Electro 33",
-    "trofei": 30,
+    "trofei": 39,
     "clan": "I Subarubaracca"
    },
-   "hummer": {
+   "SAM": {
     "lega": "Electro 33",
-    "trofei": 26,
+    "trofei": 31,
     "clan": "I Subarubaracca"
    },
    "il Greco": {
@@ -1095,7 +1095,7 @@
    },
    "Gladiatore": {
     "lega": "Electro 33",
-    "trofei": 0,
+    "trofei": 15,
     "clan": "LJMT"
    },
    "and66nav": {
@@ -1205,7 +1205,7 @@
    },
    "Beast": {
     "lega": "Legend III",
-    "trofei": 8,
+    "trofei": 19,
     "clan": "I Subarubaracca"
    },
    "GG": {
