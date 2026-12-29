@@ -935,12 +935,12 @@
    },
    "PIER": {
     "lega": "Legend II",
-    "trofei": 231,
+    "trofei": 241,
     "clan": "I Subarubaracca"
    },
    "DarkHawk": {
     "lega": "Legend II",
-    "trofei": 226,
+    "trofei": 238,
     "clan": "I Subarubaracca"
    },
    "Cinghiale32": {
@@ -968,14 +968,14 @@
     "trofei": 427,
     "clan": "I Subarubaracca"
    },
+   "Andrea ? ? ? ?": {
+    "lega": "Legend III",
+    "trofei": 264,
+    "clan": "I Subarubaracca"
+   },
    "LoRyXD16": {
     "lega": "Legend III",
     "trofei": 205,
-    "clan": "I Subarubaracca"
-   },
-   "Andrea ? ? ? ?": {
-    "lega": "Legend III",
-    "trofei": 184,
     "clan": "I Subarubaracca"
    },
    "THE KRAKEN2": {
@@ -1090,7 +1090,7 @@
    },
    "Andrea": {
     "lega": "Legend III",
-    "trofei": 533,
+    "trofei": 562,
     "clan": "LJMT"
    },
    "Luma": {
