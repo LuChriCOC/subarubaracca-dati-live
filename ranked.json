@@ -945,17 +945,17 @@
    },
    "Hope": {
     "lega": "Legend III",
-    "trofei": 742,
+    "trofei": 753,
     "clan": "I Subarubaracca"
    },
    "poa": {
     "lega": "Legend III",
-    "trofei": 337,
+    "trofei": 413,
     "clan": "I Subarubaracca"
    },
    "mementomori": {
     "lega": "Legend III",
-    "trofei": 192,
+    "trofei": 339,
     "clan": "I Subarubaracca"
    },
    "LoRyXD16": {
@@ -975,7 +975,12 @@
    },
    "MaChri": {
     "lega": "Legend III",
-    "trofei": 59,
+    "trofei": 88,
+    "clan": "I Subarubaracca"
+   },
+   "Andrea ? ? ? ?": {
+    "lega": "Legend III",
+    "trofei": 67,
     "clan": "I Subarubaracca"
    },
    "Petos": {
@@ -986,11 +991,6 @@
    "AtTiTuDePrObLeM": {
     "lega": "Legend III",
     "trofei": 39,
-    "clan": "I Subarubaracca"
-   },
-   "Andrea ? ? ? ?": {
-    "lega": "Legend III",
-    "trofei": 27,
     "clan": "I Subarubaracca"
    },
    "Lam75": {
@@ -1060,7 +1060,7 @@
    },
    "SIMO03": {
     "lega": "Dragon 28",
-    "trofei": 78,
+    "trofei": 108,
     "clan": "I Subarubaracca"
    },
    "Spidey$": {
@@ -1125,7 +1125,7 @@
    },
    "Giulia": {
     "lega": "Titan 25",
-    "trofei": 40,
+    "trofei": 69,
     "clan": "LJMT"
    },
    "___Samu___": {
@@ -1205,7 +1205,7 @@
    },
    "Beast": {
     "lega": "Legend III",
-    "trofei": 93,
+    "trofei": 106,
     "clan": "I Subarubaracca"
    },
    "GG": {
@@ -1225,7 +1225,7 @@
    },
    "Petonella": {
     "lega": "Titan 27",
-    "trofei": 417,
+    "trofei": 433,
     "clan": "LJMT"
    },
    "Temistocle25": {

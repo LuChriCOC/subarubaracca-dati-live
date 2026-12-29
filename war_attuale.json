@@ -1,110 +1,8 @@
 {
- "LJMT": {
-  "clan": "LJMT",
-  "tag": "#2R2L22YU2",
-  "visto": "2026-12-29T15:07:47Z",
-  "stato": "preparation",
-  "id": "20261228T224928.000Z",
-  "inizio": "20261229T214928.000Z",
-  "fine": "20261230T214928.000Z",
-  "dimensione": 10,
-  "attacchi_per_player": 2,
-  "avversario": "*THE_END*",
-  "stelle": 0,
-  "pc": 0.0,
-  "attacchi": 0,
-  "stelle_av": 0,
-  "pc_av": 0.0,
-  "attacchi_av": 0,
-  "stemma_av": "i1oLGAC3_qs6Alt0hBLZPjb2wMiad3QrXgCa5RBVku4",
-  "livello_av": 30,
-  "player": [
-   {
-    "nome": "Luma",
-    "tag": "#Q9JPRL9GQ",
-    "pos": 1,
-    "th": 19,
-    "att": [],
-    "dif": []
-   },
-   {
-    "nome": "Andrea",
-    "tag": "#RPPUJJGU",
-    "pos": 2,
-    "th": 19,
-    "att": [],
-    "dif": []
-   },
-   {
-    "nome": "Sandrone",
-    "tag": "#RLGJR8QY",
-    "pos": 3,
-    "th": 19,
-    "att": [],
-    "dif": []
-   },
-   {
-    "nome": "Gladiatore",
-    "tag": "#QJLUJG0CJ",
-    "pos": 4,
-    "th": 18,
-    "att": [],
-    "dif": []
-   },
-   {
-    "nome": "and66nav",
-    "tag": "#QJG9URP8G",
-    "pos": 5,
-    "th": 18,
-    "att": [],
-    "dif": []
-   },
-   {
-    "nome": "milk",
-    "tag": "#QJL9P9P",
-    "pos": 6,
-    "th": 18,
-    "att": [],
-    "dif": []
-   },
-   {
-    "nome": "Bruno",
-    "tag": "#2Y020CY2R",
-    "pos": 7,
-    "th": 18,
-    "att": [],
-    "dif": []
-   },
-   {
-    "nome": "THE KRAKEN3",
-    "tag": "#GC9QQV9CV",
-    "pos": 8,
-    "th": 17,
-    "att": [],
-    "dif": []
-   },
-   {
-    "nome": "Giulia",
-    "tag": "#2Q9QCUU9U",
-    "pos": 9,
-    "th": 17,
-    "att": [],
-    "dif": []
-   },
-   {
-    "nome": "Banned_Paul",
-    "tag": "#GLVUJ99QG",
-    "pos": 10,
-    "th": 15,
-    "att": [],
-    "dif": []
-   }
-  ]
- },
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-29T15:07:47Z",
+  "visto": "2026-12-29T16:08:13Z",
   "stato": "preparation",
   "id": "20261228T231149.000Z",
   "inizio": "20261229T221149.000Z",
@@ -366,7 +264,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-29T15:07:47Z",
+  "visto": "2026-12-29T16:08:13Z",
   "stato": "preparation",
   "id": "20261228T230208.000Z",
   "inizio": "20261229T220208.000Z",
@@ -458,6 +356,108 @@
    {
     "nome": "Luma-2",
     "tag": "#G98Q0C9UU",
+    "pos": 10,
+    "th": 15,
+    "att": [],
+    "dif": []
+   }
+  ]
+ },
+ "LJMT": {
+  "clan": "LJMT",
+  "tag": "#2R2L22YU2",
+  "visto": "2026-12-29T16:08:13Z",
+  "stato": "preparation",
+  "id": "20261228T224928.000Z",
+  "inizio": "20261229T214928.000Z",
+  "fine": "20261230T214928.000Z",
+  "dimensione": 10,
+  "attacchi_per_player": 2,
+  "avversario": "*THE_END*",
+  "stelle": 0,
+  "pc": 0.0,
+  "attacchi": 0,
+  "stelle_av": 0,
+  "pc_av": 0.0,
+  "attacchi_av": 0,
+  "stemma_av": "i1oLGAC3_qs6Alt0hBLZPjb2wMiad3QrXgCa5RBVku4",
+  "livello_av": 30,
+  "player": [
+   {
+    "nome": "Luma",
+    "tag": "#Q9JPRL9GQ",
+    "pos": 1,
+    "th": 19,
+    "att": [],
+    "dif": []
+   },
+   {
+    "nome": "Andrea",
+    "tag": "#RPPUJJGU",
+    "pos": 2,
+    "th": 19,
+    "att": [],
+    "dif": []
+   },
+   {
+    "nome": "Sandrone",
+    "tag": "#RLGJR8QY",
+    "pos": 3,
+    "th": 19,
+    "att": [],
+    "dif": []
+   },
+   {
+    "nome": "Gladiatore",
+    "tag": "#QJLUJG0CJ",
+    "pos": 4,
+    "th": 18,
+    "att": [],
+    "dif": []
+   },
+   {
+    "nome": "and66nav",
+    "tag": "#QJG9URP8G",
+    "pos": 5,
+    "th": 18,
+    "att": [],
+    "dif": []
+   },
+   {
+    "nome": "milk",
+    "tag": "#QJL9P9P",
+    "pos": 6,
+    "th": 18,
+    "att": [],
+    "dif": []
+   },
+   {
+    "nome": "Bruno",
+    "tag": "#2Y020CY2R",
+    "pos": 7,
+    "th": 18,
+    "att": [],
+    "dif": []
+   },
+   {
+    "nome": "THE KRAKEN3",
+    "tag": "#GC9QQV9CV",
+    "pos": 8,
+    "th": 17,
+    "att": [],
+    "dif": []
+   },
+   {
+    "nome": "Giulia",
+    "tag": "#2Q9QCUU9U",
+    "pos": 9,
+    "th": 17,
+    "att": [],
+    "dif": []
+   },
+   {
+    "nome": "Banned_Paul",
+    "tag": "#GLVUJ99QG",
     "pos": 10,
     "th": 15,
     "att": [],
