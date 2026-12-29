@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-29T22:57:49Z",
+  "visto": "2026-12-29T23:07:54Z",
   "stato": "inWar",
   "id": "20261228T224928.000Z",
   "inizio": "20261229T214928.000Z",
@@ -121,7 +121,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-29T22:57:49Z",
+  "visto": "2026-12-29T23:07:54Z",
   "stato": "inWar",
   "id": "20261228T231149.000Z",
   "inizio": "20261229T221149.000Z",
@@ -129,12 +129,12 @@
   "dimensione": 30,
   "attacchi_per_player": 2,
   "avversario": "Canadian Brew",
-  "stelle": 34,
-  "pc": 40.0,
-  "attacchi": 13,
-  "stelle_av": 26,
-  "pc_av": 29.8,
-  "attacchi_av": 9,
+  "stelle": 37,
+  "pc": 43.3,
+  "attacchi": 15,
+  "stelle_av": 32,
+  "pc_av": 36.5,
+  "attacchi_av": 11,
   "stemma_av": "T0mF9dOWXRAse9vQ8VXLTH8ISmhCnl60GPcCA8iPhc4",
   "livello_av": 35,
   "player": [
@@ -324,7 +324,15 @@
       "o": 12
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 124,
+      "da": 6,
+      "o": 25
+     }
+    ]
    },
    {
     "nome": "Andrea ? ? ? ?",
@@ -349,7 +357,15 @@
       "o": 7
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 123,
+      "da": 6,
+      "o": 26
+     }
+    ]
    },
    {
     "nome": "LoRyXD16",
@@ -372,7 +388,24 @@
     "tag": "#9QJJJ0URU",
     "pos": 13,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 117,
+      "pa": 13,
+      "th": 19,
+      "o": 23
+     },
+     {
+      "s": 1,
+      "d": 86,
+      "t": 180,
+      "pa": 5,
+      "th": 19,
+      "o": 24
+     }
+    ],
     "dif": []
    },
    {
@@ -566,7 +599,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-29T22:57:49Z",
+  "visto": "2026-12-29T23:07:54Z",
   "stato": "inWar",
   "id": "20261228T230208.000Z",
   "inizio": "20261229T220208.000Z",
