@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-30T10:07:51Z",
+  "visto": "2026-12-30T11:07:48Z",
   "stato": "inWar",
   "id": "20261228T224928.000Z",
   "inizio": "20261229T214928.000Z",
@@ -10,9 +10,9 @@
   "dimensione": 10,
   "attacchi_per_player": 2,
   "avversario": "*THE_END*",
-  "stelle": 6,
-  "pc": 20.0,
-  "attacchi": 2,
+  "stelle": 10,
+  "pc": 39.8,
+  "attacchi": 4,
   "stelle_av": 14,
   "pc_av": 47.3,
   "attacchi_av": 5,
@@ -32,7 +32,24 @@
     "tag": "#RPPUJJGU",
     "pos": 2,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 1,
+      "d": 98,
+      "t": 180,
+      "pa": 2,
+      "th": 19,
+      "o": 8
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 152,
+      "pa": 1,
+      "th": 19,
+      "o": 9
+     }
+    ],
     "dif": []
    },
    {
@@ -161,7 +178,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-30T10:07:51Z",
+  "visto": "2026-12-30T11:07:48Z",
   "stato": "inWar",
   "id": "20261228T231149.000Z",
   "inizio": "20261229T221149.000Z",
@@ -936,7 +953,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-30T10:07:51Z",
+  "visto": "2026-12-30T11:07:48Z",
   "stato": "inWar",
   "id": "20261228T230208.000Z",
   "inizio": "20261229T220208.000Z",
@@ -947,9 +964,9 @@
   "stelle": 11,
   "pc": 38.0,
   "attacchi": 4,
-  "stelle_av": 11,
-  "pc_av": 39.4,
-  "attacchi_av": 6,
+  "stelle_av": 15,
+  "pc_av": 53.7,
+  "attacchi_av": 8,
   "stemma_av": "gzdfEd310QhwLgL6BzIqExkpsm6WVKQkiyPd7WOiVMs",
   "livello_av": 29,
   "player": [
@@ -1064,7 +1081,15 @@
     "pos": 8,
     "th": 17,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 80,
+      "da": 8,
+      "o": 11
+     }
+    ]
    },
    {
     "nome": "Petonella",
@@ -1096,6 +1121,13 @@
       "t": 96,
       "da": 9,
       "o": 4
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 67,
+      "da": 8,
+      "o": 12
      }
     ]
    },
