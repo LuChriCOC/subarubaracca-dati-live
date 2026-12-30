@@ -973,11 +973,6 @@
     "trofei": 492,
     "clan": "I Subarubaracca"
    },
-   "MaChri": {
-    "lega": "Legend III",
-    "trofei": 479,
-    "clan": "I Subarubaracca"
-   },
    "LoRyXD16": {
     "lega": "Legend III",
     "trofei": 336,
@@ -1096,6 +1091,11 @@
    "Andrea": {
     "lega": "Legend III",
     "trofei": 665,
+    "clan": "LJMT"
+   },
+   "MaChri": {
+    "lega": "Legend III",
+    "trofei": 479,
     "clan": "LJMT"
    },
    "Luma": {
