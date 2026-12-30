@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-30T13:07:48Z",
+  "visto": "2026-12-30T14:07:49Z",
   "stato": "inWar",
   "id": "20261228T224928.000Z",
   "inizio": "20261229T214928.000Z",
@@ -13,9 +13,9 @@
   "stelle": 21,
   "pc": 70.0,
   "attacchi": 8,
-  "stelle_av": 14,
-  "pc_av": 47.3,
-  "attacchi_av": 5,
+  "stelle_av": 18,
+  "pc_av": 62.5,
+  "attacchi_av": 7,
   "stemma_av": "i1oLGAC3_qs6Alt0hBLZPjb2wMiad3QrXgCa5RBVku4",
   "livello_av": 30,
   "player": [
@@ -50,7 +50,15 @@
       "o": 9
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 72,
+      "t": 97,
+      "da": 2,
+      "o": 14
+     }
+    ]
    },
    {
     "nome": "Sandrone",
@@ -75,7 +83,15 @@
       "o": 13
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 80,
+      "t": 116,
+      "da": 2,
+      "o": 15
+     }
+    ]
    },
    {
     "nome": "Gladiatore",
@@ -212,7 +228,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-30T13:07:48Z",
+  "visto": "2026-12-30T14:07:49Z",
   "stato": "inWar",
   "id": "20261228T231149.000Z",
   "inizio": "20261229T221149.000Z",
@@ -225,7 +241,7 @@
   "attacchi": 36,
   "stelle_av": 90,
   "pc_av": 100.0,
-  "attacchi_av": 40,
+  "attacchi_av": 48,
   "stemma_av": "T0mF9dOWXRAse9vQ8VXLTH8ISmhCnl60GPcCA8iPhc4",
   "livello_av": 35,
   "player": [
@@ -263,6 +279,27 @@
       "t": 142,
       "da": 19,
       "o": 70
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 151,
+      "da": 2,
+      "o": 78
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 126,
+      "da": 22,
+      "o": 80
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 121,
+      "da": 26,
+      "o": 83
      }
     ]
    },
@@ -310,6 +347,27 @@
       "t": 136,
       "da": 21,
       "o": 75
+     },
+     {
+      "s": 1,
+      "d": 76,
+      "t": 108,
+      "da": 7,
+      "o": 81
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 95,
+      "da": 22,
+      "o": 82
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 122,
+      "da": 26,
+      "o": 84
      }
     ]
    },
@@ -366,6 +424,13 @@
       "t": 99,
       "da": 1,
       "o": 18
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 121,
+      "da": 19,
+      "o": 77
      }
     ]
    },
@@ -448,6 +513,13 @@
       "t": 111,
       "da": 11,
       "o": 32
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 124,
+      "da": 2,
+      "o": 79
      }
     ]
    },
@@ -1090,7 +1162,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-30T13:07:48Z",
+  "visto": "2026-12-30T14:07:49Z",
   "stato": "inWar",
   "id": "20261228T230208.000Z",
   "inizio": "20261229T220208.000Z",
@@ -1101,9 +1173,9 @@
   "stelle": 11,
   "pc": 38.0,
   "attacchi": 4,
-  "stelle_av": 15,
-  "pc_av": 53.7,
-  "attacchi_av": 8,
+  "stelle_av": 16,
+  "pc_av": 58.9,
+  "attacchi_av": 9,
   "stemma_av": "gzdfEd310QhwLgL6BzIqExkpsm6WVKQkiyPd7WOiVMs",
   "livello_av": 29,
   "player": [
@@ -1162,7 +1234,15 @@
     "pos": 3,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 1,
+      "d": 52,
+      "t": 102,
+      "da": 5,
+      "o": 13
+     }
+    ]
    },
    {
     "nome": "PigsKing32",
