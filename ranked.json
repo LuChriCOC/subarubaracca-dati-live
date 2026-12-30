@@ -928,14 +928,14 @@
     "trofei": 307,
     "clan": "I Subarubaracca"
    },
+   "PetoKappa": {
+    "lega": "Legend II",
+    "trofei": 303,
+    "clan": "I Subarubaracca"
+   },
    "PIER": {
     "lega": "Legend II",
     "trofei": 271,
-    "clan": "I Subarubaracca"
-   },
-   "PetoKappa": {
-    "lega": "Legend II",
-    "trofei": 263,
     "clan": "I Subarubaracca"
    },
    "DarkHawk": {
@@ -955,7 +955,7 @@
    },
    "mementomori": {
     "lega": "Legend III",
-    "trofei": 821,
+    "trofei": 834,
     "clan": "I Subarubaracca"
    },
    "poa": {
@@ -1030,7 +1030,7 @@
    },
    "hummer": {
     "lega": "Electro 33",
-    "trofei": 217,
+    "trofei": 257,
     "clan": "I Subarubaracca"
    },
    "SAM": {

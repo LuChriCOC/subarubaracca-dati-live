@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-30T07:07:53Z",
+  "visto": "2026-12-30T08:07:47Z",
   "stato": "inWar",
   "id": "20261228T224928.000Z",
   "inizio": "20261229T214928.000Z",
@@ -145,7 +145,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-30T07:07:53Z",
+  "visto": "2026-12-30T08:07:47Z",
   "stato": "inWar",
   "id": "20261228T231149.000Z",
   "inizio": "20261229T221149.000Z",
@@ -153,9 +153,9 @@
   "dimensione": 30,
   "attacchi_per_player": 2,
   "avversario": "Canadian Brew",
-  "stelle": 59,
-  "pc": 66.4,
-  "attacchi": 23,
+  "stelle": 69,
+  "pc": 78.7,
+  "attacchi": 27,
   "stelle_av": 90,
   "pc_av": 100.0,
   "attacchi_av": 35,
@@ -401,7 +401,24 @@
     "tag": "#QQRQ9YGYQ",
     "pos": 9,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 148,
+      "pa": 21,
+      "th": 19,
+      "o": 61
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 145,
+      "pa": 23,
+      "th": 19,
+      "o": 62
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -685,7 +702,24 @@
     "tag": "#LQY0C88VJ",
     "pos": 20,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 2,
+      "d": 82,
+      "t": 165,
+      "pa": 25,
+      "th": 19,
+      "o": 59
+     },
+     {
+      "s": 2,
+      "d": 85,
+      "t": 165,
+      "pa": 26,
+      "th": 19,
+      "o": 60
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -878,7 +912,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-30T07:07:53Z",
+  "visto": "2026-12-30T08:07:47Z",
   "stato": "inWar",
   "id": "20261228T230208.000Z",
   "inizio": "20261229T220208.000Z",
@@ -889,9 +923,9 @@
   "stelle": 11,
   "pc": 38.0,
   "attacchi": 4,
-  "stelle_av": 5,
-  "pc_av": 17.6,
-  "attacchi_av": 3,
+  "stelle_av": 7,
+  "pc_av": 24.8,
+  "attacchi_av": 4,
   "stemma_av": "gzdfEd310QhwLgL6BzIqExkpsm6WVKQkiyPd7WOiVMs",
   "livello_av": 29,
   "player": [
@@ -966,7 +1000,15 @@
     "pos": 6,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 72,
+      "t": 128,
+      "da": 3,
+      "o": 8
+     }
+    ]
    },
    {
     "nome": "⚔️Trouble-2⚔️",
