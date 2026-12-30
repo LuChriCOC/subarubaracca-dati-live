@@ -923,14 +923,14 @@
     "trofei": 818,
     "clan": "I Subarubaracca"
    },
+   "PetoKappa": {
+    "lega": "Legend II",
+    "trofei": 655,
+    "clan": "I Subarubaracca"
+   },
    "Don Arox": {
     "lega": "Legend II",
     "trofei": 605,
-    "clan": "I Subarubaracca"
-   },
-   "PetoKappa": {
-    "lega": "Legend II",
-    "trofei": 584,
     "clan": "I Subarubaracca"
    },
    "PIER": {
@@ -968,14 +968,14 @@
     "trofei": 619,
     "clan": "I Subarubaracca"
    },
+   "zelda": {
+    "lega": "Legend III",
+    "trofei": 483,
+    "clan": "I Subarubaracca"
+   },
    "MaChri": {
     "lega": "Legend III",
     "trofei": 470,
-    "clan": "I Subarubaracca"
-   },
-   "zelda": {
-    "lega": "Legend III",
-    "trofei": 443,
     "clan": "I Subarubaracca"
    },
    "Petos": {
@@ -1065,7 +1065,7 @@
    },
    "♦️CIP♥️": {
     "lega": "Dragon 30",
-    "trofei": 182,
+    "trofei": 195,
     "clan": "I Subarubaracca"
    },
    "Mast3rPlay 2nd": {
@@ -1205,7 +1205,7 @@
    },
    "Beast": {
     "lega": "Legend III",
-    "trofei": 117,
+    "trofei": 165,
     "clan": "I Subarubaracca"
    },
    "GG": {
