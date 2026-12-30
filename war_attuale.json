@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-30T14:07:49Z",
+  "visto": "2026-12-30T15:07:50Z",
   "stato": "inWar",
   "id": "20261228T224928.000Z",
   "inizio": "20261229T214928.000Z",
@@ -228,7 +228,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-30T14:07:49Z",
+  "visto": "2026-12-30T15:07:50Z",
   "stato": "inWar",
   "id": "20261228T231149.000Z",
   "inizio": "20261229T221149.000Z",
@@ -236,9 +236,9 @@
   "dimensione": 30,
   "attacchi_per_player": 2,
   "avversario": "Canadian Brew",
-  "stelle": 86,
-  "pc": 98.1,
-  "attacchi": 36,
+  "stelle": 90,
+  "pc": 100.0,
+  "attacchi": 42,
   "stelle_av": 90,
   "pc_av": 100.0,
   "attacchi_av": 48,
@@ -855,7 +855,24 @@
     "tag": "#LUPU8GJ9L",
     "pos": 18,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 126,
+      "pa": 25,
+      "th": 19,
+      "o": 87
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 102,
+      "pa": 26,
+      "th": 19,
+      "o": 88
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -871,7 +888,24 @@
     "tag": "#L82QJY9Y9",
     "pos": 19,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 109,
+      "pa": 20,
+      "th": 19,
+      "o": 85
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 122,
+      "pa": 22,
+      "th": 19,
+      "o": 86
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -943,7 +977,24 @@
     "tag": "#9CYLG928",
     "pos": 22,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 106,
+      "pa": 29,
+      "th": 17,
+      "o": 89
+     },
+     {
+      "s": 2,
+      "d": 98,
+      "t": 180,
+      "pa": 20,
+      "th": 19,
+      "o": 90
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -1162,7 +1213,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-30T14:07:49Z",
+  "visto": "2026-12-30T15:07:50Z",
   "stato": "inWar",
   "id": "20261228T230208.000Z",
   "inizio": "20261229T220208.000Z",
@@ -1170,12 +1221,12 @@
   "dimensione": 10,
   "attacchi_per_player": 2,
   "avversario": "le blason doré",
-  "stelle": 11,
-  "pc": 38.0,
-  "attacchi": 4,
-  "stelle_av": 16,
-  "pc_av": 58.9,
-  "attacchi_av": 9,
+  "stelle": 17,
+  "pc": 58.0,
+  "attacchi": 6,
+  "stelle_av": 17,
+  "pc_av": 61.9,
+  "attacchi_av": 10,
   "stemma_av": "gzdfEd310QhwLgL6BzIqExkpsm6WVKQkiyPd7WOiVMs",
   "livello_av": 29,
   "player": [
@@ -1257,7 +1308,24 @@
     "tag": "#QC282Y9U9",
     "pos": 5,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 141,
+      "pa": 6,
+      "th": 19,
+      "o": 14
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 138,
+      "pa": 5,
+      "th": 19,
+      "o": 15
+     }
+    ],
     "dif": [
      {
       "s": 1,
@@ -1265,6 +1333,13 @@
       "t": 84,
       "da": 5,
       "o": 6
+     },
+     {
+      "s": 2,
+      "d": 84,
+      "t": 155,
+      "da": 2,
+      "o": 16
      }
     ]
    },

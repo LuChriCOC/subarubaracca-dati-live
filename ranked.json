@@ -925,7 +925,7 @@
    },
    "Don Arox": {
     "lega": "Legend II",
-    "trofei": 590,
+    "trofei": 605,
     "clan": "I Subarubaracca"
    },
    "PIER": {
@@ -935,12 +935,12 @@
    },
    "PetoKappa": {
     "lega": "Legend II",
-    "trofei": 303,
+    "trofei": 311,
     "clan": "I Subarubaracca"
    },
    "DarkHawk": {
     "lega": "Legend II",
-    "trofei": 256,
+    "trofei": 270,
     "clan": "I Subarubaracca"
    },
    "Cinghiale32": {
@@ -991,6 +991,11 @@
    "THE KRAKEN2": {
     "lega": "Legend III",
     "trofei": 203,
+    "clan": "I Subarubaracca"
+   },
+   "Sandrone": {
+    "lega": "Legend III",
+    "trofei": 189,
     "clan": "I Subarubaracca"
    },
    "Lam75": {
@@ -1093,11 +1098,6 @@
     "trofei": 639,
     "clan": "LJMT"
    },
-   "Sandrone": {
-    "lega": "Legend III",
-    "trofei": 160,
-    "clan": "LJMT"
-   },
    "Luma": {
     "lega": "Legend III",
     "trofei": 68,
@@ -1120,7 +1120,7 @@
    },
    "milk": {
     "lega": "Dragon 29",
-    "trofei": 92,
+    "trofei": 106,
     "clan": "LJMT"
    },
    "Bruno": {
