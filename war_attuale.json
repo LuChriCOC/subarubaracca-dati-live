@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-30T20:57:49Z",
+  "visto": "2026-12-30T21:07:47Z",
   "stato": "inWar",
   "id": "20261228T224928.000Z",
   "inizio": "20261229T214928.000Z",
@@ -12,10 +12,10 @@
   "avversario": "*THE_END*",
   "stelle": 30,
   "pc": 100.0,
-  "attacchi": 14,
+  "attacchi": 17,
   "stelle_av": 28,
-  "pc_av": 97.7,
-  "attacchi_av": 13,
+  "pc_av": 97.8,
+  "attacchi_av": 14,
   "stemma_av": "i1oLGAC3_qs6Alt0hBLZPjb2wMiad3QrXgCa5RBVku4",
   "livello_av": 30,
   "player": [
@@ -32,6 +32,14 @@
       "pa": 1,
       "th": 19,
       "o": 27
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 91,
+      "pa": 2,
+      "th": 19,
+      "o": 29
      }
     ],
     "dif": [
@@ -121,6 +129,13 @@
       "t": 116,
       "da": 2,
       "o": 15
+     },
+     {
+      "s": 2,
+      "d": 81,
+      "t": 180,
+      "da": 3,
+      "o": 31
      }
     ]
    },
@@ -310,7 +325,24 @@
     "tag": "#GLVUJ99QG",
     "pos": 10,
     "th": 15,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 146,
+      "pa": 10,
+      "th": 17,
+      "o": 28
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 154,
+      "pa": 9,
+      "th": 16,
+      "o": 30
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -326,7 +358,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-30T20:57:49Z",
+  "visto": "2026-12-30T21:07:47Z",
   "stato": "inWar",
   "id": "20261228T231149.000Z",
   "inizio": "20261229T221149.000Z",
@@ -1435,7 +1467,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-30T20:57:49Z",
+  "visto": "2026-12-30T21:07:47Z",
   "stato": "inWar",
   "id": "20261228T230208.000Z",
   "inizio": "20261229T220208.000Z",
@@ -1443,9 +1475,9 @@
   "dimensione": 10,
   "attacchi_per_player": 2,
   "avversario": "le blason doré",
-  "stelle": 26,
-  "pc": 87.2,
-  "attacchi": 10,
+  "stelle": 29,
+  "pc": 97.2,
+  "attacchi": 12,
   "stelle_av": 20,
   "pc_av": 71.9,
   "attacchi_av": 12,
@@ -1699,7 +1731,24 @@
     "tag": "#G98Q0C9UU",
     "pos": 10,
     "th": 15,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 116,
+      "pa": 10,
+      "th": 13,
+      "o": 23
+     },
+     {
+      "s": 2,
+      "d": 53,
+      "t": 108,
+      "pa": 2,
+      "th": 19,
+      "o": 24
+     }
+    ],
     "dif": [
      {
       "s": 2,
