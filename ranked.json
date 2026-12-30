@@ -928,14 +928,14 @@
     "trofei": 605,
     "clan": "I Subarubaracca"
    },
+   "PetoKappa": {
+    "lega": "Legend II",
+    "trofei": 478,
+    "clan": "I Subarubaracca"
+   },
    "PIER": {
     "lega": "Legend II",
     "trofei": 390,
-    "clan": "I Subarubaracca"
-   },
-   "PetoKappa": {
-    "lega": "Legend II",
-    "trofei": 311,
     "clan": "I Subarubaracca"
    },
    "DarkHawk": {
@@ -1125,7 +1125,7 @@
    },
    "Bruno": {
     "lega": "Dragon 28",
-    "trofei": 20,
+    "trofei": 41,
     "clan": "LJMT"
    },
    "Giulia": {
@@ -1175,7 +1175,7 @@
    },
    "Cinghiale_32": {
     "lega": "Legend III",
-    "trofei": 196,
+    "trofei": 213,
     "clan": "I Subarubaracca"
    },
    "Mast3rPlay": {
@@ -1210,11 +1210,11 @@
    },
    "GG": {
     "lega": "Electro 33",
-    "trofei": 210,
+    "trofei": 232,
     "clan": "I Subarubaracca"
    },
    "Damiano2": {
-    "lega": "P.E.K.K.A 24",
+    "lega": "P.E.K.K.A 23",
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
