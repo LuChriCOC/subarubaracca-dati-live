@@ -973,9 +973,14 @@
     "trofei": 492,
     "clan": "I Subarubaracca"
    },
+   "MaChri": {
+    "lega": "Legend III",
+    "trofei": 479,
+    "clan": "I Subarubaracca"
+   },
    "Petos": {
     "lega": "Legend III",
-    "trofei": 288,
+    "trofei": 303,
     "clan": "I Subarubaracca"
    },
    "LoRyXD16": {
@@ -985,7 +990,7 @@
    },
    "THE KRAKEN2": {
     "lega": "Legend III",
-    "trofei": 233,
+    "trofei": 255,
     "clan": "I Subarubaracca"
    },
    "Sandrone": {
@@ -1001,6 +1006,11 @@
    "AtTiTuDePrObLeM": {
     "lega": "Legend III",
     "trofei": 105,
+    "clan": "I Subarubaracca"
+   },
+   "Luma": {
+    "lega": "Legend III",
+    "trofei": 84,
     "clan": "I Subarubaracca"
    },
    "Mal75": {
@@ -1093,11 +1103,6 @@
     "trofei": 648,
     "clan": "LJMT"
    },
-   "MaChri": {
-    "lega": "Legend III",
-    "trofei": 470,
-    "clan": "LJMT"
-   },
    "Gladiatore": {
     "lega": "Electro 33",
     "trofei": 154,
@@ -1176,11 +1181,6 @@
    "Mast3rPlay": {
     "lega": "Legend II",
     "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "Luma": {
-    "lega": "Legend III",
-    "trofei": 84,
     "clan": "I Subarubaracca"
    },
    "PigsKing32": {
