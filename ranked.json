@@ -920,7 +920,7 @@
   "2027-01": {
    "• Roby D •": {
     "lega": "Legend II",
-    "trofei": 818,
+    "trofei": 847,
     "clan": "I Subarubaracca"
    },
    "PetoKappa": {
@@ -973,11 +973,6 @@
     "trofei": 483,
     "clan": "I Subarubaracca"
    },
-   "MaChri": {
-    "lega": "Legend III",
-    "trofei": 470,
-    "clan": "I Subarubaracca"
-   },
    "Petos": {
     "lega": "Legend III",
     "trofei": 288,
@@ -990,7 +985,7 @@
    },
    "THE KRAKEN2": {
     "lega": "Legend III",
-    "trofei": 203,
+    "trofei": 233,
     "clan": "I Subarubaracca"
    },
    "Sandrone": {
@@ -1045,7 +1040,7 @@
    },
    "ethan e noah": {
     "lega": "Electro 33",
-    "trofei": 81,
+    "trofei": 90,
     "clan": "I Subarubaracca"
    },
    "il Greco": {
@@ -1161,6 +1156,11 @@
    "Andrif94": {
     "lega": "Legend II",
     "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "MaChri": {
+    "lega": "Legend III",
+    "trofei": 470,
     "clan": "I Subarubaracca"
    },
    "Damiano": {
