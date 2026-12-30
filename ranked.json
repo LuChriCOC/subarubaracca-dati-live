@@ -960,7 +960,7 @@
    },
    "mementomori": {
     "lega": "Legend III",
-    "trofei": 846,
+    "trofei": 862,
     "clan": "I Subarubaracca"
    },
    "poa": {
@@ -971,6 +971,11 @@
    "zelda": {
     "lega": "Legend III",
     "trofei": 483,
+    "clan": "I Subarubaracca"
+   },
+   "MaChri": {
+    "lega": "Legend III",
+    "trofei": 470,
     "clan": "I Subarubaracca"
    },
    "Petos": {
@@ -1090,7 +1095,7 @@
    },
    "Andrea": {
     "lega": "Legend III",
-    "trofei": 639,
+    "trofei": 648,
     "clan": "LJMT"
    },
    "Luma": {
@@ -1158,11 +1163,6 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "MaChri": {
-    "lega": "Legend III",
-    "trofei": 470,
-    "clan": "I Subarubaracca"
-   },
    "Damiano": {
     "lega": "Legend I",
     "trofei": 5000,
@@ -1170,7 +1170,7 @@
    },
    "Broccolo FF": {
     "lega": "Legend III",
-    "trofei": 689,
+    "trofei": 714,
     "clan": "I Subarubaracca"
    },
    "Cinghiale_32": {
@@ -1205,7 +1205,7 @@
    },
    "Beast": {
     "lega": "Legend III",
-    "trofei": 165,
+    "trofei": 259,
     "clan": "I Subarubaracca"
    },
    "GG": {
