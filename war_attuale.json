@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-30T09:07:47Z",
+  "visto": "2026-12-30T10:07:51Z",
   "stato": "inWar",
   "id": "20261228T224928.000Z",
   "inizio": "20261229T214928.000Z",
@@ -13,9 +13,9 @@
   "stelle": 6,
   "pc": 20.0,
   "attacchi": 2,
-  "stelle_av": 8,
-  "pc_av": 27.3,
-  "attacchi_av": 3,
+  "stelle_av": 14,
+  "pc_av": 47.3,
+  "attacchi_av": 5,
   "stemma_av": "i1oLGAC3_qs6Alt0hBLZPjb2wMiad3QrXgCa5RBVku4",
   "livello_av": 30,
   "player": [
@@ -73,7 +73,15 @@
     "pos": 6,
     "th": 18,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 153,
+      "da": 7,
+      "o": 7
+     }
+    ]
    },
    {
     "nome": "Bruno",
@@ -81,7 +89,15 @@
     "pos": 7,
     "th": 18,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 116,
+      "da": 7,
+      "o": 6
+     }
+    ]
    },
    {
     "nome": "THE KRAKEN3",
@@ -145,7 +161,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-30T09:07:47Z",
+  "visto": "2026-12-30T10:07:51Z",
   "stato": "inWar",
   "id": "20261228T231149.000Z",
   "inizio": "20261229T221149.000Z",
@@ -153,9 +169,9 @@
   "dimensione": 30,
   "attacchi_per_player": 2,
   "avversario": "Canadian Brew",
-  "stelle": 69,
-  "pc": 78.7,
-  "attacchi": 27,
+  "stelle": 72,
+  "pc": 82.0,
+  "attacchi": 28,
   "stelle_av": 90,
   "pc_av": 100.0,
   "attacchi_av": 35,
@@ -653,6 +669,14 @@
       "pa": 5,
       "th": 19,
       "o": 36
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 126,
+      "pa": 19,
+      "th": 19,
+      "o": 63
      }
     ],
     "dif": [
@@ -912,7 +936,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-30T09:07:47Z",
+  "visto": "2026-12-30T10:07:51Z",
   "stato": "inWar",
   "id": "20261228T230208.000Z",
   "inizio": "20261229T220208.000Z",
