@@ -918,14 +918,14 @@
    }
   },
   "2027-01": {
+   "• Roby D •": {
+    "lega": "Legend II",
+    "trofei": 792,
+    "clan": "I Subarubaracca"
+   },
    "Don Arox": {
     "lega": "Legend II",
     "trofei": 590,
-    "clan": "I Subarubaracca"
-   },
-   "• Roby D •": {
-    "lega": "Legend II",
-    "trofei": 502,
     "clan": "I Subarubaracca"
    },
    "PetoKappa": {
@@ -950,7 +950,12 @@
    },
    "Hope": {
     "lega": "Legend III",
-    "trofei": 925,
+    "trofei": 937,
+    "clan": "I Subarubaracca"
+   },
+   "Andrea ? ? ? ?": {
+    "lega": "Legend III",
+    "trofei": 935,
     "clan": "I Subarubaracca"
    },
    "mementomori": {
@@ -960,7 +965,7 @@
    },
    "poa": {
     "lega": "Legend III",
-    "trofei": 494,
+    "trofei": 534,
     "clan": "I Subarubaracca"
    },
    "MaChri": {
@@ -973,9 +978,9 @@
     "trofei": 417,
     "clan": "I Subarubaracca"
    },
-   "Andrea ? ? ? ?": {
+   "Petos": {
     "lega": "Legend III",
-    "trofei": 395,
+    "trofei": 288,
     "clan": "I Subarubaracca"
    },
    "LoRyXD16": {
@@ -986,11 +991,6 @@
    "THE KRAKEN2": {
     "lega": "Legend III",
     "trofei": 203,
-    "clan": "I Subarubaracca"
-   },
-   "Petos": {
-    "lega": "Legend III",
-    "trofei": 181,
     "clan": "I Subarubaracca"
    },
    "Lam75": {
@@ -1033,6 +1033,11 @@
     "trofei": 180,
     "clan": "I Subarubaracca"
    },
+   "and66nav": {
+    "lega": "Electro 33",
+    "trofei": 152,
+    "clan": "I Subarubaracca"
+   },
    "ethan e noah": {
     "lega": "Electro 33",
     "trofei": 81,
@@ -1055,7 +1060,7 @@
    },
    "♦️CIP♥️": {
     "lega": "Dragon 30",
-    "trofei": 35,
+    "trofei": 155,
     "clan": "I Subarubaracca"
    },
    "Mast3rPlay 2nd": {
@@ -1103,11 +1108,6 @@
     "trofei": 154,
     "clan": "LJMT"
    },
-   "and66nav": {
-    "lega": "Electro 33",
-    "trofei": 152,
-    "clan": "LJMT"
-   },
    "THE KRAKEN3": {
     "lega": "Dragon 30",
     "trofei": 171,
@@ -1120,7 +1120,7 @@
    },
    "milk": {
     "lega": "Dragon 29",
-    "trofei": 64,
+    "trofei": 92,
     "clan": "LJMT"
    },
    "Bruno": {
@@ -1170,7 +1170,7 @@
    },
    "Broccolo FF": {
     "lega": "Legend III",
-    "trofei": 649,
+    "trofei": 689,
     "clan": "I Subarubaracca"
    },
    "Cinghiale_32": {
