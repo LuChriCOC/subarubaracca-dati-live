@@ -925,7 +925,7 @@
    },
    "PetoKappa": {
     "lega": "Legend II",
-    "trofei": 655,
+    "trofei": 672,
     "clan": "I Subarubaracca"
    },
    "Don Arox": {
@@ -1000,7 +1000,7 @@
    },
    "AtTiTuDePrObLeM": {
     "lega": "Legend III",
-    "trofei": 80,
+    "trofei": 105,
     "clan": "I Subarubaracca"
    },
    "Mal75": {
@@ -1028,6 +1028,11 @@
     "trofei": 411,
     "clan": "I Subarubaracca"
    },
+   "ethan e noah": {
+    "lega": "Electro 33",
+    "trofei": 332,
+    "clan": "I Subarubaracca"
+   },
    "SAM": {
     "lega": "Electro 33",
     "trofei": 195,
@@ -1036,11 +1041,6 @@
    "and66nav": {
     "lega": "Electro 33",
     "trofei": 152,
-    "clan": "I Subarubaracca"
-   },
-   "ethan e noah": {
-    "lega": "Electro 33",
-    "trofei": 90,
     "clan": "I Subarubaracca"
    },
    "il Greco": {
