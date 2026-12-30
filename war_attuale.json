@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-30T20:17:48Z",
+  "visto": "2026-12-30T20:27:52Z",
   "stato": "inWar",
   "id": "20261228T224928.000Z",
   "inizio": "20261229T214928.000Z",
@@ -13,9 +13,9 @@
   "stelle": 30,
   "pc": 100.0,
   "attacchi": 13,
-  "stelle_av": 22,
-  "pc_av": 75.3,
-  "attacchi_av": 10,
+  "stelle_av": 26,
+  "pc_av": 88.0,
+  "attacchi_av": 12,
   "stemma_av": "i1oLGAC3_qs6Alt0hBLZPjb2wMiad3QrXgCa5RBVku4",
   "livello_av": 30,
   "player": [
@@ -171,7 +171,15 @@
       "o": 12
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 109,
+      "da": 5,
+      "o": 24
+     }
+    ]
    },
    {
     "nome": "milk",
@@ -270,6 +278,13 @@
       "t": 119,
       "da": 9,
       "o": 3
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 93,
+      "da": 6,
+      "o": 25
      }
     ]
    },
@@ -294,7 +309,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-30T20:17:48Z",
+  "visto": "2026-12-30T20:27:52Z",
   "stato": "inWar",
   "id": "20261228T231149.000Z",
   "inizio": "20261229T221149.000Z",
@@ -307,7 +322,7 @@
   "attacchi": 46,
   "stelle_av": 90,
   "pc_av": 100.0,
-  "attacchi_av": 52,
+  "attacchi_av": 53,
   "stemma_av": "T0mF9dOWXRAse9vQ8VXLTH8ISmhCnl60GPcCA8iPhc4",
   "livello_av": 35,
   "player": [
@@ -390,6 +405,13 @@
       "t": 150,
       "da": 16,
       "o": 97
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 141,
+      "da": 27,
+      "o": 99
      }
     ]
    },
@@ -1341,7 +1363,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-30T20:17:48Z",
+  "visto": "2026-12-30T20:27:52Z",
   "stato": "inWar",
   "id": "20261228T230208.000Z",
   "inizio": "20261229T220208.000Z",
@@ -1352,9 +1374,9 @@
   "stelle": 26,
   "pc": 87.2,
   "attacchi": 10,
-  "stelle_av": 17,
-  "pc_av": 61.9,
-  "attacchi_av": 11,
+  "stelle_av": 20,
+  "pc_av": 71.9,
+  "attacchi_av": 12,
   "stemma_av": "gzdfEd310QhwLgL6BzIqExkpsm6WVKQkiyPd7WOiVMs",
   "livello_av": 29,
   "player": [
@@ -1517,7 +1539,15 @@
     "pos": 7,
     "th": 17,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 90,
+      "da": 6,
+      "o": 22
+     }
+    ]
    },
    {
     "nome": "Damiano2",
