@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-30T21:37:47Z",
+  "visto": "2026-12-30T21:47:46Z",
   "stato": "inWar",
   "id": "20261228T224928.000Z",
   "inizio": "20261229T214928.000Z",
@@ -372,7 +372,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-30T21:37:47Z",
+  "visto": "2026-12-30T21:47:46Z",
   "stato": "inWar",
   "id": "20261228T231149.000Z",
   "inizio": "20261229T221149.000Z",
@@ -382,7 +382,7 @@
   "avversario": "Canadian Brew",
   "stelle": 90,
   "pc": 100.0,
-  "attacchi": 55,
+  "attacchi": 57,
   "stelle_av": 90,
   "pc_av": 100.0,
   "attacchi_av": 56,
@@ -573,6 +573,14 @@
       "pa": 2,
       "th": 19,
       "o": 109
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 150,
+      "pa": 3,
+      "th": 19,
+      "o": 112
      }
     ],
     "dif": [
@@ -1471,7 +1479,16 @@
     "tag": "#GQP8U8UC9",
     "pos": 29,
     "th": 10,
-    "att": [],
+    "att": [
+     {
+      "s": 0,
+      "d": 9,
+      "t": 28,
+      "pa": 28,
+      "th": 17,
+      "o": 113
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -1524,7 +1541,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-30T21:37:47Z",
+  "visto": "2026-12-30T21:47:46Z",
   "stato": "inWar",
   "id": "20261228T230208.000Z",
   "inizio": "20261229T220208.000Z",
