@@ -2,7 +2,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-30T06:07:48Z",
+  "visto": "2026-12-30T07:07:53Z",
   "stato": "inWar",
   "id": "20261228T224928.000Z",
   "inizio": "20261229T214928.000Z",
@@ -145,7 +145,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-30T06:07:48Z",
+  "visto": "2026-12-30T07:07:53Z",
   "stato": "inWar",
   "id": "20261228T231149.000Z",
   "inizio": "20261229T221149.000Z",
@@ -153,9 +153,9 @@
   "dimensione": 30,
   "attacchi_per_player": 2,
   "avversario": "Canadian Brew",
-  "stelle": 50,
-  "pc": 56.4,
-  "attacchi": 20,
+  "stelle": 59,
+  "pc": 66.4,
+  "attacchi": 23,
   "stelle_av": 90,
   "pc_av": 100.0,
   "attacchi_av": 35,
@@ -368,7 +368,24 @@
     "tag": "#9VVV0VP",
     "pos": 8,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 175,
+      "pa": 17,
+      "th": 19,
+      "o": 57
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 138,
+      "pa": 18,
+      "th": 19,
+      "o": 58
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -553,6 +570,14 @@
       "pa": 5,
       "th": 19,
       "o": 22
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 150,
+      "pa": 14,
+      "th": 19,
+      "o": 56
      }
     ],
     "dif": [
@@ -853,7 +878,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-30T06:07:48Z",
+  "visto": "2026-12-30T07:07:53Z",
   "stato": "inWar",
   "id": "20261228T230208.000Z",
   "inizio": "20261229T220208.000Z",
@@ -861,9 +886,9 @@
   "dimensione": 10,
   "attacchi_per_player": 2,
   "avversario": "le blason doré",
-  "stelle": 9,
-  "pc": 30.0,
-  "attacchi": 3,
+  "stelle": 11,
+  "pc": 38.0,
+  "attacchi": 4,
   "stelle_av": 5,
   "pc_av": 17.6,
   "attacchi_av": 3,
@@ -972,6 +997,14 @@
       "pa": 8,
       "th": 18,
       "o": 5
+     },
+     {
+      "s": 2,
+      "d": 80,
+      "t": 180,
+      "pa": 7,
+      "th": 17,
+      "o": 7
      }
     ],
     "dif": [
