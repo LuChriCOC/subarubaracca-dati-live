@@ -1008,6 +1008,11 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "PigsKing32": {
+    "lega": "Legend III",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
    "THE KRAKEN": {
     "lega": "Legend III",
     "trofei": 0,
@@ -1095,7 +1100,7 @@
    },
    "MaChri": {
     "lega": "Legend III",
-    "trofei": 479,
+    "trofei": 505,
     "clan": "LJMT"
    },
    "Luma": {
@@ -1135,6 +1140,11 @@
    },
    "___Samu___": {
     "lega": "P.E.K.K.A 22",
+    "trofei": 0,
+    "clan": "LJMT"
+   },
+   "Luma-2": {
+    "lega": "Witch 17",
     "trofei": 0,
     "clan": "LJMT"
    },
@@ -1183,11 +1193,6 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "PigsKing32": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "Claude Monet": {
     "lega": "Electro 33",
     "trofei": 0,
@@ -1210,7 +1215,7 @@
    },
    "GG": {
     "lega": "Electro 33",
-    "trofei": 300,
+    "trofei": 326,
     "clan": "I Subarubaracca"
    },
    "Damiano2": {
@@ -1232,11 +1237,6 @@
     "lega": "Titan 27",
     "trofei": 0,
     "clan": "LJMT"
-   },
-   "Luma-2": {
-    "lega": "Witch 17",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
    }
   }
  }
