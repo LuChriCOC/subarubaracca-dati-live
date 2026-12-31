@@ -2,7 +2,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-31T22:47:44Z",
+  "visto": "2026-12-31T22:57:46Z",
   "stato": "inWar",
   "id": "20261230T224120.000Z",
   "inizio": "20261231T214120.000Z",
@@ -10,9 +10,9 @@
   "dimensione": 10,
   "attacchi_per_player": 2,
   "avversario": "OLOMOUC ARMY",
-  "stelle": 0,
-  "pc": 0.0,
-  "attacchi": 0,
+  "stelle": 3,
+  "pc": 10.0,
+  "attacchi": 1,
   "stelle_av": 12,
   "pc_av": 40.0,
   "attacchi_av": 4,
@@ -24,7 +24,16 @@
     "tag": "#YJU8VVRY2",
     "pos": 1,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 144,
+      "pa": 2,
+      "th": 19,
+      "o": 5
+     }
+    ],
     "dif": []
    },
    {
@@ -136,7 +145,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-31T22:47:44Z",
+  "visto": "2026-12-31T22:57:46Z",
   "stato": "inWar",
   "id": "20261230T223920.000Z",
   "inizio": "20261231T213920.000Z",
@@ -246,7 +255,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-31T22:47:44Z",
+  "visto": "2026-12-31T22:57:46Z",
   "stato": "inWar",
   "id": "20261230T224029.000Z",
   "inizio": "20261231T214029.000Z",
