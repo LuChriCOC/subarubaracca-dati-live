@@ -2,7 +2,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-31T22:57:46Z",
+  "visto": "2026-12-31T23:07:45Z",
   "stato": "inWar",
   "id": "20261230T224120.000Z",
   "inizio": "20261231T214120.000Z",
@@ -10,9 +10,9 @@
   "dimensione": 10,
   "attacchi_per_player": 2,
   "avversario": "OLOMOUC ARMY",
-  "stelle": 3,
-  "pc": 10.0,
-  "attacchi": 1,
+  "stelle": 6,
+  "pc": 20.0,
+  "attacchi": 2,
   "stelle_av": 12,
   "pc_av": 40.0,
   "attacchi_av": 4,
@@ -32,6 +32,14 @@
       "pa": 2,
       "th": 19,
       "o": 5
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 95,
+      "pa": 1,
+      "th": 19,
+      "o": 6
      }
     ],
     "dif": []
@@ -145,7 +153,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-31T22:57:46Z",
+  "visto": "2026-12-31T23:07:45Z",
   "stato": "inWar",
   "id": "20261230T223920.000Z",
   "inizio": "20261231T213920.000Z",
@@ -255,7 +263,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-31T22:57:46Z",
+  "visto": "2026-12-31T23:07:45Z",
   "stato": "inWar",
   "id": "20261230T224029.000Z",
   "inizio": "20261231T214029.000Z",
@@ -266,9 +274,9 @@
   "stelle": 12,
   "pc": 13.3,
   "attacchi": 4,
-  "stelle_av": 0,
-  "pc_av": 0.0,
-  "attacchi_av": 0,
+  "stelle_av": 7,
+  "pc_av": 9.1,
+  "attacchi_av": 3,
   "stemma_av": "lw2hwCaxtDLrT24u1r5iNy-Xn2dYbiMxOnXNK7Esstw",
   "livello_av": 28,
   "player": [
@@ -351,7 +359,15 @@
     "pos": 9,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 119,
+      "da": 9,
+      "o": 6
+     }
+    ]
    },
    {
     "nome": "Andrea ? ? ? ?",
@@ -384,7 +400,15 @@
     "pos": 11,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 87,
+      "t": 146,
+      "da": 10,
+      "o": 7
+     }
+    ]
    },
    {
     "nome": "LoRyXD16",
@@ -424,7 +448,15 @@
     "pos": 16,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 85,
+      "t": 157,
+      "da": 10,
+      "o": 5
+     }
+    ]
    },
    {
     "nome": "Hope",
