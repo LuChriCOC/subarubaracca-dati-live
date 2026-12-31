@@ -920,7 +920,7 @@
   "2027-01": {
    "• Roby D •": {
     "lega": "Legend II",
-    "trofei": 847,
+    "trofei": 897,
     "clan": "I Subarubaracca"
    },
    "Don Arox": {
@@ -935,12 +935,12 @@
    },
    "PIER": {
     "lega": "Legend II",
-    "trofei": 470,
+    "trofei": 495,
     "clan": "I Subarubaracca"
    },
    "DarkHawk": {
     "lega": "Legend II",
-    "trofei": 270,
+    "trofei": 292,
     "clan": "I Subarubaracca"
    },
    "Cinghiale32": {
@@ -973,6 +973,11 @@
     "trofei": 532,
     "clan": "I Subarubaracca"
    },
+   "MaChri": {
+    "lega": "Legend III",
+    "trofei": 505,
+    "clan": "I Subarubaracca"
+   },
    "LoRyXD16": {
     "lega": "Legend III",
     "trofei": 336,
@@ -990,17 +995,22 @@
    },
    "Sandrone": {
     "lega": "Legend III",
-    "trofei": 201,
+    "trofei": 241,
     "clan": "I Subarubaracca"
    },
    "Lam75": {
     "lega": "Legend III",
-    "trofei": 132,
+    "trofei": 147,
     "clan": "I Subarubaracca"
    },
    "AtTiTuDePrObLeM": {
     "lega": "Legend III",
     "trofei": 105,
+    "clan": "I Subarubaracca"
+   },
+   "Luma": {
+    "lega": "Legend III",
+    "trofei": 100,
     "clan": "I Subarubaracca"
    },
    "Mal75": {
@@ -1030,7 +1040,7 @@
    },
    "hummer": {
     "lega": "Electro 33",
-    "trofei": 411,
+    "trofei": 428,
     "clan": "I Subarubaracca"
    },
    "ethan e noah": {
@@ -1045,12 +1055,12 @@
    },
    "and66nav": {
     "lega": "Electro 33",
-    "trofei": 192,
+    "trofei": 210,
     "clan": "I Subarubaracca"
    },
    "il Greco": {
     "lega": "Electro 32",
-    "trofei": 185,
+    "trofei": 197,
     "clan": "I Subarubaracca"
    },
    "☠️☠️IT☠️☠️FF": {
@@ -1096,16 +1106,6 @@
    "Andrea": {
     "lega": "Legend III",
     "trofei": 665,
-    "clan": "LJMT"
-   },
-   "MaChri": {
-    "lega": "Legend III",
-    "trofei": 505,
-    "clan": "LJMT"
-   },
-   "Luma": {
-    "lega": "Legend III",
-    "trofei": 84,
     "clan": "LJMT"
    },
    "Gladiatore": {
@@ -1200,7 +1200,7 @@
    },
    "GG": {
     "lega": "Electro 33",
-    "trofei": 326,
+    "trofei": 428,
     "clan": "I Subarubaracca"
    },
    "Damiano2": {
