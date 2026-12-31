@@ -2,7 +2,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-31T21:47:45Z",
+  "visto": "2026-12-31T21:57:44Z",
   "stato": "inWar",
   "id": "20261230T224120.000Z",
   "inizio": "20261231T214120.000Z",
@@ -13,9 +13,9 @@
   "stelle": 0,
   "pc": 0.0,
   "attacchi": 0,
-  "stelle_av": 0,
-  "pc_av": 0.0,
-  "attacchi_av": 0,
+  "stelle_av": 9,
+  "pc_av": 30.0,
+  "attacchi_av": 3,
   "stemma_av": "iuO1vfXLuwJ50oDnnMN5EK4NrptlJF5QYQJVbUEKhkM",
   "livello_av": 29,
   "player": [
@@ -33,7 +33,15 @@
     "pos": 2,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 142,
+      "da": 5,
+      "o": 1
+     }
+    ]
    },
    {
     "nome": "⚔️Trouble⚔️",
@@ -41,7 +49,15 @@
     "pos": 3,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 136,
+      "da": 5,
+      "o": 3
+     }
+    ]
    },
    {
     "nome": "PigsKing32",
@@ -49,7 +65,15 @@
     "pos": 4,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 130,
+      "da": 4,
+      "o": 2
+     }
+    ]
    },
    {
     "nome": "GG",
@@ -104,8 +128,8 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-31T21:47:45Z",
-  "stato": "preparation",
+  "visto": "2026-12-31T21:57:44Z",
+  "stato": "inWar",
   "id": "20261230T223920.000Z",
   "inizio": "20261231T213920.000Z",
   "fine": "20270101T213920.000Z",
@@ -206,7 +230,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-31T21:47:45Z",
+  "visto": "2026-12-31T21:57:44Z",
   "stato": "inWar",
   "id": "20261230T224029.000Z",
   "inizio": "20261231T214029.000Z",
@@ -214,9 +238,9 @@
   "dimensione": 30,
   "attacchi_per_player": 2,
   "avversario": "Η ΜΑΥΡΗ ΣΦΙΓΓΑ",
-  "stelle": 0,
-  "pc": 0.0,
-  "attacchi": 0,
+  "stelle": 9,
+  "pc": 10.0,
+  "attacchi": 3,
   "stelle_av": 0,
   "pc_av": 0.0,
   "attacchi_av": 0,
@@ -268,7 +292,16 @@
     "tag": "#V9CPPV8G",
     "pos": 6,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 133,
+      "pa": 1,
+      "th": 19,
+      "o": 1
+     }
+    ],
     "dif": []
    },
    {
@@ -300,7 +333,24 @@
     "tag": "#2VJ0LG80",
     "pos": 10,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 143,
+      "pa": 2,
+      "th": 19,
+      "o": 2
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 151,
+      "pa": 3,
+      "th": 19,
+      "o": 3
+     }
+    ],
     "dif": []
    },
    {
