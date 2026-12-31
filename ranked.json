@@ -950,7 +950,7 @@
    },
    "Hope": {
     "lega": "Legend III",
-    "trofei": 1001,
+    "trofei": 1011,
     "clan": "I Subarubaracca"
    },
    "Andrea ? ? ? ?": {
@@ -970,7 +970,7 @@
    },
    "poa": {
     "lega": "Legend III",
-    "trofei": 773,
+    "trofei": 789,
     "clan": "I Subarubaracca"
    },
    "LoRyXD16": {
@@ -993,14 +993,19 @@
     "trofei": 299,
     "clan": "I Subarubaracca"
    },
+   "Cinghiale_32": {
+    "lega": "Legend III",
+    "trofei": 270,
+    "clan": "I Subarubaracca"
+   },
    "Sandrone": {
     "lega": "Legend III",
-    "trofei": 241,
+    "trofei": 268,
     "clan": "I Subarubaracca"
    },
    "Lam75": {
     "lega": "Legend III",
-    "trofei": 147,
+    "trofei": 219,
     "clan": "I Subarubaracca"
    },
    "AtTiTuDePrObLeM": {
@@ -1050,7 +1055,7 @@
    },
    "SAM": {
     "lega": "Electro 33",
-    "trofei": 250,
+    "trofei": 290,
     "clan": "I Subarubaracca"
    },
    "and66nav": {
@@ -1130,7 +1135,7 @@
    },
    "Bruno": {
     "lega": "Dragon 28",
-    "trofei": 70,
+    "trofei": 95,
     "clan": "LJMT"
    },
    "Giulia": {
@@ -1176,11 +1181,6 @@
    "Broccolo FF": {
     "lega": "Legend III",
     "trofei": 794,
-    "clan": "I Subarubaracca"
-   },
-   "Cinghiale_32": {
-    "lega": "Legend III",
-    "trofei": 270,
     "clan": "I Subarubaracca"
    },
    "Claude Monet": {
