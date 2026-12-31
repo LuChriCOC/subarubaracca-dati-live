@@ -920,7 +920,7 @@
   "2027-01": {
    "PetoKappa": {
     "lega": "Legend II",
-    "trofei": 1060,
+    "trofei": 1105,
     "clan": "I Subarubaracca"
    },
    "• Roby D •": {
@@ -958,14 +958,14 @@
     "trofei": 975,
     "clan": "I Subarubaracca"
    },
+   "zelda": {
+    "lega": "Legend III",
+    "trofei": 899,
+    "clan": "I Subarubaracca"
+   },
    "mementomori": {
     "lega": "Legend III",
     "trofei": 877,
-    "clan": "I Subarubaracca"
-   },
-   "zelda": {
-    "lega": "Legend III",
-    "trofei": 859,
     "clan": "I Subarubaracca"
    },
    "poa": {
@@ -1105,7 +1105,7 @@
    },
    "Andrea": {
     "lega": "Legend III",
-    "trofei": 809,
+    "trofei": 820,
     "clan": "LJMT"
    },
    "Gladiatore": {
