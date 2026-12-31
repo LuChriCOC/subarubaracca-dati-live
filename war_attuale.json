@@ -1,8 +1,212 @@
 {
+ "Subaru-eSport": {
+  "clan": "Subaru-eSport",
+  "tag": "#2JQRJ2U2C",
+  "visto": "2026-12-31T17:07:46Z",
+  "stato": "preparation",
+  "id": "20261230T224120.000Z",
+  "inizio": "20261231T214120.000Z",
+  "fine": "20270101T214120.000Z",
+  "dimensione": 10,
+  "attacchi_per_player": 2,
+  "avversario": "OLOMOUC ARMY",
+  "stelle": 0,
+  "pc": 0.0,
+  "attacchi": 0,
+  "stelle_av": 0,
+  "pc_av": 0.0,
+  "attacchi_av": 0,
+  "stemma_av": "iuO1vfXLuwJ50oDnnMN5EK4NrptlJF5QYQJVbUEKhkM",
+  "livello_av": 29,
+  "player": [
+   {
+    "nome": "Damiano",
+    "tag": "#YJU8VVRY2",
+    "pos": 1,
+    "th": 19,
+    "att": [],
+    "dif": []
+   },
+   {
+    "nome": "Cinghiale_32",
+    "tag": "#GPCG8PRRG",
+    "pos": 2,
+    "th": 19,
+    "att": [],
+    "dif": []
+   },
+   {
+    "nome": "⚔️Trouble⚔️",
+    "tag": "#GLVLQ0U8C",
+    "pos": 3,
+    "th": 19,
+    "att": [],
+    "dif": []
+   },
+   {
+    "nome": "PigsKing32",
+    "tag": "#2C2UJQCC",
+    "pos": 4,
+    "th": 19,
+    "att": [],
+    "dif": []
+   },
+   {
+    "nome": "GG",
+    "tag": "#QC282Y9U9",
+    "pos": 5,
+    "th": 19,
+    "att": [],
+    "dif": []
+   },
+   {
+    "nome": "Beast",
+    "tag": "#Q2JCV890C",
+    "pos": 6,
+    "th": 19,
+    "att": [],
+    "dif": []
+   },
+   {
+    "nome": "⚔️Trouble-2⚔️",
+    "tag": "#GQ08LJYC2",
+    "pos": 7,
+    "th": 17,
+    "att": [],
+    "dif": []
+   },
+   {
+    "nome": "Temistocle25",
+    "tag": "#8CVG2UJC",
+    "pos": 8,
+    "th": 18,
+    "att": [],
+    "dif": []
+   },
+   {
+    "nome": "Damiano2",
+    "tag": "#QUY8JUR29",
+    "pos": 9,
+    "th": 17,
+    "att": [],
+    "dif": []
+   },
+   {
+    "nome": "Petonella",
+    "tag": "#GUQYVLPVU",
+    "pos": 10,
+    "th": 15,
+    "att": [],
+    "dif": []
+   }
+  ]
+ },
+ "LJMT": {
+  "clan": "LJMT",
+  "tag": "#2R2L22YU2",
+  "visto": "2026-12-31T17:07:46Z",
+  "stato": "preparation",
+  "id": "20261230T223920.000Z",
+  "inizio": "20261231T213920.000Z",
+  "fine": "20270101T213920.000Z",
+  "dimensione": 10,
+  "attacchi_per_player": 2,
+  "avversario": "The Tiger",
+  "stelle": 0,
+  "pc": 0.0,
+  "attacchi": 0,
+  "stelle_av": 0,
+  "pc_av": 0.0,
+  "attacchi_av": 0,
+  "stemma_av": "2oCHCPnK7fjG99D0fb-EHrLnun0-F7IthLsif_Ux3HQ",
+  "livello_av": 20,
+  "player": [
+   {
+    "nome": "MaChri",
+    "tag": "#YLLQ9RJ9Y",
+    "pos": 1,
+    "th": 19,
+    "att": [],
+    "dif": []
+   },
+   {
+    "nome": "Luma",
+    "tag": "#Q9JPRL9GQ",
+    "pos": 2,
+    "th": 19,
+    "att": [],
+    "dif": []
+   },
+   {
+    "nome": "Andrea",
+    "tag": "#RPPUJJGU",
+    "pos": 3,
+    "th": 19,
+    "att": [],
+    "dif": []
+   },
+   {
+    "nome": "Gladiatore",
+    "tag": "#QJLUJG0CJ",
+    "pos": 4,
+    "th": 18,
+    "att": [],
+    "dif": []
+   },
+   {
+    "nome": "milk",
+    "tag": "#QJL9P9P",
+    "pos": 5,
+    "th": 18,
+    "att": [],
+    "dif": []
+   },
+   {
+    "nome": "Bruno",
+    "tag": "#2Y020CY2R",
+    "pos": 6,
+    "th": 18,
+    "att": [],
+    "dif": []
+   },
+   {
+    "nome": "THE KRAKEN3",
+    "tag": "#GC9QQV9CV",
+    "pos": 7,
+    "th": 17,
+    "att": [],
+    "dif": []
+   },
+   {
+    "nome": "Giulia",
+    "tag": "#2Q9QCUU9U",
+    "pos": 8,
+    "th": 17,
+    "att": [],
+    "dif": []
+   },
+   {
+    "nome": "Banned_Paul",
+    "tag": "#GLVUJ99QG",
+    "pos": 9,
+    "th": 16,
+    "att": [],
+    "dif": []
+   },
+   {
+    "nome": "Luma-2",
+    "tag": "#G98Q0C9UU",
+    "pos": 10,
+    "th": 15,
+    "att": [],
+    "dif": []
+   }
+  ]
+ },
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-31T16:38:04Z",
+  "visto": "2026-12-31T17:07:46Z",
   "stato": "preparation",
   "id": "20261230T224029.000Z",
   "inizio": "20261231T214029.000Z",
@@ -256,210 +460,6 @@
     "tag": "#2L8YY9JY2",
     "pos": 30,
     "th": 17,
-    "att": [],
-    "dif": []
-   }
-  ]
- },
- "Subaru-eSport": {
-  "clan": "Subaru-eSport",
-  "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-31T16:38:04Z",
-  "stato": "preparation",
-  "id": "20261230T224120.000Z",
-  "inizio": "20261231T214120.000Z",
-  "fine": "20270101T214120.000Z",
-  "dimensione": 10,
-  "attacchi_per_player": 2,
-  "avversario": "OLOMOUC ARMY",
-  "stelle": 0,
-  "pc": 0.0,
-  "attacchi": 0,
-  "stelle_av": 0,
-  "pc_av": 0.0,
-  "attacchi_av": 0,
-  "stemma_av": "iuO1vfXLuwJ50oDnnMN5EK4NrptlJF5QYQJVbUEKhkM",
-  "livello_av": 29,
-  "player": [
-   {
-    "nome": "Damiano",
-    "tag": "#YJU8VVRY2",
-    "pos": 1,
-    "th": 19,
-    "att": [],
-    "dif": []
-   },
-   {
-    "nome": "Cinghiale_32",
-    "tag": "#GPCG8PRRG",
-    "pos": 2,
-    "th": 19,
-    "att": [],
-    "dif": []
-   },
-   {
-    "nome": "⚔️Trouble⚔️",
-    "tag": "#GLVLQ0U8C",
-    "pos": 3,
-    "th": 19,
-    "att": [],
-    "dif": []
-   },
-   {
-    "nome": "PigsKing32",
-    "tag": "#2C2UJQCC",
-    "pos": 4,
-    "th": 19,
-    "att": [],
-    "dif": []
-   },
-   {
-    "nome": "GG",
-    "tag": "#QC282Y9U9",
-    "pos": 5,
-    "th": 19,
-    "att": [],
-    "dif": []
-   },
-   {
-    "nome": "Beast",
-    "tag": "#Q2JCV890C",
-    "pos": 6,
-    "th": 19,
-    "att": [],
-    "dif": []
-   },
-   {
-    "nome": "⚔️Trouble-2⚔️",
-    "tag": "#GQ08LJYC2",
-    "pos": 7,
-    "th": 17,
-    "att": [],
-    "dif": []
-   },
-   {
-    "nome": "Temistocle25",
-    "tag": "#8CVG2UJC",
-    "pos": 8,
-    "th": 18,
-    "att": [],
-    "dif": []
-   },
-   {
-    "nome": "Damiano2",
-    "tag": "#QUY8JUR29",
-    "pos": 9,
-    "th": 17,
-    "att": [],
-    "dif": []
-   },
-   {
-    "nome": "Petonella",
-    "tag": "#GUQYVLPVU",
-    "pos": 10,
-    "th": 15,
-    "att": [],
-    "dif": []
-   }
-  ]
- },
- "LJMT": {
-  "clan": "LJMT",
-  "tag": "#2R2L22YU2",
-  "visto": "2026-12-31T16:38:04Z",
-  "stato": "preparation",
-  "id": "20261230T223920.000Z",
-  "inizio": "20261231T213920.000Z",
-  "fine": "20270101T213920.000Z",
-  "dimensione": 10,
-  "attacchi_per_player": 2,
-  "avversario": "The Tiger",
-  "stelle": 0,
-  "pc": 0.0,
-  "attacchi": 0,
-  "stelle_av": 0,
-  "pc_av": 0.0,
-  "attacchi_av": 0,
-  "stemma_av": "2oCHCPnK7fjG99D0fb-EHrLnun0-F7IthLsif_Ux3HQ",
-  "livello_av": 20,
-  "player": [
-   {
-    "nome": "MaChri",
-    "tag": "#YLLQ9RJ9Y",
-    "pos": 1,
-    "th": 19,
-    "att": [],
-    "dif": []
-   },
-   {
-    "nome": "Luma",
-    "tag": "#Q9JPRL9GQ",
-    "pos": 2,
-    "th": 19,
-    "att": [],
-    "dif": []
-   },
-   {
-    "nome": "Andrea",
-    "tag": "#RPPUJJGU",
-    "pos": 3,
-    "th": 19,
-    "att": [],
-    "dif": []
-   },
-   {
-    "nome": "Gladiatore",
-    "tag": "#QJLUJG0CJ",
-    "pos": 4,
-    "th": 18,
-    "att": [],
-    "dif": []
-   },
-   {
-    "nome": "milk",
-    "tag": "#QJL9P9P",
-    "pos": 5,
-    "th": 18,
-    "att": [],
-    "dif": []
-   },
-   {
-    "nome": "Bruno",
-    "tag": "#2Y020CY2R",
-    "pos": 6,
-    "th": 18,
-    "att": [],
-    "dif": []
-   },
-   {
-    "nome": "THE KRAKEN3",
-    "tag": "#GC9QQV9CV",
-    "pos": 7,
-    "th": 17,
-    "att": [],
-    "dif": []
-   },
-   {
-    "nome": "Giulia",
-    "tag": "#2Q9QCUU9U",
-    "pos": 8,
-    "th": 17,
-    "att": [],
-    "dif": []
-   },
-   {
-    "nome": "Banned_Paul",
-    "tag": "#GLVUJ99QG",
-    "pos": 9,
-    "th": 16,
-    "att": [],
-    "dif": []
-   },
-   {
-    "nome": "Luma-2",
-    "tag": "#G98Q0C9UU",
-    "pos": 10,
-    "th": 15,
     "att": [],
     "dif": []
    }
