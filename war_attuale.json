@@ -2,7 +2,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2026-12-31T21:57:44Z",
+  "visto": "2026-12-31T22:17:47Z",
   "stato": "inWar",
   "id": "20261230T224120.000Z",
   "inizio": "20261231T214120.000Z",
@@ -13,9 +13,9 @@
   "stelle": 0,
   "pc": 0.0,
   "attacchi": 0,
-  "stelle_av": 9,
-  "pc_av": 30.0,
-  "attacchi_av": 3,
+  "stelle_av": 12,
+  "pc_av": 40.0,
+  "attacchi_av": 4,
   "stemma_av": "iuO1vfXLuwJ50oDnnMN5EK4NrptlJF5QYQJVbUEKhkM",
   "livello_av": 29,
   "player": [
@@ -97,7 +97,15 @@
     "pos": 7,
     "th": 17,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 109,
+      "da": 7,
+      "o": 4
+     }
+    ]
    },
    {
     "nome": "Temistocle25",
@@ -128,7 +136,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2026-12-31T21:57:44Z",
+  "visto": "2026-12-31T22:17:47Z",
   "stato": "inWar",
   "id": "20261230T223920.000Z",
   "inizio": "20261231T213920.000Z",
@@ -139,9 +147,9 @@
   "stelle": 0,
   "pc": 0.0,
   "attacchi": 0,
-  "stelle_av": 0,
-  "pc_av": 0.0,
-  "attacchi_av": 0,
+  "stelle_av": 3,
+  "pc_av": 10.0,
+  "attacchi_av": 1,
   "stemma_av": "2oCHCPnK7fjG99D0fb-EHrLnun0-F7IthLsif_Ux3HQ",
   "livello_av": 20,
   "player": [
@@ -167,7 +175,15 @@
     "pos": 3,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 150,
+      "da": 3,
+      "o": 1
+     }
+    ]
    },
    {
     "nome": "Gladiatore",
@@ -230,7 +246,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2026-12-31T21:57:44Z",
+  "visto": "2026-12-31T22:17:47Z",
   "stato": "inWar",
   "id": "20261230T224029.000Z",
   "inizio": "20261231T214029.000Z",
@@ -238,9 +254,9 @@
   "dimensione": 30,
   "attacchi_per_player": 2,
   "avversario": "Η ΜΑΥΡΗ ΣΦΙΓΓΑ",
-  "stelle": 9,
-  "pc": 10.0,
-  "attacchi": 3,
+  "stelle": 12,
+  "pc": 13.3,
+  "attacchi": 4,
   "stelle_av": 0,
   "pc_av": 0.0,
   "attacchi_av": 0,
@@ -406,7 +422,16 @@
     "tag": "#VJRJUUVC",
     "pos": 17,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 106,
+      "pa": 4,
+      "th": 19,
+      "o": 4
+     }
+    ],
     "dif": []
    },
    {
