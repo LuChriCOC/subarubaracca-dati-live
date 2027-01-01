@@ -1018,19 +1018,9 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "Davide": {
-    "lega": "Electro 31",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "Guts": {
     "lega": "Dragon 29",
     "trofei": 505,
-    "clan": "I Subarubaracca"
-   },
-   "SIMO03": {
-    "lega": "Dragon 28",
-    "trofei": 232,
     "clan": "I Subarubaracca"
    },
    "Luma-3": {
@@ -1113,6 +1103,11 @@
     "trofei": 435,
     "clan": "LJMT"
    },
+   "⚔️Trouble⚔️": {
+    "lega": "Electro 33",
+    "trofei": 0,
+    "clan": "LJMT"
+   },
    "Pierone11": {
     "lega": "Dragon 30",
     "trofei": 0,
@@ -1153,11 +1148,6 @@
     "trofei": 0,
     "clan": "LJMT"
    },
-   "⚔️Trouble⚔️": {
-    "lega": "Electro 33",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "• Roby D •": {
     "lega": "Legend II",
     "trofei": 1062,
@@ -1175,7 +1165,12 @@
    },
    "ethan e noah": {
     "lega": "Electro 33",
-    "trofei": 407,
+    "trofei": 438,
+    "clan": "I Subarubaracca"
+   },
+   "SIMO03": {
+    "lega": "Dragon 28",
+    "trofei": 232,
     "clan": "I Subarubaracca"
    },
    "THE KRAKEN3": {
@@ -1196,6 +1191,11 @@
    "hummer": {
     "lega": "Electro 33",
     "trofei": 553,
+    "clan": "I Subarubaracca"
+   },
+   "Davide": {
+    "lega": "Electro 31",
+    "trofei": 0,
     "clan": "I Subarubaracca"
    },
    "and66nav": {
