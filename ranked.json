@@ -925,7 +925,7 @@
    },
    "Don Arox": {
     "lega": "Legend II",
-    "trofei": 801,
+    "trofei": 841,
     "clan": "I Subarubaracca"
    },
    "PIER": {
@@ -1013,11 +1013,6 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "PigsKing32": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "THE KRAKEN": {
     "lega": "Legend III",
     "trofei": 0,
@@ -1031,11 +1026,6 @@
    "hummer": {
     "lega": "Electro 33",
     "trofei": 553,
-    "clan": "I Subarubaracca"
-   },
-   "SAM": {
-    "lega": "Electro 33",
-    "trofei": 435,
     "clan": "I Subarubaracca"
    },
    "ethan e noah": {
@@ -1105,7 +1095,7 @@
    },
    "Petos": {
     "lega": "Legend III",
-    "trofei": 570,
+    "trofei": 585,
     "clan": "LJMT"
    },
    "Beast": {
@@ -1118,9 +1108,19 @@
     "trofei": 124,
     "clan": "LJMT"
    },
+   "PigsKing32": {
+    "lega": "Legend III",
+    "trofei": 0,
+    "clan": "LJMT"
+   },
    "bupalo2": {
     "lega": "Legend III",
     "trofei": 0,
+    "clan": "LJMT"
+   },
+   "SAM": {
+    "lega": "Electro 33",
+    "trofei": 435,
     "clan": "LJMT"
    },
    "Pierone11": {
@@ -1138,11 +1138,6 @@
     "trofei": 111,
     "clan": "LJMT"
    },
-   "Petonella": {
-    "lega": "Titan 27",
-    "trofei": 461,
-    "clan": "LJMT"
-   },
    "Giulia": {
     "lega": "Titan 25",
     "trofei": 186,
@@ -1151,11 +1146,6 @@
    "___Samu___": {
     "lega": "P.E.K.K.A 22",
     "trofei": 0,
-    "clan": "LJMT"
-   },
-   "PurplePier": {
-    "lega": "Valkyrie 15",
-    "trofei": 488,
     "clan": "LJMT"
    },
    "Andreableeee": {
@@ -1226,6 +1216,11 @@
    "Temistocle25": {
     "lega": "Titan 27",
     "trofei": 0,
+    "clan": "LJMT"
+   },
+   "Petonella": {
+    "lega": "Titan 27",
+    "trofei": 461,
     "clan": "LJMT"
    },
    "Luma-2": {
