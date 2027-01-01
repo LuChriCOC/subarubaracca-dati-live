@@ -988,11 +988,6 @@
     "trofei": 646,
     "clan": "I Subarubaracca"
    },
-   "Sandrone": {
-    "lega": "Legend III",
-    "trofei": 355,
-    "clan": "I Subarubaracca"
-   },
    "THE KRAKEN2": {
     "lega": "Legend III",
     "trofei": 345,
@@ -1001,11 +996,6 @@
    "Cinghiale_32": {
     "lega": "Legend III",
     "trofei": 312,
-    "clan": "I Subarubaracca"
-   },
-   "Lam75": {
-    "lega": "Legend III",
-    "trofei": 287,
     "clan": "I Subarubaracca"
    },
    "AtTiTuDePrObLeM": {
@@ -1098,9 +1088,19 @@
     "trofei": 585,
     "clan": "LJMT"
    },
+   "Sandrone": {
+    "lega": "Legend III",
+    "trofei": 355,
+    "clan": "LJMT"
+   },
    "Beast": {
     "lega": "Legend III",
     "trofei": 352,
+    "clan": "LJMT"
+   },
+   "Lam75": {
+    "lega": "Legend III",
+    "trofei": 287,
     "clan": "LJMT"
    },
    "Luma": {

@@ -2,7 +2,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2027-01-01T20:27:47Z",
+  "visto": "2027-01-01T20:37:47Z",
   "stato": "inWar",
   "id": "20261230T224120.000Z",
   "inizio": "20261231T214120.000Z",
@@ -13,9 +13,9 @@
   "stelle": 30,
   "pc": 100.0,
   "attacchi": 16,
-  "stelle_av": 29,
-  "pc_av": 95.9,
-  "attacchi_av": 15,
+  "stelle_av": 30,
+  "pc_av": 100.0,
+  "attacchi_av": 17,
   "stemma_av": "iuO1vfXLuwJ50oDnnMN5EK4NrptlJF5QYQJVbUEKhkM",
   "livello_av": 29,
   "player": [
@@ -49,6 +49,13 @@
       "t": 174,
       "da": 1,
       "o": 20
+     },
+     {
+      "s": 2,
+      "d": 92,
+      "t": 171,
+      "da": 6,
+      "o": 33
      }
     ]
    },
@@ -267,6 +274,13 @@
       "t": 70,
       "da": 8,
       "o": 21
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 100,
+      "da": 2,
+      "o": 32
      }
     ]
    },
@@ -355,7 +369,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2027-01-01T20:27:47Z",
+  "visto": "2027-01-01T20:37:47Z",
   "stato": "inWar",
   "id": "20261230T223920.000Z",
   "inizio": "20261231T213920.000Z",
@@ -763,7 +777,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2027-01-01T20:27:47Z",
+  "visto": "2027-01-01T20:37:47Z",
   "stato": "inWar",
   "id": "20261230T224029.000Z",
   "inizio": "20261231T214029.000Z",
@@ -773,7 +787,7 @@
   "avversario": "Η ΜΑΥΡΗ ΣΦΙΓΓΑ",
   "stelle": 90,
   "pc": 100.0,
-  "attacchi": 51,
+  "attacchi": 53,
   "stelle_av": 90,
   "pc_av": 100.0,
   "attacchi_av": 48,
@@ -1145,6 +1159,14 @@
       "pa": 2,
       "th": 19,
       "o": 99
+     },
+     {
+      "s": 2,
+      "d": 94,
+      "t": 180,
+      "pa": 5,
+      "th": 19,
+      "o": 101
      }
     ],
     "dif": [
@@ -1630,6 +1652,14 @@
       "pa": 14,
       "th": 19,
       "o": 98
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 125,
+      "pa": 12,
+      "th": 19,
+      "o": 100
      }
     ],
     "dif": [
