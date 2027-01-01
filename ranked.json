@@ -925,7 +925,7 @@
    },
    "• Roby D •": {
     "lega": "Legend II",
-    "trofei": 1021,
+    "trofei": 1032,
     "clan": "I Subarubaracca"
    },
    "Don Arox": {
@@ -950,7 +950,7 @@
    },
    "Hope": {
     "lega": "Legend III",
-    "trofei": 1011,
+    "trofei": 1032,
     "clan": "I Subarubaracca"
    },
    "Andrea ? ? ? ?": {
@@ -963,14 +963,14 @@
     "trofei": 920,
     "clan": "I Subarubaracca"
    },
-   "mementomori": {
-    "lega": "Legend III",
-    "trofei": 900,
-    "clan": "I Subarubaracca"
-   },
    "LoRyXD16": {
     "lega": "Legend III",
-    "trofei": 874,
+    "trofei": 914,
+    "clan": "I Subarubaracca"
+   },
+   "mementomori": {
+    "lega": "Legend III",
+    "trofei": 909,
     "clan": "I Subarubaracca"
    },
    "poa": {
@@ -983,14 +983,9 @@
     "trofei": 517,
     "clan": "I Subarubaracca"
    },
-   "Petos": {
-    "lega": "Legend III",
-    "trofei": 390,
-    "clan": "I Subarubaracca"
-   },
    "THE KRAKEN2": {
     "lega": "Legend III",
-    "trofei": 325,
+    "trofei": 345,
     "clan": "I Subarubaracca"
    },
    "Sandrone": {
@@ -1090,7 +1085,7 @@
    },
    "SIMO03": {
     "lega": "Dragon 28",
-    "trofei": 185,
+    "trofei": 209,
     "clan": "I Subarubaracca"
    },
    "Spidey$": {
@@ -1113,9 +1108,19 @@
     "trofei": 872,
     "clan": "LJMT"
    },
+   "Petos": {
+    "lega": "Legend III",
+    "trofei": 390,
+    "clan": "LJMT"
+   },
    "Gladiatore": {
     "lega": "Electro 33",
     "trofei": 324,
+    "clan": "LJMT"
+   },
+   "⚔️Trouble-2⚔️": {
+    "lega": "Electro 31",
+    "trofei": 52,
     "clan": "LJMT"
    },
    "THE KRAKEN3": {
@@ -1180,7 +1185,7 @@
    },
    "Broccolo FF": {
     "lega": "Legend III",
-    "trofei": 794,
+    "trofei": 803,
     "clan": "I Subarubaracca"
    },
    "Claude Monet": {
@@ -1206,11 +1211,6 @@
    "Damiano2": {
     "lega": "P.E.K.K.A 23",
     "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "⚔️Trouble-2⚔️": {
-    "lega": "Electro 31",
-    "trofei": 52,
     "clan": "I Subarubaracca"
    },
    "Temistocle25": {

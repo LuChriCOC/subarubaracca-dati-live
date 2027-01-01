@@ -2,7 +2,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2027-01-01T00:07:46Z",
+  "visto": "2027-01-01T05:07:45Z",
   "stato": "inWar",
   "id": "20261230T224120.000Z",
   "inizio": "20261231T214120.000Z",
@@ -10,9 +10,9 @@
   "dimensione": 10,
   "attacchi_per_player": 2,
   "avversario": "OLOMOUC ARMY",
-  "stelle": 6,
-  "pc": 20.0,
-  "attacchi": 2,
+  "stelle": 11,
+  "pc": 39.9,
+  "attacchi": 4,
   "stelle_av": 12,
   "pc_av": 40.0,
   "attacchi_av": 4,
@@ -129,7 +129,24 @@
     "tag": "#8CVG2UJC",
     "pos": 8,
     "th": 18,
-    "att": [],
+    "att": [
+     {
+      "s": 2,
+      "d": 99,
+      "t": 123,
+      "pa": 9,
+      "th": 17,
+      "o": 7
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 105,
+      "pa": 10,
+      "th": 15,
+      "o": 8
+     }
+    ],
     "dif": []
    },
    {
@@ -153,7 +170,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2027-01-01T00:07:46Z",
+  "visto": "2027-01-01T05:07:45Z",
   "stato": "inWar",
   "id": "20261230T223920.000Z",
   "inizio": "20261231T213920.000Z",
@@ -164,9 +181,9 @@
   "stelle": 0,
   "pc": 0.0,
   "attacchi": 0,
-  "stelle_av": 3,
-  "pc_av": 10.0,
-  "attacchi_av": 1,
+  "stelle_av": 9,
+  "pc_av": 30.0,
+  "attacchi_av": 3,
   "stemma_av": "2oCHCPnK7fjG99D0fb-EHrLnun0-F7IthLsif_Ux3HQ",
   "livello_av": 20,
   "player": [
@@ -176,7 +193,15 @@
     "pos": 1,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 113,
+      "da": 1,
+      "o": 2
+     }
+    ]
    },
    {
     "nome": "Luma",
@@ -216,7 +241,15 @@
     "pos": 5,
     "th": 18,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 157,
+      "da": 5,
+      "o": 3
+     }
+    ]
    },
    {
     "nome": "Bruno",
@@ -263,7 +296,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2027-01-01T00:07:46Z",
+  "visto": "2027-01-01T05:07:45Z",
   "stato": "inWar",
   "id": "20261230T224029.000Z",
   "inizio": "20261231T214029.000Z",
@@ -271,12 +304,12 @@
   "dimensione": 30,
   "attacchi_per_player": 2,
   "avversario": "Η ΜΑΥΡΗ ΣΦΙΓΓΑ",
-  "stelle": 15,
-  "pc": 16.7,
-  "attacchi": 5,
-  "stelle_av": 7,
-  "pc_av": 9.1,
-  "attacchi_av": 3,
+  "stelle": 35,
+  "pc": 39.5,
+  "attacchi": 12,
+  "stelle_av": 15,
+  "pc_av": 18.7,
+  "attacchi_av": 6,
   "stemma_av": "lw2hwCaxtDLrT24u1r5iNy-Xn2dYbiMxOnXNK7Esstw",
   "livello_av": 28,
   "player": [
@@ -358,6 +391,14 @@
       "pa": 5,
       "th": 19,
       "o": 8
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 149,
+      "pa": 8,
+      "th": 19,
+      "o": 9
      }
     ],
     "dif": []
@@ -433,7 +474,15 @@
     "pos": 13,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 91,
+      "da": 17,
+      "o": 17
+     }
+    ]
    },
    {
     "nome": "SAM",
@@ -448,7 +497,16 @@
     "tag": "#2JRC9Y9LP",
     "pos": 15,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 116,
+      "pa": 11,
+      "th": 19,
+      "o": 10
+     }
+    ],
     "dif": []
    },
    {
@@ -456,7 +514,24 @@
     "tag": "#9QJJJ0URU",
     "pos": 16,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 113,
+      "pa": 6,
+      "th": 19,
+      "o": 13
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 89,
+      "pa": 9,
+      "th": 19,
+      "o": 14
+     }
+    ],
     "dif": [
      {
       "s": 2,
@@ -482,7 +557,15 @@
       "o": 4
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 90,
+      "t": 175,
+      "da": 17,
+      "o": 16
+     }
+    ]
    },
    {
     "nome": "bupalo",
@@ -514,14 +597,39 @@
     "pos": 21,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 113,
+      "da": 21,
+      "o": 18
+     }
+    ]
    },
    {
     "nome": "Davide",
     "tag": "#9CYLG928",
     "pos": 22,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 2,
+      "d": 84,
+      "t": 107,
+      "pa": 22,
+      "th": 19,
+      "o": 11
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 118,
+      "pa": 24,
+      "th": 19,
+      "o": 12
+     }
+    ],
     "dif": []
    },
    {
@@ -577,7 +685,16 @@
     "tag": "#GRPLGCJQJ",
     "pos": 29,
     "th": 16,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 158,
+      "pa": 30,
+      "th": 17,
+      "o": 15
+     }
+    ],
     "dif": []
    },
    {
