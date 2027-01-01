@@ -2,7 +2,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2027-01-01T16:37:47Z",
+  "visto": "2027-01-01T17:07:45Z",
   "stato": "inWar",
   "id": "20261230T224120.000Z",
   "inizio": "20261231T214120.000Z",
@@ -10,9 +10,9 @@
   "dimensione": 10,
   "attacchi_per_player": 2,
   "avversario": "OLOMOUC ARMY",
-  "stelle": 23,
-  "pc": 79.1,
-  "attacchi": 10,
+  "stelle": 26,
+  "pc": 89.1,
+  "attacchi": 11,
   "stelle_av": 26,
   "pc_av": 92.9,
   "attacchi_av": 12,
@@ -227,7 +227,16 @@
     "tag": "#QUY8JUR29",
     "pos": 9,
     "th": 17,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 118,
+      "pa": 7,
+      "th": 18,
+      "o": 23
+     }
+    ],
     "dif": [
      {
       "s": 2,
@@ -283,7 +292,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2027-01-01T16:37:47Z",
+  "visto": "2027-01-01T17:07:45Z",
   "stato": "inWar",
   "id": "20261230T223920.000Z",
   "inizio": "20261231T213920.000Z",
@@ -291,9 +300,9 @@
   "dimensione": 10,
   "attacchi_per_player": 2,
   "avversario": "The Tiger",
-  "stelle": 19,
-  "pc": 69.1,
-  "attacchi": 7,
+  "stelle": 24,
+  "pc": 80.0,
+  "attacchi": 9,
   "stelle_av": 30,
   "pc_av": 100.0,
   "attacchi_av": 16,
@@ -526,7 +535,24 @@
     "tag": "#GLVUJ99QG",
     "pos": 9,
     "th": 16,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 124,
+      "pa": 10,
+      "th": 15,
+      "o": 24
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 136,
+      "pa": 9,
+      "th": 16,
+      "o": 25
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -567,7 +593,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2027-01-01T16:37:47Z",
+  "visto": "2027-01-01T17:07:45Z",
   "stato": "inWar",
   "id": "20261230T224029.000Z",
   "inizio": "20261231T214029.000Z",
@@ -580,7 +606,7 @@
   "attacchi": 43,
   "stelle_av": 90,
   "pc_av": 100.0,
-  "attacchi_av": 43,
+  "attacchi_av": 45,
   "stemma_av": "lw2hwCaxtDLrT24u1r5iNy-Xn2dYbiMxOnXNK7Esstw",
   "livello_av": 28,
   "player": [
@@ -1485,6 +1511,13 @@
       "t": 91,
       "da": 14,
       "o": 81
+     },
+     {
+      "s": 1,
+      "d": 59,
+      "t": 9,
+      "da": 4,
+      "o": 88
      }
     ]
    },
@@ -1518,6 +1551,13 @@
       "t": 94,
       "da": 14,
       "o": 82
+     },
+     {
+      "s": 1,
+      "d": 50,
+      "t": 9,
+      "da": 4,
+      "o": 87
      }
     ]
    }
