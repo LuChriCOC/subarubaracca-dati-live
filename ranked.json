@@ -1098,11 +1098,6 @@
     "trofei": 0,
     "clan": "LJMT"
    },
-   "milk": {
-    "lega": "Dragon 29",
-    "trofei": 215,
-    "clan": "LJMT"
-   },
    "___Samu___": {
     "lega": "P.E.K.K.A 22",
     "trofei": 0,
@@ -1125,7 +1120,7 @@
    },
    "poa": {
     "lega": "Legend III",
-    "trofei": 900,
+    "trofei": 927,
     "clan": "I Subarubaracca"
    },
    "zelda": {
@@ -1187,6 +1182,11 @@
     "lega": "Unranked",
     "trofei": 0,
     "clan": "I Subarubaracca"
+   },
+   "milk": {
+    "lega": "Dragon 29",
+    "trofei": 255,
+    "clan": "LJMT"
    },
    "♦️CIP♥️": {
     "lega": "Dragon 30",
