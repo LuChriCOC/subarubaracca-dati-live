@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-01T08:07:45Z",
+ "aggiornato": "2027-01-01T09:07:49Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,17 +12,37 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 21745,
+     "oro": 91562,
      "raid": 0,
      "completati": 0,
-     "attacchi": 6,
-     "distretti": 2,
-     "player": 1,
+     "attacchi": 21,
+     "distretti": 8,
+     "player": 5,
      "med_att": 0,
      "med_dif": 0
     }
    ],
    "player": [
+    {
+     "nome": "PIER",
+     "tag": "#UUGJP0RL",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 31748
+    },
+    {
+     "nome": "Andrea ? ? ? ?",
+     "tag": "#2VJ0LG80",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 25901
+    },
     {
      "nome": "bupalo2",
      "tag": "#LUPU8GJ9L",
@@ -32,16 +52,32 @@
      "att": 6,
      "lim": 6,
      "oro": 21745
+    },
+    {
+     "nome": "MaChri",
+     "tag": "#YLLQ9RJ9Y",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 3,
+     "lim": 6,
+     "oro": 12168
+    },
+    {
+     "nome": "⚔️Trouble-2⚔️",
+     "tag": "#GQ08LJYC2",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 0,
+     "lim": 5,
+     "oro": 0
     }
    ],
    "assenti": [
     {
      "nome": "and66nav",
      "tag": "#QJG9URP8G"
-    },
-    {
-     "nome": "Andrea ? ? ? ?",
-     "tag": "#2VJ0LG80"
     },
     {
      "nome": "Andreableee",
@@ -80,6 +116,10 @@
      "tag": "#JP9GP2PG"
     },
     {
+     "nome": "GG",
+     "tag": "#QC282Y9U9"
+    },
+    {
      "nome": "Hope",
      "tag": "#VJRJUUVC"
     },
@@ -108,10 +148,6 @@
      "tag": "#GQP8U8UC9"
     },
     {
-     "nome": "MaChri",
-     "tag": "#YLLQ9RJ9Y"
-    },
-    {
      "nome": "Mal75",
      "tag": "#G8LJUR0JG"
     },
@@ -128,16 +164,16 @@
      "tag": "#GRJ90UY2U"
     },
     {
-     "nome": "PIER",
-     "tag": "#UUGJP0RL"
-    },
-    {
      "nome": "PigsKing32",
      "tag": "#2C2UJQCC"
     },
     {
      "nome": "poa",
      "tag": "#9QJJJ0URU"
+    },
+    {
+     "nome": "PurplePier",
+     "tag": "#R8QURGPU2"
     },
     {
      "nome": "SAM",

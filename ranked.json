@@ -953,11 +953,6 @@
     "trofei": 1054,
     "clan": "I Subarubaracca"
    },
-   "Andrea ? ? ? ?": {
-    "lega": "Legend III",
-    "trofei": 975,
-    "clan": "I Subarubaracca"
-   },
    "LoRyXD16": {
     "lega": "Legend III",
     "trofei": 939,
@@ -1005,7 +1000,7 @@
    },
    "AtTiTuDePrObLeM": {
     "lega": "Legend III",
-    "trofei": 115,
+    "trofei": 123,
     "clan": "I Subarubaracca"
    },
    "Luma": {
@@ -1033,19 +1028,24 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "GG": {
+    "lega": "Electro 33",
+    "trofei": 672,
+    "clan": "I Subarubaracca"
+   },
    "hummer": {
     "lega": "Electro 33",
-    "trofei": 491,
+    "trofei": 531,
+    "clan": "I Subarubaracca"
+   },
+   "SAM": {
+    "lega": "Electro 33",
+    "trofei": 339,
     "clan": "I Subarubaracca"
    },
    "ethan e noah": {
     "lega": "Electro 33",
     "trofei": 332,
-    "clan": "I Subarubaracca"
-   },
-   "SAM": {
-    "lega": "Electro 33",
-    "trofei": 319,
     "clan": "I Subarubaracca"
    },
    "and66nav": {
@@ -1061,6 +1061,11 @@
    "☠️☠️IT☠️☠️FF": {
     "lega": "Electro 32",
     "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "⚔️Trouble-2⚔️": {
+    "lega": "Electro 31",
+    "trofei": 52,
     "clan": "I Subarubaracca"
    },
    "Davide": {
@@ -1083,6 +1088,11 @@
     "trofei": 209,
     "clan": "I Subarubaracca"
    },
+   "PurplePier": {
+    "lega": "Valkyrie 15",
+    "trofei": 368,
+    "clan": "I Subarubaracca"
+   },
    "Spidey$": {
     "lega": "Unranked",
     "trofei": 0,
@@ -1097,6 +1107,11 @@
     "lega": "Unranked",
     "trofei": 0,
     "clan": "I Subarubaracca"
+   },
+   "Andrea ? ? ? ?": {
+    "lega": "Legend III",
+    "trofei": 975,
+    "clan": "LJMT"
    },
    "Andrea": {
     "lega": "Legend III",
@@ -1116,11 +1131,6 @@
    "Gladiatore": {
     "lega": "Electro 33",
     "trofei": 324,
-    "clan": "LJMT"
-   },
-   "⚔️Trouble-2⚔️": {
-    "lega": "Electro 31",
-    "trofei": 52,
     "clan": "LJMT"
    },
    "THE KRAKEN3": {
@@ -1185,7 +1195,7 @@
    },
    "Broccolo FF": {
     "lega": "Legend III",
-    "trofei": 803,
+    "trofei": 826,
     "clan": "I Subarubaracca"
    },
    "Claude Monet": {
@@ -1201,11 +1211,6 @@
    "Beast": {
     "lega": "Legend III",
     "trofei": 313,
-    "clan": "I Subarubaracca"
-   },
-   "GG": {
-    "lega": "Electro 33",
-    "trofei": 632,
     "clan": "I Subarubaracca"
    },
    "Damiano2": {
