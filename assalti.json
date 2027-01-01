@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-01T19:37:45Z",
+ "aggiornato": "2027-01-01T19:47:48Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,17 +12,27 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 662676,
+     "oro": 682341,
      "raid": 6,
      "completati": 6,
-     "attacchi": 151,
-     "distretti": 56,
-     "player": 27,
+     "attacchi": 155,
+     "distretti": 57,
+     "player": 28,
      "med_att": 0,
      "med_dif": 0
     }
    ],
    "player": [
+    {
+     "nome": "Mal75",
+     "tag": "#G8LJUR0JG",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 34446
+    },
     {
      "nome": "GG",
      "tag": "#QC282Y9U9",
@@ -264,16 +274,6 @@
      "oro": 19512
     },
     {
-     "nome": "Mal75",
-     "tag": "#G8LJUR0JG",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 3,
-     "lim": 6,
-     "oro": 17191
-    },
-    {
      "nome": "Lam75",
      "tag": "#G22G800GJ",
      "in": [
@@ -292,6 +292,16 @@
      "att": 2,
      "lim": 6,
      "oro": 9198
+    },
+    {
+     "nome": "Guts",
+     "tag": "#GRPLGCJQJ",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 1,
+     "lim": 5,
+     "oro": 2410
     }
    ],
    "assenti": [
