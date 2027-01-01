@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-01T15:07:49Z",
+ "aggiornato": "2027-01-01T16:07:47Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,12 +12,12 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 486647,
-     "raid": 4,
-     "completati": 4,
-     "attacchi": 112,
-     "distretti": 42,
-     "player": 21,
+     "oro": 522950,
+     "raid": 5,
+     "completati": 5,
+     "attacchi": 121,
+     "distretti": 45,
+     "player": 22,
      "med_att": 0,
      "med_dif": 0
     }
@@ -94,6 +94,16 @@
      "oro": 26398
     },
     {
+     "nome": "poa",
+     "tag": "#9QJJJ0URU",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 26256
+    },
+    {
      "nome": "MaChri",
      "tag": "#YLLQ9RJ9Y",
      "in": [
@@ -122,6 +132,16 @@
      "att": 6,
      "lim": 6,
      "oro": 25375
+    },
+    {
+     "nome": "Petonella",
+     "tag": "#GUQYVLPVU",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 24746
     },
     {
      "nome": "THE KRAKEN3",
@@ -204,16 +224,6 @@
      "oro": 19512
     },
     {
-     "nome": "poa",
-     "tag": "#9QJJJ0URU",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 2,
-     "lim": 6,
-     "oro": 10404
-    },
-    {
      "nome": "THE KRAKEN",
      "tag": "#9JV82UV8",
      "in": [
@@ -224,14 +234,14 @@
      "oro": 9198
     },
     {
-     "nome": "Petonella",
-     "tag": "#GUQYVLPVU",
+     "nome": "Beast",
+     "tag": "#Q2JCV890C",
      "in": [
       "I Subarubaracca"
      ],
-     "att": 1,
+     "att": 0,
      "lim": 5,
-     "oro": 4295
+     "oro": 0
     }
    ],
    "assenti": [
@@ -246,10 +256,6 @@
     {
      "nome": "AtTiTuDePrObLeM",
      "tag": "#CCUVGGV9"
-    },
-    {
-     "nome": "Beast",
-     "tag": "#Q2JCV890C"
     },
     {
      "nome": "bupalo",
