@@ -2,7 +2,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2027-01-01T13:07:47Z",
+  "visto": "2027-01-01T14:07:47Z",
   "stato": "inWar",
   "id": "20261230T224120.000Z",
   "inizio": "20261231T214120.000Z",
@@ -260,7 +260,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2027-01-01T13:07:47Z",
+  "visto": "2027-01-01T14:07:47Z",
   "stato": "inWar",
   "id": "20261230T223920.000Z",
   "inizio": "20261231T213920.000Z",
@@ -268,12 +268,12 @@
   "dimensione": 10,
   "attacchi_per_player": 2,
   "avversario": "The Tiger",
-  "stelle": 18,
-  "pc": 60.0,
-  "attacchi": 6,
-  "stelle_av": 26,
-  "pc_av": 90.9,
-  "attacchi_av": 13,
+  "stelle": 19,
+  "pc": 69.1,
+  "attacchi": 7,
+  "stelle_av": 30,
+  "pc_av": 100.0,
+  "attacchi_av": 15,
   "stemma_av": "2oCHCPnK7fjG99D0fb-EHrLnun0-F7IthLsif_Ux3HQ",
   "livello_av": 20,
   "player": [
@@ -404,6 +404,13 @@
       "t": 76,
       "da": 10,
       "o": 18
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 88,
+      "da": 2,
+      "o": 20
      }
     ]
    },
@@ -444,6 +451,13 @@
       "t": 57,
       "da": 10,
       "o": 19
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 80,
+      "da": 2,
+      "o": 21
      }
     ]
    },
@@ -498,7 +512,16 @@
     "tag": "#G98Q0C9UU",
     "pos": 10,
     "th": 15,
-    "att": [],
+    "att": [
+     {
+      "s": 1,
+      "d": 91,
+      "t": 163,
+      "pa": 10,
+      "th": 15,
+      "o": 22
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -514,7 +537,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2027-01-01T13:07:47Z",
+  "visto": "2027-01-01T14:07:47Z",
   "stato": "inWar",
   "id": "20261230T224029.000Z",
   "inizio": "20261231T214029.000Z",
@@ -524,10 +547,10 @@
   "avversario": "Η ΜΑΥΡΗ ΣΦΙΓΓΑ",
   "stelle": 90,
   "pc": 100.0,
-  "attacchi": 41,
-  "stelle_av": 81,
-  "pc_av": 92.5,
-  "attacchi_av": 34,
+  "attacchi": 43,
+  "stelle_av": 84,
+  "pc_av": 93.3,
+  "attacchi_av": 37,
   "stemma_av": "lw2hwCaxtDLrT24u1r5iNy-Xn2dYbiMxOnXNK7Esstw",
   "livello_av": 28,
   "player": [
@@ -536,7 +559,24 @@
     "tag": "#2YUJGVCVV",
     "pos": 1,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 124,
+      "pa": 30,
+      "th": 17,
+      "o": 76
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 177,
+      "pa": 29,
+      "th": 18,
+      "o": 77
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -1009,6 +1049,13 @@
       "t": 157,
       "da": 10,
       "o": 5
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 144,
+      "da": 5,
+      "o": 78
      }
     ]
    },
@@ -1042,6 +1089,13 @@
       "t": 175,
       "da": 17,
       "o": 16
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 141,
+      "da": 5,
+      "o": 79
      }
     ]
    },
@@ -1236,6 +1290,13 @@
       "t": 180,
       "da": 18,
       "o": 61
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 119,
+      "da": 7,
+      "o": 80
      }
     ]
    },

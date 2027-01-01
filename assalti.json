@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-01T13:07:49Z",
+ "aggiornato": "2027-01-01T14:07:48Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,12 +12,12 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 457977,
+     "oro": 459737,
      "raid": 4,
      "completati": 4,
-     "attacchi": 104,
+     "attacchi": 105,
      "distretti": 40,
-     "player": 19,
+     "player": 20,
      "med_att": 0,
      "med_dif": 0
     }
@@ -114,6 +114,16 @@
      "oro": 25901
     },
     {
+     "nome": "SAM",
+     "tag": "#80CPYL90Y",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 25375
+    },
+    {
      "nome": "THE KRAKEN3",
      "tag": "#GC9QQV9CV",
      "in": [
@@ -142,16 +152,6 @@
      "att": 6,
      "lim": 6,
      "oro": 23833
-    },
-    {
-     "nome": "SAM",
-     "tag": "#80CPYL90Y",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 5,
-     "lim": 6,
-     "oro": 23615
     },
     {
      "nome": "and66nav",
@@ -212,6 +212,16 @@
      "att": 2,
      "lim": 6,
      "oro": 9198
+    },
+    {
+     "nome": "LoRyXD16",
+     "tag": "#8GV2CCU2V",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 0,
+     "lim": 5,
+     "oro": 0
     }
    ],
    "assenti": [
@@ -278,10 +288,6 @@
     {
      "nome": "Lam75",
      "tag": "#G22G800GJ"
-    },
-    {
-     "nome": "LoRyXD16",
-     "tag": "#8GV2CCU2V"
     },
     {
      "nome": "Luma-3",
