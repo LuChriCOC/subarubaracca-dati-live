@@ -2,7 +2,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2027-01-01T11:07:47Z",
+  "visto": "2027-01-01T12:07:45Z",
   "stato": "inWar",
   "id": "20261230T224120.000Z",
   "inizio": "20261231T214120.000Z",
@@ -13,9 +13,9 @@
   "stelle": 23,
   "pc": 79.1,
   "attacchi": 10,
-  "stelle_av": 16,
-  "pc_av": 58.1,
-  "attacchi_av": 6,
+  "stelle_av": 20,
+  "pc_av": 66.5,
+  "attacchi_av": 8,
   "stemma_av": "iuO1vfXLuwJ50oDnnMN5EK4NrptlJF5QYQJVbUEKhkM",
   "livello_av": 29,
   "player": [
@@ -122,6 +122,13 @@
       "t": 91,
       "da": 3,
       "o": 11
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 131,
+      "da": 1,
+      "o": 18
      }
     ]
    },
@@ -197,7 +204,15 @@
     "pos": 9,
     "th": 17,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 65,
+      "t": 82,
+      "da": 8,
+      "o": 17
+     }
+    ]
    },
    {
     "nome": "Petonella",
@@ -237,7 +252,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2027-01-01T11:07:47Z",
+  "visto": "2027-01-01T12:07:45Z",
   "stato": "inWar",
   "id": "20261230T223920.000Z",
   "inizio": "20261231T213920.000Z",
@@ -249,8 +264,8 @@
   "pc": 60.0,
   "attacchi": 6,
   "stelle_av": 26,
-  "pc_av": 86.4,
-  "attacchi_av": 11,
+  "pc_av": 90.9,
+  "attacchi_av": 13,
   "stemma_av": "2oCHCPnK7fjG99D0fb-EHrLnun0-F7IthLsif_Ux3HQ",
   "livello_av": 20,
   "player": [
@@ -374,7 +389,15 @@
     "pos": 6,
     "th": 18,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 0,
+      "d": 45,
+      "t": 76,
+      "da": 10,
+      "o": 18
+     }
+    ]
    },
    {
     "nome": "THE KRAKEN3",
@@ -406,6 +429,13 @@
       "t": 177,
       "da": 8,
       "o": 14
+     },
+     {
+      "s": 1,
+      "d": 40,
+      "t": 57,
+      "da": 10,
+      "o": 19
      }
     ]
    },
@@ -476,7 +506,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2027-01-01T11:07:47Z",
+  "visto": "2027-01-01T12:07:45Z",
   "stato": "inWar",
   "id": "20261230T224029.000Z",
   "inizio": "20261231T214029.000Z",
@@ -484,9 +514,9 @@
   "dimensione": 30,
   "attacchi_per_player": 2,
   "avversario": "Η ΜΑΥΡΗ ΣΦΙΓΓΑ",
-  "stelle": 79,
-  "pc": 89.6,
-  "attacchi": 29,
+  "stelle": 90,
+  "pc": 100.0,
+  "attacchi": 34,
   "stelle_av": 80,
   "pc_av": 91.5,
   "attacchi_av": 33,
@@ -651,6 +681,14 @@
       "pa": 1,
       "th": 19,
       "o": 1
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 135,
+      "pa": 26,
+      "th": 19,
+      "o": 64
      }
     ],
     "dif": [
@@ -962,6 +1000,14 @@
       "pa": 4,
       "th": 19,
       "o": 4
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 114,
+      "pa": 27,
+      "th": 18,
+      "o": 65
      }
     ],
     "dif": [
@@ -979,7 +1025,16 @@
     "tag": "#L82QJY9Y9",
     "pos": 18,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 144,
+      "pa": 1,
+      "th": 19,
+      "o": 67
+     }
+    ],
     "dif": [
      {
       "s": 2,
@@ -1180,7 +1235,24 @@
     "tag": "#QJG9URP8G",
     "pos": 27,
     "th": 18,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 136,
+      "pa": 28,
+      "th": 18,
+      "o": 63
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 116,
+      "pa": 29,
+      "th": 18,
+      "o": 66
+     }
+    ],
     "dif": [
      {
       "s": 3,

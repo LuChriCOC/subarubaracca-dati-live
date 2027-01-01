@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-01T11:07:49Z",
+ "aggiornato": "2027-01-01T12:07:46Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,12 +12,12 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 230838,
-     "raid": 2,
-     "completati": 2,
-     "attacchi": 51,
-     "distretti": 20,
-     "player": 9,
+     "oro": 313173,
+     "raid": 3,
+     "completati": 3,
+     "attacchi": 71,
+     "distretti": 27,
+     "player": 12,
      "med_att": 0,
      "med_dif": 0
     }
@@ -74,6 +74,16 @@
      "oro": 26625
     },
     {
+     "nome": "MaChri",
+     "tag": "#YLLQ9RJ9Y",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 25997
+    },
+    {
      "nome": "Andrea ? ? ? ?",
      "tag": "#2VJ0LG80",
      "in": [
@@ -82,6 +92,16 @@
      "att": 6,
      "lim": 6,
      "oro": 25901
+    },
+    {
+     "nome": "THE KRAKEN3",
+     "tag": "#GC9QQV9CV",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 23894
     },
     {
      "nome": "mementomori",
@@ -94,6 +114,26 @@
      "oro": 23882
     },
     {
+     "nome": "and66nav",
+     "tag": "#QJG9URP8G",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 22682
+    },
+    {
+     "nome": "Davide",
+     "tag": "#9CYLG928",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 5,
+     "lim": 6,
+     "oro": 21930
+    },
+    {
      "nome": "bupalo2",
      "tag": "#LUPU8GJ9L",
      "in": [
@@ -102,23 +142,9 @@
      "att": 6,
      "lim": 6,
      "oro": 21745
-    },
-    {
-     "nome": "MaChri",
-     "tag": "#YLLQ9RJ9Y",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 3,
-     "lim": 6,
-     "oro": 12168
     }
    ],
    "assenti": [
-    {
-     "nome": "and66nav",
-     "tag": "#QJG9URP8G"
-    },
     {
      "nome": "Andrea",
      "tag": "#RPPUJJGU"
@@ -154,10 +180,6 @@
     {
      "nome": "DarkHawk",
      "tag": "#2YUJGVCVV"
-    },
-    {
-     "nome": "Davide",
-     "tag": "#9CYLG928"
     },
     {
      "nome": "Don Arox",

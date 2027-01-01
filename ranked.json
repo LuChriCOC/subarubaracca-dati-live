@@ -935,7 +935,7 @@
    },
    "Don Arox": {
     "lega": "Legend II",
-    "trofei": 715,
+    "trofei": 755,
     "clan": "I Subarubaracca"
    },
    "PIER": {
@@ -975,17 +975,12 @@
    },
    "Andrea": {
     "lega": "Legend III",
-    "trofei": 872,
+    "trofei": 883,
     "clan": "I Subarubaracca"
    },
    "poa": {
     "lega": "Legend III",
     "trofei": 834,
-    "clan": "I Subarubaracca"
-   },
-   "MaChri": {
-    "lega": "Legend III",
-    "trofei": 517,
     "clan": "I Subarubaracca"
    },
    "THE KRAKEN2": {
@@ -1050,7 +1045,7 @@
    },
    "hummer": {
     "lega": "Electro 33",
-    "trofei": 531,
+    "trofei": 553,
     "clan": "I Subarubaracca"
    },
    "SAM": {
@@ -1130,17 +1125,17 @@
    },
    "Petos": {
     "lega": "Legend III",
-    "trofei": 475,
+    "trofei": 530,
+    "clan": "LJMT"
+   },
+   "MaChri": {
+    "lega": "Legend III",
+    "trofei": 517,
     "clan": "LJMT"
    },
    "bupalo2": {
     "lega": "Legend III",
     "trofei": 0,
-    "clan": "LJMT"
-   },
-   "THE KRAKEN3": {
-    "lega": "Dragon 30",
-    "trofei": 240,
     "clan": "LJMT"
    },
    "Pierone11": {
@@ -1208,6 +1203,11 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "THE KRAKEN3": {
+    "lega": "Dragon 30",
+    "trofei": 240,
+    "clan": "LJMT"
+   },
    "Damiano2": {
     "lega": "P.E.K.K.A 23",
     "trofei": 0,
@@ -1215,7 +1215,7 @@
    },
    "⚔️Trouble-2⚔️": {
     "lega": "Electro 31",
-    "trofei": 52,
+    "trofei": 77,
     "clan": "I Subarubaracca"
    },
    "Temistocle25": {
