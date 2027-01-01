@@ -975,7 +975,7 @@
    },
    "poa": {
     "lega": "Legend III",
-    "trofei": 889,
+    "trofei": 900,
     "clan": "I Subarubaracca"
    },
    "Andrea": {
@@ -1005,17 +1005,12 @@
    },
    "Lam75": {
     "lega": "Legend III",
-    "trofei": 256,
+    "trofei": 287,
     "clan": "I Subarubaracca"
    },
    "AtTiTuDePrObLeM": {
     "lega": "Legend III",
     "trofei": 136,
-    "clan": "I Subarubaracca"
-   },
-   "Mal75": {
-    "lega": "Legend III",
-    "trofei": 0,
     "clan": "I Subarubaracca"
    },
    "THE KRAKEN": {
@@ -1111,6 +1106,11 @@
    "Luma": {
     "lega": "Legend III",
     "trofei": 124,
+    "clan": "LJMT"
+   },
+   "Mal75": {
+    "lega": "Legend III",
+    "trofei": 0,
     "clan": "LJMT"
    },
    "PigsKing32": {
