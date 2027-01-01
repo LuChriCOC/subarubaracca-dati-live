@@ -983,11 +983,6 @@
     "trofei": 345,
     "clan": "I Subarubaracca"
    },
-   "Beast": {
-    "lega": "Legend III",
-    "trofei": 326,
-    "clan": "I Subarubaracca"
-   },
    "Sandrone": {
     "lega": "Legend III",
     "trofei": 323,
@@ -1105,17 +1100,22 @@
    },
    "Andrea ? ? ? ?": {
     "lega": "Legend III",
-    "trofei": 975,
+    "trofei": 991,
     "clan": "LJMT"
    },
    "MaChri": {
     "lega": "Legend III",
-    "trofei": 566,
+    "trofei": 606,
     "clan": "LJMT"
    },
    "Petos": {
     "lega": "Legend III",
     "trofei": 530,
+    "clan": "LJMT"
+   },
+   "Beast": {
+    "lega": "Legend III",
+    "trofei": 352,
     "clan": "LJMT"
    },
    "Luma": {
@@ -1190,7 +1190,7 @@
    },
    "Broccolo FF": {
     "lega": "Legend III",
-    "trofei": 826,
+    "trofei": 841,
     "clan": "I Subarubaracca"
    },
    "Claude Monet": {
