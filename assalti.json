@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-01T22:58:34Z",
+ "aggiornato": "2027-01-01T23:07:47Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,11 +12,11 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 713607,
-     "raid": 6,
-     "completati": 6,
-     "attacchi": 163,
-     "distretti": 62,
+     "oro": 727640,
+     "raid": 7,
+     "completati": 7,
+     "attacchi": 167,
+     "distretti": 63,
      "player": 29,
      "med_att": 0,
      "med_dif": 0
@@ -295,6 +295,16 @@
      "oro": 19512
     },
     {
+     "nome": "Cinghiale_32",
+     "tag": "#GPCG8PRRG",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 5,
+     "lim": 6,
+     "oro": 16273
+    },
+    {
      "nome": "Guts",
      "tag": "#GRPLGCJQJ",
      "in": [
@@ -313,16 +323,6 @@
      "att": 2,
      "lim": 6,
      "oro": 9198
-    },
-    {
-     "nome": "Cinghiale_32",
-     "tag": "#GPCG8PRRG",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 1,
-     "lim": 6,
-     "oro": 2240
     }
    ],
    "assenti": [
