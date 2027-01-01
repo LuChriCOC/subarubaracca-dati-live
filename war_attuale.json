@@ -2,7 +2,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2027-01-01T20:37:47Z",
+  "visto": "2027-01-01T20:47:47Z",
   "stato": "inWar",
   "id": "20261230T224120.000Z",
   "inizio": "20261231T214120.000Z",
@@ -369,7 +369,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2027-01-01T20:37:47Z",
+  "visto": "2027-01-01T20:47:47Z",
   "stato": "inWar",
   "id": "20261230T223920.000Z",
   "inizio": "20261231T213920.000Z",
@@ -777,7 +777,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2027-01-01T20:37:47Z",
+  "visto": "2027-01-01T20:47:47Z",
   "stato": "inWar",
   "id": "20261230T224029.000Z",
   "inizio": "20261231T214029.000Z",
@@ -787,7 +787,7 @@
   "avversario": "Η ΜΑΥΡΗ ΣΦΙΓΓΑ",
   "stelle": 90,
   "pc": 100.0,
-  "attacchi": 53,
+  "attacchi": 54,
   "stelle_av": 90,
   "pc_av": 100.0,
   "attacchi_av": 48,
@@ -1524,6 +1524,14 @@
       "pa": 22,
       "th": 19,
       "o": 59
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 129,
+      "pa": 1,
+      "th": 19,
+      "o": 102
      }
     ],
     "dif": [
