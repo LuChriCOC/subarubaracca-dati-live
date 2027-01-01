@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-01T22:37:49Z",
+ "aggiornato": "2027-01-01T22:58:34Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,12 +12,12 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 711367,
+     "oro": 713607,
      "raid": 6,
      "completati": 6,
-     "attacchi": 162,
-     "distretti": 61,
-     "player": 28,
+     "attacchi": 163,
+     "distretti": 62,
+     "player": 29,
      "med_att": 0,
      "med_dif": 0
     },
@@ -313,6 +313,16 @@
      "att": 2,
      "lim": 6,
      "oro": 9198
+    },
+    {
+     "nome": "Cinghiale_32",
+     "tag": "#GPCG8PRRG",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 1,
+     "lim": 6,
+     "oro": 2240
     }
    ],
    "assenti": [
@@ -347,10 +357,6 @@
     {
      "nome": "Cinghiale32",
      "tag": "#8U2VYJ80"
-    },
-    {
-     "nome": "Cinghiale_32",
-     "tag": "#GPCG8PRRG"
     },
     {
      "nome": "Claude Monet",
