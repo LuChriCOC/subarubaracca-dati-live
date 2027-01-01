@@ -923,6 +923,11 @@
     "trofei": 5000,
     "clan": "I Subarubaracca"
    },
+   "Tenebra": {
+    "lega": "Legend II",
+    "trofei": 1098,
+    "clan": "I Subarubaracca"
+   },
    "Don Arox": {
     "lega": "Legend II",
     "trofei": 841,
@@ -958,14 +963,14 @@
     "trofei": 1079,
     "clan": "I Subarubaracca"
    },
+   "mementomori": {
+    "lega": "Legend III",
+    "trofei": 956,
+    "clan": "I Subarubaracca"
+   },
    "zelda": {
     "lega": "Legend III",
     "trofei": 950,
-    "clan": "I Subarubaracca"
-   },
-   "mementomori": {
-    "lega": "Legend III",
-    "trofei": 935,
     "clan": "I Subarubaracca"
    },
    "poa": {

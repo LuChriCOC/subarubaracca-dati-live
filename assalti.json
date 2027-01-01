@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-01T19:07:56Z",
+ "aggiornato": "2027-01-01T19:37:45Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,12 +12,12 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 633806,
+     "oro": 662676,
      "raid": 6,
      "completati": 6,
-     "attacchi": 146,
-     "distretti": 54,
-     "player": 25,
+     "attacchi": 151,
+     "distretti": 56,
+     "player": 27,
      "med_att": 0,
      "med_dif": 0
     }
@@ -264,6 +264,26 @@
      "oro": 19512
     },
     {
+     "nome": "Mal75",
+     "tag": "#G8LJUR0JG",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 3,
+     "lim": 6,
+     "oro": 17191
+    },
+    {
+     "nome": "Lam75",
+     "tag": "#G22G800GJ",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 2,
+     "lim": 6,
+     "oro": 11679
+    },
+    {
      "nome": "THE KRAKEN",
      "tag": "#9JV82UV8",
      "in": [
@@ -328,16 +348,8 @@
      "tag": "#9YU8Q92GL"
     },
     {
-     "nome": "Lam75",
-     "tag": "#G22G800GJ"
-    },
-    {
      "nome": "Luma-3",
      "tag": "#GQP8U8UC9"
-    },
-    {
-     "nome": "Mal75",
-     "tag": "#G8LJUR0JG"
     },
     {
      "nome": "Mast3rPlay",
@@ -354,6 +366,10 @@
     {
      "nome": "SIMO03",
      "tag": "#8UP8QG90U"
+    },
+    {
+     "nome": "Tenebra",
+     "tag": "#QGU8VVU0"
     },
     {
      "nome": "THE KRAKEN2",
