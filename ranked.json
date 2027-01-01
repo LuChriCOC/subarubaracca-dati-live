@@ -958,14 +958,14 @@
     "trofei": 975,
     "clan": "I Subarubaracca"
    },
+   "LoRyXD16": {
+    "lega": "Legend III",
+    "trofei": 939,
+    "clan": "I Subarubaracca"
+   },
    "zelda": {
     "lega": "Legend III",
     "trofei": 920,
-    "clan": "I Subarubaracca"
-   },
-   "LoRyXD16": {
-    "lega": "Legend III",
-    "trofei": 914,
     "clan": "I Subarubaracca"
    },
    "mementomori": {
@@ -1033,11 +1033,6 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "bupalo2": {
-    "lega": "Legend III",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "hummer": {
     "lega": "Electro 33",
     "trofei": 491,
@@ -1060,7 +1055,7 @@
    },
    "il Greco": {
     "lega": "Electro 32",
-    "trofei": 197,
+    "trofei": 227,
     "clan": "I Subarubaracca"
    },
    "☠️☠️IT☠️☠️FF": {
@@ -1111,6 +1106,11 @@
    "Petos": {
     "lega": "Legend III",
     "trofei": 405,
+    "clan": "LJMT"
+   },
+   "bupalo2": {
+    "lega": "Legend III",
+    "trofei": 0,
     "clan": "LJMT"
    },
    "Gladiatore": {
