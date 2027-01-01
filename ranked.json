@@ -1213,14 +1213,14 @@
     "trofei": 52,
     "clan": "I Subarubaracca"
    },
-   "Petonella": {
-    "lega": "Titan 27",
-    "trofei": 443,
-    "clan": "LJMT"
-   },
    "Temistocle25": {
     "lega": "Titan 27",
     "trofei": 0,
+    "clan": "LJMT"
+   },
+   "Petonella": {
+    "lega": "Titan 27",
+    "trofei": 443,
     "clan": "LJMT"
    }
   }
