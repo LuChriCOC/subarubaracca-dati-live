@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-01T21:27:51Z",
+ "aggiornato": "2027-01-01T21:58:33Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -18,6 +18,17 @@
      "attacchi": 162,
      "distretti": 61,
      "player": 28,
+     "med_att": 0,
+     "med_dif": 0
+    },
+    {
+     "nome": "LJMT",
+     "oro": 0,
+     "raid": 0,
+     "completati": null,
+     "attacchi": 0,
+     "distretti": 0,
+     "player": 0,
      "med_att": 0,
      "med_dif": 0
     }
@@ -306,16 +317,36 @@
    ],
    "assenti": [
     {
+     "nome": "___Samu___",
+     "tag": "#2PGQGV0YY"
+    },
+    {
+     "nome": "Andrea",
+     "tag": "#RPPUJJGU"
+    },
+    {
      "nome": "Andreableee",
      "tag": "#R8280LQU2"
+    },
+    {
+     "nome": "Andreableeee",
+     "tag": "#R9L9RC9V9"
     },
     {
      "nome": "AtTiTuDePrObLeM",
      "tag": "#CCUVGGV9"
     },
     {
+     "nome": "Bhupsa88",
+     "tag": "#LQG998PLY"
+    },
+    {
      "nome": "Broccolo FF",
      "tag": "#LRC22VRP"
+    },
+    {
+     "nome": "Bruno",
+     "tag": "#2Y020CY2R"
     },
     {
      "nome": "Cinghiale32",
@@ -334,8 +365,20 @@
      "tag": "#YJU8VVRY2"
     },
     {
+     "nome": "DarkHawk",
+     "tag": "#2YUJGVCVV"
+    },
+    {
      "nome": "Don Arox",
      "tag": "#2QQ90QU2C"
+    },
+    {
+     "nome": "Giulia",
+     "tag": "#2Q9QCUU9U"
+    },
+    {
+     "nome": "Hope",
+     "tag": "#VJRJUUVC"
     },
     {
      "nome": "il Greco",
@@ -348,6 +391,26 @@
     {
      "nome": "Mast3rPlay",
      "tag": "#22088Y2Y8"
+    },
+    {
+     "nome": "milk",
+     "tag": "#QJL9P9P"
+    },
+    {
+     "nome": "Petos",
+     "tag": "#9VVV0VP"
+    },
+    {
+     "nome": "Pierone11",
+     "tag": "#LQ2VVG8J"
+    },
+    {
+     "nome": "PigsKing32",
+     "tag": "#2C2UJQCC"
+    },
+    {
+     "nome": "Sandrone",
+     "tag": "#RLGJR8QY"
     },
     {
      "nome": "Tenebra",
