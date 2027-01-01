@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-01T18:07:46Z",
+ "aggiornato": "2027-01-01T18:37:52Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,12 +12,12 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 577407,
-     "raid": 5,
-     "completati": 5,
-     "attacchi": 133,
-     "distretti": 50,
-     "player": 24,
+     "oro": 629021,
+     "raid": 6,
+     "completati": 6,
+     "attacchi": 145,
+     "distretti": 54,
+     "player": 25,
      "med_att": 0,
      "med_dif": 0
     }
@@ -52,6 +52,16 @@
      "att": 6,
      "lim": 6,
      "oro": 31179
+    },
+    {
+     "nome": "zelda",
+     "tag": "#2JRC9Y9LP",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 30835
     },
     {
      "nome": "⚔️Trouble⚔️",
@@ -234,6 +244,16 @@
      "oro": 21745
     },
     {
+     "nome": "bupalo",
+     "tag": "#L82QJY9Y9",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 20779
+    },
+    {
      "nome": "PurplePier",
      "tag": "#R8QURGPU2",
      "in": [
@@ -252,16 +272,6 @@
      "att": 2,
      "lim": 6,
      "oro": 9198
-    },
-    {
-     "nome": "zelda",
-     "tag": "#2JRC9Y9LP",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 0,
-     "lim": 5,
-     "oro": 0
     }
    ],
    "assenti": [
@@ -276,10 +286,6 @@
     {
      "nome": "AtTiTuDePrObLeM",
      "tag": "#CCUVGGV9"
-    },
-    {
-     "nome": "bupalo",
-     "tag": "#L82QJY9Y9"
     },
     {
      "nome": "Cinghiale32",

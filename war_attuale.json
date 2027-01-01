@@ -2,7 +2,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2027-01-01T18:07:44Z",
+  "visto": "2027-01-01T18:37:49Z",
   "stato": "inWar",
   "id": "20261230T224120.000Z",
   "inizio": "20261231T214120.000Z",
@@ -10,12 +10,12 @@
   "dimensione": 10,
   "attacchi_per_player": 2,
   "avversario": "OLOMOUC ARMY",
-  "stelle": 27,
-  "pc": 90.0,
-  "attacchi": 12,
-  "stelle_av": 27,
-  "pc_av": 94.9,
-  "attacchi_av": 13,
+  "stelle": 30,
+  "pc": 100.0,
+  "attacchi": 16,
+  "stelle_av": 28,
+  "pc_av": 95.3,
+  "attacchi_av": 14,
   "stemma_av": "iuO1vfXLuwJ50oDnnMN5EK4NrptlJF5QYQJVbUEKhkM",
   "livello_av": 29,
   "player": [
@@ -73,7 +73,24 @@
     "tag": "#GLVLQ0U8C",
     "pos": 3,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 110,
+      "pa": 2,
+      "th": 19,
+      "o": 29
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 115,
+      "pa": 3,
+      "th": 19,
+      "o": 30
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -170,6 +187,13 @@
       "t": 169,
       "da": 6,
       "o": 19
+     },
+     {
+      "s": 2,
+      "d": 94,
+      "t": 110,
+      "da": 3,
+      "o": 27
      }
     ]
    },
@@ -178,7 +202,24 @@
     "tag": "#GQ08LJYC2",
     "pos": 7,
     "th": 17,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 176,
+      "pa": 3,
+      "th": 19,
+      "o": 26
+     },
+     {
+      "s": 2,
+      "d": 82,
+      "t": 127,
+      "pa": 1,
+      "th": 19,
+      "o": 28
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -307,7 +348,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2027-01-01T18:07:44Z",
+  "visto": "2027-01-01T18:37:49Z",
   "stato": "inWar",
   "id": "20261230T223920.000Z",
   "inizio": "20261231T213920.000Z",
@@ -317,7 +358,7 @@
   "avversario": "The Tiger",
   "stelle": 30,
   "pc": 100.0,
-  "attacchi": 18,
+  "attacchi": 20,
   "stelle_av": 30,
   "pc_av": 100.0,
   "attacchi_av": 18,
@@ -476,6 +517,14 @@
       "pa": 3,
       "th": 19,
       "o": 30
+     },
+     {
+      "s": 1,
+      "d": 68,
+      "t": 145,
+      "pa": 1,
+      "th": 19,
+      "o": 37
      }
     ],
     "dif": [
@@ -595,6 +644,14 @@
       "pa": 8,
       "th": 17,
       "o": 33
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 134,
+      "pa": 9,
+      "th": 16,
+      "o": 38
      }
     ],
     "dif": [
@@ -699,7 +756,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2027-01-01T18:07:44Z",
+  "visto": "2027-01-01T18:37:49Z",
   "stato": "inWar",
   "id": "20261230T224029.000Z",
   "inizio": "20261231T214029.000Z",

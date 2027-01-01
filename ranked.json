@@ -925,7 +925,7 @@
    },
    "Don Arox": {
     "lega": "Legend II",
-    "trofei": 786,
+    "trofei": 801,
     "clan": "I Subarubaracca"
    },
    "PIER": {
@@ -978,14 +978,19 @@
     "trofei": 883,
     "clan": "I Subarubaracca"
    },
-   "THE KRAKEN2": {
+   "MaChri": {
     "lega": "Legend III",
-    "trofei": 345,
+    "trofei": 646,
     "clan": "I Subarubaracca"
    },
    "Sandrone": {
     "lega": "Legend III",
-    "trofei": 323,
+    "trofei": 355,
+    "clan": "I Subarubaracca"
+   },
+   "THE KRAKEN2": {
+    "lega": "Legend III",
+    "trofei": 345,
     "clan": "I Subarubaracca"
    },
    "Cinghiale_32": {
@@ -1098,11 +1103,6 @@
     "trofei": 991,
     "clan": "LJMT"
    },
-   "MaChri": {
-    "lega": "Legend III",
-    "trofei": 646,
-    "clan": "LJMT"
-   },
    "Petos": {
     "lega": "Legend III",
     "trofei": 570,
@@ -1121,11 +1121,6 @@
    "bupalo2": {
     "lega": "Legend III",
     "trofei": 0,
-    "clan": "LJMT"
-   },
-   "⚔️Trouble-2⚔️": {
-    "lega": "Electro 31",
-    "trofei": 77,
     "clan": "LJMT"
    },
    "Pierone11": {
@@ -1221,6 +1216,11 @@
    "Spidey$": {
     "lega": "Unranked",
     "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "⚔️Trouble-2⚔️": {
+    "lega": "Electro 31",
+    "trofei": 77,
     "clan": "I Subarubaracca"
    },
    "Temistocle25": {
