@@ -2,7 +2,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2027-01-01T12:07:45Z",
+  "visto": "2027-01-01T13:07:47Z",
   "stato": "inWar",
   "id": "20261230T224120.000Z",
   "inizio": "20261231T214120.000Z",
@@ -13,9 +13,9 @@
   "stelle": 23,
   "pc": 79.1,
   "attacchi": 10,
-  "stelle_av": 20,
-  "pc_av": 66.5,
-  "attacchi_av": 8,
+  "stelle_av": 21,
+  "pc_av": 75.5,
+  "attacchi_av": 9,
   "stemma_av": "iuO1vfXLuwJ50oDnnMN5EK4NrptlJF5QYQJVbUEKhkM",
   "livello_av": 29,
   "player": [
@@ -155,7 +155,15 @@
       "o": 16
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 1,
+      "d": 90,
+      "t": 169,
+      "da": 6,
+      "o": 19
+     }
+    ]
    },
    {
     "nome": "⚔️Trouble-2⚔️",
@@ -252,7 +260,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2027-01-01T12:07:45Z",
+  "visto": "2027-01-01T13:07:47Z",
   "stato": "inWar",
   "id": "20261230T223920.000Z",
   "inizio": "20261231T213920.000Z",
@@ -506,7 +514,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2027-01-01T12:07:45Z",
+  "visto": "2027-01-01T13:07:47Z",
   "stato": "inWar",
   "id": "20261230T224029.000Z",
   "inizio": "20261231T214029.000Z",
@@ -516,10 +524,10 @@
   "avversario": "Η ΜΑΥΡΗ ΣΦΙΓΓΑ",
   "stelle": 90,
   "pc": 100.0,
-  "attacchi": 34,
-  "stelle_av": 80,
-  "pc_av": 91.5,
-  "attacchi_av": 33,
+  "attacchi": 41,
+  "stelle_av": 81,
+  "pc_av": 92.5,
+  "attacchi_av": 34,
   "stemma_av": "lw2hwCaxtDLrT24u1r5iNy-Xn2dYbiMxOnXNK7Esstw",
   "livello_av": 28,
   "player": [
@@ -910,7 +918,24 @@
     "tag": "#80CPYL90Y",
     "pos": 14,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 2,
+      "d": 94,
+      "t": 180,
+      "pa": 7,
+      "th": 19,
+      "o": 69
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 161,
+      "pa": 22,
+      "th": 19,
+      "o": 74
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -1033,6 +1058,14 @@
       "pa": 1,
       "th": 19,
       "o": 67
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 120,
+      "pa": 2,
+      "th": 19,
+      "o": 68
      }
     ],
     "dif": [
@@ -1042,6 +1075,13 @@
       "t": 141,
       "da": 18,
       "o": 35
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 148,
+      "da": 11,
+      "o": 75
      }
     ]
    },
@@ -1164,7 +1204,24 @@
     "tag": "#JP9GP2PG",
     "pos": 23,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 142,
+      "pa": 23,
+      "th": 19,
+      "o": 72
+     },
+     {
+      "s": 1,
+      "d": 22,
+      "t": 24,
+      "pa": 2,
+      "th": 19,
+      "o": 73
+     }
+    ],
     "dif": [
      {
       "s": 2,
@@ -1309,7 +1366,24 @@
     "tag": "#2L8YY9JY2",
     "pos": 30,
     "th": 17,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 115,
+      "pa": 30,
+      "th": 17,
+      "o": 70
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 152,
+      "pa": 29,
+      "th": 18,
+      "o": 71
+     }
+    ],
     "dif": []
    }
   ]

@@ -928,11 +928,6 @@
     "trofei": 1168,
     "clan": "I Subarubaracca"
    },
-   "• Roby D •": {
-    "lega": "Legend II",
-    "trofei": 1048,
-    "clan": "I Subarubaracca"
-   },
    "Don Arox": {
     "lega": "Legend II",
     "trofei": 755,
@@ -946,6 +941,11 @@
    "DarkHawk": {
     "lega": "Legend II",
     "trofei": 327,
+    "clan": "I Subarubaracca"
+   },
+   "Mast3rPlay": {
+    "lega": "Legend II",
+    "trofei": 0,
     "clan": "I Subarubaracca"
    },
    "Cinghiale32": {
@@ -1038,24 +1038,19 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "GG": {
-    "lega": "Electro 33",
-    "trofei": 672,
-    "clan": "I Subarubaracca"
-   },
    "hummer": {
     "lega": "Electro 33",
     "trofei": 553,
     "clan": "I Subarubaracca"
    },
+   "ethan e noah": {
+    "lega": "Electro 33",
+    "trofei": 398,
+    "clan": "I Subarubaracca"
+   },
    "SAM": {
     "lega": "Electro 33",
     "trofei": 339,
-    "clan": "I Subarubaracca"
-   },
-   "ethan e noah": {
-    "lega": "Electro 33",
-    "trofei": 332,
     "clan": "I Subarubaracca"
    },
    "Gladiatore": {
@@ -1085,7 +1080,7 @@
    },
    "♦️CIP♥️": {
     "lega": "Dragon 30",
-    "trofei": 570,
+    "trofei": 587,
     "clan": "I Subarubaracca"
    },
    "Mast3rPlay 2nd": {
@@ -1096,11 +1091,6 @@
    "SIMO03": {
     "lega": "Dragon 28",
     "trofei": 209,
-    "clan": "I Subarubaracca"
-   },
-   "PurplePier": {
-    "lega": "Valkyrie 15",
-    "trofei": 368,
     "clan": "I Subarubaracca"
    },
    "Spidey$": {
@@ -1163,11 +1153,6 @@
     "trofei": 0,
     "clan": "LJMT"
    },
-   "Luma-2": {
-    "lega": "Witch 17",
-    "trofei": 0,
-    "clan": "LJMT"
-   },
    "Andreableeee": {
     "lega": "Unranked",
     "trofei": 0,
@@ -1203,6 +1188,16 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "• Roby D •": {
+    "lega": "Legend II",
+    "trofei": 1048,
+    "clan": "I Subarubaracca"
+   },
+   "GG": {
+    "lega": "Electro 33",
+    "trofei": 752,
+    "clan": "I Subarubaracca"
+   },
    "THE KRAKEN3": {
     "lega": "Dragon 30",
     "trofei": 240,
@@ -1227,6 +1222,11 @@
     "lega": "Titan 27",
     "trofei": 461,
     "clan": "LJMT"
+   },
+   "Luma-2": {
+    "lega": "Witch 17",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
    }
   }
  }
