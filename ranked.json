@@ -930,7 +930,7 @@
    },
    "PIER": {
     "lega": "Legend II",
-    "trofei": 648,
+    "trofei": 659,
     "clan": "I Subarubaracca"
    },
    "DarkHawk": {
@@ -1028,14 +1028,14 @@
     "trofei": 553,
     "clan": "I Subarubaracca"
    },
+   "SAM": {
+    "lega": "Electro 33",
+    "trofei": 435,
+    "clan": "I Subarubaracca"
+   },
    "ethan e noah": {
     "lega": "Electro 33",
     "trofei": 407,
-    "clan": "I Subarubaracca"
-   },
-   "SAM": {
-    "lega": "Electro 33",
-    "trofei": 395,
     "clan": "I Subarubaracca"
    },
    "Gladiatore": {
@@ -1120,7 +1120,7 @@
    },
    "Luma": {
     "lega": "Legend III",
-    "trofei": 109,
+    "trofei": 124,
     "clan": "LJMT"
    },
    "bupalo2": {

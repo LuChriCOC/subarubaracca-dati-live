@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-01T16:37:48Z",
+ "aggiornato": "2027-01-01T17:37:48Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -17,7 +17,7 @@
      "completati": 5,
      "attacchi": 127,
      "distretti": 47,
-     "player": 22,
+     "player": 23,
      "med_att": 0,
      "med_dif": 0
     }
@@ -242,6 +242,16 @@
      "att": 2,
      "lim": 6,
      "oro": 9198
+    },
+    {
+     "nome": "Spidey$",
+     "tag": "#GY00QVQQY",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 0,
+     "lim": 5,
+     "oro": 0
     }
    ],
    "assenti": [
@@ -332,10 +342,6 @@
     {
      "nome": "SIMO03",
      "tag": "#8UP8QG90U"
-    },
-    {
-     "nome": "Spidey$",
-     "tag": "#GY00QVQQY"
     },
     {
      "nome": "THE KRAKEN2",
