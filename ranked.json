@@ -1003,11 +1003,6 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "Guts": {
-    "lega": "Dragon 29",
-    "trofei": 505,
-    "clan": "I Subarubaracca"
-   },
    "Luma-3": {
     "lega": "Unranked",
     "trofei": 0,
@@ -1070,7 +1065,7 @@
    },
    "Luma": {
     "lega": "Legend III",
-    "trofei": 124,
+    "trofei": 144,
     "clan": "LJMT"
    },
    "Mal75": {
@@ -1106,16 +1101,6 @@
    "milk": {
     "lega": "Dragon 29",
     "trofei": 215,
-    "clan": "LJMT"
-   },
-   "Bruno": {
-    "lega": "Dragon 28",
-    "trofei": 111,
-    "clan": "LJMT"
-   },
-   "Giulia": {
-    "lega": "Titan 25",
-    "trofei": 186,
     "clan": "LJMT"
    },
    "___Samu___": {
@@ -1208,6 +1193,11 @@
     "trofei": 587,
     "clan": "I Subarubaracca"
    },
+   "Bruno": {
+    "lega": "Dragon 28",
+    "trofei": 111,
+    "clan": "LJMT"
+   },
    "⚔️Trouble-2⚔️": {
     "lega": "Electro 31",
     "trofei": 77,
@@ -1216,6 +1206,11 @@
    "Temistocle25": {
     "lega": "Titan 27",
     "trofei": 0,
+    "clan": "LJMT"
+   },
+   "Giulia": {
+    "lega": "Titan 25",
+    "trofei": 186,
     "clan": "LJMT"
    },
    "Banned_Paul": {
