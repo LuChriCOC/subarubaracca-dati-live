@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-01T14:07:48Z",
+ "aggiornato": "2027-01-01T15:07:49Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,12 +12,12 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 459737,
+     "oro": 486647,
      "raid": 4,
      "completati": 4,
-     "attacchi": 105,
-     "distretti": 40,
-     "player": 20,
+     "attacchi": 112,
+     "distretti": 42,
+     "player": 21,
      "med_att": 0,
      "med_dif": 0
     }
@@ -164,6 +164,16 @@
      "oro": 22682
     },
     {
+     "nome": "LoRyXD16",
+     "tag": "#8GV2CCU2V",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 22615
+    },
+    {
      "nome": "Davide",
      "tag": "#9CYLG928",
      "in": [
@@ -214,14 +224,14 @@
      "oro": 9198
     },
     {
-     "nome": "LoRyXD16",
-     "tag": "#8GV2CCU2V",
+     "nome": "Petonella",
+     "tag": "#GUQYVLPVU",
      "in": [
       "I Subarubaracca"
      ],
-     "att": 0,
+     "att": 1,
      "lim": 5,
-     "oro": 0
+     "oro": 4295
     }
    ],
    "assenti": [

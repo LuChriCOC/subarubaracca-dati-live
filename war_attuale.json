@@ -2,7 +2,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2027-01-01T14:07:47Z",
+  "visto": "2027-01-01T15:07:47Z",
   "stato": "inWar",
   "id": "20261230T224120.000Z",
   "inizio": "20261231T214120.000Z",
@@ -13,9 +13,9 @@
   "stelle": 23,
   "pc": 79.1,
   "attacchi": 10,
-  "stelle_av": 21,
-  "pc_av": 75.5,
-  "attacchi_av": 9,
+  "stelle_av": 26,
+  "pc_av": 92.9,
+  "attacchi_av": 12,
   "stemma_av": "iuO1vfXLuwJ50oDnnMN5EK4NrptlJF5QYQJVbUEKhkM",
   "livello_av": 29,
   "player": [
@@ -42,7 +42,15 @@
       "o": 6
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 174,
+      "da": 1,
+      "o": 20
+     }
+    ]
    },
    {
     "nome": "Cinghiale_32",
@@ -204,7 +212,15 @@
       "o": 8
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 59,
+      "t": 70,
+      "da": 8,
+      "o": 21
+     }
+    ]
    },
    {
     "nome": "Damiano2",
@@ -219,6 +235,13 @@
       "t": 82,
       "da": 8,
       "o": 17
+     },
+     {
+      "s": 2,
+      "d": 80,
+      "t": 126,
+      "da": 9,
+      "o": 22
      }
     ]
    },
@@ -260,7 +283,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2027-01-01T14:07:47Z",
+  "visto": "2027-01-01T15:07:47Z",
   "stato": "inWar",
   "id": "20261230T223920.000Z",
   "inizio": "20261231T213920.000Z",
@@ -537,7 +560,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2027-01-01T14:07:47Z",
+  "visto": "2027-01-01T15:07:47Z",
   "stato": "inWar",
   "id": "20261230T224029.000Z",
   "inizio": "20261231T214029.000Z",
@@ -548,9 +571,9 @@
   "stelle": 90,
   "pc": 100.0,
   "attacchi": 43,
-  "stelle_av": 84,
-  "pc_av": 93.3,
-  "attacchi_av": 37,
+  "stelle_av": 90,
+  "pc_av": 100.0,
+  "attacchi_av": 43,
   "stemma_av": "lw2hwCaxtDLrT24u1r5iNy-Xn2dYbiMxOnXNK7Esstw",
   "livello_av": 28,
   "player": [
@@ -584,6 +607,20 @@
       "t": 100,
       "da": 8,
       "o": 42
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 145,
+      "da": 3,
+      "o": 83
+     },
+     {
+      "s": 2,
+      "d": 77,
+      "t": 148,
+      "da": 19,
+      "o": 85
      }
     ]
    },
@@ -624,6 +661,13 @@
       "t": 106,
       "da": 15,
       "o": 55
+     },
+     {
+      "s": 2,
+      "d": 97,
+      "t": 169,
+      "da": 19,
+      "o": 86
      }
     ]
    },
@@ -664,6 +708,13 @@
       "t": 70,
       "da": 15,
       "o": 48
+     },
+     {
+      "s": 2,
+      "d": 95,
+      "t": 174,
+      "da": 3,
+      "o": 84
      }
     ]
    },
@@ -1420,7 +1471,15 @@
       "o": 62
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 91,
+      "da": 14,
+      "o": 81
+     }
+    ]
    },
    {
     "nome": "Mast3rPlay 2nd",
@@ -1445,7 +1504,15 @@
       "o": 71
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 94,
+      "da": 14,
+      "o": 82
+     }
+    ]
    }
   ]
  }

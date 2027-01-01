@@ -960,7 +960,7 @@
    },
    "Hope": {
     "lega": "Legend III",
-    "trofei": 1054,
+    "trofei": 1079,
     "clan": "I Subarubaracca"
    },
    "zelda": {
@@ -1088,6 +1088,16 @@
     "trofei": 209,
     "clan": "I Subarubaracca"
    },
+   "Petonella": {
+    "lega": "Titan 27",
+    "trofei": 461,
+    "clan": "I Subarubaracca"
+   },
+   "PurplePier": {
+    "lega": "Valkyrie 15",
+    "trofei": 408,
+    "clan": "I Subarubaracca"
+   },
    "Spidey$": {
     "lega": "Unranked",
     "trofei": 0,
@@ -1150,11 +1160,6 @@
    },
    "___Samu___": {
     "lega": "P.E.K.K.A 22",
-    "trofei": 0,
-    "clan": "LJMT"
-   },
-   "Luma-2": {
-    "lega": "Witch 17",
     "trofei": 0,
     "clan": "LJMT"
    },
@@ -1223,10 +1228,10 @@
     "trofei": 0,
     "clan": "LJMT"
    },
-   "Petonella": {
-    "lega": "Titan 27",
-    "trofei": 461,
-    "clan": "LJMT"
+   "Luma-2": {
+    "lega": "Witch 17",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
    }
   }
  }
