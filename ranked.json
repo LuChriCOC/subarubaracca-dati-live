@@ -918,6 +918,11 @@
    }
   },
   "2027-01": {
+   "Damiano": {
+    "lega": "Legend I",
+    "trofei": 5000,
+    "clan": "I Subarubaracca"
+   },
    "PetoKappa": {
     "lega": "Legend II",
     "trofei": 1168,
@@ -925,7 +930,7 @@
    },
    "• Roby D •": {
     "lega": "Legend II",
-    "trofei": 1032,
+    "trofei": 1048,
     "clan": "I Subarubaracca"
    },
    "Don Arox": {
@@ -955,7 +960,7 @@
    },
    "LoRyXD16": {
     "lega": "Legend III",
-    "trofei": 939,
+    "trofei": 954,
     "clan": "I Subarubaracca"
    },
    "zelda": {
@@ -985,7 +990,7 @@
    },
    "Sandrone": {
     "lega": "Legend III",
-    "trofei": 293,
+    "trofei": 323,
     "clan": "I Subarubaracca"
    },
    "Cinghiale_32": {
@@ -1053,6 +1058,11 @@
     "trofei": 239,
     "clan": "I Subarubaracca"
    },
+   "⚔️Trouble⚔️": {
+    "lega": "Electro 33",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
    "il Greco": {
     "lega": "Electro 32",
     "trofei": 227,
@@ -1061,11 +1071,6 @@
    "☠️☠️IT☠️☠️FF": {
     "lega": "Electro 32",
     "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "⚔️Trouble-2⚔️": {
-    "lega": "Electro 31",
-    "trofei": 52,
     "clan": "I Subarubaracca"
    },
    "Davide": {
@@ -1188,22 +1193,12 @@
     "trofei": 0,
     "clan": "LJMT"
    },
-   "Damiano": {
-    "lega": "Legend I",
-    "trofei": 5000,
-    "clan": "I Subarubaracca"
-   },
    "Broccolo FF": {
     "lega": "Legend III",
     "trofei": 826,
     "clan": "I Subarubaracca"
    },
    "Claude Monet": {
-    "lega": "Electro 33",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "⚔️Trouble⚔️": {
     "lega": "Electro 33",
     "trofei": 0,
     "clan": "I Subarubaracca"
@@ -1218,6 +1213,11 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
+   "⚔️Trouble-2⚔️": {
+    "lega": "Electro 31",
+    "trofei": 52,
+    "clan": "I Subarubaracca"
+   },
    "Temistocle25": {
     "lega": "Titan 27",
     "trofei": 0,
@@ -1225,7 +1225,7 @@
    },
    "Petonella": {
     "lega": "Titan 27",
-    "trofei": 443,
+    "trofei": 461,
     "clan": "LJMT"
    }
   }

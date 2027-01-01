@@ -2,7 +2,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2027-01-01T09:07:47Z",
+  "visto": "2027-01-01T10:07:46Z",
   "stato": "inWar",
   "id": "20261230T224120.000Z",
   "inizio": "20261231T214120.000Z",
@@ -10,12 +10,12 @@
   "dimensione": 10,
   "attacchi_per_player": 2,
   "avversario": "OLOMOUC ARMY",
-  "stelle": 16,
-  "pc": 58.7,
-  "attacchi": 6,
-  "stelle_av": 13,
-  "pc_av": 48.1,
-  "attacchi_av": 5,
+  "stelle": 20,
+  "pc": 68.8,
+  "attacchi": 8,
+  "stelle_av": 16,
+  "pc_av": 58.1,
+  "attacchi_av": 6,
   "stemma_av": "iuO1vfXLuwJ50oDnnMN5EK4NrptlJF5QYQJVbUEKhkM",
   "livello_av": 29,
   "player": [
@@ -187,15 +187,40 @@
     "tag": "#GUQYVLPVU",
     "pos": 10,
     "th": 15,
-    "att": [],
-    "dif": []
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 138,
+      "pa": 9,
+      "th": 17,
+      "o": 12
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 131,
+      "pa": 8,
+      "th": 18,
+      "o": 13
+     }
+    ],
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 118,
+      "da": 9,
+      "o": 14
+     }
+    ]
    }
   ]
  },
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2027-01-01T09:07:47Z",
+  "visto": "2027-01-01T10:07:46Z",
   "stato": "inWar",
   "id": "20261230T223920.000Z",
   "inizio": "20261231T213920.000Z",
@@ -203,12 +228,12 @@
   "dimensione": 10,
   "attacchi_per_player": 2,
   "avversario": "The Tiger",
-  "stelle": 0,
-  "pc": 0.0,
-  "attacchi": 0,
-  "stelle_av": 9,
-  "pc_av": 30.0,
-  "attacchi_av": 3,
+  "stelle": 12,
+  "pc": 40.0,
+  "attacchi": 4,
+  "stelle_av": 14,
+  "pc_av": 46.9,
+  "attacchi_av": 5,
   "stemma_av": "2oCHCPnK7fjG99D0fb-EHrLnun0-F7IthLsif_Ux3HQ",
   "livello_av": 20,
   "player": [
@@ -241,7 +266,24 @@
     "tag": "#RPPUJJGU",
     "pos": 3,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 168,
+      "pa": 1,
+      "th": 19,
+      "o": 4
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 169,
+      "pa": 2,
+      "th": 19,
+      "o": 8
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -257,7 +299,24 @@
     "tag": "#QJLUJG0CJ",
     "pos": 4,
     "th": 18,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 143,
+      "pa": 4,
+      "th": 18,
+      "o": 7
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 133,
+      "pa": 6,
+      "th": 18,
+      "o": 9
+     }
+    ],
     "dif": []
    },
    {
@@ -298,7 +357,15 @@
     "pos": 8,
     "th": 17,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 69,
+      "t": 70,
+      "da": 7,
+      "o": 6
+     }
+    ]
    },
    {
     "nome": "Banned_Paul",
@@ -306,7 +373,15 @@
     "pos": 9,
     "th": 16,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 113,
+      "da": 7,
+      "o": 5
+     }
+    ]
    },
    {
     "nome": "Luma-2",
@@ -321,7 +396,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2027-01-01T09:07:47Z",
+  "visto": "2027-01-01T10:07:46Z",
   "stato": "inWar",
   "id": "20261230T224029.000Z",
   "inizio": "20261231T214029.000Z",
@@ -329,12 +404,12 @@
   "dimensione": 30,
   "attacchi_per_player": 2,
   "avversario": "Η ΜΑΥΡΗ ΣΦΙΓΓΑ",
-  "stelle": 47,
-  "pc": 52.8,
-  "attacchi": 16,
-  "stelle_av": 47,
-  "pc_av": 58.5,
-  "attacchi_av": 18,
+  "stelle": 53,
+  "pc": 59.5,
+  "attacchi": 18,
+  "stelle_av": 66,
+  "pc_av": 80.7,
+  "attacchi_av": 25,
   "stemma_av": "lw2hwCaxtDLrT24u1r5iNy-Xn2dYbiMxOnXNK7Esstw",
   "livello_av": 28,
   "player": [
@@ -344,7 +419,15 @@
     "pos": 1,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 100,
+      "da": 8,
+      "o": 42
+     }
+    ]
    },
    {
     "nome": "PIER",
@@ -384,8 +467,33 @@
     "tag": "#QGQYR999P",
     "pos": 3,
     "th": 19,
-    "att": [],
-    "dif": []
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 89,
+      "pa": 14,
+      "th": 19,
+      "o": 40
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 105,
+      "pa": 15,
+      "th": 19,
+      "o": 41
+     }
+    ],
+    "dif": [
+     {
+      "s": 2,
+      "d": 93,
+      "t": 159,
+      "da": 9,
+      "o": 39
+     }
+    ]
    },
    {
     "nome": "THE KRAKEN",
@@ -426,7 +534,15 @@
       "o": 1
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 104,
+      "da": 2,
+      "o": 36
+     }
+    ]
    },
    {
     "nome": "Petos",
@@ -540,7 +656,15 @@
     "pos": 12,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 151,
+      "da": 8,
+      "o": 43
+     }
+    ]
    },
    {
     "nome": "PetoKappa",
@@ -589,7 +713,15 @@
       "o": 10
      }
     ],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 87,
+      "da": 25,
+      "o": 38
+     }
+    ]
    },
    {
     "nome": "poa",
@@ -655,7 +787,15 @@
     "pos": 18,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 2,
+      "d": 72,
+      "t": 141,
+      "da": 18,
+      "o": 35
+     }
+    ]
    },
    {
     "nome": "bupalo2",
@@ -809,7 +949,15 @@
     "pos": 26,
     "th": 19,
     "att": [],
-    "dif": []
+    "dif": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 133,
+      "da": 27,
+      "o": 37
+     }
+    ]
    },
    {
     "nome": "and66nav",
