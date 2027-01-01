@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-01T20:57:44Z",
+ "aggiornato": "2027-01-01T21:07:52Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -318,6 +318,10 @@
      "tag": "#CCUVGGV9"
     },
     {
+     "nome": "Broccolo FF",
+     "tag": "#LRC22VRP"
+    },
+    {
      "nome": "Cinghiale32",
      "tag": "#8U2VYJ80"
     },
@@ -326,16 +330,16 @@
      "tag": "#GPCG8PRRG"
     },
     {
+     "nome": "Claude Monet",
+     "tag": "#2PY2YVYG9"
+    },
+    {
      "nome": "Damiano",
      "tag": "#YJU8VVRY2"
     },
     {
      "nome": "Don Arox",
      "tag": "#2QQ90QU2C"
-    },
-    {
-     "nome": "ethan e noah",
-     "tag": "#JP9GP2PG"
     },
     {
      "nome": "Gladiatore",
@@ -354,10 +358,6 @@
      "tag": "#22088Y2Y8"
     },
     {
-     "nome": "Mast3rPlay 2nd",
-     "tag": "#2L8YY9JY2"
-    },
-    {
      "nome": "SIMO03",
      "tag": "#8UP8QG90U"
     },
@@ -372,10 +372,6 @@
     {
      "nome": "☠️☠️IT☠️☠️FF",
      "tag": "#YU8YURG2Y"
-    },
-    {
-     "nome": "♦️CIP♥️",
-     "tag": "#V80C88G2"
     }
    ]
   },
