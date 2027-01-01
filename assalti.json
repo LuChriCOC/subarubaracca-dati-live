@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-01T19:47:48Z",
+ "aggiornato": "2027-01-01T19:57:48Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,11 +12,11 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 682341,
+     "oro": 711367,
      "raid": 6,
      "completati": 6,
-     "attacchi": 155,
-     "distretti": 57,
+     "attacchi": 162,
+     "distretti": 61,
      "player": 28,
      "med_att": 0,
      "med_dif": 0
@@ -82,6 +82,16 @@
      "att": 6,
      "lim": 6,
      "oro": 29996
+    },
+    {
+     "nome": "Lam75",
+     "tag": "#G22G800GJ",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 28052
     },
     {
      "nome": "Luma",
@@ -274,14 +284,14 @@
      "oro": 19512
     },
     {
-     "nome": "Lam75",
-     "tag": "#G22G800GJ",
+     "nome": "Guts",
+     "tag": "#GRPLGCJQJ",
      "in": [
       "I Subarubaracca"
      ],
-     "att": 2,
+     "att": 4,
      "lim": 6,
-     "oro": 11679
+     "oro": 15063
     },
     {
      "nome": "THE KRAKEN",
@@ -292,16 +302,6 @@
      "att": 2,
      "lim": 6,
      "oro": 9198
-    },
-    {
-     "nome": "Guts",
-     "tag": "#GRPLGCJQJ",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 1,
-     "lim": 5,
-     "oro": 2410
     }
    ],
    "assenti": [
