@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-01T10:07:47Z",
+ "aggiornato": "2027-01-01T11:07:49Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,12 +12,12 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 118187,
-     "raid": 1,
-     "completati": 1,
-     "attacchi": 27,
-     "distretti": 10,
-     "player": 6,
+     "oro": 230838,
+     "raid": 2,
+     "completati": 2,
+     "attacchi": 51,
+     "distretti": 20,
+     "player": 9,
      "med_att": 0,
      "med_dif": 0
     }
@@ -32,6 +32,36 @@
      "att": 6,
      "lim": 6,
      "oro": 31748
+    },
+    {
+     "nome": "PetoKappa",
+     "tag": "#GRJ90UY2U",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 31179
+    },
+    {
+     "nome": "⚔️Trouble⚔️",
+     "tag": "#GLVLQ0U8C",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 29996
+    },
+    {
+     "nome": "Luma",
+     "tag": "#Q9JPRL9GQ",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 27594
     },
     {
      "nome": "⚔️Trouble-2⚔️",
@@ -54,6 +84,16 @@
      "oro": 25901
     },
     {
+     "nome": "mementomori",
+     "tag": "#QQRQ9YGYQ",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 23882
+    },
+    {
      "nome": "bupalo2",
      "tag": "#LUPU8GJ9L",
      "in": [
@@ -72,16 +112,6 @@
      "att": 3,
      "lim": 6,
      "oro": 12168
-    },
-    {
-     "nome": "⚔️Trouble⚔️",
-     "tag": "#GLVLQ0U8C",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 0,
-     "lim": 5,
-     "oro": 0
     }
    ],
    "assenti": [
@@ -90,12 +120,20 @@
      "tag": "#QJG9URP8G"
     },
     {
+     "nome": "Andrea",
+     "tag": "#RPPUJJGU"
+    },
+    {
      "nome": "Andreableee",
      "tag": "#R8280LQU2"
     },
     {
      "nome": "AtTiTuDePrObLeM",
      "tag": "#CCUVGGV9"
+    },
+    {
+     "nome": "Beast",
+     "tag": "#Q2JCV890C"
     },
     {
      "nome": "bupalo",
@@ -134,6 +172,10 @@
      "tag": "#QC282Y9U9"
     },
     {
+     "nome": "Gladiatore",
+     "tag": "#QJLUJG0CJ"
+    },
+    {
      "nome": "Hope",
      "tag": "#VJRJUUVC"
     },
@@ -154,10 +196,6 @@
      "tag": "#8GV2CCU2V"
     },
     {
-     "nome": "Luma",
-     "tag": "#Q9JPRL9GQ"
-    },
-    {
      "nome": "Luma-3",
      "tag": "#GQP8U8UC9"
     },
@@ -168,14 +206,6 @@
     {
      "nome": "Mast3rPlay 2nd",
      "tag": "#2L8YY9JY2"
-    },
-    {
-     "nome": "mementomori",
-     "tag": "#QQRQ9YGYQ"
-    },
-    {
-     "nome": "PetoKappa",
-     "tag": "#GRJ90UY2U"
     },
     {
      "nome": "PigsKing32",

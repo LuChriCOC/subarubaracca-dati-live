@@ -965,12 +965,17 @@
    },
    "zelda": {
     "lega": "Legend III",
-    "trofei": 920,
+    "trofei": 950,
     "clan": "I Subarubaracca"
    },
    "mementomori": {
     "lega": "Legend III",
     "trofei": 909,
+    "clan": "I Subarubaracca"
+   },
+   "Andrea": {
+    "lega": "Legend III",
+    "trofei": 872,
     "clan": "I Subarubaracca"
    },
    "poa": {
@@ -991,6 +996,11 @@
    "Sandrone": {
     "lega": "Legend III",
     "trofei": 323,
+    "clan": "I Subarubaracca"
+   },
+   "Beast": {
+    "lega": "Legend III",
+    "trofei": 313,
     "clan": "I Subarubaracca"
    },
    "Cinghiale_32": {
@@ -1053,14 +1063,14 @@
     "trofei": 332,
     "clan": "I Subarubaracca"
    },
+   "Gladiatore": {
+    "lega": "Electro 33",
+    "trofei": 324,
+    "clan": "I Subarubaracca"
+   },
    "and66nav": {
     "lega": "Electro 33",
     "trofei": 239,
-    "clan": "I Subarubaracca"
-   },
-   "⚔️Trouble⚔️": {
-    "lega": "Electro 33",
-    "trofei": 0,
     "clan": "I Subarubaracca"
    },
    "il Greco": {
@@ -1118,24 +1128,14 @@
     "trofei": 975,
     "clan": "LJMT"
    },
-   "Andrea": {
-    "lega": "Legend III",
-    "trofei": 872,
-    "clan": "LJMT"
-   },
    "Petos": {
     "lega": "Legend III",
-    "trofei": 405,
+    "trofei": 475,
     "clan": "LJMT"
    },
    "bupalo2": {
     "lega": "Legend III",
     "trofei": 0,
-    "clan": "LJMT"
-   },
-   "Gladiatore": {
-    "lega": "Electro 33",
-    "trofei": 324,
     "clan": "LJMT"
    },
    "THE KRAKEN3": {
@@ -1203,9 +1203,9 @@
     "trofei": 0,
     "clan": "I Subarubaracca"
    },
-   "Beast": {
-    "lega": "Legend III",
-    "trofei": 313,
+   "⚔️Trouble⚔️": {
+    "lega": "Electro 33",
+    "trofei": 0,
     "clan": "I Subarubaracca"
    },
    "Damiano2": {
