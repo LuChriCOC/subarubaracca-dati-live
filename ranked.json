@@ -1078,11 +1078,6 @@
     "trofei": 209,
     "clan": "I Subarubaracca"
    },
-   "Spidey$": {
-    "lega": "Unranked",
-    "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
    "Luma-3": {
     "lega": "Unranked",
     "trofei": 0,
@@ -1110,7 +1105,7 @@
    },
    "Petos": {
     "lega": "Legend III",
-    "trofei": 530,
+    "trofei": 570,
     "clan": "LJMT"
    },
    "Beast": {
@@ -1205,7 +1200,7 @@
    },
    "• Roby D •": {
     "lega": "Legend II",
-    "trofei": 1048,
+    "trofei": 1062,
     "clan": "I Subarubaracca"
    },
    "GG": {
@@ -1220,6 +1215,11 @@
    },
    "Damiano2": {
     "lega": "P.E.K.K.A 23",
+    "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "Spidey$": {
+    "lega": "Unranked",
     "trofei": 0,
     "clan": "I Subarubaracca"
    },

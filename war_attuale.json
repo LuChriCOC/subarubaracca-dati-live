@@ -2,7 +2,7 @@
  "Subaru-eSport": {
   "clan": "Subaru-eSport",
   "tag": "#2JQRJ2U2C",
-  "visto": "2027-01-01T17:37:46Z",
+  "visto": "2027-01-01T18:07:44Z",
   "stato": "inWar",
   "id": "20261230T224120.000Z",
   "inizio": "20261231T214120.000Z",
@@ -13,9 +13,9 @@
   "stelle": 27,
   "pc": 90.0,
   "attacchi": 12,
-  "stelle_av": 26,
-  "pc_av": 92.9,
-  "attacchi_av": 12,
+  "stelle_av": 27,
+  "pc_av": 94.9,
+  "attacchi_av": 13,
   "stemma_av": "iuO1vfXLuwJ50oDnnMN5EK4NrptlJF5QYQJVbUEKhkM",
   "livello_av": 29,
   "player": [
@@ -259,6 +259,13 @@
       "t": 126,
       "da": 9,
       "o": 22
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 97,
+      "da": 7,
+      "o": 25
      }
     ]
    },
@@ -300,7 +307,7 @@
  "LJMT": {
   "clan": "LJMT",
   "tag": "#2R2L22YU2",
-  "visto": "2027-01-01T17:37:46Z",
+  "visto": "2027-01-01T18:07:44Z",
   "stato": "inWar",
   "id": "20261230T223920.000Z",
   "inizio": "20261231T213920.000Z",
@@ -308,9 +315,9 @@
   "dimensione": 10,
   "attacchi_per_player": 2,
   "avversario": "The Tiger",
-  "stelle": 29,
-  "pc": 96.9,
-  "attacchi": 11,
+  "stelle": 30,
+  "pc": 100.0,
+  "attacchi": 18,
   "stelle_av": 30,
   "pc_av": 100.0,
   "attacchi_av": 18,
@@ -322,7 +329,24 @@
     "tag": "#YLLQ9RJ9Y",
     "pos": 1,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 91,
+      "pa": 2,
+      "th": 19,
+      "o": 32
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 113,
+      "pa": 3,
+      "th": 19,
+      "o": 35
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -338,7 +362,24 @@
     "tag": "#Q9JPRL9GQ",
     "pos": 2,
     "th": 19,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 124,
+      "pa": 3,
+      "th": 19,
+      "o": 31
+     },
+     {
+      "s": 3,
+      "d": 100,
+      "t": 103,
+      "pa": 2,
+      "th": 19,
+      "o": 34
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -427,7 +468,16 @@
     "tag": "#QJL9P9P",
     "pos": 5,
     "th": 18,
-    "att": [],
+    "att": [
+     {
+      "s": 1,
+      "d": 74,
+      "t": 137,
+      "pa": 3,
+      "th": 19,
+      "o": 30
+     }
+    ],
     "dif": [
      {
       "s": 3,
@@ -537,7 +587,16 @@
     "tag": "#2Q9QCUU9U",
     "pos": 8,
     "th": 17,
-    "att": [],
+    "att": [
+     {
+      "s": 3,
+      "d": 100,
+      "t": 141,
+      "pa": 8,
+      "th": 17,
+      "o": 33
+     }
+    ],
     "dif": [
      {
       "s": 2,
@@ -615,6 +674,14 @@
       "pa": 10,
       "th": 15,
       "o": 22
+     },
+     {
+      "s": 1,
+      "d": 32,
+      "t": 87,
+      "pa": 1,
+      "th": 19,
+      "o": 36
      }
     ],
     "dif": [
@@ -632,7 +699,7 @@
  "I Subarubaracca": {
   "clan": "I Subarubaracca",
   "tag": "#2Q9208QQV",
-  "visto": "2027-01-01T17:37:46Z",
+  "visto": "2027-01-01T18:07:44Z",
   "stato": "inWar",
   "id": "20261230T224029.000Z",
   "inizio": "20261231T214029.000Z",
@@ -642,7 +709,7 @@
   "avversario": "Η ΜΑΥΡΗ ΣΦΙΓΓΑ",
   "stelle": 90,
   "pc": 100.0,
-  "attacchi": 44,
+  "attacchi": 45,
   "stelle_av": 90,
   "pc_av": 100.0,
   "attacchi_av": 47,
@@ -1531,6 +1598,14 @@
       "pa": 4,
       "th": 19,
       "o": 91
+     },
+     {
+      "s": 2,
+      "d": 98,
+      "t": 180,
+      "pa": 9,
+      "th": 19,
+      "o": 92
      }
     ],
     "dif": [
