@@ -968,11 +968,6 @@
     "trofei": 900,
     "clan": "I Subarubaracca"
    },
-   "Andrea": {
-    "lega": "Legend III",
-    "trofei": 883,
-    "clan": "I Subarubaracca"
-   },
    "THE KRAKEN2": {
     "lega": "Legend III",
     "trofei": 345,
@@ -996,11 +991,6 @@
    "bupalo": {
     "lega": "Legend III",
     "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "Gladiatore": {
-    "lega": "Electro 33",
-    "trofei": 324,
     "clan": "I Subarubaracca"
    },
    "Claude Monet": {
@@ -1051,6 +1041,11 @@
    "Andrea ? ? ? ?": {
     "lega": "Legend III",
     "trofei": 991,
+    "clan": "LJMT"
+   },
+   "Andrea": {
+    "lega": "Legend III",
+    "trofei": 883,
     "clan": "LJMT"
    },
    "MaChri": {
@@ -1143,11 +1138,6 @@
     "trofei": 0,
     "clan": "LJMT"
    },
-   "Banned_Paul": {
-    "lega": "Unranked",
-    "trofei": 0,
-    "clan": "LJMT"
-   },
    "• Roby D •": {
     "lega": "Legend II",
     "trofei": 1062,
@@ -1171,6 +1161,11 @@
    "SIMO03": {
     "lega": "Dragon 28",
     "trofei": 232,
+    "clan": "I Subarubaracca"
+   },
+   "Gladiatore": {
+    "lega": "Electro 33",
+    "trofei": 324,
     "clan": "I Subarubaracca"
    },
    "THE KRAKEN3": {
@@ -1220,6 +1215,11 @@
    },
    "Temistocle25": {
     "lega": "Titan 27",
+    "trofei": 0,
+    "clan": "LJMT"
+   },
+   "Banned_Paul": {
+    "lega": "Unranked",
     "trofei": 0,
     "clan": "LJMT"
    },

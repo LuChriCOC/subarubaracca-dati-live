@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-01T21:17:48Z",
+ "aggiornato": "2027-01-01T21:27:51Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -306,10 +306,6 @@
    ],
    "assenti": [
     {
-     "nome": "Andrea",
-     "tag": "#RPPUJJGU"
-    },
-    {
      "nome": "Andreableee",
      "tag": "#R8280LQU2"
     },
@@ -340,10 +336,6 @@
     {
      "nome": "Don Arox",
      "tag": "#2QQ90QU2C"
-    },
-    {
-     "nome": "Gladiatore",
-     "tag": "#QJLUJG0CJ"
     },
     {
      "nome": "il Greco",
