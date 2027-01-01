@@ -940,7 +940,7 @@
    },
    "DarkHawk": {
     "lega": "Legend II",
-    "trofei": 350,
+    "trofei": 380,
     "clan": "I Subarubaracca"
    },
    "Mast3rPlay": {
@@ -1005,7 +1005,7 @@
    },
    "Lam75": {
     "lega": "Legend III",
-    "trofei": 228,
+    "trofei": 256,
     "clan": "I Subarubaracca"
    },
    "AtTiTuDePrObLeM": {
@@ -1026,11 +1026,6 @@
    "bupalo": {
     "lega": "Legend III",
     "trofei": 0,
-    "clan": "I Subarubaracca"
-   },
-   "hummer": {
-    "lega": "Electro 33",
-    "trofei": 553,
     "clan": "I Subarubaracca"
    },
    "ethan e noah": {
@@ -1173,14 +1168,9 @@
     "trofei": 0,
     "clan": "LJMT"
    },
-   "BH⚔️ClashLegend": {
-    "lega": "Unranked",
-    "trofei": 0,
-    "clan": "LJMT"
-   },
    "Broccolo FF": {
     "lega": "Legend III",
-    "trofei": 953,
+    "trofei": 985,
     "clan": "I Subarubaracca"
    },
    "Claude Monet": {
@@ -1211,6 +1201,11 @@
    "Damiano2": {
     "lega": "P.E.K.K.A 23",
     "trofei": 0,
+    "clan": "I Subarubaracca"
+   },
+   "hummer": {
+    "lega": "Electro 33",
+    "trofei": 553,
     "clan": "I Subarubaracca"
    },
    "Spidey$": {
