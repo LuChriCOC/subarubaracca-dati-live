@@ -938,11 +938,6 @@
     "trofei": 659,
     "clan": "I Subarubaracca"
    },
-   "DarkHawk": {
-    "lega": "Legend II",
-    "trofei": 380,
-    "clan": "I Subarubaracca"
-   },
    "Mast3rPlay": {
     "lega": "Legend II",
     "trofei": 0,
@@ -958,19 +953,9 @@
     "trofei": 1136,
     "clan": "I Subarubaracca"
    },
-   "Hope": {
-    "lega": "Legend III",
-    "trofei": 1079,
-    "clan": "I Subarubaracca"
-   },
    "mementomori": {
     "lega": "Legend III",
     "trofei": 956,
-    "clan": "I Subarubaracca"
-   },
-   "zelda": {
-    "lega": "Legend III",
-    "trofei": 950,
     "clan": "I Subarubaracca"
    },
    "poa": {
@@ -981,11 +966,6 @@
    "Andrea": {
     "lega": "Legend III",
     "trofei": 883,
-    "clan": "I Subarubaracca"
-   },
-   "MaChri": {
-    "lega": "Legend III",
-    "trofei": 646,
     "clan": "I Subarubaracca"
    },
    "THE KRAKEN2": {
@@ -1021,11 +1001,6 @@
    "Gladiatore": {
     "lega": "Electro 33",
     "trofei": 324,
-    "clan": "I Subarubaracca"
-   },
-   "and66nav": {
-    "lega": "Electro 33",
-    "trofei": 239,
     "clan": "I Subarubaracca"
    },
    "il Greco": {
@@ -1078,9 +1053,24 @@
     "trofei": 1168,
     "clan": "LJMT"
    },
+   "DarkHawk": {
+    "lega": "Legend II",
+    "trofei": 380,
+    "clan": "LJMT"
+   },
+   "Hope": {
+    "lega": "Legend III",
+    "trofei": 1079,
+    "clan": "LJMT"
+   },
    "Andrea ? ? ? ?": {
     "lega": "Legend III",
     "trofei": 991,
+    "clan": "LJMT"
+   },
+   "MaChri": {
+    "lega": "Legend III",
+    "trofei": 646,
     "clan": "LJMT"
    },
    "Petos": {
@@ -1188,6 +1178,11 @@
     "trofei": 1062,
     "clan": "I Subarubaracca"
    },
+   "zelda": {
+    "lega": "Legend III",
+    "trofei": 950,
+    "clan": "I Subarubaracca"
+   },
    "GG": {
     "lega": "Electro 33",
     "trofei": 752,
@@ -1207,6 +1202,11 @@
     "lega": "Electro 33",
     "trofei": 553,
     "clan": "I Subarubaracca"
+   },
+   "and66nav": {
+    "lega": "Electro 33",
+    "trofei": 239,
+    "clan": "LJMT"
    },
    "Spidey$": {
     "lega": "Unranked",
