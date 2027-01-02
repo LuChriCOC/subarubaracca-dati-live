@@ -923,14 +923,14 @@
     "trofei": 5000,
     "clan": "I Subarubaracca"
    },
+   "Don Arox": {
+    "lega": "Legend II",
+    "trofei": 1106,
+    "clan": "I Subarubaracca"
+   },
    "Tenebra": {
     "lega": "Legend II",
     "trofei": 1098,
-    "clan": "I Subarubaracca"
-   },
-   "Don Arox": {
-    "lega": "Legend II",
-    "trofei": 1026,
     "clan": "I Subarubaracca"
    },
    "PIER": {
@@ -1200,7 +1200,7 @@
    },
    "hummer": {
     "lega": "Electro 33",
-    "trofei": 661,
+    "trofei": 692,
     "clan": "I Subarubaracca"
    },
    "Spidey$": {
