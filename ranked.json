@@ -933,11 +933,6 @@
     "trofei": 931,
     "clan": "I Subarubaracca"
    },
-   "PIER": {
-    "lega": "Legend II",
-    "trofei": 659,
-    "clan": "I Subarubaracca"
-   },
    "Mast3rPlay": {
     "lega": "Legend II",
     "trofei": 0,
@@ -961,6 +956,16 @@
    "mementomori": {
     "lega": "Legend III",
     "trofei": 966,
+    "clan": "I Subarubaracca"
+   },
+   "Petos": {
+    "lega": "Legend III",
+    "trofei": 625,
+    "clan": "I Subarubaracca"
+   },
+   "Sandrone": {
+    "lega": "Legend III",
+    "trofei": 355,
     "clan": "I Subarubaracca"
    },
    "THE KRAKEN2": {
@@ -1018,6 +1023,11 @@
     "trofei": 1206,
     "clan": "LJMT"
    },
+   "PIER": {
+    "lega": "Legend II",
+    "trofei": 797,
+    "clan": "LJMT"
+   },
    "DarkHawk": {
     "lega": "Legend II",
     "trofei": 380,
@@ -1041,16 +1051,6 @@
    "MaChri": {
     "lega": "Legend III",
     "trofei": 663,
-    "clan": "LJMT"
-   },
-   "Petos": {
-    "lega": "Legend III",
-    "trofei": 625,
-    "clan": "LJMT"
-   },
-   "Sandrone": {
-    "lega": "Legend III",
-    "trofei": 355,
     "clan": "LJMT"
    },
    "Beast": {
