@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-02T06:38:33Z",
+ "aggiornato": "2027-01-02T07:07:48Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,11 +12,11 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 761010,
+     "oro": 769129,
      "raid": 7,
      "completati": 7,
-     "attacchi": 175,
-     "distretti": 64,
+     "attacchi": 177,
+     "distretti": 65,
      "player": 31,
      "med_att": 0,
      "med_dif": 0
@@ -325,6 +325,16 @@
      "oro": 15063
     },
     {
+     "nome": "THE KRAKEN2",
+     "tag": "#QGQYR999P",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 3,
+     "lim": 6,
+     "oro": 11904
+    },
+    {
      "nome": "THE KRAKEN",
      "tag": "#9JV82UV8",
      "in": [
@@ -333,16 +343,6 @@
      "att": 2,
      "lim": 6,
      "oro": 9198
-    },
-    {
-     "nome": "THE KRAKEN2",
-     "tag": "#QGQYR999P",
-     "in": [
-      "I Subarubaracca"
-     ],
-     "att": 1,
-     "lim": 5,
-     "oro": 3785
     }
    ],
    "assenti": [
