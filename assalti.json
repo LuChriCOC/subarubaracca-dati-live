@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-02T09:07:48Z",
+ "aggiornato": "2027-01-02T09:38:35Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,12 +12,12 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 769129,
+     "oro": 826048,
      "raid": 7,
      "completati": 7,
-     "attacchi": 177,
-     "distretti": 65,
-     "player": 31,
+     "attacchi": 194,
+     "distretti": 71,
+     "player": 35,
      "med_att": 0,
      "med_dif": 0
     },
@@ -255,6 +255,16 @@
      "oro": 23833
     },
     {
+     "nome": "Petos",
+     "tag": "#9VVV0VP",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 23424
+    },
+    {
      "nome": "and66nav",
      "tag": "#QJG9URP8G",
      "in": [
@@ -283,6 +293,16 @@
      "att": 6,
      "lim": 6,
      "oro": 21745
+    },
+    {
+     "nome": "milk",
+     "tag": "#QJL9P9P",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 6,
+     "lim": 6,
+     "oro": 21555
     },
     {
      "nome": "Cinghiale_32",
@@ -343,6 +363,26 @@
      "att": 2,
      "lim": 6,
      "oro": 9198
+    },
+    {
+     "nome": "Giulia",
+     "tag": "#2Q9QCUU9U",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 3,
+     "lim": 6,
+     "oro": 7016
+    },
+    {
+     "nome": "Gladiatore",
+     "tag": "#QJLUJG0CJ",
+     "in": [
+      "I Subarubaracca"
+     ],
+     "att": 2,
+     "lim": 6,
+     "oro": 4924
     }
    ],
    "assenti": [
@@ -369,6 +409,10 @@
     {
      "nome": "Broccolo FF",
      "tag": "#LRC22VRP"
+    },
+    {
+     "nome": "Bruno",
+     "tag": "#2Y020CY2R"
     },
     {
      "nome": "Cinghiale32",
@@ -405,10 +449,6 @@
     {
      "nome": "Mast3rPlay",
      "tag": "#22088Y2Y8"
-    },
-    {
-     "nome": "Petos",
-     "tag": "#9VVV0VP"
     },
     {
      "nome": "Pierone11",
