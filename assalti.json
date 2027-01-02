@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-01T23:48:37Z",
+ "aggiornato": "2027-01-02T02:08:31Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -24,7 +24,7 @@
     {
      "nome": "LJMT",
      "oro": 0,
-     "raid": 0,
+     "raid": 1,
      "completati": null,
      "attacchi": 0,
      "distretti": 0,
