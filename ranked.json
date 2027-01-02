@@ -958,11 +958,6 @@
     "trofei": 1151,
     "clan": "I Subarubaracca"
    },
-   "Broccolo FF": {
-    "lega": "Legend III",
-    "trofei": 1016,
-    "clan": "I Subarubaracca"
-   },
    "mementomori": {
     "lega": "Legend III",
     "trofei": 981,
@@ -1000,7 +995,7 @@
    },
    "Gladiatore": {
     "lega": "Electro 33",
-    "trofei": 475,
+    "trofei": 529,
     "clan": "I Subarubaracca"
    },
    "Claude Monet": {
@@ -1020,17 +1015,17 @@
    },
    "milk": {
     "lega": "Dragon 29",
-    "trofei": 351,
+    "trofei": 373,
     "clan": "I Subarubaracca"
    },
    "Bruno": {
     "lega": "Dragon 28",
-    "trofei": 191,
+    "trofei": 271,
     "clan": "I Subarubaracca"
    },
    "Giulia": {
     "lega": "Titan 25",
-    "trofei": 205,
+    "trofei": 218,
     "clan": "I Subarubaracca"
    },
    "Luma-3": {
@@ -1060,12 +1055,12 @@
    },
    "Petos": {
     "lega": "Legend III",
-    "trofei": 843,
+    "trofei": 883,
     "clan": "LJMT"
    },
    "Sandrone": {
     "lega": "Legend III",
-    "trofei": 377,
+    "trofei": 394,
     "clan": "LJMT"
    },
    "Beast": {
@@ -1100,7 +1095,7 @@
    },
    "SAM": {
     "lega": "Electro 33",
-    "trofei": 639,
+    "trofei": 669,
     "clan": "LJMT"
    },
    "⚔️Trouble⚔️": {
@@ -1127,6 +1122,11 @@
     "lega": "Unranked",
     "trofei": 0,
     "clan": "LJMT"
+   },
+   "Broccolo FF": {
+    "lega": "Legend III",
+    "trofei": 1016,
+    "clan": "I Subarubaracca"
    },
    "MaChri": {
     "lega": "Legend III",
