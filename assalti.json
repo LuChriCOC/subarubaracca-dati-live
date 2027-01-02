@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-02T11:38:39Z",
+ "aggiornato": "2027-01-02T13:38:32Z",
  "soglie": {
   "verde": 1.1,
   "arancione": 0.9
@@ -12,10 +12,10 @@
    "clan": [
     {
      "nome": "I Subarubaracca",
-     "oro": 854646,
+     "oro": 857301,
      "raid": 8,
      "completati": 8,
-     "attacchi": 200,
+     "attacchi": 201,
      "distretti": 73,
      "player": 35,
      "med_att": 0,
@@ -350,9 +350,9 @@
      "in": [
       "I Subarubaracca"
      ],
-     "att": 5,
+     "att": 6,
      "lim": 6,
-     "oro": 15410
+     "oro": 18065
     },
     {
      "nome": "Guts",
